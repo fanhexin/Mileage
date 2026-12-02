@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.DS_Store
+.vite/
+
+# Third-party reverse-engineering tools / downloaded captures
+re/tools/*.exe
+re/tools/*.zip
+re/tools/*.js

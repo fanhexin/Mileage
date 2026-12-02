@@ -1,0 +1,518 @@
+{
+	"ID": 916,
+	"Name": "Safehouse to Safehouse (Easy)",
+	"Description": "Three safehouses, two exposed bridges, one long night on the move. Today, we ride steady zone 2 through the quiet quarters and lift the pace hard across each bridge crossing. The bridges are where they hunt - never, ever linger. Threat Level: 1/5 - Shambler (Easy).",
+	"Mode": "E_Ride",
+	"ERGMode": "E_OFF",
+	"IsRecovery": false,
+	"Environment": "E_Outside",
+	"IsIntervals": false,
+	"FTPMode": "E_NoFTP",
+	"IsTT": false,
+	"IsTSS": false,
+	"IsIF": false,
+	"FTPMultiplier": 1,
+	"StressPoint": 0,
+	"Time": 3550,
+	"CustomTagDescription": "2",
+	"CategoryId": 16,
+	"SubcategoryId": 1,
+	"Type": "E_Normal",
+	"DisplayType": "E_byWatts",
+	"StepCount": 8,
+	"IsFavorite": false,
+	"CompletedCount": 0,
+	"WorkoutStepsArray": [
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 15,
+					"Message": "Rider, this is Command, do you copy? The last signal on this frequency is yours, so listen close."
+				},
+				{
+					"ID": 2,
+					"Time": 33,
+					"Message": "Out here the world is empty and quiet, and the only thing standing between you and the horde is the backpack on your shoulders."
+				},
+				{
+					"ID": 3,
+					"Time": 51,
+					"Message": "It drinks every turn of your pedals, and the needle on your speedometer climbs a little higher with each stroke."
+				},
+				{
+					"ID": 4,
+					"Time": 69,
+					"Message": "When you find your angle it settles into the good zone and the backpack swells."
+				},
+				{
+					"ID": 5,
+					"Time": 87,
+					"Message": "Complete an interval and a blue shield rises when you reach the gate."
+				},
+				{
+					"ID": 6,
+					"Time": 105,
+					"Message": "Ride that interval perfect and the shield turns gold, and the backpack gives a little life back."
+				},
+				{
+					"ID": 7,
+					"Time": 123,
+					"Message": "That life shows on the face in the bottom right corner, your humanity meter, the thin line between the survivor who walked in and the horde waiting past the gate."
+				},
+				{
+					"ID": 8,
+					"Time": 141,
+					"Message": "The gate reads every shield you bring, and each one you leave behind pulls the meter down another notch."
+				},
+				{
+					"ID": 9,
+					"Time": 159,
+					"Message": "Bring too few and the cold starts in your hands, and the horde stops chasing you because you have become one of them."
+				},
+				{
+					"ID": 10,
+					"Time": 175,
+					"Message": "Your Objective! Stay Human. Command out."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50400000810623169,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Quiet quarters ahead - steady power, quiet legs."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.60399997234344482,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 130,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Street by street. Hold the blue zone - they hunt what sprints."
+				},
+				{
+					"ID": 2,
+					"Time": 400,
+					"Message": "Halfway to the bridge. Nothing following. Yet."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.67400002479553223,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 1000,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 3,
+					"Message": "BRIDGE ONE! They're waiting - ONE MINUTE HARD - GO!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.80000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Safehouse two. Roll easy through the market district."
+				},
+				{
+					"ID": 2,
+					"Time": 500,
+					"Message": "Long dark road. Keep the power steady and the eyes up."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.67400002479553223,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 1000,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 3,
+					"Message": "BRIDGE TWO! LAST CROSSING - SPARK IT!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.80000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Final quarter. The door with the green light - that's home."
+				},
+				{
+					"ID": 2,
+					"Time": 700,
+					"Message": "Nearly there. Steady. Steady."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.67400002479553223,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 1000,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Inside. Bar the door. Three safehouses, zero bites. Good night."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50400000810623169,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		}
+	],
+	"AuthorName": "",
+	"WorkoutSteps":
+	{
+		"1":
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 15,
+					"Message": "Rider, this is Command, do you copy? The last signal on this frequency is yours, so listen close."
+				},
+				{
+					"ID": 2,
+					"Time": 33,
+					"Message": "Out here the world is empty and quiet, and the only thing standing between you and the horde is the backpack on your shoulders."
+				},
+				{
+					"ID": 3,
+					"Time": 51,
+					"Message": "It drinks every turn of your pedals, and the needle on your speedometer climbs a little higher with each stroke."
+				},
+				{
+					"ID": 4,
+					"Time": 69,
+					"Message": "When you find your angle it settles into the good zone and the backpack swells."
+				},
+				{
+					"ID": 5,
+					"Time": 87,
+					"Message": "Complete an interval and a blue shield rises when you reach the gate."
+				},
+				{
+					"ID": 6,
+					"Time": 105,
+					"Message": "Ride that interval perfect and the shield turns gold, and the backpack gives a little life back."
+				},
+				{
+					"ID": 7,
+					"Time": 123,
+					"Message": "That life shows on the face in the bottom right corner, your humanity meter, the thin line between the survivor who walked in and the horde waiting past the gate."
+				},
+				{
+					"ID": 8,
+					"Time": 141,
+					"Message": "The gate reads every shield you bring, and each one you leave behind pulls the meter down another notch."
+				},
+				{
+					"ID": 9,
+					"Time": 159,
+					"Message": "Bring too few and the cold starts in your hands, and the horde stops chasing you because you have become one of them."
+				},
+				{
+					"ID": 10,
+					"Time": 175,
+					"Message": "Your Objective! Stay Human. Command out."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50400000810623169,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"2":
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Quiet quarters ahead - steady power, quiet legs."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.60399997234344482,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 130,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"3":
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Street by street. Hold the blue zone - they hunt what sprints."
+				},
+				{
+					"ID": 2,
+					"Time": 400,
+					"Message": "Halfway to the bridge. Nothing following. Yet."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.67400002479553223,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 1000,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"4":
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 3,
+					"Message": "BRIDGE ONE! They're waiting - ONE MINUTE HARD - GO!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.80000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"5":
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Safehouse two. Roll easy through the market district."
+				},
+				{
+					"ID": 2,
+					"Time": 500,
+					"Message": "Long dark road. Keep the power steady and the eyes up."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.67400002479553223,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 1000,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"6":
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 3,
+					"Message": "BRIDGE TWO! LAST CROSSING - SPARK IT!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.80000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"7":
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Final quarter. The door with the green light - that's home."
+				},
+				{
+					"ID": 2,
+					"Time": 700,
+					"Message": "Nearly there. Steady. Steady."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.67400002479553223,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 1000,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"8":
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Inside. Bar the door. Three safehouses, zero bites. Good night."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50400000810623169,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		}
+	},
+	"WorkoutstepsTMap": [],
+	"WokoutAssociationId": 0,
+	"IF": 0.66699999570846558,
+	"TSS": 44,
+	"KJ": 375.6300048828125,
+	"IsVODAvailable": false,
+	"ScheduledDate": ""
+}

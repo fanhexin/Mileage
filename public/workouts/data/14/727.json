@@ -1,0 +1,1417 @@
+{
+	"ID": 727,
+	"Name": "2023 TDF Chiara Consonni - Sprint",
+	"Description": "Chiara is a pure sprinter. She is the new arrow for the sprints at UAE Team ADQ. A multiple European and world champion on the track, she has already achieved several career victories on the road, including a stage at the Giro d'Italia. \r\n\r\nTo target peak 5-sec power, Chiara will perform multiple maximal sprints in a single workout. In today's workout, we ride at a lower-end Tempo effort for 30 minutes. However, within these 30 minutes, you will perform a 10-second sprint every 5 minutes. \r\n\r\nCan you hit the same Peak Power for all six sprints?",
+	"Mode": "E_Ride",
+	"ERGMode": "E_OFF",
+	"IsRecovery": false,
+	"Environment": "E_Outside",
+	"IsIntervals": false,
+	"FTPMode": "E_NoFTP",
+	"IsTT": false,
+	"IsTSS": false,
+	"IsIF": false,
+	"FTPMultiplier": 1,
+	"StressPoint": 0,
+	"Time": 3120,
+	"CustomTagDescription": "2",
+	"CategoryId": 14,
+	"SubcategoryId": 1,
+	"Type": "E_Normal",
+	"DisplayType": "E_byWatts",
+	"StepCount": 23,
+	"IsFavorite": false,
+	"CompletedCount": 0,
+	"WorkoutStepsArray": [
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Welcome to Chiara Consonni's Grand Tour sprint workout."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "Chiara is one of the most promising young sprinters on the international scene."
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "She also alternates between road and track activity where she is a multiple European and World champion."
+				},
+				{
+					"ID": 4,
+					"Time": 110,
+					"Message": "The focus in this session is to complete multiple maximal sprints."
+				},
+				{
+					"ID": 5,
+					"Time": 170,
+					"Message": "Today is all about hitting the same peak power in each sprint."
+				},
+				{
+					"ID": 6,
+					"Time": 200,
+					"Message": "Before we hit the main set of work, we need to warm up."
+				},
+				{
+					"ID": 7,
+					"Time": 230,
+					"Message": "Our warmup includes a couple of short sprints."
+				},
+				{
+					"ID": 8,
+					"Time": 250,
+					"Message": "High cadence is the target in these sprints."
+				},
+				{
+					"ID": 9,
+					"Time": 270,
+					"Message": "Aim to hit the same peak cadence in each sprint."
+				},
+				{
+					"ID": 10,
+					"Time": 290,
+					"Message": "Get ready to complete two short sprints!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.50449997186660767,
+			"EndPower": 0.75449997186660767,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.7044999599456787,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55870902538299561,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 50,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.7044999599456787,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55870902538299561,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 50,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Nice work there."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "Did you hit the same peak cadence in each sprint?"
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "Any good warm-up includes a brief period at threshold power."
+				},
+				{
+					"ID": 4,
+					"Time": 100,
+					"Message": "Next, we have 3min at threshold."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Even a sprinter like Chiara knows the importance of touching on threshold power often."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "Halfway. This is a strong effort from you."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.90450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "To get us ready for the high power sprints, we complete a short zone 5 effort."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "1min at zone 5 will activate those fast twitch muscles that we want for the sprints."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "Nice high cadence in this effort. Here we go!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55743098258972168,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Great work. Keep up the cadence to the end."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.094499945640564,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Now we prepare ourselves for the main set."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "Ahead, we have 30min of tempo effort."
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "We aren't looking for complete recovery after each sprint."
+				},
+				{
+					"ID": 4,
+					"Time": 110,
+					"Message": "To feel increased fatigue as the effort progresses is the aim."
+				},
+				{
+					"ID": 5,
+					"Time": 160,
+					"Message": "Let's get into the main set. Select your cadence for the tempo portion."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 11,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Settle into a nice rhythm here."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "The aim in this set is to reach the same peak power and cadence in each sprint."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "Consonni is a fast finisher, and sessions like this enable her to hit peak power repeatedly."
+				},
+				{
+					"ID": 4,
+					"Time": 270,
+					"Message": "20sec to the first sprint"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.76450002193450928,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 290,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 11,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.9045000076293945,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 11,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "What was your peak cadence? Keep this in mind for the next sprint."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Straight back to the tempo effort."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "Find your rhythm."
+				},
+				{
+					"ID": 4,
+					"Time": 200,
+					"Message": "If you are wearing a HRM, observe your HR throughout the 30min effort."
+				},
+				{
+					"ID": 5,
+					"Time": 220,
+					"Message": "Is your HR reaching the same peak after each sprint?"
+				},
+				{
+					"ID": 6,
+					"Time": 250,
+					"Message": "Is your HR during the tempo effort increasing?"
+				},
+				{
+					"ID": 7,
+					"Time": 270,
+					"Message": "Time to sprint again!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.76450002193450928,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 290,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 11,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.9045000076293945,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 15,
+			"Pace": 0,
+			"IntervalId": 11,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Nice sprint!"
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Observe your HR. Is it returning to the same level as before?"
+				},
+				{
+					"ID": 3,
+					"Time": 200,
+					"Message": "Short sprints are efforts that can be completed many times without producing fatigue."
+				},
+				{
+					"ID": 4,
+					"Time": 260,
+					"Message": "Here we go. Next sprint!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.76450002193450928,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 290,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 16,
+			"Pace": 0,
+			"IntervalId": 11,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.9045000076293945,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 17,
+			"Pace": 0,
+			"IntervalId": 11,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 100,
+					"Message": "Sprint power is something that we can all improve."
+				},
+				{
+					"ID": 2,
+					"Time": 130,
+					"Message": "Gym work also contributes to improved sprinting."
+				},
+				{
+					"ID": 3,
+					"Time": 200,
+					"Message": "Make sure you are sprinting out of the saddle for these efforts."
+				},
+				{
+					"ID": 4,
+					"Time": 250,
+					"Message": "Sprint number 4 coming up!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.76450002193450928,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 290,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 18,
+			"Pace": 0,
+			"IntervalId": 11,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "How are the legs feeling?"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.9045000076293945,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 19,
+			"Pace": 0,
+			"IntervalId": 11,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Just 2 more to go."
+				},
+				{
+					"ID": 2,
+					"Time": 150,
+					"Message": "Consonni knows that to be a good sprinter, it's about being able to deliver that one peak effort."
+				},
+				{
+					"ID": 3,
+					"Time": 180,
+					"Message": "But to achieve this, we need to fatigue the fast twitch muscles to make them adapt stronger."
+				},
+				{
+					"ID": 4,
+					"Time": 280,
+					"Message": "Here we go. Next sprint!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.76450002193450928,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 290,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 20,
+			"Pace": 0,
+			"IntervalId": 11,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.9045000076293945,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 21,
+			"Pace": 0,
+			"IntervalId": 11,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "This is a great workout from you."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Just one more sprint to go."
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "Make this last one your best!"
+				},
+				{
+					"ID": 4,
+					"Time": 260,
+					"Message": "Get ready to wind up the effort!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.76450002193450928,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 290,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 22,
+			"Pace": 0,
+			"IntervalId": 11,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "GO GO GO!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.9045000076293945,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 23,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 50,
+					"Message": "That was a challenging session, but you did well."
+				},
+				{
+					"ID": 2,
+					"Time": 80,
+					"Message": "You might feel some leg soreness tomorrow. This is a good thing!"
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "That means you have extended yourself, and from this, you will recover and be stronger."
+				},
+				{
+					"ID": 4,
+					"Time": 190,
+					"Message": "We hope you have enjoyed completing this Grand Tour session from Chiara Consonni."
+				},
+				{
+					"ID": 5,
+					"Time": 210,
+					"Message": "See you in the other UAE Team ADQ Grand Tour workouts."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		}
+	],
+	"AuthorName": "Kevin Poulton",
+	"WorkoutSteps":
+	{
+		"1":
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Welcome to Chiara Consonni's Grand Tour sprint workout."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "Chiara is one of the most promising young sprinters on the international scene."
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "She also alternates between road and track activity where she is a multiple European and World champion."
+				},
+				{
+					"ID": 4,
+					"Time": 110,
+					"Message": "The focus in this session is to complete multiple maximal sprints."
+				},
+				{
+					"ID": 5,
+					"Time": 170,
+					"Message": "Today is all about hitting the same peak power in each sprint."
+				},
+				{
+					"ID": 6,
+					"Time": 200,
+					"Message": "Before we hit the main set of work, we need to warm up."
+				},
+				{
+					"ID": 7,
+					"Time": 230,
+					"Message": "Our warmup includes a couple of short sprints."
+				},
+				{
+					"ID": 8,
+					"Time": 250,
+					"Message": "High cadence is the target in these sprints."
+				},
+				{
+					"ID": 9,
+					"Time": 270,
+					"Message": "Aim to hit the same peak cadence in each sprint."
+				},
+				{
+					"ID": 10,
+					"Time": 290,
+					"Message": "Get ready to complete two short sprints!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.50449997186660767,
+			"EndPower": 0.75449997186660767,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"2":
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.7044999599456787,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"3":
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55870902538299561,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 50,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"4":
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.7044999599456787,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"5":
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55870902538299561,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 50,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"6":
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Nice work there."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "Did you hit the same peak cadence in each sprint?"
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "Any good warm-up includes a brief period at threshold power."
+				},
+				{
+					"ID": 4,
+					"Time": 100,
+					"Message": "Next, we have 3min at threshold."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"7":
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Even a sprinter like Chiara knows the importance of touching on threshold power often."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "Halfway. This is a strong effort from you."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.90450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"8":
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "To get us ready for the high power sprints, we complete a short zone 5 effort."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "1min at zone 5 will activate those fast twitch muscles that we want for the sprints."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "Nice high cadence in this effort. Here we go!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55743098258972168,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"9":
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Great work. Keep up the cadence to the end."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.094499945640564,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"10":
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Now we prepare ourselves for the main set."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "Ahead, we have 30min of tempo effort."
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "We aren't looking for complete recovery after each sprint."
+				},
+				{
+					"ID": 4,
+					"Time": 110,
+					"Message": "To feel increased fatigue as the effort progresses is the aim."
+				},
+				{
+					"ID": 5,
+					"Time": 160,
+					"Message": "Let's get into the main set. Select your cadence for the tempo portion."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"11":
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 11,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Settle into a nice rhythm here."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "The aim in this set is to reach the same peak power and cadence in each sprint."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "Consonni is a fast finisher, and sessions like this enable her to hit peak power repeatedly."
+				},
+				{
+					"ID": 4,
+					"Time": 270,
+					"Message": "20sec to the first sprint"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.76450002193450928,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 290,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"12":
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 11,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.9045000076293945,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"13":
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 11,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "What was your peak cadence? Keep this in mind for the next sprint."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Straight back to the tempo effort."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "Find your rhythm."
+				},
+				{
+					"ID": 4,
+					"Time": 200,
+					"Message": "If you are wearing a HRM, observe your HR throughout the 30min effort."
+				},
+				{
+					"ID": 5,
+					"Time": 220,
+					"Message": "Is your HR reaching the same peak after each sprint?"
+				},
+				{
+					"ID": 6,
+					"Time": 250,
+					"Message": "Is your HR during the tempo effort increasing?"
+				},
+				{
+					"ID": 7,
+					"Time": 270,
+					"Message": "Time to sprint again!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.76450002193450928,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 290,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"14":
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 11,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.9045000076293945,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"15":
+		{
+			"ID": 15,
+			"Pace": 0,
+			"IntervalId": 11,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Nice sprint!"
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Observe your HR. Is it returning to the same level as before?"
+				},
+				{
+					"ID": 3,
+					"Time": 200,
+					"Message": "Short sprints are efforts that can be completed many times without producing fatigue."
+				},
+				{
+					"ID": 4,
+					"Time": 260,
+					"Message": "Here we go. Next sprint!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.76450002193450928,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 290,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"16":
+		{
+			"ID": 16,
+			"Pace": 0,
+			"IntervalId": 11,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.9045000076293945,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"17":
+		{
+			"ID": 17,
+			"Pace": 0,
+			"IntervalId": 11,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 100,
+					"Message": "Sprint power is something that we can all improve."
+				},
+				{
+					"ID": 2,
+					"Time": 130,
+					"Message": "Gym work also contributes to improved sprinting."
+				},
+				{
+					"ID": 3,
+					"Time": 200,
+					"Message": "Make sure you are sprinting out of the saddle for these efforts."
+				},
+				{
+					"ID": 4,
+					"Time": 250,
+					"Message": "Sprint number 4 coming up!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.76450002193450928,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 290,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"18":
+		{
+			"ID": 18,
+			"Pace": 0,
+			"IntervalId": 11,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "How are the legs feeling?"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.9045000076293945,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"19":
+		{
+			"ID": 19,
+			"Pace": 0,
+			"IntervalId": 11,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Just 2 more to go."
+				},
+				{
+					"ID": 2,
+					"Time": 150,
+					"Message": "Consonni knows that to be a good sprinter, it's about being able to deliver that one peak effort."
+				},
+				{
+					"ID": 3,
+					"Time": 180,
+					"Message": "But to achieve this, we need to fatigue the fast twitch muscles to make them adapt stronger."
+				},
+				{
+					"ID": 4,
+					"Time": 280,
+					"Message": "Here we go. Next sprint!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.76450002193450928,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 290,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"20":
+		{
+			"ID": 20,
+			"Pace": 0,
+			"IntervalId": 11,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.9045000076293945,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"21":
+		{
+			"ID": 21,
+			"Pace": 0,
+			"IntervalId": 11,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "This is a great workout from you."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Just one more sprint to go."
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "Make this last one your best!"
+				},
+				{
+					"ID": 4,
+					"Time": 260,
+					"Message": "Get ready to wind up the effort!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.76450002193450928,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 290,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"22":
+		{
+			"ID": 22,
+			"Pace": 0,
+			"IntervalId": 11,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "GO GO GO!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.9045000076293945,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"23":
+		{
+			"ID": 23,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 50,
+					"Message": "That was a challenging session, but you did well."
+				},
+				{
+					"ID": 2,
+					"Time": 80,
+					"Message": "You might feel some leg soreness tomorrow. This is a good thing!"
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "That means you have extended yourself, and from this, you will recover and be stronger."
+				},
+				{
+					"ID": 4,
+					"Time": 190,
+					"Message": "We hope you have enjoyed completing this Grand Tour session from Chiara Consonni."
+				},
+				{
+					"ID": 5,
+					"Time": 210,
+					"Message": "See you in the other UAE Team ADQ Grand Tour workouts."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		}
+	},
+	"WorkoutstepsTMap": [],
+	"WokoutAssociationId": 0,
+	"IF": 0.88025283813476562,
+	"TSS": 53,
+	"KJ": 230.60519409179688,
+	"IsVODAvailable": false,
+	"ScheduledDate": ""
+}

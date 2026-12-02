@@ -1,0 +1,1039 @@
+{
+	"ID": 655,
+	"Name": "2023 TDF Vegard Laengen - Domestique",
+	"Description": "Vegard Laengen is the trusty workhorse of UAE Team Emirates. Throughout a Grand Tour, Laengen will spend countless hours riding at the head of the peloton, controlling the speed for his team leader. \r\n\r\nThere is no getting away from the benefits of completing long steady Tempo efforts. The best professionals spend countless hours training this way, and Laengen spends much of his training toiling away in this zone 3 power. \r\n\r\nBy completing some 1-minute near FTP efforts in the warm-up, you will be ready for the following 15-minute Tempo efforts.",
+	"Mode": "E_Ride",
+	"ERGMode": "E_OFF",
+	"IsRecovery": false,
+	"Environment": "E_Outside",
+	"IsIntervals": false,
+	"FTPMode": "E_NoFTP",
+	"IsTT": false,
+	"IsTSS": false,
+	"IsIF": false,
+	"FTPMultiplier": 1,
+	"StressPoint": 0,
+	"Time": 3180,
+	"CustomTagDescription": "2",
+	"CategoryId": 13,
+	"SubcategoryId": 1,
+	"Type": "E_Normal",
+	"DisplayType": "E_byWatts",
+	"StepCount": 13,
+	"IsFavorite": false,
+	"CompletedCount": 0,
+	"WorkoutStepsArray": [
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Welcome to Vegard Laengen's Grand Tour workout."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "Laengen has a unique strength."
+				},
+				{
+					"ID": 3,
+					"Time": 110,
+					"Message": "He can ride tempo for a long period!"
+				},
+				{
+					"ID": 4,
+					"Time": 140,
+					"Message": "Tadej Pogacar relies on Laengen to control the peloton in the early part of the stage."
+				},
+				{
+					"ID": 5,
+					"Time": 160,
+					"Message": "To complete this task, Laengen spends countless hours riding at a steady zone 3 power."
+				},
+				{
+					"ID": 6,
+					"Time": 200,
+					"Message": "By completing long tempo intervals, Laengen trains his body to be extremely efficient at this intensity."
+				},
+				{
+					"ID": 7,
+					"Time": 240,
+					"Message": "Meaning he can ride at the head of the peloton day after day."
+				},
+				{
+					"ID": 8,
+					"Time": 260,
+					"Message": "To warm up for the proceeding tempo work, we first complete some short threshold efforts."
+				},
+				{
+					"ID": 9,
+					"Time": 280,
+					"Message": "Get ready for 1min at threshold with a high cadence."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.50449997186660767,
+			"EndPower": 0.75449997186660767,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Nice high cadence here. Spin that gear!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.94999998807907104,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 50,
+					"Message": "Ready to go again."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.94999998807907104,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 50,
+					"Message": "The surges come quickly."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Keep hitting a nice high cadence."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.94999998807907104,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "The legs should be feeling warmed up now."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.94999998807907104,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 40,
+					"Message": "Now we move to the front of the peloton and ride tempo!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Prepare yourself mentally for the work ahead. This is a long effort!"
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "But it is certainly achievable for you."
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "Imagine riding this kind of effort with 190 riders on your wheel!"
+				},
+				{
+					"ID": 4,
+					"Time": 200,
+					"Message": "When performing this type of training outdoors, Laengen will often complete efforts of 4 hours!"
+				},
+				{
+					"ID": 5,
+					"Time": 320,
+					"Message": "If you are wearing a heart rate monitor, observe your heart rate throughout the effort."
+				},
+				{
+					"ID": 6,
+					"Time": 340,
+					"Message": "Does it plateau during the effort?"
+				},
+				{
+					"ID": 7,
+					"Time": 360,
+					"Message": "Or does it continue to rise?"
+				},
+				{
+					"ID": 8,
+					"Time": 450,
+					"Message": "That's halfway. You are doing extremely well!"
+				},
+				{
+					"ID": 9,
+					"Time": 500,
+					"Message": "How is your cadence?"
+				},
+				{
+					"ID": 10,
+					"Time": 520,
+					"Message": "Is it the same as it was in the first minutes of this interval?"
+				},
+				{
+					"ID": 11,
+					"Time": 540,
+					"Message": "Aim to keep the legs supple by riding with the same high cadence for the duration of the effort."
+				},
+				{
+					"ID": 12,
+					"Time": 600,
+					"Message": "Into the final 5min."
+				},
+				{
+					"ID": 13,
+					"Time": 720,
+					"Message": "Laengen is so good at this type of long effort."
+				},
+				{
+					"ID": 14,
+					"Time": 740,
+					"Message": "When he moves to the front, the peloton knows things are about to get serious!"
+				},
+				{
+					"ID": 15,
+					"Time": 840,
+					"Message": "Into the final 1min. This has been a strong effort from you."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.88697302341461182,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 900,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "We have a good rest period now."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "Grab a drink and recover as best you can."
+				},
+				{
+					"ID": 3,
+					"Time": 200,
+					"Message": "Start preparing yourself for the next interval."
+				},
+				{
+					"ID": 4,
+					"Time": 230,
+					"Message": "Remember, you control the peloton!"
+				},
+				{
+					"ID": 5,
+					"Time": 290,
+					"Message": "Here we go. Move to the front and look after your team leader."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Observe your cadence and heart rate early in this interval."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "We will come back to these metrics later for comparison."
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "Settle into a nice rhythm. There's a long way to go still!"
+				},
+				{
+					"ID": 4,
+					"Time": 200,
+					"Message": "Zone 3 is one of the most effective training zones."
+				},
+				{
+					"ID": 5,
+					"Time": 320,
+					"Message": "It delivers a good amount of training stress and adaptation."
+				},
+				{
+					"ID": 6,
+					"Time": 340,
+					"Message": "But the intensity allows you to come back day after day and complete more zone 3."
+				},
+				{
+					"ID": 7,
+					"Time": 450,
+					"Message": "That's halfway. You are doing extremely well!"
+				},
+				{
+					"ID": 8,
+					"Time": 500,
+					"Message": "How is your cadence?"
+				},
+				{
+					"ID": 9,
+					"Time": 520,
+					"Message": "Is it the same as it was in the first minutes of this interval?"
+				},
+				{
+					"ID": 10,
+					"Time": 540,
+					"Message": "Riders like Vegard Laengen are highly sought after."
+				},
+				{
+					"ID": 11,
+					"Time": 560,
+					"Message": "They provide their team leader with a level of confidence and security that they can keep the peloton under control."
+				},
+				{
+					"ID": 12,
+					"Time": 600,
+					"Message": "Into the final 5min."
+				},
+				{
+					"ID": 13,
+					"Time": 720,
+					"Message": "Let's look at your cadence and heart rate again."
+				},
+				{
+					"ID": 14,
+					"Time": 740,
+					"Message": "Have there been any changes to these from the opening minutes?"
+				},
+				{
+					"ID": 15,
+					"Time": 840,
+					"Message": "Into the final 1min. This has been a strong effort from you."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.8881639838218689,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 900,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "That was an excellent session from you."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "Vegard Laengen would be impressed!"
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "We hope you have enjoyed completing this Tempo session from Laengen."
+				},
+				{
+					"ID": 4,
+					"Time": 220,
+					"Message": "Keep taking fluid onboard during the cool down and after the session."
+				},
+				{
+					"ID": 5,
+					"Time": 280,
+					"Message": "We hope to see you in the other UAE Team Emirates Grand Tour workouts."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		}
+	],
+	"AuthorName": "Kevin Poulton",
+	"WorkoutSteps":
+	{
+		"1":
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Welcome to Vegard Laengen's Grand Tour workout."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "Laengen has a unique strength."
+				},
+				{
+					"ID": 3,
+					"Time": 110,
+					"Message": "He can ride tempo for a long period!"
+				},
+				{
+					"ID": 4,
+					"Time": 140,
+					"Message": "Tadej Pogacar relies on Laengen to control the peloton in the early part of the stage."
+				},
+				{
+					"ID": 5,
+					"Time": 160,
+					"Message": "To complete this task, Laengen spends countless hours riding at a steady zone 3 power."
+				},
+				{
+					"ID": 6,
+					"Time": 200,
+					"Message": "By completing long tempo intervals, Laengen trains his body to be extremely efficient at this intensity."
+				},
+				{
+					"ID": 7,
+					"Time": 240,
+					"Message": "Meaning he can ride at the head of the peloton day after day."
+				},
+				{
+					"ID": 8,
+					"Time": 260,
+					"Message": "To warm up for the proceeding tempo work, we first complete some short threshold efforts."
+				},
+				{
+					"ID": 9,
+					"Time": 280,
+					"Message": "Get ready for 1min at threshold with a high cadence."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.50449997186660767,
+			"EndPower": 0.75449997186660767,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"2":
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Nice high cadence here. Spin that gear!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.94999998807907104,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"3":
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 50,
+					"Message": "Ready to go again."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"4":
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.94999998807907104,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"5":
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 50,
+					"Message": "The surges come quickly."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"6":
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Keep hitting a nice high cadence."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.94999998807907104,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"7":
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "The legs should be feeling warmed up now."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"8":
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.94999998807907104,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"9":
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 40,
+					"Message": "Now we move to the front of the peloton and ride tempo!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"10":
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Prepare yourself mentally for the work ahead. This is a long effort!"
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "But it is certainly achievable for you."
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "Imagine riding this kind of effort with 190 riders on your wheel!"
+				},
+				{
+					"ID": 4,
+					"Time": 200,
+					"Message": "When performing this type of training outdoors, Laengen will often complete efforts of 4 hours!"
+				},
+				{
+					"ID": 5,
+					"Time": 320,
+					"Message": "If you are wearing a heart rate monitor, observe your heart rate throughout the effort."
+				},
+				{
+					"ID": 6,
+					"Time": 340,
+					"Message": "Does it plateau during the effort?"
+				},
+				{
+					"ID": 7,
+					"Time": 360,
+					"Message": "Or does it continue to rise?"
+				},
+				{
+					"ID": 8,
+					"Time": 450,
+					"Message": "That's halfway. You are doing extremely well!"
+				},
+				{
+					"ID": 9,
+					"Time": 500,
+					"Message": "How is your cadence?"
+				},
+				{
+					"ID": 10,
+					"Time": 520,
+					"Message": "Is it the same as it was in the first minutes of this interval?"
+				},
+				{
+					"ID": 11,
+					"Time": 540,
+					"Message": "Aim to keep the legs supple by riding with the same high cadence for the duration of the effort."
+				},
+				{
+					"ID": 12,
+					"Time": 600,
+					"Message": "Into the final 5min."
+				},
+				{
+					"ID": 13,
+					"Time": 720,
+					"Message": "Laengen is so good at this type of long effort."
+				},
+				{
+					"ID": 14,
+					"Time": 740,
+					"Message": "When he moves to the front, the peloton knows things are about to get serious!"
+				},
+				{
+					"ID": 15,
+					"Time": 840,
+					"Message": "Into the final 1min. This has been a strong effort from you."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.88697302341461182,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 900,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"11":
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "We have a good rest period now."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "Grab a drink and recover as best you can."
+				},
+				{
+					"ID": 3,
+					"Time": 200,
+					"Message": "Start preparing yourself for the next interval."
+				},
+				{
+					"ID": 4,
+					"Time": 230,
+					"Message": "Remember, you control the peloton!"
+				},
+				{
+					"ID": 5,
+					"Time": 290,
+					"Message": "Here we go. Move to the front and look after your team leader."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"12":
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Observe your cadence and heart rate early in this interval."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "We will come back to these metrics later for comparison."
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "Settle into a nice rhythm. There's a long way to go still!"
+				},
+				{
+					"ID": 4,
+					"Time": 200,
+					"Message": "Zone 3 is one of the most effective training zones."
+				},
+				{
+					"ID": 5,
+					"Time": 320,
+					"Message": "It delivers a good amount of training stress and adaptation."
+				},
+				{
+					"ID": 6,
+					"Time": 340,
+					"Message": "But the intensity allows you to come back day after day and complete more zone 3."
+				},
+				{
+					"ID": 7,
+					"Time": 450,
+					"Message": "That's halfway. You are doing extremely well!"
+				},
+				{
+					"ID": 8,
+					"Time": 500,
+					"Message": "How is your cadence?"
+				},
+				{
+					"ID": 9,
+					"Time": 520,
+					"Message": "Is it the same as it was in the first minutes of this interval?"
+				},
+				{
+					"ID": 10,
+					"Time": 540,
+					"Message": "Riders like Vegard Laengen are highly sought after."
+				},
+				{
+					"ID": 11,
+					"Time": 560,
+					"Message": "They provide their team leader with a level of confidence and security that they can keep the peloton under control."
+				},
+				{
+					"ID": 12,
+					"Time": 600,
+					"Message": "Into the final 5min."
+				},
+				{
+					"ID": 13,
+					"Time": 720,
+					"Message": "Let's look at your cadence and heart rate again."
+				},
+				{
+					"ID": 14,
+					"Time": 740,
+					"Message": "Have there been any changes to these from the opening minutes?"
+				},
+				{
+					"ID": 15,
+					"Time": 840,
+					"Message": "Into the final 1min. This has been a strong effort from you."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.8881639838218689,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 900,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"13":
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "That was an excellent session from you."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "Vegard Laengen would be impressed!"
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "We hope you have enjoyed completing this Tempo session from Laengen."
+				},
+				{
+					"ID": 4,
+					"Time": 220,
+					"Message": "Keep taking fluid onboard during the cool down and after the session."
+				},
+				{
+					"ID": 5,
+					"Time": 280,
+					"Message": "We hope to see you in the other UAE Team Emirates Grand Tour workouts."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		}
+	},
+	"WorkoutstepsTMap": [],
+	"WokoutAssociationId": 0,
+	"IF": 0.81813722848892212,
+	"TSS": 58,
+	"KJ": 245.3099365234375,
+	"IsVODAvailable": false,
+	"ScheduledDate": ""
+}

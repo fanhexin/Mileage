@@ -1,0 +1,1224 @@
+{
+	"ID": 288,
+	"Name": "Endurance with 3 x 1min",
+	"Description": "It is also essential to give yourself an adequate amount of recovery in any training phase. Today's session could be part of your recovery week but still have some structure. \n\nAfter guided through the warmup, the remaining session is primarily performed as a free ride. However, you will be prompted to complete 3 x 1min 'hard' intervals throughout the ride. \n\nChoose a course today that doesn't include a large amount of elevation gain.",
+	"Mode": "E_Ride",
+	"ERGMode": "E_OFF",
+	"IsRecovery": false,
+	"Environment": "E_Outside",
+	"IsIntervals": false,
+	"FTPMode": "E_NoFTP",
+	"IsTT": false,
+	"IsTSS": false,
+	"IsIF": false,
+	"FTPMultiplier": 1,
+	"StressPoint": 0,
+	"Time": 3000,
+	"CustomTagDescription": "2",
+	"CategoryId": 7,
+	"SubcategoryId": 1,
+	"Type": "E_Normal",
+	"DisplayType": "E_byWatts",
+	"StepCount": 14,
+	"IsFavorite": false,
+	"CompletedCount": 0,
+	"WorkoutStepsArray": [
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Today's session forms part of your recovery week."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "However, during a recovery week we still include some intervals."
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "While also decreasing the weekly volume."
+				},
+				{
+					"ID": 4,
+					"Time": 70,
+					"Message": "It's during the recovery periods that you gain the fitness."
+				},
+				{
+					"ID": 5,
+					"Time": 90,
+					"Message": "Today you will be guided through a structured warmup."
+				},
+				{
+					"ID": 6,
+					"Time": 110,
+					"Message": "Then the session is performed as a free ride, where you will experience the varying gradients."
+				},
+				{
+					"ID": 7,
+					"Time": 120,
+					"Message": "But for the 1min intervals you won't experience the gradient."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.5,
+			"EndPower": 0.69999998807907104,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 40,
+					"Message": "1min above threshold to help you warm up"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.56000000238418579,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.0900000333786011,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "To complete the warmup we perform 3min at Zone 3."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.56999999284744263,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Focus on nice controlled breathing during this effort."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Think about how this effort feels based on a scale of 1 to 10."
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "Is it a 6 or 7?"
+				},
+				{
+					"ID": 4,
+					"Time": 80,
+					"Message": "Today's intervals are based on your sensations, rather than a target power."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.80000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Aim to ride within zones 1 and 2 for the majority of the ride."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Even if you are feeling good today, hold back a little and save your energy for the 1min efforts."
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "You will be prompted when to perform the 1min efforts."
+				},
+				{
+					"ID": 4,
+					"Time": 80,
+					"Message": "Into the free ride portion now. You will feel the gradient come into play now."
+				},
+				{
+					"ID": 5,
+					"Time": 100,
+					"Message": "However, for the 1min efforts you will be presented with the feeling of a flat road."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.56999999284744263,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "This is a low intensity day. Aim to keep the power within zones 1 and 2."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "For the 1min efforts today there is no set power to reach."
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "Today, we want you to ride according to your RPE."
+				},
+				{
+					"ID": 4,
+					"Time": 90,
+					"Message": "Your Rate of Perceived Exertion."
+				},
+				{
+					"ID": 5,
+					"Time": 110,
+					"Message": "On a scale of 1 to 10, with 10 being the hardest."
+				},
+				{
+					"ID": 6,
+					"Time": 130,
+					"Message": "We want your 1min efforts to feel like an 8."
+				},
+				{
+					"ID": 7,
+					"Time": 150,
+					"Message": "We use RPE today, because it allows you to exercise according to how you feel after the previous weeks of training."
+				},
+				{
+					"ID": 8,
+					"Time": 170,
+					"Message": "Whereas, the structured training is based on what you can do."
+				},
+				{
+					"ID": 9,
+					"Time": 400,
+					"Message": "For the 1min effort the road will feel flat."
+				},
+				{
+					"ID": 10,
+					"Time": 420,
+					"Message": "1min until the first interval."
+				},
+				{
+					"ID": 11,
+					"Time": 450,
+					"Message": "Remember, we want this effort to feel like an 8 out of 10."
+				},
+				{
+					"ID": 12,
+					"Time": 460,
+					"Message": "20sec."
+				},
+				{
+					"ID": 13,
+					"Time": 470,
+					"Message": "10sec."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 480,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Aim to hold a steady power throughout the effort."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Halfway... great work!"
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "10sec."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 1
+		},
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "How did that feel?"
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Like an 8 out of 10?"
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "Back to zone 1 and 2 now."
+				},
+				{
+					"ID": 4,
+					"Time": 90,
+					"Message": "This free ride portion is largely recovery riding."
+				},
+				{
+					"ID": 5,
+					"Time": 110,
+					"Message": "It's beneficial to touch on some high intensity work, even during recovery weeks."
+				},
+				{
+					"ID": 6,
+					"Time": 130,
+					"Message": "Did you take note of your avg power from the 1st 1min effort?"
+				},
+				{
+					"ID": 7,
+					"Time": 150,
+					"Message": "Again, go off RPE for the next 1min effort."
+				},
+				{
+					"ID": 8,
+					"Time": 170,
+					"Message": "Take note of the avg power compared to the 1st effort."
+				},
+				{
+					"ID": 9,
+					"Time": 400,
+					"Message": "For the 1min effort the road will feel flat."
+				},
+				{
+					"ID": 10,
+					"Time": 420,
+					"Message": "1min until the first interval."
+				},
+				{
+					"ID": 11,
+					"Time": 450,
+					"Message": "Remember, we want this effort to feel like an 8 out of 10."
+				},
+				{
+					"ID": 12,
+					"Time": 460,
+					"Message": "20sec."
+				},
+				{
+					"ID": 13,
+					"Time": 470,
+					"Message": "10sec."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 480,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Aim to hold a steady power throughout the effort."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Halfway... great work!"
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "10sec."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 1
+		},
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "How did that feel?"
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Like an 8 out of 10?"
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "Back to zone 1 and 2 now."
+				},
+				{
+					"ID": 4,
+					"Time": 90,
+					"Message": "This free ride portion is largely recovery riding."
+				},
+				{
+					"ID": 5,
+					"Time": 110,
+					"Message": "It's beneficial to touch on some high intensity work, even during recovery weeks."
+				},
+				{
+					"ID": 6,
+					"Time": 130,
+					"Message": "Did you take note of your avg power from the previous efforts?"
+				},
+				{
+					"ID": 7,
+					"Time": 150,
+					"Message": "Again, go off RPE for the next 1min effort."
+				},
+				{
+					"ID": 8,
+					"Time": 170,
+					"Message": "Take note of the avg power compared to the 1st effort."
+				},
+				{
+					"ID": 9,
+					"Time": 400,
+					"Message": "For the 1min effort the road will feel flat."
+				},
+				{
+					"ID": 10,
+					"Time": 420,
+					"Message": "1min until the first interval."
+				},
+				{
+					"ID": 11,
+					"Time": 450,
+					"Message": "Remember, we want this effort to feel like an 8 out of 10."
+				},
+				{
+					"ID": 12,
+					"Time": 460,
+					"Message": "20sec."
+				},
+				{
+					"ID": 13,
+					"Time": 470,
+					"Message": "10sec."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 480,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Aim to hold a steady power throughout the effort."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Halfway... great work!"
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "10sec."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 1
+		},
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "That completes 3 good intervals from you."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Did the avg power vary much across the 3 efforts?"
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "Back to zone 1 and 2 for the remainder of the ride."
+				},
+				{
+					"ID": 4,
+					"Time": 280,
+					"Message": "We finish today's session with a controlled cool down."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_CoolDown",
+			"Power": 0,
+			"StartPower": 0.60449999570846558,
+			"EndPower": 0.50449997186660767,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		}
+	],
+	"AuthorName": "Kevin Poulton",
+	"WorkoutSteps":
+	{
+		"1":
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Today's session forms part of your recovery week."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "However, during a recovery week we still include some intervals."
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "While also decreasing the weekly volume."
+				},
+				{
+					"ID": 4,
+					"Time": 70,
+					"Message": "It's during the recovery periods that you gain the fitness."
+				},
+				{
+					"ID": 5,
+					"Time": 90,
+					"Message": "Today you will be guided through a structured warmup."
+				},
+				{
+					"ID": 6,
+					"Time": 110,
+					"Message": "Then the session is performed as a free ride, where you will experience the varying gradients."
+				},
+				{
+					"ID": 7,
+					"Time": 120,
+					"Message": "But for the 1min intervals you won't experience the gradient."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.5,
+			"EndPower": 0.69999998807907104,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"2":
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 40,
+					"Message": "1min above threshold to help you warm up"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.56000000238418579,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"3":
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.0900000333786011,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"4":
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "To complete the warmup we perform 3min at Zone 3."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.56999999284744263,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"5":
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Focus on nice controlled breathing during this effort."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Think about how this effort feels based on a scale of 1 to 10."
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "Is it a 6 or 7?"
+				},
+				{
+					"ID": 4,
+					"Time": 80,
+					"Message": "Today's intervals are based on your sensations, rather than a target power."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.80000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"6":
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Aim to ride within zones 1 and 2 for the majority of the ride."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Even if you are feeling good today, hold back a little and save your energy for the 1min efforts."
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "You will be prompted when to perform the 1min efforts."
+				},
+				{
+					"ID": 4,
+					"Time": 80,
+					"Message": "Into the free ride portion now. You will feel the gradient come into play now."
+				},
+				{
+					"ID": 5,
+					"Time": 100,
+					"Message": "However, for the 1min efforts you will be presented with the feeling of a flat road."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.56999999284744263,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"7":
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "This is a low intensity day. Aim to keep the power within zones 1 and 2."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "For the 1min efforts today there is no set power to reach."
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "Today, we want you to ride according to your RPE."
+				},
+				{
+					"ID": 4,
+					"Time": 90,
+					"Message": "Your Rate of Perceived Exertion."
+				},
+				{
+					"ID": 5,
+					"Time": 110,
+					"Message": "On a scale of 1 to 10, with 10 being the hardest."
+				},
+				{
+					"ID": 6,
+					"Time": 130,
+					"Message": "We want your 1min efforts to feel like an 8."
+				},
+				{
+					"ID": 7,
+					"Time": 150,
+					"Message": "We use RPE today, because it allows you to exercise according to how you feel after the previous weeks of training."
+				},
+				{
+					"ID": 8,
+					"Time": 170,
+					"Message": "Whereas, the structured training is based on what you can do."
+				},
+				{
+					"ID": 9,
+					"Time": 400,
+					"Message": "For the 1min effort the road will feel flat."
+				},
+				{
+					"ID": 10,
+					"Time": 420,
+					"Message": "1min until the first interval."
+				},
+				{
+					"ID": 11,
+					"Time": 450,
+					"Message": "Remember, we want this effort to feel like an 8 out of 10."
+				},
+				{
+					"ID": 12,
+					"Time": 460,
+					"Message": "20sec."
+				},
+				{
+					"ID": 13,
+					"Time": 470,
+					"Message": "10sec."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 480,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"8":
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Aim to hold a steady power throughout the effort."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Halfway... great work!"
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "10sec."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 1
+		},
+		"9":
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "How did that feel?"
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Like an 8 out of 10?"
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "Back to zone 1 and 2 now."
+				},
+				{
+					"ID": 4,
+					"Time": 90,
+					"Message": "This free ride portion is largely recovery riding."
+				},
+				{
+					"ID": 5,
+					"Time": 110,
+					"Message": "It's beneficial to touch on some high intensity work, even during recovery weeks."
+				},
+				{
+					"ID": 6,
+					"Time": 130,
+					"Message": "Did you take note of your avg power from the 1st 1min effort?"
+				},
+				{
+					"ID": 7,
+					"Time": 150,
+					"Message": "Again, go off RPE for the next 1min effort."
+				},
+				{
+					"ID": 8,
+					"Time": 170,
+					"Message": "Take note of the avg power compared to the 1st effort."
+				},
+				{
+					"ID": 9,
+					"Time": 400,
+					"Message": "For the 1min effort the road will feel flat."
+				},
+				{
+					"ID": 10,
+					"Time": 420,
+					"Message": "1min until the first interval."
+				},
+				{
+					"ID": 11,
+					"Time": 450,
+					"Message": "Remember, we want this effort to feel like an 8 out of 10."
+				},
+				{
+					"ID": 12,
+					"Time": 460,
+					"Message": "20sec."
+				},
+				{
+					"ID": 13,
+					"Time": 470,
+					"Message": "10sec."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 480,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"10":
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Aim to hold a steady power throughout the effort."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Halfway... great work!"
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "10sec."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 1
+		},
+		"11":
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "How did that feel?"
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Like an 8 out of 10?"
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "Back to zone 1 and 2 now."
+				},
+				{
+					"ID": 4,
+					"Time": 90,
+					"Message": "This free ride portion is largely recovery riding."
+				},
+				{
+					"ID": 5,
+					"Time": 110,
+					"Message": "It's beneficial to touch on some high intensity work, even during recovery weeks."
+				},
+				{
+					"ID": 6,
+					"Time": 130,
+					"Message": "Did you take note of your avg power from the previous efforts?"
+				},
+				{
+					"ID": 7,
+					"Time": 150,
+					"Message": "Again, go off RPE for the next 1min effort."
+				},
+				{
+					"ID": 8,
+					"Time": 170,
+					"Message": "Take note of the avg power compared to the 1st effort."
+				},
+				{
+					"ID": 9,
+					"Time": 400,
+					"Message": "For the 1min effort the road will feel flat."
+				},
+				{
+					"ID": 10,
+					"Time": 420,
+					"Message": "1min until the first interval."
+				},
+				{
+					"ID": 11,
+					"Time": 450,
+					"Message": "Remember, we want this effort to feel like an 8 out of 10."
+				},
+				{
+					"ID": 12,
+					"Time": 460,
+					"Message": "20sec."
+				},
+				{
+					"ID": 13,
+					"Time": 470,
+					"Message": "10sec."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 480,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"12":
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Aim to hold a steady power throughout the effort."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Halfway... great work!"
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "10sec."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 1
+		},
+		"13":
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "That completes 3 good intervals from you."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Did the avg power vary much across the 3 efforts?"
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "Back to zone 1 and 2 for the remainder of the ride."
+				},
+				{
+					"ID": 4,
+					"Time": 280,
+					"Message": "We finish today's session with a controlled cool down."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"14":
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_CoolDown",
+			"Power": 0,
+			"StartPower": 0.60449999570846558,
+			"EndPower": 0.50449997186660767,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		}
+	},
+	"WorkoutstepsTMap": [],
+	"WokoutAssociationId": 0,
+	"IF": 0.53821420669555664,
+	"TSS": 23,
+	"KJ": 110.85295104980469,
+	"IsVODAvailable": false,
+	"ScheduledDate": ""
+}

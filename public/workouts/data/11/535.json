@@ -1,0 +1,1058 @@
+{
+	"ID": 535,
+	"Name": "Tempo with Target rpm #3",
+	"Description": "Tempo riding is a great way to improve your aerobic efficiency. Today's session consists of 3 x 15-minute tempo efforts. \n\nHowever, to focus more on muscular endurance, the target cadence starts at 75rpm and increases by 5rpm every 5min.",
+	"Mode": "E_Ride",
+	"ERGMode": "E_OFF",
+	"IsRecovery": false,
+	"Environment": "E_Outside",
+	"IsIntervals": false,
+	"FTPMode": "E_NoFTP",
+	"IsTT": false,
+	"IsTSS": false,
+	"IsIF": false,
+	"FTPMultiplier": 1,
+	"StressPoint": 0,
+	"Time": 4140,
+	"CustomTagDescription": "2",
+	"CategoryId": 11,
+	"SubcategoryId": 1,
+	"Type": "E_Normal",
+	"DisplayType": "E_byWatts",
+	"StepCount": 20,
+	"IsFavorite": false,
+	"CompletedCount": 0,
+	"WorkoutStepsArray": [
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Our warm up gradually steps up to a 1min Zone 5 effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.44999998807907104,
+			"EndPower": 0.60000002384185791,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.60000002384185791,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.64999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 50,
+					"Message": "Ready for the 1min Zone 5 effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.81000000238418579,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.0900000333786011,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 100,
+					"Message": "To complete the warm up we now perform a 3min threshold effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.89999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 60,
+					"Message": "Tempo riding is a great way to improve your aerobic efficiency."
+				},
+				{
+					"ID": 2,
+					"Time": 80,
+					"Message": "To focus on muscular endurance, target rpm starts at 75rpm..."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "and increases by 5rpm every 5min."
+				},
+				{
+					"ID": 4,
+					"Time": 160,
+					"Message": "Remember to aim for the target rpm and let the smart trainer adjust the power."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Settle into a good position on the bike."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "Driving the pedals, while relaxing your hands."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "The power slowly steps up over the 5min."
+				}
+			],
+			"Rpm": 75,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.75999999046325684,
+			"EndPower": 0.88999998569488525,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Targeting 80rpm this time."
+				},
+				{
+					"ID": 2,
+					"Time": 150,
+					"Message": "Has the change in rpm affected your HR response?"
+				}
+			],
+			"Rpm": 80,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.75999999046325684,
+			"EndPower": 0.88999998569488525,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Targeting 85rpm this time."
+				},
+				{
+					"ID": 2,
+					"Time": 280,
+					"Message": "Note your finishing HR."
+				}
+			],
+			"Rpm": 85,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.75999999046325684,
+			"EndPower": 0.88999998569488525,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "A short recovery and then we repeat the effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 40,
+					"Message": "Settle into a good position on the bike."
+				},
+				{
+					"ID": 2,
+					"Time": 10,
+					"Message": "Target rpm of 75"
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "Driving the pedals, while relaxing your hands."
+				}
+			],
+			"Rpm": 75,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.75999999046325684,
+			"EndPower": 0.88999998569488525,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Targeting 80rpm this time."
+				},
+				{
+					"ID": 2,
+					"Time": 150,
+					"Message": "Has the change in rpm affected your HR response?"
+				}
+			],
+			"Rpm": 80,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.75999999046325684,
+			"EndPower": 0.88999998569488525,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 15,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Targeting 85rpm this time."
+				},
+				{
+					"ID": 2,
+					"Time": 280,
+					"Message": "Note your finishing HR."
+				},
+				{
+					"ID": 3,
+					"Time": 290,
+					"Message": "How does it compare to the 1st set?"
+				}
+			],
+			"Rpm": 85,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.75999999046325684,
+			"EndPower": 0.88999998569488525,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 16,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 60,
+					"Message": "Into the last set now."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 17,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Target rpm of 75"
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Settle into a good position on the bike."
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "Driving the pedals, while relaxing your hands."
+				},
+				{
+					"ID": 4,
+					"Time": 60,
+					"Message": "It should feel like pushing a weight."
+				}
+			],
+			"Rpm": 75,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.75999999046325684,
+			"EndPower": 0.88999998569488525,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 18,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Targeting 80rpm this time."
+				},
+				{
+					"ID": 2,
+					"Time": 150,
+					"Message": "Has the change in rpm affected your HR response?"
+				}
+			],
+			"Rpm": 80,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.75999999046325684,
+			"EndPower": 0.88999998569488525,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 19,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Targeting 85rpm this time."
+				},
+				{
+					"ID": 2,
+					"Time": 280,
+					"Message": "Note your finishing HR."
+				},
+				{
+					"ID": 3,
+					"Time": 290,
+					"Message": "How does it compare to the earlier sets?"
+				}
+			],
+			"Rpm": 80,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.75999999046325684,
+			"EndPower": 0.88999998569488525,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 20,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_CoolDown",
+			"Power": 0,
+			"StartPower": 0.75,
+			"EndPower": 0.44999998807907104,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		}
+	],
+	"AuthorName": "Kevin Poulton",
+	"WorkoutSteps":
+	{
+		"1":
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Our warm up gradually steps up to a 1min Zone 5 effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.44999998807907104,
+			"EndPower": 0.60000002384185791,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"2":
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.60000002384185791,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"3":
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.64999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"4":
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 50,
+					"Message": "Ready for the 1min Zone 5 effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.81000000238418579,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"5":
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.0900000333786011,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"6":
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 100,
+					"Message": "To complete the warm up we now perform a 3min threshold effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"7":
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.89999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"8":
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 60,
+					"Message": "Tempo riding is a great way to improve your aerobic efficiency."
+				},
+				{
+					"ID": 2,
+					"Time": 80,
+					"Message": "To focus on muscular endurance, target rpm starts at 75rpm..."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "and increases by 5rpm every 5min."
+				},
+				{
+					"ID": 4,
+					"Time": 160,
+					"Message": "Remember to aim for the target rpm and let the smart trainer adjust the power."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"9":
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Settle into a good position on the bike."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "Driving the pedals, while relaxing your hands."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "The power slowly steps up over the 5min."
+				}
+			],
+			"Rpm": 75,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.75999999046325684,
+			"EndPower": 0.88999998569488525,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"10":
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Targeting 80rpm this time."
+				},
+				{
+					"ID": 2,
+					"Time": 150,
+					"Message": "Has the change in rpm affected your HR response?"
+				}
+			],
+			"Rpm": 80,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.75999999046325684,
+			"EndPower": 0.88999998569488525,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"11":
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Targeting 85rpm this time."
+				},
+				{
+					"ID": 2,
+					"Time": 280,
+					"Message": "Note your finishing HR."
+				}
+			],
+			"Rpm": 85,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.75999999046325684,
+			"EndPower": 0.88999998569488525,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"12":
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "A short recovery and then we repeat the effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"13":
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 40,
+					"Message": "Settle into a good position on the bike."
+				},
+				{
+					"ID": 2,
+					"Time": 10,
+					"Message": "Target rpm of 75"
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "Driving the pedals, while relaxing your hands."
+				}
+			],
+			"Rpm": 75,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.75999999046325684,
+			"EndPower": 0.88999998569488525,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"14":
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Targeting 80rpm this time."
+				},
+				{
+					"ID": 2,
+					"Time": 150,
+					"Message": "Has the change in rpm affected your HR response?"
+				}
+			],
+			"Rpm": 80,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.75999999046325684,
+			"EndPower": 0.88999998569488525,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"15":
+		{
+			"ID": 15,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Targeting 85rpm this time."
+				},
+				{
+					"ID": 2,
+					"Time": 280,
+					"Message": "Note your finishing HR."
+				},
+				{
+					"ID": 3,
+					"Time": 290,
+					"Message": "How does it compare to the 1st set?"
+				}
+			],
+			"Rpm": 85,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.75999999046325684,
+			"EndPower": 0.88999998569488525,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"16":
+		{
+			"ID": 16,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 60,
+					"Message": "Into the last set now."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"17":
+		{
+			"ID": 17,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Target rpm of 75"
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Settle into a good position on the bike."
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "Driving the pedals, while relaxing your hands."
+				},
+				{
+					"ID": 4,
+					"Time": 60,
+					"Message": "It should feel like pushing a weight."
+				}
+			],
+			"Rpm": 75,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.75999999046325684,
+			"EndPower": 0.88999998569488525,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"18":
+		{
+			"ID": 18,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Targeting 80rpm this time."
+				},
+				{
+					"ID": 2,
+					"Time": 150,
+					"Message": "Has the change in rpm affected your HR response?"
+				}
+			],
+			"Rpm": 80,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.75999999046325684,
+			"EndPower": 0.88999998569488525,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"19":
+		{
+			"ID": 19,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Targeting 85rpm this time."
+				},
+				{
+					"ID": 2,
+					"Time": 280,
+					"Message": "Note your finishing HR."
+				},
+				{
+					"ID": 3,
+					"Time": 290,
+					"Message": "How does it compare to the earlier sets?"
+				}
+			],
+			"Rpm": 80,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.75999999046325684,
+			"EndPower": 0.88999998569488525,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"20":
+		{
+			"ID": 20,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_CoolDown",
+			"Power": 0,
+			"StartPower": 0.75,
+			"EndPower": 0.44999998807907104,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		}
+	},
+	"WorkoutstepsTMap": [],
+	"WokoutAssociationId": 0,
+	"IF": 0.78877913951873779,
+	"TSS": 71,
+	"KJ": 499.5982666015625,
+	"IsVODAvailable": false,
+	"ScheduledDate": ""
+}

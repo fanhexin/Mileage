@@ -1,0 +1,1430 @@
+{
+	"ID": 492,
+	"Name": "Pacing #1",
+	"Description": "A low-intensity endurance session that focuses on your ability to judge your pacing. By completing some steady-state intervals under threshold power, you will develop the ability to gauge your effort based on 'feel' without looking at the data for feedback. \n\nThis session also serves the purpose of effectively building endurance.",
+	"Mode": "E_Ride",
+	"ERGMode": "E_OFF",
+	"IsRecovery": false,
+	"Environment": "E_Outside",
+	"IsIntervals": false,
+	"FTPMode": "E_NoFTP",
+	"IsTT": false,
+	"IsTSS": false,
+	"IsIF": false,
+	"FTPMultiplier": 1,
+	"StressPoint": 0,
+	"Time": 3480,
+	"CustomTagDescription": "2",
+	"CategoryId": 11,
+	"SubcategoryId": 1,
+	"Type": "E_Normal",
+	"DisplayType": "E_byWatts",
+	"StepCount": 22,
+	"IsFavorite": false,
+	"CompletedCount": 0,
+	"WorkoutStepsArray": [
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "A low level intensity workout today with the focus being on pacing."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "As well as getting some endurance work in, the idea today is to get a better feel for lower end intensity."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "Endurance riding doesn't have to consist of just zone 2 work."
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "It's fine to dip the toes into zone 3 for short durations."
+				},
+				{
+					"ID": 5,
+					"Time": 300,
+					"Message": "Our initial warmup effort ramps the power up into zone 2."
+				},
+				{
+					"ID": 6,
+					"Time": 320,
+					"Message": "Then we complete some on/off efforts."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.5,
+			"EndPower": 0.75,
+			"Time": 420,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Next up we complete some 1min threshold efforts."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Because the duration is only short, you will recover quickly from these."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Increase your cadence for the 'on' effort."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Relax your grip on the bars and spin the legs."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.89999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Now, decrease the cadence for the 'off' interval."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.69999998807907104,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "This constant change in power and cadence helps activate the muscles you will use during the main set."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.89999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.69999998807907104,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "You should find that your comfortable cadence increases with each effort."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "This indicates that more blood is flowing to the working muscles."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.89999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.69999998807907104,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Just 2 more 'spin up' efforts to go."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.89999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "You should be working up a good sweat by now."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.69999998807907104,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.89999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.69999998807907104,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Now to complete the warmup we perform a steady state effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Well under threshold for this interval. "
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "This should be a comfortable effort for you."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "You could do this all day!"
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "How are you feeling? Ready for the main set now?"
+				},
+				{
+					"ID": 5,
+					"Time": 140,
+					"Message": "Today is a good way to get some endurance work completed, while also getting in tune with your sensations."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.87999999523162842,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 15,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "A quick rest here to grab your breath."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Not every indoor session has to be high intensity. Today is one of those days!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 16,
+			"Pace": 0,
+			"IntervalId": 16,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "We are looking for a long constant aerobic effort here."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "It doesn't have to be hard to be effective."
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "What I want you to think about while completing these efforts is your RPE"
+				},
+				{
+					"ID": 4,
+					"Time": 80,
+					"Message": "RPE stands for Rate of Perceived Exertion."
+				},
+				{
+					"ID": 5,
+					"Time": 100,
+					"Message": "It's a scale of 1 - 10. With 1 being very easy and 10 being a maximal effort."
+				},
+				{
+					"ID": 6,
+					"Time": 160,
+					"Message": "We want you to be able to judge your pace based on your feeling."
+				},
+				{
+					"ID": 7,
+					"Time": 180,
+					"Message": "As you complete these efforts think about what your RPE is."
+				},
+				{
+					"ID": 8,
+					"Time": 200,
+					"Message": "For this opening interval at 75%FTP you would expect RPE to be around 3-4."
+				},
+				{
+					"ID": 9,
+					"Time": 280,
+					"Message": "Now we are going to step up the target power a little."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.75,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 17,
+			"Pace": 0,
+			"IntervalId": 16,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Again, think about your RPE."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "The other metric to consider is your Heart Rate response."
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "Hopefully you are wearing a HR monitor."
+				},
+				{
+					"ID": 4,
+					"Time": 80,
+					"Message": "During this first interval block, take note of your HR at different points."
+				},
+				{
+					"ID": 5,
+					"Time": 100,
+					"Message": "We will use this data in the next interval block."
+				},
+				{
+					"ID": 6,
+					"Time": 200,
+					"Message": "What is your RPE score?"
+				},
+				{
+					"ID": 7,
+					"Time": 220,
+					"Message": "We are still within a comfortable aerobic tempo level. RPE might be a 5-6?"
+				},
+				{
+					"ID": 8,
+					"Time": 280,
+					"Message": "That completes our first interval block. Now we repeat."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.87999999523162842,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 18,
+			"Pace": 0,
+			"IntervalId": 18,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "During this interval block, try to look away from the data on your screen for a while and guess what your HR might be."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "You should be able to get to the point where you can 'feel' what your HR is."
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "It's amazing how in tune we can become with our body."
+				},
+				{
+					"ID": 4,
+					"Time": 80,
+					"Message": "To the point that we can feel the difference of 1 or 2 beats per minute."
+				},
+				{
+					"ID": 5,
+					"Time": 240,
+					"Message": "Is your RPE the same at this point as it was in the 1st effort?"
+				},
+				{
+					"ID": 6,
+					"Time": 280,
+					"Message": "Now we step the power up again."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.75,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 19,
+			"Pace": 0,
+			"IntervalId": 18,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Same thing again... Look away from the data for a while and see how closely you can predict your HR during this interval."
+				},
+				{
+					"ID": 2,
+					"Time": 260,
+					"Message": "How did you do with your guessing?"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.87999999523162842,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 20,
+			"Pace": 0,
+			"IntervalId": 20,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "And now into the final block of work."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Same thing again. Look away from the data for a while and predict your HR response."
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "This is the kind of feedback and data you can use during your IRL training."
+				},
+				{
+					"ID": 4,
+					"Time": 150,
+					"Message": "Has your RPE changed from the 1st interval through to the 3rd for the same power?"
+				},
+				{
+					"ID": 5,
+					"Time": 280,
+					"Message": "Now we step up the power for the last time."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.75,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 21,
+			"Pace": 0,
+			"IntervalId": 20,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 40,
+					"Message": "Any increase in HR means that more blood is flowing to more muscle fibres."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "So, if the power stays constant..."
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "...if we fatigue, we need to recruit more muscle fibres to produce the same amount of work."
+				},
+				{
+					"ID": 4,
+					"Time": 100,
+					"Message": "Hence, the increase in HR."
+				},
+				{
+					"ID": 5,
+					"Time": 280,
+					"Message": "Into the final 20sec. How are your RPE and HR?"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.87999999523162842,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 22,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "That was a great session today."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Not just physically, but also for gaining a better understanding of your sensations."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "Remember, it's ok to perform some lower intensity sessions indoors."
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "There are still good gains to be made with this type of training."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		}
+	],
+	"AuthorName": "Kevin Poulton",
+	"WorkoutSteps":
+	{
+		"1":
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "A low level intensity workout today with the focus being on pacing."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "As well as getting some endurance work in, the idea today is to get a better feel for lower end intensity."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "Endurance riding doesn't have to consist of just zone 2 work."
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "It's fine to dip the toes into zone 3 for short durations."
+				},
+				{
+					"ID": 5,
+					"Time": 300,
+					"Message": "Our initial warmup effort ramps the power up into zone 2."
+				},
+				{
+					"ID": 6,
+					"Time": 320,
+					"Message": "Then we complete some on/off efforts."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.5,
+			"EndPower": 0.75,
+			"Time": 420,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"2":
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Next up we complete some 1min threshold efforts."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Because the duration is only short, you will recover quickly from these."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"3":
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Increase your cadence for the 'on' effort."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Relax your grip on the bars and spin the legs."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.89999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"4":
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Now, decrease the cadence for the 'off' interval."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.69999998807907104,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"5":
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "This constant change in power and cadence helps activate the muscles you will use during the main set."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.89999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"6":
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.69999998807907104,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"7":
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "You should find that your comfortable cadence increases with each effort."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "This indicates that more blood is flowing to the working muscles."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.89999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"8":
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.69999998807907104,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"9":
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Just 2 more 'spin up' efforts to go."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.89999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"10":
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "You should be working up a good sweat by now."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.69999998807907104,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"11":
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.89999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"12":
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.69999998807907104,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"13":
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Now to complete the warmup we perform a steady state effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"14":
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Well under threshold for this interval. "
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "This should be a comfortable effort for you."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "You could do this all day!"
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "How are you feeling? Ready for the main set now?"
+				},
+				{
+					"ID": 5,
+					"Time": 140,
+					"Message": "Today is a good way to get some endurance work completed, while also getting in tune with your sensations."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.87999999523162842,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"15":
+		{
+			"ID": 15,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "A quick rest here to grab your breath."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Not every indoor session has to be high intensity. Today is one of those days!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"16":
+		{
+			"ID": 16,
+			"Pace": 0,
+			"IntervalId": 16,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "We are looking for a long constant aerobic effort here."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "It doesn't have to be hard to be effective."
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "What I want you to think about while completing these efforts is your RPE"
+				},
+				{
+					"ID": 4,
+					"Time": 80,
+					"Message": "RPE stands for Rate of Perceived Exertion."
+				},
+				{
+					"ID": 5,
+					"Time": 100,
+					"Message": "It's a scale of 1 - 10. With 1 being very easy and 10 being a maximal effort."
+				},
+				{
+					"ID": 6,
+					"Time": 160,
+					"Message": "We want you to be able to judge your pace based on your feeling."
+				},
+				{
+					"ID": 7,
+					"Time": 180,
+					"Message": "As you complete these efforts think about what your RPE is."
+				},
+				{
+					"ID": 8,
+					"Time": 200,
+					"Message": "For this opening interval at 75%FTP you would expect RPE to be around 3-4."
+				},
+				{
+					"ID": 9,
+					"Time": 280,
+					"Message": "Now we are going to step up the target power a little."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.75,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"17":
+		{
+			"ID": 17,
+			"Pace": 0,
+			"IntervalId": 16,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Again, think about your RPE."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "The other metric to consider is your Heart Rate response."
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "Hopefully you are wearing a HR monitor."
+				},
+				{
+					"ID": 4,
+					"Time": 80,
+					"Message": "During this first interval block, take note of your HR at different points."
+				},
+				{
+					"ID": 5,
+					"Time": 100,
+					"Message": "We will use this data in the next interval block."
+				},
+				{
+					"ID": 6,
+					"Time": 200,
+					"Message": "What is your RPE score?"
+				},
+				{
+					"ID": 7,
+					"Time": 220,
+					"Message": "We are still within a comfortable aerobic tempo level. RPE might be a 5-6?"
+				},
+				{
+					"ID": 8,
+					"Time": 280,
+					"Message": "That completes our first interval block. Now we repeat."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.87999999523162842,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"18":
+		{
+			"ID": 18,
+			"Pace": 0,
+			"IntervalId": 18,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "During this interval block, try to look away from the data on your screen for a while and guess what your HR might be."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "You should be able to get to the point where you can 'feel' what your HR is."
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "It's amazing how in tune we can become with our body."
+				},
+				{
+					"ID": 4,
+					"Time": 80,
+					"Message": "To the point that we can feel the difference of 1 or 2 beats per minute."
+				},
+				{
+					"ID": 5,
+					"Time": 240,
+					"Message": "Is your RPE the same at this point as it was in the 1st effort?"
+				},
+				{
+					"ID": 6,
+					"Time": 280,
+					"Message": "Now we step the power up again."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.75,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"19":
+		{
+			"ID": 19,
+			"Pace": 0,
+			"IntervalId": 18,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Same thing again... Look away from the data for a while and see how closely you can predict your HR during this interval."
+				},
+				{
+					"ID": 2,
+					"Time": 260,
+					"Message": "How did you do with your guessing?"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.87999999523162842,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"20":
+		{
+			"ID": 20,
+			"Pace": 0,
+			"IntervalId": 20,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "And now into the final block of work."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Same thing again. Look away from the data for a while and predict your HR response."
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "This is the kind of feedback and data you can use during your IRL training."
+				},
+				{
+					"ID": 4,
+					"Time": 150,
+					"Message": "Has your RPE changed from the 1st interval through to the 3rd for the same power?"
+				},
+				{
+					"ID": 5,
+					"Time": 280,
+					"Message": "Now we step up the power for the last time."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.75,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"21":
+		{
+			"ID": 21,
+			"Pace": 0,
+			"IntervalId": 20,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 40,
+					"Message": "Any increase in HR means that more blood is flowing to more muscle fibres."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "So, if the power stays constant..."
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "...if we fatigue, we need to recruit more muscle fibres to produce the same amount of work."
+				},
+				{
+					"ID": 4,
+					"Time": 100,
+					"Message": "Hence, the increase in HR."
+				},
+				{
+					"ID": 5,
+					"Time": 280,
+					"Message": "Into the final 20sec. How are your RPE and HR?"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.87999999523162842,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"22":
+		{
+			"ID": 22,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "That was a great session today."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Not just physically, but also for gaining a better understanding of your sensations."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "Remember, it's ok to perform some lower intensity sessions indoors."
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "There are still good gains to be made with this type of training."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		}
+	},
+	"WorkoutstepsTMap": [],
+	"WokoutAssociationId": 0,
+	"IF": 0.78157985210418701,
+	"TSS": 59,
+	"KJ": 417.25003051757812,
+	"IsVODAvailable": false,
+	"ScheduledDate": ""
+}

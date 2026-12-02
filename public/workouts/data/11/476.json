@@ -1,0 +1,1534 @@
+{
+	"ID": 476,
+	"Name": "High Torque Hills #1",
+	"Description": "When we complete long climbs, the lower cadence results in high crank torque, which recruits more of your fast-twitch fibres. With this in mind, it's vital that our training meets the demands of the event. \n\nToday we are performing lower cadence intervals but with power closer to threshold. After warming up, the session consists of 4 intervals with cadence varying from 70rpm to 95rpm. \n\nAll this gets you ready for a high cadence, near-threshold finale!",
+	"Mode": "E_Ride",
+	"ERGMode": "E_OFF",
+	"IsRecovery": false,
+	"Environment": "E_Outside",
+	"IsIntervals": false,
+	"FTPMode": "E_NoFTP",
+	"IsTT": false,
+	"IsTSS": false,
+	"IsIF": false,
+	"FTPMultiplier": 1,
+	"StressPoint": 0,
+	"Time": 3300,
+	"CustomTagDescription": "2",
+	"CategoryId": 11,
+	"SubcategoryId": 1,
+	"Type": "E_Normal",
+	"DisplayType": "E_byWatts",
+	"StepCount": 26,
+	"IsFavorite": false,
+	"CompletedCount": 0,
+	"WorkoutStepsArray": [
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 90,
+					"Message": "Generally climbing is performed with a lower than normal cadence."
+				},
+				{
+					"ID": 2,
+					"Time": 110,
+					"Message": "This low rpm, along with high power, results in increased crank torque"
+				},
+				{
+					"ID": 3,
+					"Time": 130,
+					"Message": "High crank torque recruits more of your fast twitch fibres."
+				},
+				{
+					"ID": 4,
+					"Time": 150,
+					"Message": "It's important that we train these muscle fibres by replicating the demands of climbing."
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "Today's session involves completing a mix of interval intensities with varying low and high rpm."
+				},
+				{
+					"ID": 6,
+					"Time": 220,
+					"Message": "To continue the warmup we now have a series of 30/30 medium intensity efforts."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Target power ranges from 70 to 85% FTP."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.70450001955032349,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "These should be comfortable efforts."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.85735297203063965,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.70450001955032349,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.85735297203063965,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.70450001955032349,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.85735297203063965,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "You should have a good sweat up now. Indicating you are warmed up."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.70450001955032349,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.85735297203063965,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.70450001955032349,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.85735297203063965,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "The intervals ahead all have a target power."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "The low rpm intervals aren't high intensity."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "However, the low cadence makes the effort more muscular endurance."
+				},
+				{
+					"ID": 4,
+					"Time": 90,
+					"Message": "It should feel like pushing a weight."
+				},
+				{
+					"ID": 5,
+					"Time": 110,
+					"Message": "When there is a target cadence, always ride to the cadence and let the smart trainer adjust the power."
+				},
+				{
+					"ID": 6,
+					"Time": 130,
+					"Message": "In the 1st interval we are targeting 70rpm for 4min."
+				},
+				{
+					"ID": 7,
+					"Time": 150,
+					"Message": "This is followed by 1min at 95rpm."
+				},
+				{
+					"ID": 8,
+					"Time": 160,
+					"Message": "Here we go... ready for the 1st effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Remember to ride at the target rpm of 70."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Target power is under threshold."
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "Relax your grip on the bars and position yourself as you would climbing."
+				},
+				{
+					"ID": 4,
+					"Time": 70,
+					"Message": "The intensity isn't high, but you should feel some muscular fatigue."
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "After this we go straight into 1min at threshold."
+				},
+				{
+					"ID": 6,
+					"Time": 220,
+					"Message": "but this time the target rpm is 95."
+				}
+			],
+			"Rpm": 70,
+			"StepType": "E_Normal",
+			"Power": 0.8345000147819519,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "How does the high cadence feel after the low cadence effort?"
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "The recovery period is completed at a self selected cadence."
+				}
+			],
+			"Rpm": 95,
+			"StepType": "E_Normal",
+			"Power": 0.90450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 15,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 40,
+					"Message": "It's important to train your muscles to perform this type of extended effort."
+				},
+				{
+					"ID": 2,
+					"Time": 160,
+					"Message": "Into the 2nd set now."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.6573759913444519,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 16,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Target power is under threshold."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "Relax your grip on the bars and position yourself as you would climbing."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "The intensity isn't high, but you should feel some muscular fatigue."
+				},
+				{
+					"ID": 4,
+					"Time": 200,
+					"Message": "This type of training is ideal for replicating the demands of climbing."
+				},
+				{
+					"ID": 5,
+					"Time": 220,
+					"Message": "Now we increase the power and the target cadence."
+				}
+			],
+			"Rpm": 70,
+			"StepType": "E_Normal",
+			"Power": 0.8345000147819519,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 17,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "The change in rpm should engage different muscle fibres."
+				}
+			],
+			"Rpm": 95,
+			"StepType": "E_Normal",
+			"Power": 0.90556001663208008,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 18,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "A little intensity helps aid recovery."
+				},
+				{
+					"ID": 2,
+					"Time": 160,
+					"Message": "Onto the 3rd set now."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.6584399938583374,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 19,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Target power is under threshold."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "Relax your grip on the bars and position yourself as you would climbing."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "The intensity isn't high, but you should feel some muscular fatigue."
+				},
+				{
+					"ID": 4,
+					"Time": 200,
+					"Message": "This type of training is ideal for replicating the demands of climbing."
+				},
+				{
+					"ID": 5,
+					"Time": 220,
+					"Message": "Now we increase the power and the target cadence."
+				}
+			],
+			"Rpm": 70,
+			"StepType": "E_Normal",
+			"Power": 0.8345000147819519,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 20,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "The change in rpm should engage different muscle fibres."
+				}
+			],
+			"Rpm": 95,
+			"StepType": "E_Normal",
+			"Power": 0.90450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 21,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "A little intensity helps aid recovery."
+				},
+				{
+					"ID": 2,
+					"Time": 160,
+					"Message": "Onto the 4th set now."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.65450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 22,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Target power is under threshold."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "Relax your grip on the bars and position yourself as you would climbing."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "The intensity isn't high, but you should feel some muscular fatigue."
+				},
+				{
+					"ID": 4,
+					"Time": 200,
+					"Message": "Could you maintain this for 1 hour?"
+				},
+				{
+					"ID": 5,
+					"Time": 220,
+					"Message": "Now we increase the power and the target cadence."
+				}
+			],
+			"Rpm": 70,
+			"StepType": "E_Normal",
+			"Power": 0.8345000147819519,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 23,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "The change in rpm should engage different muscle fibres."
+				}
+			],
+			"Rpm": 95,
+			"StepType": "E_Normal",
+			"Power": 0.90867602825164795,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 24,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Great work! Now for a good recovery before the final effort of the day."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "The final effort is 4min just below threshold with a target cadence of 90rpm."
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "After the earlier efforts, this should be a challenging interval!"
+				},
+				{
+					"ID": 4,
+					"Time": 100,
+					"Message": "But definitely achievable."
+				},
+				{
+					"ID": 5,
+					"Time": 280,
+					"Message": "Here we go. 4min just below threshold."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 25,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Settle into a nice rhythm early."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "How does the cadence feel? Comfortable, uncomfortable?"
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "The effort should feel more aerobic, rather than muscular."
+				},
+				{
+					"ID": 4,
+					"Time": 200,
+					"Message": "Almost finished. This has been a good session today."
+				}
+			],
+			"Rpm": 90,
+			"StepType": "E_Normal",
+			"Power": 0.95450001955032349,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 26,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 60,
+					"Message": "Spin the legs out with a nice cool down now."
+				},
+				{
+					"ID": 2,
+					"Time": 170,
+					"Message": "And we need to train to meet the demands of this unique event."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		}
+	],
+	"AuthorName": "Kevin Poulton",
+	"WorkoutSteps":
+	{
+		"1":
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 90,
+					"Message": "Generally climbing is performed with a lower than normal cadence."
+				},
+				{
+					"ID": 2,
+					"Time": 110,
+					"Message": "This low rpm, along with high power, results in increased crank torque"
+				},
+				{
+					"ID": 3,
+					"Time": 130,
+					"Message": "High crank torque recruits more of your fast twitch fibres."
+				},
+				{
+					"ID": 4,
+					"Time": 150,
+					"Message": "It's important that we train these muscle fibres by replicating the demands of climbing."
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "Today's session involves completing a mix of interval intensities with varying low and high rpm."
+				},
+				{
+					"ID": 6,
+					"Time": 220,
+					"Message": "To continue the warmup we now have a series of 30/30 medium intensity efforts."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"2":
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Target power ranges from 70 to 85% FTP."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.70450001955032349,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"3":
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "These should be comfortable efforts."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.85735297203063965,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"4":
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.70450001955032349,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"5":
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.85735297203063965,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"6":
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.70450001955032349,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"7":
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.85735297203063965,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"8":
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "You should have a good sweat up now. Indicating you are warmed up."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.70450001955032349,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"9":
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.85735297203063965,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"10":
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.70450001955032349,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"11":
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.85735297203063965,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"12":
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "The intervals ahead all have a target power."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "The low rpm intervals aren't high intensity."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "However, the low cadence makes the effort more muscular endurance."
+				},
+				{
+					"ID": 4,
+					"Time": 90,
+					"Message": "It should feel like pushing a weight."
+				},
+				{
+					"ID": 5,
+					"Time": 110,
+					"Message": "When there is a target cadence, always ride to the cadence and let the smart trainer adjust the power."
+				},
+				{
+					"ID": 6,
+					"Time": 130,
+					"Message": "In the 1st interval we are targeting 70rpm for 4min."
+				},
+				{
+					"ID": 7,
+					"Time": 150,
+					"Message": "This is followed by 1min at 95rpm."
+				},
+				{
+					"ID": 8,
+					"Time": 160,
+					"Message": "Here we go... ready for the 1st effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"13":
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Remember to ride at the target rpm of 70."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Target power is under threshold."
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "Relax your grip on the bars and position yourself as you would climbing."
+				},
+				{
+					"ID": 4,
+					"Time": 70,
+					"Message": "The intensity isn't high, but you should feel some muscular fatigue."
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "After this we go straight into 1min at threshold."
+				},
+				{
+					"ID": 6,
+					"Time": 220,
+					"Message": "but this time the target rpm is 95."
+				}
+			],
+			"Rpm": 70,
+			"StepType": "E_Normal",
+			"Power": 0.8345000147819519,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"14":
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "How does the high cadence feel after the low cadence effort?"
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "The recovery period is completed at a self selected cadence."
+				}
+			],
+			"Rpm": 95,
+			"StepType": "E_Normal",
+			"Power": 0.90450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"15":
+		{
+			"ID": 15,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 40,
+					"Message": "It's important to train your muscles to perform this type of extended effort."
+				},
+				{
+					"ID": 2,
+					"Time": 160,
+					"Message": "Into the 2nd set now."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.6573759913444519,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"16":
+		{
+			"ID": 16,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Target power is under threshold."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "Relax your grip on the bars and position yourself as you would climbing."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "The intensity isn't high, but you should feel some muscular fatigue."
+				},
+				{
+					"ID": 4,
+					"Time": 200,
+					"Message": "This type of training is ideal for replicating the demands of climbing."
+				},
+				{
+					"ID": 5,
+					"Time": 220,
+					"Message": "Now we increase the power and the target cadence."
+				}
+			],
+			"Rpm": 70,
+			"StepType": "E_Normal",
+			"Power": 0.8345000147819519,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"17":
+		{
+			"ID": 17,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "The change in rpm should engage different muscle fibres."
+				}
+			],
+			"Rpm": 95,
+			"StepType": "E_Normal",
+			"Power": 0.90556001663208008,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"18":
+		{
+			"ID": 18,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "A little intensity helps aid recovery."
+				},
+				{
+					"ID": 2,
+					"Time": 160,
+					"Message": "Onto the 3rd set now."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.6584399938583374,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"19":
+		{
+			"ID": 19,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Target power is under threshold."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "Relax your grip on the bars and position yourself as you would climbing."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "The intensity isn't high, but you should feel some muscular fatigue."
+				},
+				{
+					"ID": 4,
+					"Time": 200,
+					"Message": "This type of training is ideal for replicating the demands of climbing."
+				},
+				{
+					"ID": 5,
+					"Time": 220,
+					"Message": "Now we increase the power and the target cadence."
+				}
+			],
+			"Rpm": 70,
+			"StepType": "E_Normal",
+			"Power": 0.8345000147819519,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"20":
+		{
+			"ID": 20,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "The change in rpm should engage different muscle fibres."
+				}
+			],
+			"Rpm": 95,
+			"StepType": "E_Normal",
+			"Power": 0.90450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"21":
+		{
+			"ID": 21,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "A little intensity helps aid recovery."
+				},
+				{
+					"ID": 2,
+					"Time": 160,
+					"Message": "Onto the 4th set now."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.65450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"22":
+		{
+			"ID": 22,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Target power is under threshold."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "Relax your grip on the bars and position yourself as you would climbing."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "The intensity isn't high, but you should feel some muscular fatigue."
+				},
+				{
+					"ID": 4,
+					"Time": 200,
+					"Message": "Could you maintain this for 1 hour?"
+				},
+				{
+					"ID": 5,
+					"Time": 220,
+					"Message": "Now we increase the power and the target cadence."
+				}
+			],
+			"Rpm": 70,
+			"StepType": "E_Normal",
+			"Power": 0.8345000147819519,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"23":
+		{
+			"ID": 23,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "The change in rpm should engage different muscle fibres."
+				}
+			],
+			"Rpm": 95,
+			"StepType": "E_Normal",
+			"Power": 0.90867602825164795,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"24":
+		{
+			"ID": 24,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Great work! Now for a good recovery before the final effort of the day."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "The final effort is 4min just below threshold with a target cadence of 90rpm."
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "After the earlier efforts, this should be a challenging interval!"
+				},
+				{
+					"ID": 4,
+					"Time": 100,
+					"Message": "But definitely achievable."
+				},
+				{
+					"ID": 5,
+					"Time": 280,
+					"Message": "Here we go. 4min just below threshold."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"25":
+		{
+			"ID": 25,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Settle into a nice rhythm early."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "How does the cadence feel? Comfortable, uncomfortable?"
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "The effort should feel more aerobic, rather than muscular."
+				},
+				{
+					"ID": 4,
+					"Time": 200,
+					"Message": "Almost finished. This has been a good session today."
+				}
+			],
+			"Rpm": 90,
+			"StepType": "E_Normal",
+			"Power": 0.95450001955032349,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"26":
+		{
+			"ID": 26,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 60,
+					"Message": "Spin the legs out with a nice cool down now."
+				},
+				{
+					"ID": 2,
+					"Time": 170,
+					"Message": "And we need to train to meet the demands of this unique event."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		}
+	},
+	"WorkoutstepsTMap": [],
+	"WokoutAssociationId": 0,
+	"IF": 0.76138794422149658,
+	"TSS": 53,
+	"KJ": 376.17526245117188,
+	"IsVODAvailable": false,
+	"ScheduledDate": ""
+}

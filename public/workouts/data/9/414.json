@@ -1,0 +1,1423 @@
+{
+	"ID": 414,
+	"Name": "Progressive Climb #1",
+	"Description": "There are three climbs of 10 minutes in duration today; however, each one is performed using a different cadence. \n\nLike a climb outdoors, the required power will increase throughout the 10 minutes. We culminate with a 1 min above threshold at the top of the climb.",
+	"Mode": "E_Ride",
+	"ERGMode": "E_OFF",
+	"IsRecovery": false,
+	"Environment": "E_Outside",
+	"IsIntervals": false,
+	"FTPMode": "E_NoFTP",
+	"IsTT": false,
+	"IsTSS": false,
+	"IsIF": false,
+	"FTPMultiplier": 1,
+	"StressPoint": 0,
+	"Time": 3360,
+	"CustomTagDescription": "2",
+	"CategoryId": 9,
+	"SubcategoryId": 1,
+	"Type": "E_Normal",
+	"DisplayType": "E_byWatts",
+	"StepCount": 15,
+	"IsFavorite": false,
+	"CompletedCount": 0,
+	"WorkoutStepsArray": [
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "We begin the warm up with a gentle aerobic effort."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "Gradually increasing the power to upper zone 2."
+				},
+				{
+					"ID": 3,
+					"Time": 180,
+					"Message": "Today we have 3 long climbs."
+				},
+				{
+					"ID": 4,
+					"Time": 200,
+					"Message": "However, the target power steps up throughout the effort."
+				},
+				{
+					"ID": 5,
+					"Time": 220,
+					"Message": "Visualise yourself, on a nice climb, lifting the pace as you near the summit."
+				},
+				{
+					"ID": 6,
+					"Time": 300,
+					"Message": "Each climbing interval is performed at a low target cadence."
+				},
+				{
+					"ID": 7,
+					"Time": 330,
+					"Message": "We begin the set with a climb at 85rpm."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.50449997186660767,
+			"EndPower": 0.75449997186660767,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Target cadence of 85rpm for the 1st climb."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Remember to aim for the target cadence."
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "Let the smart trainer adjust the power."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Onto the lower slopes of the climb."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "Aim for the target cadence."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "Position yourself as you would on a climb."
+				},
+				{
+					"ID": 4,
+					"Time": 90,
+					"Message": "Sitting on the back of the seat."
+				},
+				{
+					"ID": 5,
+					"Time": 110,
+					"Message": "Hands relaxed on top of the bars."
+				},
+				{
+					"ID": 6,
+					"Time": 120,
+					"Message": "Drive the pedals from the glutes."
+				},
+				{
+					"ID": 7,
+					"Time": 200,
+					"Message": "This early stage of the interval should feel comfortable."
+				},
+				{
+					"ID": 8,
+					"Time": 240,
+					"Message": "Is your HR still rising?"
+				},
+				{
+					"ID": 9,
+					"Time": 260,
+					"Message": "Time to lift the pace and thin the bunch out now."
+				},
+				{
+					"ID": 10,
+					"Time": 290,
+					"Message": "Ready to increase the power. But maintain the cadence."
+				}
+			],
+			"Rpm": 85,
+			"StepType": "E_Normal",
+			"Power": 0.80449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Settle into your rhythm."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "Visualise yourself strong on the climb."
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "How has your HR responded to the increase in power?"
+				},
+				{
+					"ID": 4,
+					"Time": 140,
+					"Message": "Focus on controlled breathing."
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "Now for the final kick to the summit."
+				},
+				{
+					"ID": 6,
+					"Time": 220,
+					"Message": "Lifting power above threshold this time."
+				}
+			],
+			"Rpm": 85,
+			"StepType": "E_Normal",
+			"Power": 0.95450001955032349,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Drive the pedals from your glutes."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Keep your upper body still."
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "Push to the line!"
+				}
+			],
+			"Rpm": 85,
+			"StepType": "E_Normal",
+			"Power": 1.0544999837875366,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Well done. That was a good effort."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "A good recovery period now."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "The next climb is a little steeper."
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "This time we are targeting 80rpm."
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "Remember to aim for the target cadence."
+				},
+				{
+					"ID": 6,
+					"Time": 220,
+					"Message": "Let the smart trainer adjust the power."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Onto the lower slopes of the climb."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "Aim for the target cadence."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "Position yourself as you would on a climb."
+				},
+				{
+					"ID": 4,
+					"Time": 90,
+					"Message": "Sitting on the back of the seat."
+				},
+				{
+					"ID": 5,
+					"Time": 110,
+					"Message": "Hands relaxed on top of the bars."
+				},
+				{
+					"ID": 6,
+					"Time": 120,
+					"Message": "Drive the pedals from the glutes."
+				},
+				{
+					"ID": 7,
+					"Time": 200,
+					"Message": "This early stage of the interval should feel comfortable."
+				},
+				{
+					"ID": 8,
+					"Time": 240,
+					"Message": "Is your HR still rising?"
+				},
+				{
+					"ID": 9,
+					"Time": 260,
+					"Message": "Time to lift the pace and thin the bunch out now."
+				},
+				{
+					"ID": 10,
+					"Time": 290,
+					"Message": "Ready to increase the power. But maintain the cadence."
+				}
+			],
+			"Rpm": 80,
+			"StepType": "E_Normal",
+			"Power": 0.80449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Settle into your rhythm."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "Visualise yourself strong on the climb."
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "How has your HR responded to the increase in power?"
+				},
+				{
+					"ID": 4,
+					"Time": 140,
+					"Message": "Focus on controlled breathing."
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "Now for the final kick to the summit."
+				},
+				{
+					"ID": 6,
+					"Time": 220,
+					"Message": "Lifting power above threshold this time."
+				}
+			],
+			"Rpm": 80,
+			"StepType": "E_Normal",
+			"Power": 0.95450001955032349,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Drive the pedals from your glutes."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Keep your upper body still."
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "Push to the line!"
+				}
+			],
+			"Rpm": 80,
+			"StepType": "E_Normal",
+			"Power": 1.0544999837875366,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Well done. That was a good effort again."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "A good recovery period now."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "The next climb is a little steeper."
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "This time we are targeting 75rpm."
+				},
+				{
+					"ID": 5,
+					"Time": 150,
+					"Message": "This will be a challenging effort."
+				},
+				{
+					"ID": 6,
+					"Time": 180,
+					"Message": "Visualise yourself feeling strong on a long Alpine climb."
+				},
+				{
+					"ID": 7,
+					"Time": 200,
+					"Message": "Remember to aim for the target cadence."
+				},
+				{
+					"ID": 8,
+					"Time": 220,
+					"Message": "Let the smart trainer adjust the power."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Onto the lower slopes of the climb."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "Aim for the target cadence."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "Position yourself as you would on a climb."
+				},
+				{
+					"ID": 4,
+					"Time": 90,
+					"Message": "Sitting on the back of the seat."
+				},
+				{
+					"ID": 5,
+					"Time": 110,
+					"Message": "Hands relaxed on top of the bars."
+				},
+				{
+					"ID": 6,
+					"Time": 120,
+					"Message": "Drive the pedals from the glutes."
+				},
+				{
+					"ID": 7,
+					"Time": 200,
+					"Message": "This early stage of the interval should feel comfortable."
+				},
+				{
+					"ID": 8,
+					"Time": 240,
+					"Message": "Is your HR still rising?"
+				},
+				{
+					"ID": 9,
+					"Time": 260,
+					"Message": "Time to lift the pace and thin the bunch out now."
+				},
+				{
+					"ID": 10,
+					"Time": 290,
+					"Message": "Ready to increase the power. But maintain the cadence."
+				}
+			],
+			"Rpm": 75,
+			"StepType": "E_Normal",
+			"Power": 0.80449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Settle into your rhythm."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "Visualise yourself strong on the climb."
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "How has your HR responded to the increase in power?"
+				},
+				{
+					"ID": 4,
+					"Time": 140,
+					"Message": "Focus on controlled breathing."
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "Now for the final kick to the summit."
+				},
+				{
+					"ID": 6,
+					"Time": 220,
+					"Message": "Lifting power above threshold this time."
+				}
+			],
+			"Rpm": 75,
+			"StepType": "E_Normal",
+			"Power": 0.95450001955032349,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Drive the pedals from your glutes."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Keep your upper body still."
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "Push to the line!"
+				}
+			],
+			"Rpm": 75,
+			"StepType": "E_Normal",
+			"Power": 1.0544999837875366,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Great work today."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "How did you find the low cadence?"
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "Were you more comfortable with one of the targeted cadences"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 15,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "We need a good cool down after that session."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "Important to bring the HR down from high to low gradually."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_CoolDown",
+			"Power": 0,
+			"StartPower": 0.75449997186660767,
+			"EndPower": 0.50449997186660767,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		}
+	],
+	"AuthorName": "Kevin Poulton",
+	"WorkoutSteps":
+	{
+		"1":
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "We begin the warm up with a gentle aerobic effort."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "Gradually increasing the power to upper zone 2."
+				},
+				{
+					"ID": 3,
+					"Time": 180,
+					"Message": "Today we have 3 long climbs."
+				},
+				{
+					"ID": 4,
+					"Time": 200,
+					"Message": "However, the target power steps up throughout the effort."
+				},
+				{
+					"ID": 5,
+					"Time": 220,
+					"Message": "Visualise yourself, on a nice climb, lifting the pace as you near the summit."
+				},
+				{
+					"ID": 6,
+					"Time": 300,
+					"Message": "Each climbing interval is performed at a low target cadence."
+				},
+				{
+					"ID": 7,
+					"Time": 330,
+					"Message": "We begin the set with a climb at 85rpm."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.50449997186660767,
+			"EndPower": 0.75449997186660767,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"2":
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Target cadence of 85rpm for the 1st climb."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Remember to aim for the target cadence."
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "Let the smart trainer adjust the power."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"3":
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Onto the lower slopes of the climb."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "Aim for the target cadence."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "Position yourself as you would on a climb."
+				},
+				{
+					"ID": 4,
+					"Time": 90,
+					"Message": "Sitting on the back of the seat."
+				},
+				{
+					"ID": 5,
+					"Time": 110,
+					"Message": "Hands relaxed on top of the bars."
+				},
+				{
+					"ID": 6,
+					"Time": 120,
+					"Message": "Drive the pedals from the glutes."
+				},
+				{
+					"ID": 7,
+					"Time": 200,
+					"Message": "This early stage of the interval should feel comfortable."
+				},
+				{
+					"ID": 8,
+					"Time": 240,
+					"Message": "Is your HR still rising?"
+				},
+				{
+					"ID": 9,
+					"Time": 260,
+					"Message": "Time to lift the pace and thin the bunch out now."
+				},
+				{
+					"ID": 10,
+					"Time": 290,
+					"Message": "Ready to increase the power. But maintain the cadence."
+				}
+			],
+			"Rpm": 85,
+			"StepType": "E_Normal",
+			"Power": 0.80449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"4":
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Settle into your rhythm."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "Visualise yourself strong on the climb."
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "How has your HR responded to the increase in power?"
+				},
+				{
+					"ID": 4,
+					"Time": 140,
+					"Message": "Focus on controlled breathing."
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "Now for the final kick to the summit."
+				},
+				{
+					"ID": 6,
+					"Time": 220,
+					"Message": "Lifting power above threshold this time."
+				}
+			],
+			"Rpm": 85,
+			"StepType": "E_Normal",
+			"Power": 0.95450001955032349,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"5":
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Drive the pedals from your glutes."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Keep your upper body still."
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "Push to the line!"
+				}
+			],
+			"Rpm": 85,
+			"StepType": "E_Normal",
+			"Power": 1.0544999837875366,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"6":
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Well done. That was a good effort."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "A good recovery period now."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "The next climb is a little steeper."
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "This time we are targeting 80rpm."
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "Remember to aim for the target cadence."
+				},
+				{
+					"ID": 6,
+					"Time": 220,
+					"Message": "Let the smart trainer adjust the power."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"7":
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Onto the lower slopes of the climb."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "Aim for the target cadence."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "Position yourself as you would on a climb."
+				},
+				{
+					"ID": 4,
+					"Time": 90,
+					"Message": "Sitting on the back of the seat."
+				},
+				{
+					"ID": 5,
+					"Time": 110,
+					"Message": "Hands relaxed on top of the bars."
+				},
+				{
+					"ID": 6,
+					"Time": 120,
+					"Message": "Drive the pedals from the glutes."
+				},
+				{
+					"ID": 7,
+					"Time": 200,
+					"Message": "This early stage of the interval should feel comfortable."
+				},
+				{
+					"ID": 8,
+					"Time": 240,
+					"Message": "Is your HR still rising?"
+				},
+				{
+					"ID": 9,
+					"Time": 260,
+					"Message": "Time to lift the pace and thin the bunch out now."
+				},
+				{
+					"ID": 10,
+					"Time": 290,
+					"Message": "Ready to increase the power. But maintain the cadence."
+				}
+			],
+			"Rpm": 80,
+			"StepType": "E_Normal",
+			"Power": 0.80449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"8":
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Settle into your rhythm."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "Visualise yourself strong on the climb."
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "How has your HR responded to the increase in power?"
+				},
+				{
+					"ID": 4,
+					"Time": 140,
+					"Message": "Focus on controlled breathing."
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "Now for the final kick to the summit."
+				},
+				{
+					"ID": 6,
+					"Time": 220,
+					"Message": "Lifting power above threshold this time."
+				}
+			],
+			"Rpm": 80,
+			"StepType": "E_Normal",
+			"Power": 0.95450001955032349,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"9":
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Drive the pedals from your glutes."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Keep your upper body still."
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "Push to the line!"
+				}
+			],
+			"Rpm": 80,
+			"StepType": "E_Normal",
+			"Power": 1.0544999837875366,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"10":
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Well done. That was a good effort again."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "A good recovery period now."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "The next climb is a little steeper."
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "This time we are targeting 75rpm."
+				},
+				{
+					"ID": 5,
+					"Time": 150,
+					"Message": "This will be a challenging effort."
+				},
+				{
+					"ID": 6,
+					"Time": 180,
+					"Message": "Visualise yourself feeling strong on a long Alpine climb."
+				},
+				{
+					"ID": 7,
+					"Time": 200,
+					"Message": "Remember to aim for the target cadence."
+				},
+				{
+					"ID": 8,
+					"Time": 220,
+					"Message": "Let the smart trainer adjust the power."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"11":
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Onto the lower slopes of the climb."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "Aim for the target cadence."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "Position yourself as you would on a climb."
+				},
+				{
+					"ID": 4,
+					"Time": 90,
+					"Message": "Sitting on the back of the seat."
+				},
+				{
+					"ID": 5,
+					"Time": 110,
+					"Message": "Hands relaxed on top of the bars."
+				},
+				{
+					"ID": 6,
+					"Time": 120,
+					"Message": "Drive the pedals from the glutes."
+				},
+				{
+					"ID": 7,
+					"Time": 200,
+					"Message": "This early stage of the interval should feel comfortable."
+				},
+				{
+					"ID": 8,
+					"Time": 240,
+					"Message": "Is your HR still rising?"
+				},
+				{
+					"ID": 9,
+					"Time": 260,
+					"Message": "Time to lift the pace and thin the bunch out now."
+				},
+				{
+					"ID": 10,
+					"Time": 290,
+					"Message": "Ready to increase the power. But maintain the cadence."
+				}
+			],
+			"Rpm": 75,
+			"StepType": "E_Normal",
+			"Power": 0.80449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"12":
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Settle into your rhythm."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "Visualise yourself strong on the climb."
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "How has your HR responded to the increase in power?"
+				},
+				{
+					"ID": 4,
+					"Time": 140,
+					"Message": "Focus on controlled breathing."
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "Now for the final kick to the summit."
+				},
+				{
+					"ID": 6,
+					"Time": 220,
+					"Message": "Lifting power above threshold this time."
+				}
+			],
+			"Rpm": 75,
+			"StepType": "E_Normal",
+			"Power": 0.95450001955032349,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"13":
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Drive the pedals from your glutes."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Keep your upper body still."
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "Push to the line!"
+				}
+			],
+			"Rpm": 75,
+			"StepType": "E_Normal",
+			"Power": 1.0544999837875366,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"14":
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Great work today."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "How did you find the low cadence?"
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "Were you more comfortable with one of the targeted cadences"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"15":
+		{
+			"ID": 15,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "We need a good cool down after that session."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "Important to bring the HR down from high to low gradually."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_CoolDown",
+			"Power": 0,
+			"StartPower": 0.75449997186660767,
+			"EndPower": 0.50449997186660767,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		}
+	},
+	"WorkoutstepsTMap": [],
+	"WokoutAssociationId": 0,
+	"IF": 0.80425131320953369,
+	"TSS": 60,
+	"KJ": 404.24392700195312,
+	"IsVODAvailable": false,
+	"ScheduledDate": ""
+}

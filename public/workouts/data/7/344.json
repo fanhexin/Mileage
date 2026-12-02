@@ -1,0 +1,1242 @@
+{
+	"ID": 344,
+	"Name": "Zone 2 Endurance 30min",
+	"Description": "Zone 2 training is one of the most important aspects of any training plan. We don't always get faster by training faster. In Zone 2 training, we stimulate your type 1 muscle fibres (slow-twitch). \n\nSpending time in Zone 2 is essential to improving performance.",
+	"Mode": "E_Ride",
+	"ERGMode": "E_OFF",
+	"IsRecovery": false,
+	"Environment": "E_Outside",
+	"IsIntervals": false,
+	"FTPMode": "E_NoFTP",
+	"IsTT": false,
+	"IsTSS": false,
+	"IsIF": false,
+	"FTPMultiplier": 1,
+	"StressPoint": 0,
+	"Time": 3540,
+	"CustomTagDescription": "2",
+	"CategoryId": 7,
+	"SubcategoryId": 1,
+	"Type": "E_Normal",
+	"DisplayType": "E_byWatts",
+	"StepCount": 16,
+	"IsFavorite": false,
+	"CompletedCount": 0,
+	"WorkoutStepsArray": [
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 50,
+					"Message": "Today might seem like an 'easy' session, but today is highly beneficial."
+				},
+				{
+					"ID": 2,
+					"Time": 70,
+					"Message": "Today is the day that you enjoy a relaxing ride, but have confidence in the gains made."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.50449997186660767,
+			"EndPower": 0.75449997186660767,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.64999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.77999997138977051,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.64999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.77999997138977051,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.64999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.77999997138977051,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.64999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.77999997138977051,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.64999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.77999997138977051,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 50,
+					"Message": "The key to this session is in avoiding any time in zone 3 or above."
+				},
+				{
+					"ID": 2,
+					"Time": 70,
+					"Message": "This is why the warm up is also low key today."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "We will look at why it's important to remain within zone 2 for the entire session during the ride."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.56449997425079346,
+			"EndPower": 0.75449997186660767,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 15,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Here we go. Settle into a nice rhythm."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "This is a good session to complete using ERG mode."
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "ERG mode will allow you to relax a little and not have to worry about holding the correct power."
+				},
+				{
+					"ID": 4,
+					"Time": 80,
+					"Message": "With ERG mode you don't have to worry about accidentally going into zone 3 for a short period."
+				},
+				{
+					"ID": 5,
+					"Time": 100,
+					"Message": "This is a good session to watch a movie while training!"
+				},
+				{
+					"ID": 6,
+					"Time": 120,
+					"Message": "Unlike recovery or endurance rides, which are good to complete as a free-ride without ERG mode, where it doesn't matter if you spend a little time above zone 2."
+				},
+				{
+					"ID": 7,
+					"Time": 140,
+					"Message": "In zone 2 specific sessions, it's extremely important that we remain in zone 2."
+				},
+				{
+					"ID": 8,
+					"Time": 160,
+					"Message": "This is because we want to ensure we are engaging predominately type 1 muscle fibres and mainly fat as the fuel source."
+				},
+				{
+					"ID": 9,
+					"Time": 180,
+					"Message": "As soon as we enter zone 3, we engage some typeIIa muscle fibres and a higher rate of carbohydrates."
+				},
+				{
+					"ID": 10,
+					"Time": 200,
+					"Message": "So, settle into your zone 2 rhythm and have confidence that while the intensity is low, the training effect is high."
+				},
+				{
+					"ID": 11,
+					"Time": 300,
+					"Message": "To entertain you during the ride we are going to look at the science behind zone 2 training."
+				},
+				{
+					"ID": 12,
+					"Time": 320,
+					"Message": "Each training zone is designed to elicit specific physiological and metabolic adaptations in order to improve performance."
+				},
+				{
+					"ID": 13,
+					"Time": 340,
+					"Message": "With this in mind, it's important to understand how exercising at different intensities affects the changes that occur."
+				},
+				{
+					"ID": 14,
+					"Time": 360,
+					"Message": "Your capacity to exercise is dependent on your ability to transform chemical energy into mechanical energy."
+				},
+				{
+					"ID": 15,
+					"Time": 380,
+					"Message": "Muscles need to synthesize ATP, for muscle contraction."
+				},
+				{
+					"ID": 16,
+					"Time": 400,
+					"Message": "ATP generation is achieved by two mechanisms - anaerobic and aerobic metabolism."
+				},
+				{
+					"ID": 17,
+					"Time": 420,
+					"Message": "Fats and Carbs are the two main substrates, with some contribution from protein."
+				},
+				{
+					"ID": 18,
+					"Time": 440,
+					"Message": "Fat is stored primarily in the adipose tissue but it is also stored in skeletal muscle in small amounts."
+				},
+				{
+					"ID": 19,
+					"Time": 460,
+					"Message": "Carbs are stored in the form of glycogen in skeletal muscle (about 80%) and in the liver (about 15%)."
+				},
+				{
+					"ID": 20,
+					"Time": 480,
+					"Message": "Your exercise intensity as well as muscle fiber recruitment pattern will dictate the energy system and substrate that is activated."
+				},
+				{
+					"ID": 21,
+					"Time": 500,
+					"Message": "Which correlates with the different training zones."
+				},
+				{
+					"ID": 22,
+					"Time": 600,
+					"Message": "This zone 2 session is based on 67% of your FTP."
+				},
+				{
+					"ID": 23,
+					"Time": 620,
+					"Message": "A good way to track your progress is to monitor your HR response to the effort."
+				},
+				{
+					"ID": 24,
+					"Time": 640,
+					"Message": "For the Zone 2 duration, observe your average and peak HR."
+				},
+				{
+					"ID": 25,
+					"Time": 660,
+					"Message": "Over time, you should see that for the same power, you are recording a lower HR average."
+				},
+				{
+					"ID": 26,
+					"Time": 680,
+					"Message": "When you start to see a plateau in your performance gains, then it's time to increase the power a little."
+				},
+				{
+					"ID": 27,
+					"Time": 700,
+					"Message": "Re-test your FTP setting and ensure you are training within Zone 2."
+				},
+				{
+					"ID": 28,
+					"Time": 800,
+					"Message": "The majority of exercise intensities generate ATP through aerobic metabolism."
+				},
+				{
+					"ID": 29,
+					"Time": 820,
+					"Message": "Depending on your level of fitness, and up to 55-75% of VO2max intensity, energy is generated from fat and carbohydrates."
+				},
+				{
+					"ID": 30,
+					"Time": 840,
+					"Message": "Although Carbs are used at small rates during low and moderate exercise intensities."
+				},
+				{
+					"ID": 31,
+					"Time": 860,
+					"Message": "At intensities beyond 75% of VO2max, ATP generation needs to be faster in order to maintain muscle contractile demands."
+				},
+				{
+					"ID": 32,
+					"Time": 880,
+					"Message": "Fat cannot synthesize ATP fast enough so Carbs become the predominant energy substrate."
+				},
+				{
+					"ID": 33,
+					"Time": 900,
+					"Message": "Carbs become the major energy substrate used at exercise intensities up to 100% of VO2max."
+				},
+				{
+					"ID": 34,
+					"Time": 920,
+					"Message": "Beyond this, ATP cannot be generated by the aerobic mechanism, so ATP needs to be generated through the anaerobic mechanism."
+				},
+				{
+					"ID": 35,
+					"Time": 940,
+					"Message": "Essentially, going slowly lets your body use fats as fuel and as you increase the pace you increase the demand for Carbs."
+				},
+				{
+					"ID": 36,
+					"Time": 1000,
+					"Message": "Now we are going to look at how we recruit different muscle fibres when we exercise."
+				},
+				{
+					"ID": 37,
+					"Time": 1020,
+					"Message": "Muscle is composed of 2 kinds of muscle fibers - Type I, also known as slow twitch, and Type II, or fast twitch."
+				},
+				{
+					"ID": 38,
+					"Time": 1040,
+					"Message": "Fast twitch fibers are also divided in two subgroups called Type IIa and IIb."
+				},
+				{
+					"ID": 39,
+					"Time": 1060,
+					"Message": "Muscle fibre recruitment occurs in a sequential order."
+				},
+				{
+					"ID": 40,
+					"Time": 1080,
+					"Message": "Type I muscle fibers are the first ones to be recruited."
+				},
+				{
+					"ID": 41,
+					"Time": 1100,
+					"Message": "As exercise intensity increases muscle contractile demands increase and Type I muscle fibers cannot sustain the necessary demand."
+				},
+				{
+					"ID": 42,
+					"Time": 1120,
+					"Message": "Type IIa muscle fibers kick in and eventually as intensity keeps increasing Type IIb will finally be recruited."
+				},
+				{
+					"ID": 43,
+					"Time": 1140,
+					"Message": "Simply put, slow twitch fibres are used at slow speeds and fast twitch fibres at fast speeds."
+				},
+				{
+					"ID": 44,
+					"Time": 1160,
+					"Message": "Type I muscle fibers have the highest mitochondrial density and therefore are very efficient at utilizing fat for energy purposes."
+				},
+				{
+					"ID": 45,
+					"Time": 1180,
+					"Message": "Type IIa fibers have a lower mitochondrial density and a higher capacity to utilize glucose."
+				},
+				{
+					"ID": 46,
+					"Time": 1200,
+					"Message": "Type IIb fibers have a little mitochondrial density and a very high capacity to utilize glucose."
+				},
+				{
+					"ID": 47,
+					"Time": 1220,
+					"Message": "Therefore, each exercise intensity implies different metabolic responses and muscle fiber recruitment patterns which also correspond to different training zones."
+				},
+				{
+					"ID": 48,
+					"Time": 1240,
+					"Message": "This is why it's also important to look at cadence and the subsequent crank torque when exercising."
+				},
+				{
+					"ID": 49,
+					"Time": 1260,
+					"Message": "In our zone 2 session we are utilizing fat and carbs as the energy substrate and engaging Type I fibers."
+				},
+				{
+					"ID": 50,
+					"Time": 1400,
+					"Message": "What are the benefits of zone 2 training?"
+				},
+				{
+					"ID": 51,
+					"Time": 1420,
+					"Message": "In this training zone we stimulate Type 1 muscle fibers."
+				},
+				{
+					"ID": 52,
+					"Time": 1440,
+					"Message": "Therefore we stimulate mitochondrial growth and function, which will improve the ability to utilize fat."
+				},
+				{
+					"ID": 53,
+					"Time": 1460,
+					"Message": "By improving fat utilization we preserve glycogen."
+				},
+				{
+					"ID": 54,
+					"Time": 1480,
+					"Message": "Athletes can then use that glycogen at the end of the race when high intensity efforts are required  and therefore a lot of glucose utilization."
+				},
+				{
+					"ID": 55,
+					"Time": 1500,
+					"Message": "Type I muscle fibers are also responsible for lactate clearance."
+				},
+				{
+					"ID": 56,
+					"Time": 1520,
+					"Message": "Lactate is the byproduct of glucose utilization which is utilized in large amounts by fast twitch muscle fibers."
+				},
+				{
+					"ID": 57,
+					"Time": 1540,
+					"Message": "However, lactate needs to be cleared otherwise it will accumulate."
+				},
+				{
+					"ID": 58,
+					"Time": 1560,
+					"Message": "This is where your Type I fibres play the role of lactate clearance."
+				},
+				{
+					"ID": 59,
+					"Time": 1580,
+					"Message": "Zone 2 will improve fat utilization and preserve glycogen but we will also increase lactate clearance capacity, which is key for performance."
+				},
+				{
+					"ID": 60,
+					"Time": 1600,
+					"Message": "That concludes the science lesson!"
+				},
+				{
+					"ID": 61,
+					"Time": 1720,
+					"Message": "It's good to know that to cause a training effect we don't have to exert a maximal effort."
+				},
+				{
+					"ID": 62,
+					"Time": 1750,
+					"Message": "By incorporating some controlled zone 2 work into your training schedule there are good gains to be made in your performance."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.6744999885559082,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 1800,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 16,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		}
+	],
+	"AuthorName": "Kevin Poulton",
+	"WorkoutSteps":
+	{
+		"1":
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 50,
+					"Message": "Today might seem like an 'easy' session, but today is highly beneficial."
+				},
+				{
+					"ID": 2,
+					"Time": 70,
+					"Message": "Today is the day that you enjoy a relaxing ride, but have confidence in the gains made."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.50449997186660767,
+			"EndPower": 0.75449997186660767,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"2":
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.64999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"3":
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.77999997138977051,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"4":
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.64999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"5":
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.77999997138977051,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"6":
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.64999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"7":
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.77999997138977051,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"8":
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.64999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"9":
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.77999997138977051,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"10":
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.64999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"11":
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.77999997138977051,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"12":
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"13":
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 50,
+					"Message": "The key to this session is in avoiding any time in zone 3 or above."
+				},
+				{
+					"ID": 2,
+					"Time": 70,
+					"Message": "This is why the warm up is also low key today."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "We will look at why it's important to remain within zone 2 for the entire session during the ride."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.56449997425079346,
+			"EndPower": 0.75449997186660767,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"14":
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"15":
+		{
+			"ID": 15,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Here we go. Settle into a nice rhythm."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "This is a good session to complete using ERG mode."
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "ERG mode will allow you to relax a little and not have to worry about holding the correct power."
+				},
+				{
+					"ID": 4,
+					"Time": 80,
+					"Message": "With ERG mode you don't have to worry about accidentally going into zone 3 for a short period."
+				},
+				{
+					"ID": 5,
+					"Time": 100,
+					"Message": "This is a good session to watch a movie while training!"
+				},
+				{
+					"ID": 6,
+					"Time": 120,
+					"Message": "Unlike recovery or endurance rides, which are good to complete as a free-ride without ERG mode, where it doesn't matter if you spend a little time above zone 2."
+				},
+				{
+					"ID": 7,
+					"Time": 140,
+					"Message": "In zone 2 specific sessions, it's extremely important that we remain in zone 2."
+				},
+				{
+					"ID": 8,
+					"Time": 160,
+					"Message": "This is because we want to ensure we are engaging predominately type 1 muscle fibres and mainly fat as the fuel source."
+				},
+				{
+					"ID": 9,
+					"Time": 180,
+					"Message": "As soon as we enter zone 3, we engage some typeIIa muscle fibres and a higher rate of carbohydrates."
+				},
+				{
+					"ID": 10,
+					"Time": 200,
+					"Message": "So, settle into your zone 2 rhythm and have confidence that while the intensity is low, the training effect is high."
+				},
+				{
+					"ID": 11,
+					"Time": 300,
+					"Message": "To entertain you during the ride we are going to look at the science behind zone 2 training."
+				},
+				{
+					"ID": 12,
+					"Time": 320,
+					"Message": "Each training zone is designed to elicit specific physiological and metabolic adaptations in order to improve performance."
+				},
+				{
+					"ID": 13,
+					"Time": 340,
+					"Message": "With this in mind, it's important to understand how exercising at different intensities affects the changes that occur."
+				},
+				{
+					"ID": 14,
+					"Time": 360,
+					"Message": "Your capacity to exercise is dependent on your ability to transform chemical energy into mechanical energy."
+				},
+				{
+					"ID": 15,
+					"Time": 380,
+					"Message": "Muscles need to synthesize ATP, for muscle contraction."
+				},
+				{
+					"ID": 16,
+					"Time": 400,
+					"Message": "ATP generation is achieved by two mechanisms - anaerobic and aerobic metabolism."
+				},
+				{
+					"ID": 17,
+					"Time": 420,
+					"Message": "Fats and Carbs are the two main substrates, with some contribution from protein."
+				},
+				{
+					"ID": 18,
+					"Time": 440,
+					"Message": "Fat is stored primarily in the adipose tissue but it is also stored in skeletal muscle in small amounts."
+				},
+				{
+					"ID": 19,
+					"Time": 460,
+					"Message": "Carbs are stored in the form of glycogen in skeletal muscle (about 80%) and in the liver (about 15%)."
+				},
+				{
+					"ID": 20,
+					"Time": 480,
+					"Message": "Your exercise intensity as well as muscle fiber recruitment pattern will dictate the energy system and substrate that is activated."
+				},
+				{
+					"ID": 21,
+					"Time": 500,
+					"Message": "Which correlates with the different training zones."
+				},
+				{
+					"ID": 22,
+					"Time": 600,
+					"Message": "This zone 2 session is based on 67% of your FTP."
+				},
+				{
+					"ID": 23,
+					"Time": 620,
+					"Message": "A good way to track your progress is to monitor your HR response to the effort."
+				},
+				{
+					"ID": 24,
+					"Time": 640,
+					"Message": "For the Zone 2 duration, observe your average and peak HR."
+				},
+				{
+					"ID": 25,
+					"Time": 660,
+					"Message": "Over time, you should see that for the same power, you are recording a lower HR average."
+				},
+				{
+					"ID": 26,
+					"Time": 680,
+					"Message": "When you start to see a plateau in your performance gains, then it's time to increase the power a little."
+				},
+				{
+					"ID": 27,
+					"Time": 700,
+					"Message": "Re-test your FTP setting and ensure you are training within Zone 2."
+				},
+				{
+					"ID": 28,
+					"Time": 800,
+					"Message": "The majority of exercise intensities generate ATP through aerobic metabolism."
+				},
+				{
+					"ID": 29,
+					"Time": 820,
+					"Message": "Depending on your level of fitness, and up to 55-75% of VO2max intensity, energy is generated from fat and carbohydrates."
+				},
+				{
+					"ID": 30,
+					"Time": 840,
+					"Message": "Although Carbs are used at small rates during low and moderate exercise intensities."
+				},
+				{
+					"ID": 31,
+					"Time": 860,
+					"Message": "At intensities beyond 75% of VO2max, ATP generation needs to be faster in order to maintain muscle contractile demands."
+				},
+				{
+					"ID": 32,
+					"Time": 880,
+					"Message": "Fat cannot synthesize ATP fast enough so Carbs become the predominant energy substrate."
+				},
+				{
+					"ID": 33,
+					"Time": 900,
+					"Message": "Carbs become the major energy substrate used at exercise intensities up to 100% of VO2max."
+				},
+				{
+					"ID": 34,
+					"Time": 920,
+					"Message": "Beyond this, ATP cannot be generated by the aerobic mechanism, so ATP needs to be generated through the anaerobic mechanism."
+				},
+				{
+					"ID": 35,
+					"Time": 940,
+					"Message": "Essentially, going slowly lets your body use fats as fuel and as you increase the pace you increase the demand for Carbs."
+				},
+				{
+					"ID": 36,
+					"Time": 1000,
+					"Message": "Now we are going to look at how we recruit different muscle fibres when we exercise."
+				},
+				{
+					"ID": 37,
+					"Time": 1020,
+					"Message": "Muscle is composed of 2 kinds of muscle fibers - Type I, also known as slow twitch, and Type II, or fast twitch."
+				},
+				{
+					"ID": 38,
+					"Time": 1040,
+					"Message": "Fast twitch fibers are also divided in two subgroups called Type IIa and IIb."
+				},
+				{
+					"ID": 39,
+					"Time": 1060,
+					"Message": "Muscle fibre recruitment occurs in a sequential order."
+				},
+				{
+					"ID": 40,
+					"Time": 1080,
+					"Message": "Type I muscle fibers are the first ones to be recruited."
+				},
+				{
+					"ID": 41,
+					"Time": 1100,
+					"Message": "As exercise intensity increases muscle contractile demands increase and Type I muscle fibers cannot sustain the necessary demand."
+				},
+				{
+					"ID": 42,
+					"Time": 1120,
+					"Message": "Type IIa muscle fibers kick in and eventually as intensity keeps increasing Type IIb will finally be recruited."
+				},
+				{
+					"ID": 43,
+					"Time": 1140,
+					"Message": "Simply put, slow twitch fibres are used at slow speeds and fast twitch fibres at fast speeds."
+				},
+				{
+					"ID": 44,
+					"Time": 1160,
+					"Message": "Type I muscle fibers have the highest mitochondrial density and therefore are very efficient at utilizing fat for energy purposes."
+				},
+				{
+					"ID": 45,
+					"Time": 1180,
+					"Message": "Type IIa fibers have a lower mitochondrial density and a higher capacity to utilize glucose."
+				},
+				{
+					"ID": 46,
+					"Time": 1200,
+					"Message": "Type IIb fibers have a little mitochondrial density and a very high capacity to utilize glucose."
+				},
+				{
+					"ID": 47,
+					"Time": 1220,
+					"Message": "Therefore, each exercise intensity implies different metabolic responses and muscle fiber recruitment patterns which also correspond to different training zones."
+				},
+				{
+					"ID": 48,
+					"Time": 1240,
+					"Message": "This is why it's also important to look at cadence and the subsequent crank torque when exercising."
+				},
+				{
+					"ID": 49,
+					"Time": 1260,
+					"Message": "In our zone 2 session we are utilizing fat and carbs as the energy substrate and engaging Type I fibers."
+				},
+				{
+					"ID": 50,
+					"Time": 1400,
+					"Message": "What are the benefits of zone 2 training?"
+				},
+				{
+					"ID": 51,
+					"Time": 1420,
+					"Message": "In this training zone we stimulate Type 1 muscle fibers."
+				},
+				{
+					"ID": 52,
+					"Time": 1440,
+					"Message": "Therefore we stimulate mitochondrial growth and function, which will improve the ability to utilize fat."
+				},
+				{
+					"ID": 53,
+					"Time": 1460,
+					"Message": "By improving fat utilization we preserve glycogen."
+				},
+				{
+					"ID": 54,
+					"Time": 1480,
+					"Message": "Athletes can then use that glycogen at the end of the race when high intensity efforts are required  and therefore a lot of glucose utilization."
+				},
+				{
+					"ID": 55,
+					"Time": 1500,
+					"Message": "Type I muscle fibers are also responsible for lactate clearance."
+				},
+				{
+					"ID": 56,
+					"Time": 1520,
+					"Message": "Lactate is the byproduct of glucose utilization which is utilized in large amounts by fast twitch muscle fibers."
+				},
+				{
+					"ID": 57,
+					"Time": 1540,
+					"Message": "However, lactate needs to be cleared otherwise it will accumulate."
+				},
+				{
+					"ID": 58,
+					"Time": 1560,
+					"Message": "This is where your Type I fibres play the role of lactate clearance."
+				},
+				{
+					"ID": 59,
+					"Time": 1580,
+					"Message": "Zone 2 will improve fat utilization and preserve glycogen but we will also increase lactate clearance capacity, which is key for performance."
+				},
+				{
+					"ID": 60,
+					"Time": 1600,
+					"Message": "That concludes the science lesson!"
+				},
+				{
+					"ID": 61,
+					"Time": 1720,
+					"Message": "It's good to know that to cause a training effect we don't have to exert a maximal effort."
+				},
+				{
+					"ID": 62,
+					"Time": 1750,
+					"Message": "By incorporating some controlled zone 2 work into your training schedule there are good gains to be made in your performance."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.6744999885559082,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 1800,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"16":
+		{
+			"ID": 16,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		}
+	},
+	"WorkoutstepsTMap": [],
+	"WokoutAssociationId": 0,
+	"IF": 0.65968978404998779,
+	"TSS": 43,
+	"KJ": 369.58056640625,
+	"IsVODAvailable": false,
+	"ScheduledDate": ""
+}

@@ -1,0 +1,1168 @@
+{
+	"ID": 178,
+	"Name": "10min Best effort!",
+	"Description": "This is your day to produce your best 10min effort! After warming up and completing 2 x 5min sub-threshold efforts, you will face a 10min effort with no target power. \n\nThis is your chance to ride how you feel, implementing effective pacing, to record your best 10-minute power.",
+	"Mode": "E_Ride",
+	"ERGMode": "E_OFF",
+	"IsRecovery": false,
+	"Environment": "E_Outside",
+	"IsIntervals": false,
+	"FTPMode": "E_NoFTP",
+	"IsTT": false,
+	"IsTSS": false,
+	"IsIF": false,
+	"FTPMultiplier": 1,
+	"StressPoint": 0,
+	"Time": 3360,
+	"CustomTagDescription": "2",
+	"CategoryId": 5,
+	"SubcategoryId": 1,
+	"Type": "E_Normal",
+	"DisplayType": "E_byWatts",
+	"StepCount": 14,
+	"IsFavorite": false,
+	"CompletedCount": 0,
+	"WorkoutStepsArray": [
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "This will be a medium intensity session today. Until the final 10min effort!"
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "The focus is on preparing you for a strong 10min effort."
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "Our warmup begins with a gentle increase in power to 75%."
+				},
+				{
+					"ID": 4,
+					"Time": 210,
+					"Message": "To assist in warming up we perform a short, medium intensity interval."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.44999998807907104,
+			"EndPower": 0.75,
+			"Time": 360,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Self select your cadence for all efforts."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "This should be a comfortable effort for you."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.0900000333786011,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Now we step the power up to perform a steady tempo effort."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "Think about the length of these efforts and how you feel."
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "Are you comfortable? Could you hold a higher power for the same duration?"
+				},
+				{
+					"ID": 4,
+					"Time": 100,
+					"Message": "This feedback will help you pace your final 10min effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Target power is quite low to begin with before stepping up to a tempo level."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "As the power increases aim to hold the same cadence."
+				},
+				{
+					"ID": 3,
+					"Time": 170,
+					"Message": "Now onto the 4min tempo effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.5,
+			"EndPower": 0.80871802568435669,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "This should be a comfortable effort for you."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "Again, use this effort to judge your 10min target power."
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "Are you very comfortable still?"
+				},
+				{
+					"ID": 4,
+					"Time": 170,
+					"Message": "If so, your 10min target power will be much higher than current power."
+				},
+				{
+					"ID": 5,
+					"Time": 220,
+					"Message": "If your HR has remained steady, this indicates you have much more to give over 10min."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.80449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "A good recovery again before a near threshold effort."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "This time we are going for 5min at 90% FTP."
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "Keep in mind that a 10min max effort is generally 110% of FTP."
+				},
+				{
+					"ID": 4,
+					"Time": 170,
+					"Message": "A little harder and longer this time."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5537559986114502,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Settle into a nice rhythm."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "Think about this same power over 10min."
+				},
+				{
+					"ID": 3,
+					"Time": 110,
+					"Message": "Would you be comfortable at this power for 10min?"
+				},
+				{
+					"ID": 4,
+					"Time": 150,
+					"Message": "Halfway.... Aim to keep the same cadence for the entire effort."
+				},
+				{
+					"ID": 5,
+					"Time": 210,
+					"Message": "Observe your HR. If it has remained steady, this indicates you are comfortable at this power."
+				},
+				{
+					"ID": 6,
+					"Time": 230,
+					"Message": "If it's continuing to rise, this indicates you are working hard."
+				},
+				{
+					"ID": 7,
+					"Time": 280,
+					"Message": "You should be getting a good idea of your target 10min power."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.90450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Another good recovery period before the next effort."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "We want each effort to be completed reasonably fresh."
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "In this next effort we are going to get a feel for 105% FTP."
+				},
+				{
+					"ID": 4,
+					"Time": 170,
+					"Message": "Remembering that 110% FTP is a general target for 10min."
+				},
+				{
+					"ID": 5,
+					"Time": 190,
+					"Message": "This will just be a 3min effort to get an idea of the effort required."
+				},
+				{
+					"ID": 6,
+					"Time": 280,
+					"Message": "Here we go... 3min above threshold."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55648398399353027,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Find your rhythm early."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "Halfway... focus on relaxed breathing."
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "How would you go with this power for 10min?"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.0499999523162842,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "A long recovery period now before the main interval of the session."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "From the previous intervals you should have a good idea of the power you will target for 10min."
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "Go into this max 10min effort with a plan."
+				},
+				{
+					"ID": 4,
+					"Time": 180,
+					"Message": "A good plan is to start comfortably hard for the opening 2-3min."
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "Lift slightly for the middle 3-5min."
+				},
+				{
+					"ID": 6,
+					"Time": 220,
+					"Message": "Then maintain power, or lift if possible for the final 2min."
+				},
+				{
+					"ID": 7,
+					"Time": 250,
+					"Message": "Try to avoid starting too hard and decreasing power over the 10min."
+				},
+				{
+					"ID": 8,
+					"Time": 280,
+					"Message": "Here we go.... Good luck!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Good start. Settle into your early target power."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "It should feel comfortably hard at the moment. But you know you have more to give."
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "Look to lift power a little now."
+				},
+				{
+					"ID": 4,
+					"Time": 180,
+					"Message": "Into the middle portion of the effort now."
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "Focus on relaxed breathing."
+				},
+				{
+					"ID": 6,
+					"Time": 260,
+					"Message": "Maintain the power during this portion."
+				},
+				{
+					"ID": 7,
+					"Time": 300,
+					"Message": "Halfway... great work! Try to lift slightly again."
+				},
+				{
+					"ID": 8,
+					"Time": 360,
+					"Message": "Work hard to maintain the power. No decrease in power!"
+				},
+				{
+					"ID": 9,
+					"Time": 420,
+					"Message": "Into the serious portion now. Just 3min to go!"
+				},
+				{
+					"ID": 10,
+					"Time": 450,
+					"Message": "Pace your effort. Start to lift a little if you can."
+				},
+				{
+					"ID": 11,
+					"Time": 540,
+					"Message": "Give it everything! Don't let the power drop!"
+				},
+				{
+					"ID": 12,
+					"Time": 570,
+					"Message": "Lift the power if you can."
+				},
+				{
+					"ID": 13,
+					"Time": 590,
+					"Message": "Right to the line. Every pedal stroke counts."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 1
+		},
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Great work! How did you go?"
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "How was your pacing? Were you able to lift the power across the 10min?"
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "We need a good cool down after a maximal effort like that."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 100,
+					"Message": "Be sure to continue to hydrate adequately after the session."
+				},
+				{
+					"ID": 2,
+					"Time": 200,
+					"Message": "Perhaps have a lighter session tomorrow."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_CoolDown",
+			"Power": 0,
+			"StartPower": 0.65450000762939453,
+			"EndPower": 0.50449997186660767,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		}
+	],
+	"AuthorName": "Kevin Poulton",
+	"WorkoutSteps":
+	{
+		"1":
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "This will be a medium intensity session today. Until the final 10min effort!"
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "The focus is on preparing you for a strong 10min effort."
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "Our warmup begins with a gentle increase in power to 75%."
+				},
+				{
+					"ID": 4,
+					"Time": 210,
+					"Message": "To assist in warming up we perform a short, medium intensity interval."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.44999998807907104,
+			"EndPower": 0.75,
+			"Time": 360,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"2":
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Self select your cadence for all efforts."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"3":
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "This should be a comfortable effort for you."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.0900000333786011,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"4":
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Now we step the power up to perform a steady tempo effort."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "Think about the length of these efforts and how you feel."
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "Are you comfortable? Could you hold a higher power for the same duration?"
+				},
+				{
+					"ID": 4,
+					"Time": 100,
+					"Message": "This feedback will help you pace your final 10min effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"5":
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Target power is quite low to begin with before stepping up to a tempo level."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "As the power increases aim to hold the same cadence."
+				},
+				{
+					"ID": 3,
+					"Time": 170,
+					"Message": "Now onto the 4min tempo effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.5,
+			"EndPower": 0.80871802568435669,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"6":
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "This should be a comfortable effort for you."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "Again, use this effort to judge your 10min target power."
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "Are you very comfortable still?"
+				},
+				{
+					"ID": 4,
+					"Time": 170,
+					"Message": "If so, your 10min target power will be much higher than current power."
+				},
+				{
+					"ID": 5,
+					"Time": 220,
+					"Message": "If your HR has remained steady, this indicates you have much more to give over 10min."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.80449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"7":
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "A good recovery again before a near threshold effort."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "This time we are going for 5min at 90% FTP."
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "Keep in mind that a 10min max effort is generally 110% of FTP."
+				},
+				{
+					"ID": 4,
+					"Time": 170,
+					"Message": "A little harder and longer this time."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5537559986114502,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"8":
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Settle into a nice rhythm."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "Think about this same power over 10min."
+				},
+				{
+					"ID": 3,
+					"Time": 110,
+					"Message": "Would you be comfortable at this power for 10min?"
+				},
+				{
+					"ID": 4,
+					"Time": 150,
+					"Message": "Halfway.... Aim to keep the same cadence for the entire effort."
+				},
+				{
+					"ID": 5,
+					"Time": 210,
+					"Message": "Observe your HR. If it has remained steady, this indicates you are comfortable at this power."
+				},
+				{
+					"ID": 6,
+					"Time": 230,
+					"Message": "If it's continuing to rise, this indicates you are working hard."
+				},
+				{
+					"ID": 7,
+					"Time": 280,
+					"Message": "You should be getting a good idea of your target 10min power."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.90450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"9":
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Another good recovery period before the next effort."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "We want each effort to be completed reasonably fresh."
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "In this next effort we are going to get a feel for 105% FTP."
+				},
+				{
+					"ID": 4,
+					"Time": 170,
+					"Message": "Remembering that 110% FTP is a general target for 10min."
+				},
+				{
+					"ID": 5,
+					"Time": 190,
+					"Message": "This will just be a 3min effort to get an idea of the effort required."
+				},
+				{
+					"ID": 6,
+					"Time": 280,
+					"Message": "Here we go... 3min above threshold."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55648398399353027,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"10":
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Find your rhythm early."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "Halfway... focus on relaxed breathing."
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "How would you go with this power for 10min?"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.0499999523162842,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"11":
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "A long recovery period now before the main interval of the session."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "From the previous intervals you should have a good idea of the power you will target for 10min."
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "Go into this max 10min effort with a plan."
+				},
+				{
+					"ID": 4,
+					"Time": 180,
+					"Message": "A good plan is to start comfortably hard for the opening 2-3min."
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "Lift slightly for the middle 3-5min."
+				},
+				{
+					"ID": 6,
+					"Time": 220,
+					"Message": "Then maintain power, or lift if possible for the final 2min."
+				},
+				{
+					"ID": 7,
+					"Time": 250,
+					"Message": "Try to avoid starting too hard and decreasing power over the 10min."
+				},
+				{
+					"ID": 8,
+					"Time": 280,
+					"Message": "Here we go.... Good luck!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"12":
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Good start. Settle into your early target power."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "It should feel comfortably hard at the moment. But you know you have more to give."
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "Look to lift power a little now."
+				},
+				{
+					"ID": 4,
+					"Time": 180,
+					"Message": "Into the middle portion of the effort now."
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "Focus on relaxed breathing."
+				},
+				{
+					"ID": 6,
+					"Time": 260,
+					"Message": "Maintain the power during this portion."
+				},
+				{
+					"ID": 7,
+					"Time": 300,
+					"Message": "Halfway... great work! Try to lift slightly again."
+				},
+				{
+					"ID": 8,
+					"Time": 360,
+					"Message": "Work hard to maintain the power. No decrease in power!"
+				},
+				{
+					"ID": 9,
+					"Time": 420,
+					"Message": "Into the serious portion now. Just 3min to go!"
+				},
+				{
+					"ID": 10,
+					"Time": 450,
+					"Message": "Pace your effort. Start to lift a little if you can."
+				},
+				{
+					"ID": 11,
+					"Time": 540,
+					"Message": "Give it everything! Don't let the power drop!"
+				},
+				{
+					"ID": 12,
+					"Time": 570,
+					"Message": "Lift the power if you can."
+				},
+				{
+					"ID": 13,
+					"Time": 590,
+					"Message": "Right to the line. Every pedal stroke counts."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 1
+		},
+		"13":
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Great work! How did you go?"
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "How was your pacing? Were you able to lift the power across the 10min?"
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "We need a good cool down after a maximal effort like that."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"14":
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 100,
+					"Message": "Be sure to continue to hydrate adequately after the session."
+				},
+				{
+					"ID": 2,
+					"Time": 200,
+					"Message": "Perhaps have a lighter session tomorrow."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_CoolDown",
+			"Power": 0,
+			"StartPower": 0.65450000762939453,
+			"EndPower": 0.50449997186660767,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		}
+	},
+	"WorkoutstepsTMap": [],
+	"WokoutAssociationId": 0,
+	"IF": 0.70215404033660889,
+	"TSS": 45,
+	"KJ": 292.52273559570312,
+	"IsVODAvailable": false,
+	"ScheduledDate": ""
+}

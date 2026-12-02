@@ -1,0 +1,2000 @@
+{
+	"ID": 500,
+	"Name": "Strength Endurance w/Sprints",
+	"Description": "We are progressing on from the early Base Phase Strength Endurance Sessions. \n\nToday we include a series of sprints directly after the final high torque interval. You will have some fatigue in the legs, so you will need to pull on the technical work we have been working on to produce a good sprint!",
+	"Mode": "E_Ride",
+	"ERGMode": "E_OFF",
+	"IsRecovery": false,
+	"Environment": "E_Outside",
+	"IsIntervals": false,
+	"FTPMode": "E_NoFTP",
+	"IsTT": false,
+	"IsTSS": false,
+	"IsIF": false,
+	"FTPMultiplier": 1,
+	"StressPoint": 0,
+	"Time": 3600,
+	"CustomTagDescription": "2",
+	"CategoryId": 11,
+	"SubcategoryId": 1,
+	"Type": "E_Normal",
+	"DisplayType": "E_byWatts",
+	"StepCount": 24,
+	"IsFavorite": false,
+	"CompletedCount": 0,
+	"WorkoutStepsArray": [
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "You should be getting familiar with the type of warm up now "
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "- this is a good routine to get into the habit of. "
+				},
+				{
+					"ID": 3,
+					"Time": 40,
+					"Message": "Regardless of the session you should ensure you have a good warm up routine."
+				},
+				{
+					"ID": 4,
+					"Time": 100,
+					"Message": "Starting nice and easy"
+				},
+				{
+					"ID": 5,
+					"Time": 150,
+					"Message": "Drink from the start"
+				},
+				{
+					"ID": 6,
+					"Time": 160,
+					"Message": "And turn the fan on, unzip the jersey"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Progressing through the zones,"
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "to ensure you are prepared for the session to come."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "Another session focussed on developing your sprinting power"
+				},
+				{
+					"ID": 4,
+					"Time": 110,
+					"Message": "Whilst working in the low intensity zones"
+				},
+				{
+					"ID": 5,
+					"Time": 130,
+					"Message": "But with a targeted focus"
+				},
+				{
+					"ID": 6,
+					"Time": 150,
+					"Message": "A mix of low and high cadence with sprint intervals"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.64999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "This part of the warm up is a taste of what is to come"
+				},
+				{
+					"ID": 2,
+					"Time": 10,
+					"Message": "during the rest of this session."
+				},
+				{
+					"ID": 3,
+					"Time": 40,
+					"Message": "Low cadence here please!"
+				},
+				{
+					"ID": 4,
+					"Time": 60,
+					"Message": "For the low cadence parts, I want you to bring your cadence very low"
+				},
+				{
+					"ID": 5,
+					"Time": 80,
+					"Message": "50 rpm as a target"
+				},
+				{
+					"ID": 6,
+					"Time": 100,
+					"Message": "However, if you feel discomfort, lift the rpm a little."
+				}
+			],
+			"Rpm": 75,
+			"StepType": "E_Normal",
+			"Power": 0.80000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "50 rpm would be good as it spikes the torque requirement"
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "If your legs are hurting by now,"
+				},
+				{
+					"ID": 3,
+					"Time": 30,
+					"Message": "it is NOT a bad thing!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.89999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "4 minutes easy ahead of the 'meat' of the session."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Make sure you have a drink at this point if you have not done so already."
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "All the recoveries of today will be 4 minutes long"
+				},
+				{
+					"ID": 4,
+					"Time": 100,
+					"Message": "Long enough for your HR to recover"
+				},
+				{
+					"ID": 5,
+					"Time": 120,
+					"Message": "But still relatively short"
+				},
+				{
+					"ID": 6,
+					"Time": 140,
+					"Message": "At the end of the session, "
+				},
+				{
+					"ID": 7,
+					"Time": 160,
+					"Message": "extend the cool down..."
+				},
+				{
+					"ID": 8,
+					"Time": 180,
+					"Message": "should you feel that you need it."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "High cadence for this block,"
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": " the emphasis is on your cardio-pulmonary system here"
+				},
+				{
+					"ID": 3,
+					"Time": 30,
+					"Message": "your heart, lungs, capillaries etc."
+				},
+				{
+					"ID": 4,
+					"Time": 60,
+					"Message": "Low(ish) power, high-cadence."
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 0.74000000953674316,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Low cadence block with a focus on torque and power here."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Despite the increase in power, you might find that your heart rate stabilises,"
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "or even falls, due to the lower cadence."
+				},
+				{
+					"ID": 4,
+					"Time": 90,
+					"Message": "Just 2 minutes for this week"
+				}
+			],
+			"Rpm": 50,
+			"StepType": "E_Normal",
+			"Power": 0.86000001430511475,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Nice and easy. Regain your breath, spin the legs a little. "
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "Remember, just 4 minutes of recovery"
+				},
+				{
+					"ID": 3,
+					"Time": 40,
+					"Message": "So make it count"
+				},
+				{
+					"ID": 4,
+					"Time": 60,
+					"Message": "Gather your breath"
+				},
+				{
+					"ID": 5,
+					"Time": 80,
+					"Message": "Adjust your position"
+				},
+				{
+					"ID": 6,
+					"Time": 110,
+					"Message": "Ready to go with the high cadence"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "High cadence for this block again "
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "Spin the legs freely"
+				},
+				{
+					"ID": 3,
+					"Time": 40,
+					"Message": "Focus on recovery here"
+				},
+				{
+					"ID": 4,
+					"Time": 60,
+					"Message": "With the weight of your legs,"
+				},
+				{
+					"ID": 5,
+					"Time": 80,
+					"Message": "You should only need to actively contract..."
+				},
+				{
+					"ID": 6,
+					"Time": 100,
+					"Message": "On the upward phase"
+				},
+				{
+					"ID": 7,
+					"Time": 120,
+					"Message": "And also relax the muscle as it crosses 12 o'clock"
+				},
+				{
+					"ID": 8,
+					"Time": 140,
+					"Message": "Reactivating from 6 o'clock"
+				},
+				{
+					"ID": 9,
+					"Time": 160,
+					"Message": "This works as the torque is low and cadence high"
+				},
+				{
+					"ID": 10,
+					"Time": 180,
+					"Message": "Your position needs to be good though"
+				},
+				{
+					"ID": 11,
+					"Time": 200,
+					"Message": "Saddle too high?"
+				},
+				{
+					"ID": 12,
+					"Time": 220,
+					"Message": "You will feel like you are stretching for the pedal"
+				},
+				{
+					"ID": 13,
+					"Time": 290,
+					"Message": "Adjust your gears now"
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 0.74000000953674316,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Low cadence block with a focus on torque and power here."
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "Unlike the last block"
+				},
+				{
+					"ID": 3,
+					"Time": 30,
+					"Message": "Here you want to actively contract the muscles,"
+				},
+				{
+					"ID": 4,
+					"Time": 40,
+					"Message": "Aiming to complete the full pedal stroke"
+				},
+				{
+					"ID": 5,
+					"Time": 50,
+					"Message": "Activating throughout"
+				},
+				{
+					"ID": 6,
+					"Time": 60,
+					"Message": "Keeping your upper body solid,"
+				},
+				{
+					"ID": 7,
+					"Time": 70,
+					"Message": "But relaxed"
+				},
+				{
+					"ID": 8,
+					"Time": 80,
+					"Message": "With the force coming through the lower back,"
+				},
+				{
+					"ID": 9,
+					"Time": 90,
+					"Message": "All the way down to the ankles"
+				},
+				{
+					"ID": 10,
+					"Time": 100,
+					"Message": "Nearly done"
+				}
+			],
+			"Rpm": 50,
+			"StepType": "E_Normal",
+			"Power": 0.86000001430511475,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Nice and easy. Regain your breath, spin the legs a little. "
+				},
+				{
+					"ID": 2,
+					"Time": 100,
+					"Message": "Great start"
+				},
+				{
+					"ID": 3,
+					"Time": 110,
+					"Message": "Remember 50 rpm for the low cadence section"
+				},
+				{
+					"ID": 4,
+					"Time": 150,
+					"Message": "This will really load the legs for the sprints to come"
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "Over half way through now"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "HIGH cadence again"
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "Great work"
+				},
+				{
+					"ID": 3,
+					"Time": 40,
+					"Message": "We will progress on with this session in the coming weeks"
+				},
+				{
+					"ID": 4,
+					"Time": 60,
+					"Message": "As with many of the sessions in this plan"
+				},
+				{
+					"ID": 5,
+					"Time": 80,
+					"Message": "Progressive overload is key"
+				},
+				{
+					"ID": 6,
+					"Time": 100,
+					"Message": "Always pushing the boundaries"
+				},
+				{
+					"ID": 7,
+					"Time": 120,
+					"Message": "With the correct recovery,"
+				},
+				{
+					"ID": 8,
+					"Time": 140,
+					"Message": "After a stimulus,"
+				},
+				{
+					"ID": 9,
+					"Time": 160,
+					"Message": "You WILL improve"
+				},
+				{
+					"ID": 10,
+					"Time": 180,
+					"Message": "Continuous development towards your goals"
+				},
+				{
+					"ID": 11,
+					"Time": 250,
+					"Message": "You WILL become a better rider"
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 0.74000000953674316,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Great work"
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Keep the form throughout"
+				}
+			],
+			"Rpm": 75,
+			"StepType": "E_Normal",
+			"Power": 0.86000001430511475,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Nice and easy"
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Well done"
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "A slight change for the final one"
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "No high cadence block"
+				},
+				{
+					"ID": 5,
+					"Time": 140,
+					"Message": "And we go straight into a series of 4 sprints after the 2 min effort"
+				},
+				{
+					"ID": 6,
+					"Time": 160,
+					"Message": "So be ready for that"
+				},
+				{
+					"ID": 7,
+					"Time": 200,
+					"Message": "Ready to go for the last one?"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 15,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Straight from this block into the sprints"
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "Low cadence until the  end of the effort"
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "I want you to make the first sprint your best"
+				},
+				{
+					"ID": 4,
+					"Time": 100,
+					"Message": "Go straight from the low cadence, controlled effort,"
+				},
+				{
+					"ID": 5,
+					"Time": 110,
+					"Message": "into the sprint..."
+				}
+			],
+			"Rpm": 50,
+			"StepType": "E_Normal",
+			"Power": 0.86000001430511475,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 16,
+			"Pace": 0,
+			"IntervalId": 16,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "GO GO GO GO GO GO GO GO GO "
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 2.5044999122619629,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 17,
+			"Pace": 0,
+			"IntervalId": 16,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Good job"
+				},
+				{
+					"ID": 2,
+					"Time": 80,
+					"Message": "spin easy in the recovery"
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "3 more to finish off with"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 18,
+			"Pace": 0,
+			"IntervalId": 16,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 2.5044999122619629,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 19,
+			"Pace": 0,
+			"IntervalId": 16,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Same as the last one, as hard as you can"
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "Remember the technique work"
+				},
+				{
+					"ID": 3,
+					"Time": 30,
+					"Message": "out of the saddle for the first few seconds"
+				},
+				{
+					"ID": 4,
+					"Time": 40,
+					"Message": "Getting as aero as possible"
+				},
+				{
+					"ID": 5,
+					"Time": 50,
+					"Message": "Or if your only focus is indoor racing,"
+				},
+				{
+					"ID": 6,
+					"Time": 60,
+					"Message": "Use the hoods and stand upright"
+				},
+				{
+					"ID": 7,
+					"Time": 70,
+					"Message": "Ignoring aero."
+				},
+				{
+					"ID": 8,
+					"Time": 80,
+					"Message": "But make these count"
+				},
+				{
+					"ID": 9,
+					"Time": 100,
+					"Message": "How is the fatigue in your legs now?"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 20,
+			"Pace": 0,
+			"IntervalId": 16,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 2.5044999122619629,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 21,
+			"Pace": 0,
+			"IntervalId": 16,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Well done!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 22,
+			"Pace": 0,
+			"IntervalId": 16,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 2.5044999122619629,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 23,
+			"Pace": 0,
+			"IntervalId": 16,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 24,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 19.999973297119141,
+					"Message": "Nice and easy spin down the gears to finish"
+				},
+				{
+					"ID": 2,
+					"Time": 90.000022888183594,
+					"Message": "Extend this if you feel you need more time for your HR to stabilise"
+				},
+				{
+					"ID": 3,
+					"Time": 149.99993896484375,
+					"Message": "Don't be out of breath when you get off the trainer"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_CoolDown",
+			"Power": 0,
+			"StartPower": 0.55449998378753662,
+			"EndPower": 0.25450000166893005,
+			"Time": 140,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		}
+	],
+	"AuthorName": "Elliot Lipski",
+	"WorkoutSteps":
+	{
+		"1":
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "You should be getting familiar with the type of warm up now "
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "- this is a good routine to get into the habit of. "
+				},
+				{
+					"ID": 3,
+					"Time": 40,
+					"Message": "Regardless of the session you should ensure you have a good warm up routine."
+				},
+				{
+					"ID": 4,
+					"Time": 100,
+					"Message": "Starting nice and easy"
+				},
+				{
+					"ID": 5,
+					"Time": 150,
+					"Message": "Drink from the start"
+				},
+				{
+					"ID": 6,
+					"Time": 160,
+					"Message": "And turn the fan on, unzip the jersey"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"2":
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Progressing through the zones,"
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "to ensure you are prepared for the session to come."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "Another session focussed on developing your sprinting power"
+				},
+				{
+					"ID": 4,
+					"Time": 110,
+					"Message": "Whilst working in the low intensity zones"
+				},
+				{
+					"ID": 5,
+					"Time": 130,
+					"Message": "But with a targeted focus"
+				},
+				{
+					"ID": 6,
+					"Time": 150,
+					"Message": "A mix of low and high cadence with sprint intervals"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.64999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"3":
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "This part of the warm up is a taste of what is to come"
+				},
+				{
+					"ID": 2,
+					"Time": 10,
+					"Message": "during the rest of this session."
+				},
+				{
+					"ID": 3,
+					"Time": 40,
+					"Message": "Low cadence here please!"
+				},
+				{
+					"ID": 4,
+					"Time": 60,
+					"Message": "For the low cadence parts, I want you to bring your cadence very low"
+				},
+				{
+					"ID": 5,
+					"Time": 80,
+					"Message": "50 rpm as a target"
+				},
+				{
+					"ID": 6,
+					"Time": 100,
+					"Message": "However, if you feel discomfort, lift the rpm a little."
+				}
+			],
+			"Rpm": 75,
+			"StepType": "E_Normal",
+			"Power": 0.80000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"4":
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "50 rpm would be good as it spikes the torque requirement"
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "If your legs are hurting by now,"
+				},
+				{
+					"ID": 3,
+					"Time": 30,
+					"Message": "it is NOT a bad thing!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.89999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"5":
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "4 minutes easy ahead of the 'meat' of the session."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Make sure you have a drink at this point if you have not done so already."
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "All the recoveries of today will be 4 minutes long"
+				},
+				{
+					"ID": 4,
+					"Time": 100,
+					"Message": "Long enough for your HR to recover"
+				},
+				{
+					"ID": 5,
+					"Time": 120,
+					"Message": "But still relatively short"
+				},
+				{
+					"ID": 6,
+					"Time": 140,
+					"Message": "At the end of the session, "
+				},
+				{
+					"ID": 7,
+					"Time": 160,
+					"Message": "extend the cool down..."
+				},
+				{
+					"ID": 8,
+					"Time": 180,
+					"Message": "should you feel that you need it."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"6":
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "High cadence for this block,"
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": " the emphasis is on your cardio-pulmonary system here"
+				},
+				{
+					"ID": 3,
+					"Time": 30,
+					"Message": "your heart, lungs, capillaries etc."
+				},
+				{
+					"ID": 4,
+					"Time": 60,
+					"Message": "Low(ish) power, high-cadence."
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 0.74000000953674316,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"7":
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Low cadence block with a focus on torque and power here."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Despite the increase in power, you might find that your heart rate stabilises,"
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "or even falls, due to the lower cadence."
+				},
+				{
+					"ID": 4,
+					"Time": 90,
+					"Message": "Just 2 minutes for this week"
+				}
+			],
+			"Rpm": 50,
+			"StepType": "E_Normal",
+			"Power": 0.86000001430511475,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"8":
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Nice and easy. Regain your breath, spin the legs a little. "
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "Remember, just 4 minutes of recovery"
+				},
+				{
+					"ID": 3,
+					"Time": 40,
+					"Message": "So make it count"
+				},
+				{
+					"ID": 4,
+					"Time": 60,
+					"Message": "Gather your breath"
+				},
+				{
+					"ID": 5,
+					"Time": 80,
+					"Message": "Adjust your position"
+				},
+				{
+					"ID": 6,
+					"Time": 110,
+					"Message": "Ready to go with the high cadence"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"9":
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "High cadence for this block again "
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "Spin the legs freely"
+				},
+				{
+					"ID": 3,
+					"Time": 40,
+					"Message": "Focus on recovery here"
+				},
+				{
+					"ID": 4,
+					"Time": 60,
+					"Message": "With the weight of your legs,"
+				},
+				{
+					"ID": 5,
+					"Time": 80,
+					"Message": "You should only need to actively contract..."
+				},
+				{
+					"ID": 6,
+					"Time": 100,
+					"Message": "On the upward phase"
+				},
+				{
+					"ID": 7,
+					"Time": 120,
+					"Message": "And also relax the muscle as it crosses 12 o'clock"
+				},
+				{
+					"ID": 8,
+					"Time": 140,
+					"Message": "Reactivating from 6 o'clock"
+				},
+				{
+					"ID": 9,
+					"Time": 160,
+					"Message": "This works as the torque is low and cadence high"
+				},
+				{
+					"ID": 10,
+					"Time": 180,
+					"Message": "Your position needs to be good though"
+				},
+				{
+					"ID": 11,
+					"Time": 200,
+					"Message": "Saddle too high?"
+				},
+				{
+					"ID": 12,
+					"Time": 220,
+					"Message": "You will feel like you are stretching for the pedal"
+				},
+				{
+					"ID": 13,
+					"Time": 290,
+					"Message": "Adjust your gears now"
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 0.74000000953674316,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"10":
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Low cadence block with a focus on torque and power here."
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "Unlike the last block"
+				},
+				{
+					"ID": 3,
+					"Time": 30,
+					"Message": "Here you want to actively contract the muscles,"
+				},
+				{
+					"ID": 4,
+					"Time": 40,
+					"Message": "Aiming to complete the full pedal stroke"
+				},
+				{
+					"ID": 5,
+					"Time": 50,
+					"Message": "Activating throughout"
+				},
+				{
+					"ID": 6,
+					"Time": 60,
+					"Message": "Keeping your upper body solid,"
+				},
+				{
+					"ID": 7,
+					"Time": 70,
+					"Message": "But relaxed"
+				},
+				{
+					"ID": 8,
+					"Time": 80,
+					"Message": "With the force coming through the lower back,"
+				},
+				{
+					"ID": 9,
+					"Time": 90,
+					"Message": "All the way down to the ankles"
+				},
+				{
+					"ID": 10,
+					"Time": 100,
+					"Message": "Nearly done"
+				}
+			],
+			"Rpm": 50,
+			"StepType": "E_Normal",
+			"Power": 0.86000001430511475,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"11":
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Nice and easy. Regain your breath, spin the legs a little. "
+				},
+				{
+					"ID": 2,
+					"Time": 100,
+					"Message": "Great start"
+				},
+				{
+					"ID": 3,
+					"Time": 110,
+					"Message": "Remember 50 rpm for the low cadence section"
+				},
+				{
+					"ID": 4,
+					"Time": 150,
+					"Message": "This will really load the legs for the sprints to come"
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "Over half way through now"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"12":
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "HIGH cadence again"
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "Great work"
+				},
+				{
+					"ID": 3,
+					"Time": 40,
+					"Message": "We will progress on with this session in the coming weeks"
+				},
+				{
+					"ID": 4,
+					"Time": 60,
+					"Message": "As with many of the sessions in this plan"
+				},
+				{
+					"ID": 5,
+					"Time": 80,
+					"Message": "Progressive overload is key"
+				},
+				{
+					"ID": 6,
+					"Time": 100,
+					"Message": "Always pushing the boundaries"
+				},
+				{
+					"ID": 7,
+					"Time": 120,
+					"Message": "With the correct recovery,"
+				},
+				{
+					"ID": 8,
+					"Time": 140,
+					"Message": "After a stimulus,"
+				},
+				{
+					"ID": 9,
+					"Time": 160,
+					"Message": "You WILL improve"
+				},
+				{
+					"ID": 10,
+					"Time": 180,
+					"Message": "Continuous development towards your goals"
+				},
+				{
+					"ID": 11,
+					"Time": 250,
+					"Message": "You WILL become a better rider"
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 0.74000000953674316,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"13":
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Great work"
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Keep the form throughout"
+				}
+			],
+			"Rpm": 75,
+			"StepType": "E_Normal",
+			"Power": 0.86000001430511475,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"14":
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Nice and easy"
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Well done"
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "A slight change for the final one"
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "No high cadence block"
+				},
+				{
+					"ID": 5,
+					"Time": 140,
+					"Message": "And we go straight into a series of 4 sprints after the 2 min effort"
+				},
+				{
+					"ID": 6,
+					"Time": 160,
+					"Message": "So be ready for that"
+				},
+				{
+					"ID": 7,
+					"Time": 200,
+					"Message": "Ready to go for the last one?"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"15":
+		{
+			"ID": 15,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Straight from this block into the sprints"
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "Low cadence until the  end of the effort"
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "I want you to make the first sprint your best"
+				},
+				{
+					"ID": 4,
+					"Time": 100,
+					"Message": "Go straight from the low cadence, controlled effort,"
+				},
+				{
+					"ID": 5,
+					"Time": 110,
+					"Message": "into the sprint..."
+				}
+			],
+			"Rpm": 50,
+			"StepType": "E_Normal",
+			"Power": 0.86000001430511475,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"16":
+		{
+			"ID": 16,
+			"Pace": 0,
+			"IntervalId": 16,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "GO GO GO GO GO GO GO GO GO "
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 2.5044999122619629,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"17":
+		{
+			"ID": 17,
+			"Pace": 0,
+			"IntervalId": 16,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Good job"
+				},
+				{
+					"ID": 2,
+					"Time": 80,
+					"Message": "spin easy in the recovery"
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "3 more to finish off with"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"18":
+		{
+			"ID": 18,
+			"Pace": 0,
+			"IntervalId": 16,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 2.5044999122619629,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"19":
+		{
+			"ID": 19,
+			"Pace": 0,
+			"IntervalId": 16,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Same as the last one, as hard as you can"
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "Remember the technique work"
+				},
+				{
+					"ID": 3,
+					"Time": 30,
+					"Message": "out of the saddle for the first few seconds"
+				},
+				{
+					"ID": 4,
+					"Time": 40,
+					"Message": "Getting as aero as possible"
+				},
+				{
+					"ID": 5,
+					"Time": 50,
+					"Message": "Or if your only focus is indoor racing,"
+				},
+				{
+					"ID": 6,
+					"Time": 60,
+					"Message": "Use the hoods and stand upright"
+				},
+				{
+					"ID": 7,
+					"Time": 70,
+					"Message": "Ignoring aero."
+				},
+				{
+					"ID": 8,
+					"Time": 80,
+					"Message": "But make these count"
+				},
+				{
+					"ID": 9,
+					"Time": 100,
+					"Message": "How is the fatigue in your legs now?"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"20":
+		{
+			"ID": 20,
+			"Pace": 0,
+			"IntervalId": 16,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 2.5044999122619629,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"21":
+		{
+			"ID": 21,
+			"Pace": 0,
+			"IntervalId": 16,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Well done!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"22":
+		{
+			"ID": 22,
+			"Pace": 0,
+			"IntervalId": 16,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 2.5044999122619629,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"23":
+		{
+			"ID": 23,
+			"Pace": 0,
+			"IntervalId": 16,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"24":
+		{
+			"ID": 24,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 19.999973297119141,
+					"Message": "Nice and easy spin down the gears to finish"
+				},
+				{
+					"ID": 2,
+					"Time": 90.000022888183594,
+					"Message": "Extend this if you feel you need more time for your HR to stabilise"
+				},
+				{
+					"ID": 3,
+					"Time": 149.99993896484375,
+					"Message": "Don't be out of breath when you get off the trainer"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_CoolDown",
+			"Power": 0,
+			"StartPower": 0.55449998378753662,
+			"EndPower": 0.25450000166893005,
+			"Time": 140,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		}
+	},
+	"WorkoutstepsTMap": [],
+	"WokoutAssociationId": 0,
+	"IF": 0.90372705459594727,
+	"TSS": 54,
+	"KJ": 386.74472045898438,
+	"IsVODAvailable": false,
+	"ScheduledDate": ""
+}

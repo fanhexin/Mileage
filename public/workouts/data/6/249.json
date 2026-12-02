@@ -1,0 +1,1558 @@
+{
+	"ID": 249,
+	"Name": "Pure Strength #2",
+	"Description": "Today is all about producing extremely high crank torque. The higher the crank torque, the more fast-twitch fibres are being recruited. These muscle fibres rarely get trained, meaning there is room for improved performance when these fibres are targeted. \n\nBut to achieve this high crank torque requires high power with very low rpm. After each set of Pure Strength efforts, you will complete 10 minutes at a tempo pace. \n\nHowever, you will be prompted to complete three high rpm maximal sprints along the way.",
+	"Mode": "E_Ride",
+	"ERGMode": "E_OFF",
+	"IsRecovery": false,
+	"Environment": "E_Outside",
+	"IsIntervals": false,
+	"FTPMode": "E_NoFTP",
+	"IsTT": false,
+	"IsTSS": false,
+	"IsIF": false,
+	"FTPMultiplier": 1,
+	"StressPoint": 0,
+	"Time": 3810,
+	"CustomTagDescription": "2",
+	"CategoryId": 6,
+	"SubcategoryId": 1,
+	"Type": "E_Normal",
+	"DisplayType": "E_byWatts",
+	"StepCount": 18,
+	"IsFavorite": false,
+	"CompletedCount": 0,
+	"WorkoutStepsArray": [
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 160,
+					"Message": "Today's session requires you to produce very high crank torque"
+				},
+				{
+					"ID": 2,
+					"Time": 180,
+					"Message": "To achieve this, we need high power with low rpm"
+				},
+				{
+					"ID": 3,
+					"Time": 200,
+					"Message": "Target rpm for the 'Pure strength' efforts is 50rpm"
+				},
+				{
+					"ID": 4,
+					"Time": 220,
+					"Message": "This will require you to focus closely on rpm during the effort"
+				},
+				{
+					"ID": 5,
+					"Time": 350,
+					"Message": "After the PS efforts you will complete a 10min tempo effort."
+				},
+				{
+					"ID": 6,
+					"Time": 370,
+					"Message": "However, you will be prompted to complete 3 x 10sec max sprints during this time."
+				},
+				{
+					"ID": 7,
+					"Time": 500,
+					"Message": "Remember, to aim for the target rpm in the PS efforts."
+				},
+				{
+					"ID": 8,
+					"Time": 510,
+					"Message": "Let the smart trainer adjust the power."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.50449997186660767,
+			"EndPower": 0.75449997186660767,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Ready for the 1st set."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Remember to aim for the target rpm."
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "Here we go!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 5,
+					"Message": "Aim for 50rpm"
+				},
+				{
+					"ID": 2,
+					"Time": 15,
+					"Message": "Drive the pedals!"
+				},
+				{
+					"ID": 3,
+					"Time": 30,
+					"Message": "Almost there. Hold good form."
+				}
+			],
+			"Rpm": 50,
+			"StepType": "E_Normal",
+			"Power": 0.98449999094009399,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 45,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "How did that feel?"
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Like pushing a weight?"
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "Remember, to aim for the target rpm in the PS efforts."
+				},
+				{
+					"ID": 4,
+					"Time": 140,
+					"Message": "Let the smart trainer adjust the power."
+				},
+				{
+					"ID": 5,
+					"Time": 160,
+					"Message": "Ready for the next effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 5,
+					"Message": "Aim for 50rpm"
+				},
+				{
+					"ID": 2,
+					"Time": 15,
+					"Message": "Drive the pedals!"
+				},
+				{
+					"ID": 3,
+					"Time": 30,
+					"Message": "Almost there. Hold good form."
+				}
+			],
+			"Rpm": 50,
+			"StepType": "E_Normal",
+			"Power": 0.98449999094009399,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 45,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "How did that feel?"
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Like pushing a weight?"
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "Remember, to aim for the target rpm in the PS efforts."
+				},
+				{
+					"ID": 4,
+					"Time": 140,
+					"Message": "Let the smart trainer adjust the power."
+				},
+				{
+					"ID": 5,
+					"Time": 160,
+					"Message": "Ready for the next effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 5,
+					"Message": "Aim for 50rpm"
+				},
+				{
+					"ID": 2,
+					"Time": 15,
+					"Message": "Drive the pedals!"
+				},
+				{
+					"ID": 3,
+					"Time": 30,
+					"Message": "Almost there. Hold good form."
+				}
+			],
+			"Rpm": 50,
+			"StepType": "E_Normal",
+			"Power": 0.98449999094009399,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 45,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "How did that feel?"
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Like pushing a weight?"
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "Remember, to aim for the target rpm in the PS efforts."
+				},
+				{
+					"ID": 4,
+					"Time": 140,
+					"Message": "Let the smart trainer adjust the power."
+				},
+				{
+					"ID": 5,
+					"Time": 160,
+					"Message": "Ready for the next effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Complete 3 x 10sec max sprints during this 10min tempo effort."
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "Settle into a nice rhythm."
+				},
+				{
+					"ID": 3,
+					"Time": 30,
+					"Message": "Aim for high cadence and power during the sprints."
+				},
+				{
+					"ID": 4,
+					"Time": 50,
+					"Message": "1st sprint in 10sec."
+				},
+				{
+					"ID": 5,
+					"Time": 60,
+					"Message": "GO! 10sec max sprint!"
+				},
+				{
+					"ID": 6,
+					"Time": 70,
+					"Message": "Back to tempo now."
+				},
+				{
+					"ID": 7,
+					"Time": 240,
+					"Message": "2nd sprint in 10sec."
+				},
+				{
+					"ID": 8,
+					"Time": 250,
+					"Message": "GO! 10sec max sprint!"
+				},
+				{
+					"ID": 9,
+					"Time": 260,
+					"Message": "Back to tempo now."
+				},
+				{
+					"ID": 10,
+					"Time": 420,
+					"Message": "3rd sprint in 10sec."
+				},
+				{
+					"ID": 11,
+					"Time": 430,
+					"Message": "GO! 10sec max sprint!"
+				},
+				{
+					"ID": 12,
+					"Time": 440,
+					"Message": "Back to tempo now."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.81449997425079346,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 260,
+					"Message": "Ready for the next effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 5,
+					"Message": "Aim for 50rpm"
+				},
+				{
+					"ID": 2,
+					"Time": 15,
+					"Message": "Drive the pedals!"
+				},
+				{
+					"ID": 3,
+					"Time": 30,
+					"Message": "Almost there. Hold good form."
+				}
+			],
+			"Rpm": 50,
+			"StepType": "E_Normal",
+			"Power": 0.98449999094009399,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 45,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "How did that feel?"
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Like pushing a weight?"
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "Remember, to aim for the target rpm in the PS efforts."
+				},
+				{
+					"ID": 4,
+					"Time": 140,
+					"Message": "Let the smart trainer adjust the power."
+				},
+				{
+					"ID": 5,
+					"Time": 160,
+					"Message": "Ready for the next effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 5,
+					"Message": "Aim for 50rpm"
+				},
+				{
+					"ID": 2,
+					"Time": 15,
+					"Message": "Drive the pedals!"
+				},
+				{
+					"ID": 3,
+					"Time": 30,
+					"Message": "Almost there. Hold good form."
+				}
+			],
+			"Rpm": 50,
+			"StepType": "E_Normal",
+			"Power": 0.98449999094009399,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 45,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "How did that feel?"
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Like pushing a weight?"
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "Remember, to aim for the target rpm in the PS efforts."
+				},
+				{
+					"ID": 4,
+					"Time": 140,
+					"Message": "Let the smart trainer adjust the power."
+				},
+				{
+					"ID": 5,
+					"Time": 160,
+					"Message": "Ready for the next effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 15,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 5,
+					"Message": "Aim for 50rpm"
+				},
+				{
+					"ID": 2,
+					"Time": 15,
+					"Message": "Drive the pedals!"
+				},
+				{
+					"ID": 3,
+					"Time": 30,
+					"Message": "Almost there. Hold good form."
+				}
+			],
+			"Rpm": 50,
+			"StepType": "E_Normal",
+			"Power": 0.98449999094009399,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 45,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 16,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "How did that feel?"
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Like pushing a weight?"
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "Remember, to aim for the target rpm in the PS efforts."
+				},
+				{
+					"ID": 4,
+					"Time": 140,
+					"Message": "Let the smart trainer adjust the power."
+				},
+				{
+					"ID": 5,
+					"Time": 160,
+					"Message": "Ready for the next effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 17,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Complete 3 x 10sec max sprints during this tempo effort."
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "Settle into a nice rhythm."
+				},
+				{
+					"ID": 3,
+					"Time": 30,
+					"Message": "Aim for high cadence and power during the sprints."
+				},
+				{
+					"ID": 4,
+					"Time": 50,
+					"Message": "1st sprint in 10sec."
+				},
+				{
+					"ID": 5,
+					"Time": 60,
+					"Message": "GO! 10sec max sprint!"
+				},
+				{
+					"ID": 6,
+					"Time": 70,
+					"Message": "Back to tempo now."
+				},
+				{
+					"ID": 7,
+					"Time": 240,
+					"Message": "2nd sprint in 10sec."
+				},
+				{
+					"ID": 8,
+					"Time": 250,
+					"Message": "GO! 10sec max sprint!"
+				},
+				{
+					"ID": 9,
+					"Time": 260,
+					"Message": "Back to tempo now."
+				},
+				{
+					"ID": 10,
+					"Time": 420,
+					"Message": "3rd sprint in 10sec."
+				},
+				{
+					"ID": 11,
+					"Time": 430,
+					"Message": "GO! 10sec max sprint!"
+				},
+				{
+					"ID": 12,
+					"Time": 440,
+					"Message": "Back to tempo now."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.81449997425079346,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 18,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 40,
+					"Message": "You need a good cool down after a hard session like that."
+				},
+				{
+					"ID": 2,
+					"Time": 100,
+					"Message": "If your legs are a little sore tomorrow, that's a good thing."
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "It shows that you have used muscles that don't normally get trained."
+				},
+				{
+					"ID": 4,
+					"Time": 140,
+					"Message": "You will come back stronger in a few days."
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "Great work today."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_CoolDown",
+			"Power": 0,
+			"StartPower": 0.75449997186660767,
+			"EndPower": 0.50449997186660767,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		}
+	],
+	"AuthorName": "Kevin Poulton",
+	"WorkoutSteps":
+	{
+		"1":
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 160,
+					"Message": "Today's session requires you to produce very high crank torque"
+				},
+				{
+					"ID": 2,
+					"Time": 180,
+					"Message": "To achieve this, we need high power with low rpm"
+				},
+				{
+					"ID": 3,
+					"Time": 200,
+					"Message": "Target rpm for the 'Pure strength' efforts is 50rpm"
+				},
+				{
+					"ID": 4,
+					"Time": 220,
+					"Message": "This will require you to focus closely on rpm during the effort"
+				},
+				{
+					"ID": 5,
+					"Time": 350,
+					"Message": "After the PS efforts you will complete a 10min tempo effort."
+				},
+				{
+					"ID": 6,
+					"Time": 370,
+					"Message": "However, you will be prompted to complete 3 x 10sec max sprints during this time."
+				},
+				{
+					"ID": 7,
+					"Time": 500,
+					"Message": "Remember, to aim for the target rpm in the PS efforts."
+				},
+				{
+					"ID": 8,
+					"Time": 510,
+					"Message": "Let the smart trainer adjust the power."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.50449997186660767,
+			"EndPower": 0.75449997186660767,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"2":
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Ready for the 1st set."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Remember to aim for the target rpm."
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "Here we go!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"3":
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 5,
+					"Message": "Aim for 50rpm"
+				},
+				{
+					"ID": 2,
+					"Time": 15,
+					"Message": "Drive the pedals!"
+				},
+				{
+					"ID": 3,
+					"Time": 30,
+					"Message": "Almost there. Hold good form."
+				}
+			],
+			"Rpm": 50,
+			"StepType": "E_Normal",
+			"Power": 0.98449999094009399,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 45,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"4":
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "How did that feel?"
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Like pushing a weight?"
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "Remember, to aim for the target rpm in the PS efforts."
+				},
+				{
+					"ID": 4,
+					"Time": 140,
+					"Message": "Let the smart trainer adjust the power."
+				},
+				{
+					"ID": 5,
+					"Time": 160,
+					"Message": "Ready for the next effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"5":
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 5,
+					"Message": "Aim for 50rpm"
+				},
+				{
+					"ID": 2,
+					"Time": 15,
+					"Message": "Drive the pedals!"
+				},
+				{
+					"ID": 3,
+					"Time": 30,
+					"Message": "Almost there. Hold good form."
+				}
+			],
+			"Rpm": 50,
+			"StepType": "E_Normal",
+			"Power": 0.98449999094009399,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 45,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"6":
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "How did that feel?"
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Like pushing a weight?"
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "Remember, to aim for the target rpm in the PS efforts."
+				},
+				{
+					"ID": 4,
+					"Time": 140,
+					"Message": "Let the smart trainer adjust the power."
+				},
+				{
+					"ID": 5,
+					"Time": 160,
+					"Message": "Ready for the next effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"7":
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 5,
+					"Message": "Aim for 50rpm"
+				},
+				{
+					"ID": 2,
+					"Time": 15,
+					"Message": "Drive the pedals!"
+				},
+				{
+					"ID": 3,
+					"Time": 30,
+					"Message": "Almost there. Hold good form."
+				}
+			],
+			"Rpm": 50,
+			"StepType": "E_Normal",
+			"Power": 0.98449999094009399,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 45,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"8":
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "How did that feel?"
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Like pushing a weight?"
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "Remember, to aim for the target rpm in the PS efforts."
+				},
+				{
+					"ID": 4,
+					"Time": 140,
+					"Message": "Let the smart trainer adjust the power."
+				},
+				{
+					"ID": 5,
+					"Time": 160,
+					"Message": "Ready for the next effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"9":
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Complete 3 x 10sec max sprints during this 10min tempo effort."
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "Settle into a nice rhythm."
+				},
+				{
+					"ID": 3,
+					"Time": 30,
+					"Message": "Aim for high cadence and power during the sprints."
+				},
+				{
+					"ID": 4,
+					"Time": 50,
+					"Message": "1st sprint in 10sec."
+				},
+				{
+					"ID": 5,
+					"Time": 60,
+					"Message": "GO! 10sec max sprint!"
+				},
+				{
+					"ID": 6,
+					"Time": 70,
+					"Message": "Back to tempo now."
+				},
+				{
+					"ID": 7,
+					"Time": 240,
+					"Message": "2nd sprint in 10sec."
+				},
+				{
+					"ID": 8,
+					"Time": 250,
+					"Message": "GO! 10sec max sprint!"
+				},
+				{
+					"ID": 9,
+					"Time": 260,
+					"Message": "Back to tempo now."
+				},
+				{
+					"ID": 10,
+					"Time": 420,
+					"Message": "3rd sprint in 10sec."
+				},
+				{
+					"ID": 11,
+					"Time": 430,
+					"Message": "GO! 10sec max sprint!"
+				},
+				{
+					"ID": 12,
+					"Time": 440,
+					"Message": "Back to tempo now."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.81449997425079346,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"10":
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 260,
+					"Message": "Ready for the next effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"11":
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 5,
+					"Message": "Aim for 50rpm"
+				},
+				{
+					"ID": 2,
+					"Time": 15,
+					"Message": "Drive the pedals!"
+				},
+				{
+					"ID": 3,
+					"Time": 30,
+					"Message": "Almost there. Hold good form."
+				}
+			],
+			"Rpm": 50,
+			"StepType": "E_Normal",
+			"Power": 0.98449999094009399,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 45,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"12":
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "How did that feel?"
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Like pushing a weight?"
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "Remember, to aim for the target rpm in the PS efforts."
+				},
+				{
+					"ID": 4,
+					"Time": 140,
+					"Message": "Let the smart trainer adjust the power."
+				},
+				{
+					"ID": 5,
+					"Time": 160,
+					"Message": "Ready for the next effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"13":
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 5,
+					"Message": "Aim for 50rpm"
+				},
+				{
+					"ID": 2,
+					"Time": 15,
+					"Message": "Drive the pedals!"
+				},
+				{
+					"ID": 3,
+					"Time": 30,
+					"Message": "Almost there. Hold good form."
+				}
+			],
+			"Rpm": 50,
+			"StepType": "E_Normal",
+			"Power": 0.98449999094009399,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 45,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"14":
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "How did that feel?"
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Like pushing a weight?"
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "Remember, to aim for the target rpm in the PS efforts."
+				},
+				{
+					"ID": 4,
+					"Time": 140,
+					"Message": "Let the smart trainer adjust the power."
+				},
+				{
+					"ID": 5,
+					"Time": 160,
+					"Message": "Ready for the next effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"15":
+		{
+			"ID": 15,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 5,
+					"Message": "Aim for 50rpm"
+				},
+				{
+					"ID": 2,
+					"Time": 15,
+					"Message": "Drive the pedals!"
+				},
+				{
+					"ID": 3,
+					"Time": 30,
+					"Message": "Almost there. Hold good form."
+				}
+			],
+			"Rpm": 50,
+			"StepType": "E_Normal",
+			"Power": 0.98449999094009399,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 45,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"16":
+		{
+			"ID": 16,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "How did that feel?"
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Like pushing a weight?"
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "Remember, to aim for the target rpm in the PS efforts."
+				},
+				{
+					"ID": 4,
+					"Time": 140,
+					"Message": "Let the smart trainer adjust the power."
+				},
+				{
+					"ID": 5,
+					"Time": 160,
+					"Message": "Ready for the next effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"17":
+		{
+			"ID": 17,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Complete 3 x 10sec max sprints during this tempo effort."
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "Settle into a nice rhythm."
+				},
+				{
+					"ID": 3,
+					"Time": 30,
+					"Message": "Aim for high cadence and power during the sprints."
+				},
+				{
+					"ID": 4,
+					"Time": 50,
+					"Message": "1st sprint in 10sec."
+				},
+				{
+					"ID": 5,
+					"Time": 60,
+					"Message": "GO! 10sec max sprint!"
+				},
+				{
+					"ID": 6,
+					"Time": 70,
+					"Message": "Back to tempo now."
+				},
+				{
+					"ID": 7,
+					"Time": 240,
+					"Message": "2nd sprint in 10sec."
+				},
+				{
+					"ID": 8,
+					"Time": 250,
+					"Message": "GO! 10sec max sprint!"
+				},
+				{
+					"ID": 9,
+					"Time": 260,
+					"Message": "Back to tempo now."
+				},
+				{
+					"ID": 10,
+					"Time": 420,
+					"Message": "3rd sprint in 10sec."
+				},
+				{
+					"ID": 11,
+					"Time": 430,
+					"Message": "GO! 10sec max sprint!"
+				},
+				{
+					"ID": 12,
+					"Time": 440,
+					"Message": "Back to tempo now."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.81449997425079346,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"18":
+		{
+			"ID": 18,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 40,
+					"Message": "You need a good cool down after a hard session like that."
+				},
+				{
+					"ID": 2,
+					"Time": 100,
+					"Message": "If your legs are a little sore tomorrow, that's a good thing."
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "It shows that you have used muscles that don't normally get trained."
+				},
+				{
+					"ID": 4,
+					"Time": 140,
+					"Message": "You will come back stronger in a few days."
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "Great work today."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_CoolDown",
+			"Power": 0,
+			"StartPower": 0.75449997186660767,
+			"EndPower": 0.50449997186660767,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		}
+	},
+	"WorkoutstepsTMap": [],
+	"WokoutAssociationId": 0,
+	"IF": 0.7268294095993042,
+	"TSS": 55,
+	"KJ": 416.05368041992188,
+	"IsVODAvailable": false,
+	"ScheduledDate": ""
+}

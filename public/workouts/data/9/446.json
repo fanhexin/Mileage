@@ -1,0 +1,1548 @@
+{
+	"ID": 446,
+	"Name": "Sweet Spot 6",
+	"Description": "Sweet spot work is a great way to stress your body without accumulating large amounts of fatigue. This type of work is ideal for maintaining the gains in fitness you have made. \n\nIt's medium intensity, but the efforts are short, with good recovery.",
+	"Mode": "E_Ride",
+	"ERGMode": "E_OFF",
+	"IsRecovery": false,
+	"Environment": "E_Outside",
+	"IsIntervals": false,
+	"FTPMode": "E_NoFTP",
+	"IsTT": false,
+	"IsTSS": false,
+	"IsIF": false,
+	"FTPMultiplier": 1,
+	"StressPoint": 0,
+	"Time": 3300,
+	"CustomTagDescription": "2",
+	"CategoryId": 9,
+	"SubcategoryId": 1,
+	"Type": "E_Normal",
+	"DisplayType": "E_byWatts",
+	"StepCount": 24,
+	"IsFavorite": false,
+	"CompletedCount": 0,
+	"WorkoutStepsArray": [
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Today's session is more of a maintenance session."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "It provides an effective workout, without the need for days of recovery."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "You've completed some great work recently."
+				},
+				{
+					"ID": 4,
+					"Time": 90,
+					"Message": "Today is the day to do a little hard work, but without the fatigue."
+				},
+				{
+					"ID": 5,
+					"Time": 130,
+					"Message": "The main set today consists of 6min sweet spot intervals."
+				},
+				{
+					"ID": 6,
+					"Time": 200,
+					"Message": "But first, let's warm up."
+				},
+				{
+					"ID": 7,
+					"Time": 220,
+					"Message": "Next we have some low intensity 30/30's."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.65450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.85477197170257568,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.65450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.85477197170257568,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.65450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.85477197170257568,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.65450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.85477197170257568,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.65450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.85477197170257568,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Quick recovery before we complete a steady zone 3 effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 60,
+					"Message": "You should be working up a good sweat now."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "The power is high enough to assist the warmup, but without fatigue."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.85449999570846558,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Another quick recovery, then we hit a short effort above threshold."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 15,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "High power now, but it's only a short effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.0245000123977661,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 16,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 50,
+					"Message": "The main set today consists of 4 x 6min sweet spot efforts."
+				},
+				{
+					"ID": 2,
+					"Time": 70,
+					"Message": "The target power either ramps up or down in each interval."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "With good recovery between each effort, you will hit each interval nice and fresh."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 17,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "In this effort we start low and work our way up."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "These are quality efforts that target your aerobic qualities."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "Start comfortable, and work your way into more intensity."
+				},
+				{
+					"ID": 4,
+					"Time": 180,
+					"Message": "That's halfway."
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "As the power increases, aim to hold the same high cadence throughout the interval."
+				},
+				{
+					"ID": 6,
+					"Time": 240,
+					"Message": "Just 2min to go."
+				},
+				{
+					"ID": 7,
+					"Time": 260,
+					"Message": "A big part of today's training adaptation is in repeating the effort."
+				},
+				{
+					"ID": 8,
+					"Time": 280,
+					"Message": "It's about the volume of sweet spot work achieved in a session."
+				},
+				{
+					"ID": 9,
+					"Time": 300,
+					"Message": "Into the last minute now."
+				},
+				{
+					"ID": 10,
+					"Time": 320,
+					"Message": "We are getting up to near threshold now."
+				},
+				{
+					"ID": 11,
+					"Time": 350,
+					"Message": "Great work. That's the 1st effort completed."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.88450002670288086,
+			"EndPower": 0.95450001955032349,
+			"Time": 360,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 18,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 60,
+					"Message": "Because we are under threshold for the work interval, we don't need a long recovery period."
+				},
+				{
+					"ID": 2,
+					"Time": 120,
+					"Message": "Grab a drink and start to prepare for this effort."
+				},
+				{
+					"ID": 3,
+					"Time": 160,
+					"Message": "This time we are working our way down from high to low power."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 19,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 50,
+					"Message": "These are quality efforts that target your aerobic qualities."
+				},
+				{
+					"ID": 2,
+					"Time": 80,
+					"Message": "Is it good to have the power backing off a little?"
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "Sometimes we start a climb too quickly and need to bring the power down a little."
+				},
+				{
+					"ID": 4,
+					"Time": 180,
+					"Message": "That's halfway."
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "As the power decreases, aim to hold the same high cadence throughout the interval."
+				},
+				{
+					"ID": 6,
+					"Time": 240,
+					"Message": "Just 2min to go."
+				},
+				{
+					"ID": 7,
+					"Time": 260,
+					"Message": "A big part of today's training adaptation is in repeating the effort."
+				},
+				{
+					"ID": 8,
+					"Time": 280,
+					"Message": "It's about the volume of sweet spot work achieved in a session."
+				},
+				{
+					"ID": 9,
+					"Time": 300,
+					"Message": "Into the last minute now."
+				},
+				{
+					"ID": 10,
+					"Time": 320,
+					"Message": "Has your perceived rate of exertion decreased along with the decrease in power?"
+				},
+				{
+					"ID": 11,
+					"Time": 350,
+					"Message": "Great work. That's the 2nd effort completed."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_CoolDown",
+			"Power": 0,
+			"StartPower": 0.95450001955032349,
+			"EndPower": 0.88450002670288086,
+			"Time": 360,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 20,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 60,
+					"Message": "Because we are under threshold for the work interval, we don't need a long recovery period."
+				},
+				{
+					"ID": 2,
+					"Time": 120,
+					"Message": "Grab a drink and start to prepare for this effort."
+				},
+				{
+					"ID": 3,
+					"Time": 160,
+					"Message": "This time we are working our way up from low to high power."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 21,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "In this effort we start low and work our way up."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "These are quality efforts that target your aerobic qualities."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "Start comfortable, and work your way into more intensity."
+				},
+				{
+					"ID": 4,
+					"Time": 180,
+					"Message": "That's halfway."
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "As the power increases, aim to hold the same high cadence throughout the interval."
+				},
+				{
+					"ID": 6,
+					"Time": 240,
+					"Message": "Just 2min to go."
+				},
+				{
+					"ID": 7,
+					"Time": 260,
+					"Message": "A big part of today's training adaptation is in repeating the effort."
+				},
+				{
+					"ID": 8,
+					"Time": 280,
+					"Message": "It's about the volume of sweet spot work achieved in a session."
+				},
+				{
+					"ID": 9,
+					"Time": 300,
+					"Message": "Into the last minute now."
+				},
+				{
+					"ID": 10,
+					"Time": 320,
+					"Message": "We are getting up to near threshold now."
+				},
+				{
+					"ID": 11,
+					"Time": 350,
+					"Message": "Great work. That's the 3rd effort completed."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.88450002670288086,
+			"EndPower": 0.95450001955032349,
+			"Time": 360,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 22,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 60,
+					"Message": "How is your recovery? Is it taking longer to recover from each effort?"
+				},
+				{
+					"ID": 2,
+					"Time": 120,
+					"Message": "Last effort coming up. Have a quick drink."
+				},
+				{
+					"ID": 3,
+					"Time": 160,
+					"Message": "We finish with a good one. Going from high to low power."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 23,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 50,
+					"Message": "Today's session will give you 24min of sweet spot work."
+				},
+				{
+					"ID": 2,
+					"Time": 80,
+					"Message": "Is it good to have the power backing off a little?"
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "Sometimes we start a climb too quickly and need to bring the power down a little."
+				},
+				{
+					"ID": 4,
+					"Time": 180,
+					"Message": "That's halfway."
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "As the power decreases, aim to hold the same high cadence throughout the interval."
+				},
+				{
+					"ID": 6,
+					"Time": 240,
+					"Message": "Just 2min to go."
+				},
+				{
+					"ID": 7,
+					"Time": 260,
+					"Message": "A big part of today's training adaptation is in repeating the effort."
+				},
+				{
+					"ID": 8,
+					"Time": 280,
+					"Message": "It's about the volume of sweet spot work achieved in a session."
+				},
+				{
+					"ID": 9,
+					"Time": 300,
+					"Message": "Into the last minute now."
+				},
+				{
+					"ID": 10,
+					"Time": 350,
+					"Message": "Great work. That's the last effort completed."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_CoolDown",
+			"Power": 0,
+			"StartPower": 0.95450001955032349,
+			"EndPower": 0.88450002670288086,
+			"Time": 360,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 24,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 100,
+					"Message": "That's a good session today."
+				},
+				{
+					"ID": 2,
+					"Time": 130,
+					"Message": "This is the type of session you could complete twice a week if you were looking to increase your volume."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		}
+	],
+	"AuthorName": "Kevin Poulton",
+	"WorkoutSteps":
+	{
+		"1":
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Today's session is more of a maintenance session."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "It provides an effective workout, without the need for days of recovery."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "You've completed some great work recently."
+				},
+				{
+					"ID": 4,
+					"Time": 90,
+					"Message": "Today is the day to do a little hard work, but without the fatigue."
+				},
+				{
+					"ID": 5,
+					"Time": 130,
+					"Message": "The main set today consists of 6min sweet spot intervals."
+				},
+				{
+					"ID": 6,
+					"Time": 200,
+					"Message": "But first, let's warm up."
+				},
+				{
+					"ID": 7,
+					"Time": 220,
+					"Message": "Next we have some low intensity 30/30's."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"2":
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.65450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"3":
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.85477197170257568,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"4":
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.65450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"5":
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.85477197170257568,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"6":
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.65450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"7":
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.85477197170257568,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"8":
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.65450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"9":
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.85477197170257568,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"10":
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.65450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"11":
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.85477197170257568,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"12":
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Quick recovery before we complete a steady zone 3 effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"13":
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 60,
+					"Message": "You should be working up a good sweat now."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "The power is high enough to assist the warmup, but without fatigue."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.85449999570846558,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"14":
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Another quick recovery, then we hit a short effort above threshold."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"15":
+		{
+			"ID": 15,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "High power now, but it's only a short effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.0245000123977661,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"16":
+		{
+			"ID": 16,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 50,
+					"Message": "The main set today consists of 4 x 6min sweet spot efforts."
+				},
+				{
+					"ID": 2,
+					"Time": 70,
+					"Message": "The target power either ramps up or down in each interval."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "With good recovery between each effort, you will hit each interval nice and fresh."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"17":
+		{
+			"ID": 17,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "In this effort we start low and work our way up."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "These are quality efforts that target your aerobic qualities."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "Start comfortable, and work your way into more intensity."
+				},
+				{
+					"ID": 4,
+					"Time": 180,
+					"Message": "That's halfway."
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "As the power increases, aim to hold the same high cadence throughout the interval."
+				},
+				{
+					"ID": 6,
+					"Time": 240,
+					"Message": "Just 2min to go."
+				},
+				{
+					"ID": 7,
+					"Time": 260,
+					"Message": "A big part of today's training adaptation is in repeating the effort."
+				},
+				{
+					"ID": 8,
+					"Time": 280,
+					"Message": "It's about the volume of sweet spot work achieved in a session."
+				},
+				{
+					"ID": 9,
+					"Time": 300,
+					"Message": "Into the last minute now."
+				},
+				{
+					"ID": 10,
+					"Time": 320,
+					"Message": "We are getting up to near threshold now."
+				},
+				{
+					"ID": 11,
+					"Time": 350,
+					"Message": "Great work. That's the 1st effort completed."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.88450002670288086,
+			"EndPower": 0.95450001955032349,
+			"Time": 360,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"18":
+		{
+			"ID": 18,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 60,
+					"Message": "Because we are under threshold for the work interval, we don't need a long recovery period."
+				},
+				{
+					"ID": 2,
+					"Time": 120,
+					"Message": "Grab a drink and start to prepare for this effort."
+				},
+				{
+					"ID": 3,
+					"Time": 160,
+					"Message": "This time we are working our way down from high to low power."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"19":
+		{
+			"ID": 19,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 50,
+					"Message": "These are quality efforts that target your aerobic qualities."
+				},
+				{
+					"ID": 2,
+					"Time": 80,
+					"Message": "Is it good to have the power backing off a little?"
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "Sometimes we start a climb too quickly and need to bring the power down a little."
+				},
+				{
+					"ID": 4,
+					"Time": 180,
+					"Message": "That's halfway."
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "As the power decreases, aim to hold the same high cadence throughout the interval."
+				},
+				{
+					"ID": 6,
+					"Time": 240,
+					"Message": "Just 2min to go."
+				},
+				{
+					"ID": 7,
+					"Time": 260,
+					"Message": "A big part of today's training adaptation is in repeating the effort."
+				},
+				{
+					"ID": 8,
+					"Time": 280,
+					"Message": "It's about the volume of sweet spot work achieved in a session."
+				},
+				{
+					"ID": 9,
+					"Time": 300,
+					"Message": "Into the last minute now."
+				},
+				{
+					"ID": 10,
+					"Time": 320,
+					"Message": "Has your perceived rate of exertion decreased along with the decrease in power?"
+				},
+				{
+					"ID": 11,
+					"Time": 350,
+					"Message": "Great work. That's the 2nd effort completed."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_CoolDown",
+			"Power": 0,
+			"StartPower": 0.95450001955032349,
+			"EndPower": 0.88450002670288086,
+			"Time": 360,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"20":
+		{
+			"ID": 20,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 60,
+					"Message": "Because we are under threshold for the work interval, we don't need a long recovery period."
+				},
+				{
+					"ID": 2,
+					"Time": 120,
+					"Message": "Grab a drink and start to prepare for this effort."
+				},
+				{
+					"ID": 3,
+					"Time": 160,
+					"Message": "This time we are working our way up from low to high power."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"21":
+		{
+			"ID": 21,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "In this effort we start low and work our way up."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "These are quality efforts that target your aerobic qualities."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "Start comfortable, and work your way into more intensity."
+				},
+				{
+					"ID": 4,
+					"Time": 180,
+					"Message": "That's halfway."
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "As the power increases, aim to hold the same high cadence throughout the interval."
+				},
+				{
+					"ID": 6,
+					"Time": 240,
+					"Message": "Just 2min to go."
+				},
+				{
+					"ID": 7,
+					"Time": 260,
+					"Message": "A big part of today's training adaptation is in repeating the effort."
+				},
+				{
+					"ID": 8,
+					"Time": 280,
+					"Message": "It's about the volume of sweet spot work achieved in a session."
+				},
+				{
+					"ID": 9,
+					"Time": 300,
+					"Message": "Into the last minute now."
+				},
+				{
+					"ID": 10,
+					"Time": 320,
+					"Message": "We are getting up to near threshold now."
+				},
+				{
+					"ID": 11,
+					"Time": 350,
+					"Message": "Great work. That's the 3rd effort completed."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.88450002670288086,
+			"EndPower": 0.95450001955032349,
+			"Time": 360,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"22":
+		{
+			"ID": 22,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 60,
+					"Message": "How is your recovery? Is it taking longer to recover from each effort?"
+				},
+				{
+					"ID": 2,
+					"Time": 120,
+					"Message": "Last effort coming up. Have a quick drink."
+				},
+				{
+					"ID": 3,
+					"Time": 160,
+					"Message": "We finish with a good one. Going from high to low power."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"23":
+		{
+			"ID": 23,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 50,
+					"Message": "Today's session will give you 24min of sweet spot work."
+				},
+				{
+					"ID": 2,
+					"Time": 80,
+					"Message": "Is it good to have the power backing off a little?"
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "Sometimes we start a climb too quickly and need to bring the power down a little."
+				},
+				{
+					"ID": 4,
+					"Time": 180,
+					"Message": "That's halfway."
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "As the power decreases, aim to hold the same high cadence throughout the interval."
+				},
+				{
+					"ID": 6,
+					"Time": 240,
+					"Message": "Just 2min to go."
+				},
+				{
+					"ID": 7,
+					"Time": 260,
+					"Message": "A big part of today's training adaptation is in repeating the effort."
+				},
+				{
+					"ID": 8,
+					"Time": 280,
+					"Message": "It's about the volume of sweet spot work achieved in a session."
+				},
+				{
+					"ID": 9,
+					"Time": 300,
+					"Message": "Into the last minute now."
+				},
+				{
+					"ID": 10,
+					"Time": 350,
+					"Message": "Great work. That's the last effort completed."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_CoolDown",
+			"Power": 0,
+			"StartPower": 0.95450001955032349,
+			"EndPower": 0.88450002670288086,
+			"Time": 360,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"24":
+		{
+			"ID": 24,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 100,
+					"Message": "That's a good session today."
+				},
+				{
+					"ID": 2,
+					"Time": 130,
+					"Message": "This is the type of session you could complete twice a week if you were looking to increase your volume."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		}
+	},
+	"WorkoutstepsTMap": [],
+	"WokoutAssociationId": 0,
+	"IF": 0.80497902631759644,
+	"TSS": 58,
+	"KJ": 389.0682373046875,
+	"IsVODAvailable": false,
+	"ScheduledDate": ""
+}

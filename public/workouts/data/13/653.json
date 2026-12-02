@@ -1,0 +1,1403 @@
+{
+	"ID": 653,
+	"Name": "2023 TDF Mikkel Bjerg - ITT",
+	"Description": "Mikkel Bjerg is one of the most knowledgeable and experienced riders when it comes to preparing for a Time Trial. His preparation methods are highly precise and methodical, which have resulted in three U23 World Championship victories in the past. \r\n\r\nIn this workout, we are going to follow one of Mikkel's final training sessions leading into a major Grand Tour Time Trial.",
+	"Mode": "E_Ride",
+	"ERGMode": "E_OFF",
+	"IsRecovery": false,
+	"Environment": "E_Outside",
+	"IsIntervals": false,
+	"FTPMode": "E_NoFTP",
+	"IsTT": false,
+	"IsTSS": false,
+	"IsIF": false,
+	"FTPMultiplier": 1,
+	"StressPoint": 0,
+	"Time": 3180,
+	"CustomTagDescription": "2",
+	"CategoryId": 13,
+	"SubcategoryId": 1,
+	"Type": "E_Normal",
+	"DisplayType": "E_byWatts",
+	"StepCount": 19,
+	"IsFavorite": false,
+	"CompletedCount": 0,
+	"WorkoutStepsArray": [
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Welcome to Mikkel's Time Trial workout."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "With podium places in a range of time trial events, Mikkel has a wealth of experience in preparing for the demands of TT racing."
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "In today's workout, we take you through a session replicating the type of training Mikkel would complete close to his upcoming racing."
+				},
+				{
+					"ID": 4,
+					"Time": 110,
+					"Message": "The focus in this session is to touch on sub-threshold power briefly and to have plenty of recovery between efforts."
+				},
+				{
+					"ID": 5,
+					"Time": 140,
+					"Message": "Before a workout like this, Mikkel would have completed a block of high intensity along with some big volume."
+				},
+				{
+					"ID": 6,
+					"Time": 170,
+					"Message": "Today is all about maintaining the gains made in this earlier work, without accumulating any fatigue."
+				},
+				{
+					"ID": 7,
+					"Time": 200,
+					"Message": "Before we hit the main set of work, we need to warm up thoroughly."
+				},
+				{
+					"ID": 8,
+					"Time": 230,
+					"Message": "The next part of the warmup will ramp up the power before completing a high-intensity 1min effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "As the intensity gradually increases here, you should feel your pedal stroke becoming more fluid."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "The majority of the work today is completed under threshold."
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "This will allow you to activate the muscles but without accumulating any fatigue."
+				},
+				{
+					"ID": 4,
+					"Time": 180,
+					"Message": "We will complete some efforts above threshold. But only for brief periods."
+				},
+				{
+					"ID": 5,
+					"Time": 240,
+					"Message": "Another minute of increasing power in this opening warmup interval."
+				},
+				{
+					"ID": 6,
+					"Time": 290,
+					"Message": "You should have a good sweat up by now, indicating you're ready for the work ahead."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.50449997186660767,
+			"EndPower": 0.75449997186660767,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Grab a drink during the recovery periods."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "In this next interval, we are going up into zone 5 for 1min."
+				},
+				{
+					"ID": 3,
+					"Time": 110,
+					"Message": "High power, but only briefly."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Aim for a nice high cadence for this effort."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Just 20sec to go!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.094499945640564,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Nice work. That completes our warmup"
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Let's have a look at the main set ahead."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "We are going to complete a series of sub-threshold 1min efforts, with 4min recovery."
+				},
+				{
+					"ID": 4,
+					"Time": 100,
+					"Message": "It should feel like you are turning the power on briefly and then resting."
+				},
+				{
+					"ID": 5,
+					"Time": 130,
+					"Message": "If you are on your TT bike, be sure to assume your race position for these efforts."
+				},
+				{
+					"ID": 6,
+					"Time": 150,
+					"Message": "Stay seated for the duration of each interval."
+				},
+				{
+					"ID": 7,
+					"Time": 170,
+					"Message": "Here we go in 10sec!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 6,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Stay seated and bring the power up to the target."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "The effort is only brief and should feel very comfortable."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.80449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 6,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 39,
+					"Message": "We allow for a full recovery from each effort. Quality over quantity today."
+				},
+				{
+					"ID": 2,
+					"Time": 116,
+					"Message": "Each effort should feel like it is the first."
+				},
+				{
+					"ID": 3,
+					"Time": 180,
+					"Message": "Aim to hit the same high cadence for each interval."
+				},
+				{
+					"ID": 4,
+					"Time": 229,
+					"Message": "Here we go into the 2nd effort"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 6,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 21,
+					"Message": "Hold your TT position on the bike throughout the effort."
+				},
+				{
+					"ID": 2,
+					"Time": 42,
+					"Message": "Nice high cadence to the finish."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.80449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 6,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 31,
+					"Message": "Another good recovery period."
+				},
+				{
+					"ID": 2,
+					"Time": 78,
+					"Message": "We want you to feel fully recovered."
+				},
+				{
+					"ID": 3,
+					"Time": 147,
+					"Message": "With each effort being under threshold you should feel like you could go all day doing this!"
+				},
+				{
+					"ID": 4,
+					"Time": 219,
+					"Message": "Time for effort number 3!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 6,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 17,
+					"Message": "Hit the same cadence as the earlier efforts."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.80449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 6,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 33,
+					"Message": "Nice work. That's 3 down, 2 to go."
+				},
+				{
+					"ID": 2,
+					"Time": 101,
+					"Message": "Be sure to stay hydrated throughout the session."
+				},
+				{
+					"ID": 3,
+					"Time": 182,
+					"Message": "Quite often, TT's aren't a steady state effort. This change in power today is part of the training effect."
+				},
+				{
+					"ID": 4,
+					"Time": 220,
+					"Message": "Here we go with number 4!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 6,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 19,
+					"Message": "Stay seated and spin that gear!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.80449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 6,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 36,
+					"Message": "This type of session would be completed in the final week leading up to a major TT."
+				},
+				{
+					"ID": 2,
+					"Time": 102,
+					"Message": "The recovery portion is almost more important than the work period today."
+				},
+				{
+					"ID": 3,
+					"Time": 168,
+					"Message": "This type of 1min effort is ideal for activating the muscles and preventing detraining. Yet comfortable enough to not cause fatigue."
+				},
+				{
+					"ID": 4,
+					"Time": 214,
+					"Message": "Into the last 1min sub-threshold effort!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 6,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 25,
+					"Message": "Make this one as good as the 1st."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.80449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 15,
+			"Pace": 0,
+			"IntervalId": 6,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Great work!"
+				},
+				{
+					"ID": 2,
+					"Time": 73,
+					"Message": "But we aren't done with the session yet."
+				},
+				{
+					"ID": 3,
+					"Time": 133,
+					"Message": "Part of a good pre-TT workout involves touching on the expected race day power."
+				},
+				{
+					"ID": 4,
+					"Time": 192,
+					"Message": "In this effort we are going to complete a 4min steady state threshold interval."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 16,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 8,
+					"Message": "Straight to the target power."
+				},
+				{
+					"ID": 2,
+					"Time": 38,
+					"Message": "In your TT position."
+				},
+				{
+					"ID": 3,
+					"Time": 85,
+					"Message": "Aiming for the same high cadence as you hit in the sub-threshold efforts."
+				},
+				{
+					"ID": 4,
+					"Time": 137,
+					"Message": "The power is threshold, but it's only for a short period."
+				},
+				{
+					"ID": 5,
+					"Time": 180,
+					"Message": "Into the last minute. Picture yourself feeling strong in your race."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.90450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 17,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 21,
+					"Message": "How did that feel compared to the sub-threshold efforts? A little harder but still in control?"
+				},
+				{
+					"ID": 2,
+					"Time": 73,
+					"Message": "It's good to open up the lungs with a little intensity."
+				},
+				{
+					"ID": 3,
+					"Time": 124,
+					"Message": "Good recovery again here."
+				},
+				{
+					"ID": 4,
+					"Time": 154,
+					"Message": "Final effort for the session. 1min at zone 5."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 18,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Hit that target power."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Strong legs to the line."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.1000000238418579,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 19,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Perfect! That has been a great workout from you."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "Have a good cool down here to help clear any waste products."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "We hope you have enjoyed completing this Time Trial session from Mikkel."
+				},
+				{
+					"ID": 4,
+					"Time": 160,
+					"Message": "Mikkel certainly knows how to train hard and TT faster!"
+				},
+				{
+					"ID": 5,
+					"Time": 220,
+					"Message": "Keep taking fluid onboard during the cool down and after the session."
+				},
+				{
+					"ID": 6,
+					"Time": 280,
+					"Message": "We hope to see you in the other UAE Team Emirates Grand Tour workouts."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		}
+	],
+	"AuthorName": "Kevin Poulton",
+	"WorkoutSteps":
+	{
+		"1":
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Welcome to Mikkel's Time Trial workout."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "With podium places in a range of time trial events, Mikkel has a wealth of experience in preparing for the demands of TT racing."
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "In today's workout, we take you through a session replicating the type of training Mikkel would complete close to his upcoming racing."
+				},
+				{
+					"ID": 4,
+					"Time": 110,
+					"Message": "The focus in this session is to touch on sub-threshold power briefly and to have plenty of recovery between efforts."
+				},
+				{
+					"ID": 5,
+					"Time": 140,
+					"Message": "Before a workout like this, Mikkel would have completed a block of high intensity along with some big volume."
+				},
+				{
+					"ID": 6,
+					"Time": 170,
+					"Message": "Today is all about maintaining the gains made in this earlier work, without accumulating any fatigue."
+				},
+				{
+					"ID": 7,
+					"Time": 200,
+					"Message": "Before we hit the main set of work, we need to warm up thoroughly."
+				},
+				{
+					"ID": 8,
+					"Time": 230,
+					"Message": "The next part of the warmup will ramp up the power before completing a high-intensity 1min effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"2":
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "As the intensity gradually increases here, you should feel your pedal stroke becoming more fluid."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "The majority of the work today is completed under threshold."
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "This will allow you to activate the muscles but without accumulating any fatigue."
+				},
+				{
+					"ID": 4,
+					"Time": 180,
+					"Message": "We will complete some efforts above threshold. But only for brief periods."
+				},
+				{
+					"ID": 5,
+					"Time": 240,
+					"Message": "Another minute of increasing power in this opening warmup interval."
+				},
+				{
+					"ID": 6,
+					"Time": 290,
+					"Message": "You should have a good sweat up by now, indicating you're ready for the work ahead."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.50449997186660767,
+			"EndPower": 0.75449997186660767,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"3":
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Grab a drink during the recovery periods."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "In this next interval, we are going up into zone 5 for 1min."
+				},
+				{
+					"ID": 3,
+					"Time": 110,
+					"Message": "High power, but only briefly."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"4":
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Aim for a nice high cadence for this effort."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Just 20sec to go!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.094499945640564,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"5":
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Nice work. That completes our warmup"
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Let's have a look at the main set ahead."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "We are going to complete a series of sub-threshold 1min efforts, with 4min recovery."
+				},
+				{
+					"ID": 4,
+					"Time": 100,
+					"Message": "It should feel like you are turning the power on briefly and then resting."
+				},
+				{
+					"ID": 5,
+					"Time": 130,
+					"Message": "If you are on your TT bike, be sure to assume your race position for these efforts."
+				},
+				{
+					"ID": 6,
+					"Time": 150,
+					"Message": "Stay seated for the duration of each interval."
+				},
+				{
+					"ID": 7,
+					"Time": 170,
+					"Message": "Here we go in 10sec!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"6":
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 6,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Stay seated and bring the power up to the target."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "The effort is only brief and should feel very comfortable."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.80449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"7":
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 6,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 39,
+					"Message": "We allow for a full recovery from each effort. Quality over quantity today."
+				},
+				{
+					"ID": 2,
+					"Time": 116,
+					"Message": "Each effort should feel like it is the first."
+				},
+				{
+					"ID": 3,
+					"Time": 180,
+					"Message": "Aim to hit the same high cadence for each interval."
+				},
+				{
+					"ID": 4,
+					"Time": 229,
+					"Message": "Here we go into the 2nd effort"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"8":
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 6,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 21,
+					"Message": "Hold your TT position on the bike throughout the effort."
+				},
+				{
+					"ID": 2,
+					"Time": 42,
+					"Message": "Nice high cadence to the finish."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.80449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"9":
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 6,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 31,
+					"Message": "Another good recovery period."
+				},
+				{
+					"ID": 2,
+					"Time": 78,
+					"Message": "We want you to feel fully recovered."
+				},
+				{
+					"ID": 3,
+					"Time": 147,
+					"Message": "With each effort being under threshold you should feel like you could go all day doing this!"
+				},
+				{
+					"ID": 4,
+					"Time": 219,
+					"Message": "Time for effort number 3!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"10":
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 6,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 17,
+					"Message": "Hit the same cadence as the earlier efforts."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.80449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"11":
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 6,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 33,
+					"Message": "Nice work. That's 3 down, 2 to go."
+				},
+				{
+					"ID": 2,
+					"Time": 101,
+					"Message": "Be sure to stay hydrated throughout the session."
+				},
+				{
+					"ID": 3,
+					"Time": 182,
+					"Message": "Quite often, TT's aren't a steady state effort. This change in power today is part of the training effect."
+				},
+				{
+					"ID": 4,
+					"Time": 220,
+					"Message": "Here we go with number 4!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"12":
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 6,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 19,
+					"Message": "Stay seated and spin that gear!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.80449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"13":
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 6,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 36,
+					"Message": "This type of session would be completed in the final week leading up to a major TT."
+				},
+				{
+					"ID": 2,
+					"Time": 102,
+					"Message": "The recovery portion is almost more important than the work period today."
+				},
+				{
+					"ID": 3,
+					"Time": 168,
+					"Message": "This type of 1min effort is ideal for activating the muscles and preventing detraining. Yet comfortable enough to not cause fatigue."
+				},
+				{
+					"ID": 4,
+					"Time": 214,
+					"Message": "Into the last 1min sub-threshold effort!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"14":
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 6,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 25,
+					"Message": "Make this one as good as the 1st."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.80449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"15":
+		{
+			"ID": 15,
+			"Pace": 0,
+			"IntervalId": 6,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Great work!"
+				},
+				{
+					"ID": 2,
+					"Time": 73,
+					"Message": "But we aren't done with the session yet."
+				},
+				{
+					"ID": 3,
+					"Time": 133,
+					"Message": "Part of a good pre-TT workout involves touching on the expected race day power."
+				},
+				{
+					"ID": 4,
+					"Time": 192,
+					"Message": "In this effort we are going to complete a 4min steady state threshold interval."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"16":
+		{
+			"ID": 16,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 8,
+					"Message": "Straight to the target power."
+				},
+				{
+					"ID": 2,
+					"Time": 38,
+					"Message": "In your TT position."
+				},
+				{
+					"ID": 3,
+					"Time": 85,
+					"Message": "Aiming for the same high cadence as you hit in the sub-threshold efforts."
+				},
+				{
+					"ID": 4,
+					"Time": 137,
+					"Message": "The power is threshold, but it's only for a short period."
+				},
+				{
+					"ID": 5,
+					"Time": 180,
+					"Message": "Into the last minute. Picture yourself feeling strong in your race."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.90450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"17":
+		{
+			"ID": 17,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 21,
+					"Message": "How did that feel compared to the sub-threshold efforts? A little harder but still in control?"
+				},
+				{
+					"ID": 2,
+					"Time": 73,
+					"Message": "It's good to open up the lungs with a little intensity."
+				},
+				{
+					"ID": 3,
+					"Time": 124,
+					"Message": "Good recovery again here."
+				},
+				{
+					"ID": 4,
+					"Time": 154,
+					"Message": "Final effort for the session. 1min at zone 5."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"18":
+		{
+			"ID": 18,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Hit that target power."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Strong legs to the line."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.1000000238418579,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"19":
+		{
+			"ID": 19,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Perfect! That has been a great workout from you."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "Have a good cool down here to help clear any waste products."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "We hope you have enjoyed completing this Time Trial session from Mikkel."
+				},
+				{
+					"ID": 4,
+					"Time": 160,
+					"Message": "Mikkel certainly knows how to train hard and TT faster!"
+				},
+				{
+					"ID": 5,
+					"Time": 220,
+					"Message": "Keep taking fluid onboard during the cool down and after the session."
+				},
+				{
+					"ID": 6,
+					"Time": 280,
+					"Message": "We hope to see you in the other UAE Team Emirates Grand Tour workouts."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		}
+	},
+	"WorkoutstepsTMap": [],
+	"WokoutAssociationId": 0,
+	"IF": 0.67313838005065918,
+	"TSS": 39,
+	"KJ": 189.88728332519531,
+	"IsVODAvailable": false,
+	"ScheduledDate": ""
+}

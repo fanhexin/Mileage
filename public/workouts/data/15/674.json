@@ -1,0 +1,1508 @@
+{
+	"ID": 674,
+	"Name": "Escalating 3min VO2max",
+	"Description": "There's no escaping the fact that VO2max intervals are hard work. However, with the right amount of VO2max work, there are significant gains in your ability to sustain high power. \n\nVO2max is the amount of oxygen your body can use at a sustained maximal output. The more oxygen your body can absorb, the more power you produce. \n\nIn today's session, we are focussing on 3min VO2max efforts. However, we will escalate the intensity of each interval, starting with 'hard' and finishing with 'hardest'!",
+	"Mode": "E_Ride",
+	"ERGMode": "E_OFF",
+	"IsRecovery": false,
+	"Environment": "E_Outside",
+	"IsIntervals": false,
+	"FTPMode": "E_NoFTP",
+	"IsTT": false,
+	"IsTSS": false,
+	"IsIF": false,
+	"FTPMultiplier": 1,
+	"StressPoint": 0,
+	"Time": 3120,
+	"CustomTagDescription": "2",
+	"CategoryId": 15,
+	"SubcategoryId": 1,
+	"Type": "E_Normal",
+	"DisplayType": "E_byWatts",
+	"StepCount": 20,
+	"IsFavorite": false,
+	"CompletedCount": 0,
+	"WorkoutStepsArray": [
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 120,
+					"Message": "This is the type of session that looks 'easy' on paper. But, expect some hard work ahead."
+				},
+				{
+					"ID": 2,
+					"Time": 140,
+					"Message": "Hard but achievable!"
+				},
+				{
+					"ID": 3,
+					"Time": 200,
+					"Message": "After your warmup, the main set consists of 4 x 3min VO2max intervals."
+				},
+				{
+					"ID": 4,
+					"Time": 220,
+					"Message": "But, we are going to increase the intensity of each interval."
+				},
+				{
+					"ID": 5,
+					"Time": 300,
+					"Message": "Big gains in fitness from this type of training."
+				},
+				{
+					"ID": 6,
+					"Time": 320,
+					"Message": "That means climbing a little faster!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.4544999897480011,
+			"EndPower": 0.70450001955032349,
+			"Time": 360,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "To continue the warmup we complete 1min in zone 5."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "This is VO2max intensity!"
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "You will be holding this power for 3min later!"
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "You can do it."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.094499945640564,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "How did that feel?"
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Don't worry, you still have more time to warm up."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "This time we are going to go a little longer. But with less intensity."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "A short threshold effort is always a good inclusion to a warmup."
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "Self select your cadence."
+				},
+				{
+					"ID": 4,
+					"Time": 180,
+					"Message": "Just 1min to go."
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "You should have a good sweat up by now."
+				},
+				{
+					"ID": 6,
+					"Time": 220,
+					"Message": "If you can do this, you will be fine for the 3min VO2max efforts."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.90450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Prepare yourself mentally for the efforts ahead."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "They will be a little uncomfortable."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "Stay relaxed during the efforts."
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "Focus on controlled breathing."
+				},
+				{
+					"ID": 5,
+					"Time": 140,
+					"Message": "The 1st effort is the easiest."
+				},
+				{
+					"ID": 6,
+					"Time": 160,
+					"Message": "Here we go!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Great start. Find a nice comfortable cadence."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Relaxed breathing."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "That's halfway! Great work."
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "It's the kind of effort where the intensity levels off. It doesn't continue to increase the hurt!"
+				},
+				{
+					"ID": 5,
+					"Time": 160,
+					"Message": "Just 20sec to go. You've got this."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.0544999837875366,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Well done! That's the 1st effort completed."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Our recovery is a little different today."
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "The 1st minute of recovery is super easy."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 5,
+					"Message": "Now we are going to increase the recovery level a little."
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "Generally about 65% of FTP is the fastest clearance of lactate."
+				},
+				{
+					"ID": 3,
+					"Time": 39,
+					"Message": "So we keep a little pressure on the pedals during the recovery."
+				},
+				{
+					"ID": 4,
+					"Time": 230,
+					"Message": "Before the next interval we go really easy for 1min."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.65450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Start preparing yourself for what's ahead."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "You know you can do this. It's just like the 1st effort."
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "Here we go!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "A little more intensity this time."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Relaxed breathing and a smooth pedal stroke."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "That's halfway! Great work."
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "Into the last minute now. How does it feel compared to the 1st effort?"
+				},
+				{
+					"ID": 5,
+					"Time": 160,
+					"Message": "Just 20sec to go. You've got this."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.0844999551773071,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Well done! That's the 2nd effort completed."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Nice and easy for a minute."
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "Now we clear the lactate."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 5,
+					"Message": "Now we are going to increase the recovery level a little."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "This hard work will help you climb a little faster for longer."
+				},
+				{
+					"ID": 3,
+					"Time": 230,
+					"Message": "Before the next interval we go really easy for 1min."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.65450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Onto the 3rd effort now."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Again, we increase the intensity a little."
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "Here we go!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 15,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "A little more intensity this time."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Relaxed breathing and a smooth pedal stroke."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "That's halfway! Great work."
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "Into the last minute now."
+				},
+				{
+					"ID": 5,
+					"Time": 160,
+					"Message": "Just 20sec to go. You've got this."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.124500036239624,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 16,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Well done! 3 down, 1 to go."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Nice and easy for a minute."
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "Now we clear the lactate."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 17,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 5,
+					"Message": "12min of hard work today."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "This hard work will help you climb a little faster for longer."
+				},
+				{
+					"ID": 3,
+					"Time": 230,
+					"Message": "Before the next interval we go really easy for 1min."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.65450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 18,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Last effort coming up."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "We have saved the best for last."
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "Here we go!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 19,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Do your best with this effort."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "If you have to, it's fine to adjust the FTP bias."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "That's halfway! Great work."
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "Into the last minute now."
+				},
+				{
+					"ID": 5,
+					"Time": 160,
+					"Message": "Just 20sec to go. You've got this."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.1545000076293945,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 20,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Well done. That's a big session."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Not big on volume, but that's 12min of quality intensity."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "Just spin the legs out now."
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "Be sure to hydrate."
+				},
+				{
+					"ID": 5,
+					"Time": 240,
+					"Message": "After a session like this, it's ideal to have a lighter day tomorrow."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		}
+	],
+	"AuthorName": "Kevin Poulton",
+	"WorkoutSteps":
+	{
+		"1":
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 120,
+					"Message": "This is the type of session that looks 'easy' on paper. But, expect some hard work ahead."
+				},
+				{
+					"ID": 2,
+					"Time": 140,
+					"Message": "Hard but achievable!"
+				},
+				{
+					"ID": 3,
+					"Time": 200,
+					"Message": "After your warmup, the main set consists of 4 x 3min VO2max intervals."
+				},
+				{
+					"ID": 4,
+					"Time": 220,
+					"Message": "But, we are going to increase the intensity of each interval."
+				},
+				{
+					"ID": 5,
+					"Time": 300,
+					"Message": "Big gains in fitness from this type of training."
+				},
+				{
+					"ID": 6,
+					"Time": 320,
+					"Message": "That means climbing a little faster!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.4544999897480011,
+			"EndPower": 0.70450001955032349,
+			"Time": 360,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"2":
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "To continue the warmup we complete 1min in zone 5."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"3":
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "This is VO2max intensity!"
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "You will be holding this power for 3min later!"
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "You can do it."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.094499945640564,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"4":
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "How did that feel?"
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Don't worry, you still have more time to warm up."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"5":
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "This time we are going to go a little longer. But with less intensity."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "A short threshold effort is always a good inclusion to a warmup."
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "Self select your cadence."
+				},
+				{
+					"ID": 4,
+					"Time": 180,
+					"Message": "Just 1min to go."
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "You should have a good sweat up by now."
+				},
+				{
+					"ID": 6,
+					"Time": 220,
+					"Message": "If you can do this, you will be fine for the 3min VO2max efforts."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.90450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"6":
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Prepare yourself mentally for the efforts ahead."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "They will be a little uncomfortable."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "Stay relaxed during the efforts."
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "Focus on controlled breathing."
+				},
+				{
+					"ID": 5,
+					"Time": 140,
+					"Message": "The 1st effort is the easiest."
+				},
+				{
+					"ID": 6,
+					"Time": 160,
+					"Message": "Here we go!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"7":
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Great start. Find a nice comfortable cadence."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Relaxed breathing."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "That's halfway! Great work."
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "It's the kind of effort where the intensity levels off. It doesn't continue to increase the hurt!"
+				},
+				{
+					"ID": 5,
+					"Time": 160,
+					"Message": "Just 20sec to go. You've got this."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.0544999837875366,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"8":
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Well done! That's the 1st effort completed."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Our recovery is a little different today."
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "The 1st minute of recovery is super easy."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"9":
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 5,
+					"Message": "Now we are going to increase the recovery level a little."
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "Generally about 65% of FTP is the fastest clearance of lactate."
+				},
+				{
+					"ID": 3,
+					"Time": 39,
+					"Message": "So we keep a little pressure on the pedals during the recovery."
+				},
+				{
+					"ID": 4,
+					"Time": 230,
+					"Message": "Before the next interval we go really easy for 1min."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.65450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"10":
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Start preparing yourself for what's ahead."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "You know you can do this. It's just like the 1st effort."
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "Here we go!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"11":
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "A little more intensity this time."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Relaxed breathing and a smooth pedal stroke."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "That's halfway! Great work."
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "Into the last minute now. How does it feel compared to the 1st effort?"
+				},
+				{
+					"ID": 5,
+					"Time": 160,
+					"Message": "Just 20sec to go. You've got this."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.0844999551773071,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"12":
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Well done! That's the 2nd effort completed."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Nice and easy for a minute."
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "Now we clear the lactate."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"13":
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 5,
+					"Message": "Now we are going to increase the recovery level a little."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "This hard work will help you climb a little faster for longer."
+				},
+				{
+					"ID": 3,
+					"Time": 230,
+					"Message": "Before the next interval we go really easy for 1min."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.65450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"14":
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Onto the 3rd effort now."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Again, we increase the intensity a little."
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "Here we go!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"15":
+		{
+			"ID": 15,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "A little more intensity this time."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Relaxed breathing and a smooth pedal stroke."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "That's halfway! Great work."
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "Into the last minute now."
+				},
+				{
+					"ID": 5,
+					"Time": 160,
+					"Message": "Just 20sec to go. You've got this."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.124500036239624,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"16":
+		{
+			"ID": 16,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Well done! 3 down, 1 to go."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Nice and easy for a minute."
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "Now we clear the lactate."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"17":
+		{
+			"ID": 17,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 5,
+					"Message": "12min of hard work today."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "This hard work will help you climb a little faster for longer."
+				},
+				{
+					"ID": 3,
+					"Time": 230,
+					"Message": "Before the next interval we go really easy for 1min."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.65450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"18":
+		{
+			"ID": 18,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Last effort coming up."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "We have saved the best for last."
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "Here we go!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"19":
+		{
+			"ID": 19,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Do your best with this effort."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "If you have to, it's fine to adjust the FTP bias."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "That's halfway! Great work."
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "Into the last minute now."
+				},
+				{
+					"ID": 5,
+					"Time": 160,
+					"Message": "Just 20sec to go. You've got this."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.1545000076293945,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"20":
+		{
+			"ID": 20,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Well done. That's a big session."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Not big on volume, but that's 12min of quality intensity."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "Just spin the legs out now."
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "Be sure to hydrate."
+				},
+				{
+					"ID": 5,
+					"Time": 240,
+					"Message": "After a session like this, it's ideal to have a lighter day tomorrow."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		}
+	},
+	"WorkoutstepsTMap": [],
+	"WokoutAssociationId": 0,
+	"IF": 0.84177124500274658,
+	"TSS": 60,
+	"KJ": 227.23771667480469,
+	"IsVODAvailable": false,
+	"ScheduledDate": ""
+}

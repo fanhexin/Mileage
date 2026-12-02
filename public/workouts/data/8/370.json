@@ -1,0 +1,1134 @@
+{
+	"ID": 370,
+	"Name": "Peak Power!",
+	"Description": "After completing a structured warm-up, the session is conducted as a 'Free Ride'. However, you will be prompted to perform 6 x 3-5sec max sprints throughout the session. \n\nThe aim is to hit your Pmax values. Sprints are very short @ 3-5sec, generally needing only 6-10 pedal strokes. Use any gear necessary to produce high power. \n\nAim to choose a course with a minimal elevation gain for this session.",
+	"Mode": "E_Ride",
+	"ERGMode": "E_OFF",
+	"IsRecovery": false,
+	"Environment": "E_Outside",
+	"IsIntervals": false,
+	"FTPMode": "E_NoFTP",
+	"IsTT": false,
+	"IsTSS": false,
+	"IsIF": false,
+	"FTPMultiplier": 1,
+	"StressPoint": 0,
+	"Time": 3960,
+	"CustomTagDescription": "2",
+	"CategoryId": 8,
+	"SubcategoryId": 1,
+	"Type": "E_Normal",
+	"DisplayType": "E_byWatts",
+	"StepCount": 14,
+	"IsFavorite": false,
+	"CompletedCount": 0,
+	"WorkoutStepsArray": [
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Today is all about hitting your peak power."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "This is also referred to as your Pmax power."
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "Pmax is the peak power you hit within 3-5sec."
+				},
+				{
+					"ID": 4,
+					"Time": 110,
+					"Message": "After warming up, the session is completed as a free-ride where you will feel the gradient of the road."
+				},
+				{
+					"ID": 5,
+					"Time": 140,
+					"Message": "It's good to perform these sprints over a variety of terrain."
+				},
+				{
+					"ID": 6,
+					"Time": 170,
+					"Message": "It doesn't matter if the road is going up or down for the sprints today."
+				},
+				{
+					"ID": 7,
+					"Time": 240,
+					"Message": "While the session is a free-ride, you will be prompted when to perform the sprints."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.41999998688697815,
+			"EndPower": 0.69999998807907104,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 60,
+					"Message": "The main part of our warmup involves a steady effort leading into 4 accelerations in quick succession."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 40,
+					"Message": "Aim to hit a high cadence in these opening sprints."
+				},
+				{
+					"ID": 2,
+					"Time": 100,
+					"Message": "Perform some seated and some standing."
+				},
+				{
+					"ID": 3,
+					"Time": 170,
+					"Message": "ready for the 1st effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.69999998807907104,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 4,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.75,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 4,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Nice work."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Aim to hit a higher cadence in this next effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 50,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 4,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.75,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 4,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 40,
+					"Message": "Mix up the efforts with standing and seated."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 50,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 4,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.75,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 4,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 50,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 4,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.75,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 4,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 50,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 80,
+					"Message": "Now for the free-ride section with the sprints."
+				},
+				{
+					"ID": 2,
+					"Time": 100,
+					"Message": "You will feel the road gradient in this free-ride. Use the gears on your bike just as you would outdoors."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "In the next 45min period you will be guided through 7 Pmax sprints."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "The aim is to hit the highest power you can. This generally takes 3-5sec."
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "These are short, sharp sprints."
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "Our 1st sprint starts in 1min."
+				},
+				{
+					"ID": 5,
+					"Time": 140,
+					"Message": "Start getting ready. Select the gear you will sprint in."
+				},
+				{
+					"ID": 6,
+					"Time": 160,
+					"Message": "We want maximal power here!"
+				},
+				{
+					"ID": 7,
+					"Time": 170,
+					"Message": "10sec, then we sprint."
+				},
+				{
+					"ID": 8,
+					"Time": 180,
+					"Message": "GO! GO! GO!"
+				},
+				{
+					"ID": 9,
+					"Time": 200,
+					"Message": "Now for a very easy 6min recovery period. Aim to keep power within zones 1 and 2."
+				},
+				{
+					"ID": 10,
+					"Time": 480,
+					"Message": "Our 2nd sprint starts in 1min."
+				},
+				{
+					"ID": 11,
+					"Time": 500,
+					"Message": "Start getting ready. Select the gear you will sprint in."
+				},
+				{
+					"ID": 12,
+					"Time": 520,
+					"Message": "We want maximal power here!"
+				},
+				{
+					"ID": 13,
+					"Time": 530,
+					"Message": "10sec, then we sprint."
+				},
+				{
+					"ID": 14,
+					"Time": 540,
+					"Message": "GO! GO! GO!"
+				},
+				{
+					"ID": 15,
+					"Time": 560,
+					"Message": "Now for a very easy 6min recovery period. Aim to keep power within zones 1 and 2."
+				},
+				{
+					"ID": 16,
+					"Time": 840,
+					"Message": "Our 3rd sprint starts in 1min."
+				},
+				{
+					"ID": 17,
+					"Time": 860,
+					"Message": "Start getting ready. Select the gear you will sprint in."
+				},
+				{
+					"ID": 18,
+					"Time": 880,
+					"Message": "We want maximal power here!"
+				},
+				{
+					"ID": 19,
+					"Time": 890,
+					"Message": "10sec, then we sprint."
+				},
+				{
+					"ID": 20,
+					"Time": 900,
+					"Message": "GO! GO! GO!"
+				},
+				{
+					"ID": 21,
+					"Time": 920,
+					"Message": "Now for a very easy 6min recovery period. Aim to keep power within zones 1 and 2."
+				},
+				{
+					"ID": 22,
+					"Time": 1200,
+					"Message": "Our 4th sprint starts in 1min."
+				},
+				{
+					"ID": 23,
+					"Time": 1220,
+					"Message": "Start getting ready. Select the gear you will sprint in."
+				},
+				{
+					"ID": 24,
+					"Time": 1240,
+					"Message": "We want maximal power here!"
+				},
+				{
+					"ID": 25,
+					"Time": 1250,
+					"Message": "10sec, then we sprint."
+				},
+				{
+					"ID": 26,
+					"Time": 1260,
+					"Message": "GO! GO! GO!"
+				},
+				{
+					"ID": 27,
+					"Time": 1280,
+					"Message": "Now for a very easy 6min recovery period. Aim to keep power within zones 1 and 2."
+				},
+				{
+					"ID": 28,
+					"Time": 1560,
+					"Message": "Our 5th sprint starts in 1min."
+				},
+				{
+					"ID": 29,
+					"Time": 1580,
+					"Message": "Start getting ready. Select the gear you will sprint in."
+				},
+				{
+					"ID": 30,
+					"Time": 1600,
+					"Message": "We want maximal power here!"
+				},
+				{
+					"ID": 31,
+					"Time": 1610,
+					"Message": "10sec, then we sprint."
+				},
+				{
+					"ID": 32,
+					"Time": 1620,
+					"Message": "GO! GO! GO!"
+				},
+				{
+					"ID": 33,
+					"Time": 1640,
+					"Message": "Now for a very easy 6min recovery period. Aim to keep power within zones 1 and 2."
+				},
+				{
+					"ID": 34,
+					"Time": 1920,
+					"Message": "Our 6th sprint starts in 1min."
+				},
+				{
+					"ID": 35,
+					"Time": 1940,
+					"Message": "Start getting ready. Select the gear you will sprint in."
+				},
+				{
+					"ID": 36,
+					"Time": 1960,
+					"Message": "We want maximal power here!"
+				},
+				{
+					"ID": 37,
+					"Time": 1970,
+					"Message": "10sec, then we sprint."
+				},
+				{
+					"ID": 38,
+					"Time": 1980,
+					"Message": "GO! GO! GO!"
+				},
+				{
+					"ID": 39,
+					"Time": 2000,
+					"Message": "Now for a very easy 6min recovery period. Aim to keep power within zones 1 and 2."
+				},
+				{
+					"ID": 40,
+					"Time": 2280,
+					"Message": "Our 7th sprint starts in 1min."
+				},
+				{
+					"ID": 41,
+					"Time": 2300,
+					"Message": "Start getting ready. Select the gear you will sprint in."
+				},
+				{
+					"ID": 42,
+					"Time": 2320,
+					"Message": "We want maximal power here!"
+				},
+				{
+					"ID": 43,
+					"Time": 2330,
+					"Message": "10sec, then we sprint."
+				},
+				{
+					"ID": 44,
+					"Time": 2340,
+					"Message": "GO! GO! GO!"
+				},
+				{
+					"ID": 45,
+					"Time": 2360,
+					"Message": "Great work! Were you able to hit the same peak power in each sprint?"
+				},
+				{
+					"ID": 46,
+					"Time": 2390,
+					"Message": "Enjoy some relaxed riding now."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 2700,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		}
+	],
+	"AuthorName": "Kevin Poulton",
+	"WorkoutSteps":
+	{
+		"1":
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Today is all about hitting your peak power."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "This is also referred to as your Pmax power."
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "Pmax is the peak power you hit within 3-5sec."
+				},
+				{
+					"ID": 4,
+					"Time": 110,
+					"Message": "After warming up, the session is completed as a free-ride where you will feel the gradient of the road."
+				},
+				{
+					"ID": 5,
+					"Time": 140,
+					"Message": "It's good to perform these sprints over a variety of terrain."
+				},
+				{
+					"ID": 6,
+					"Time": 170,
+					"Message": "It doesn't matter if the road is going up or down for the sprints today."
+				},
+				{
+					"ID": 7,
+					"Time": 240,
+					"Message": "While the session is a free-ride, you will be prompted when to perform the sprints."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.41999998688697815,
+			"EndPower": 0.69999998807907104,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"2":
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 60,
+					"Message": "The main part of our warmup involves a steady effort leading into 4 accelerations in quick succession."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"3":
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 40,
+					"Message": "Aim to hit a high cadence in these opening sprints."
+				},
+				{
+					"ID": 2,
+					"Time": 100,
+					"Message": "Perform some seated and some standing."
+				},
+				{
+					"ID": 3,
+					"Time": 170,
+					"Message": "ready for the 1st effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.69999998807907104,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"4":
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 4,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.75,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"5":
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 4,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Nice work."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Aim to hit a higher cadence in this next effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 50,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"6":
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 4,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.75,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"7":
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 4,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 40,
+					"Message": "Mix up the efforts with standing and seated."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 50,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"8":
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 4,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.75,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"9":
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 4,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 50,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"10":
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 4,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.75,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"11":
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 4,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 50,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"12":
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 80,
+					"Message": "Now for the free-ride section with the sprints."
+				},
+				{
+					"ID": 2,
+					"Time": 100,
+					"Message": "You will feel the road gradient in this free-ride. Use the gears on your bike just as you would outdoors."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"13":
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "In the next 45min period you will be guided through 7 Pmax sprints."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "The aim is to hit the highest power you can. This generally takes 3-5sec."
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "These are short, sharp sprints."
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "Our 1st sprint starts in 1min."
+				},
+				{
+					"ID": 5,
+					"Time": 140,
+					"Message": "Start getting ready. Select the gear you will sprint in."
+				},
+				{
+					"ID": 6,
+					"Time": 160,
+					"Message": "We want maximal power here!"
+				},
+				{
+					"ID": 7,
+					"Time": 170,
+					"Message": "10sec, then we sprint."
+				},
+				{
+					"ID": 8,
+					"Time": 180,
+					"Message": "GO! GO! GO!"
+				},
+				{
+					"ID": 9,
+					"Time": 200,
+					"Message": "Now for a very easy 6min recovery period. Aim to keep power within zones 1 and 2."
+				},
+				{
+					"ID": 10,
+					"Time": 480,
+					"Message": "Our 2nd sprint starts in 1min."
+				},
+				{
+					"ID": 11,
+					"Time": 500,
+					"Message": "Start getting ready. Select the gear you will sprint in."
+				},
+				{
+					"ID": 12,
+					"Time": 520,
+					"Message": "We want maximal power here!"
+				},
+				{
+					"ID": 13,
+					"Time": 530,
+					"Message": "10sec, then we sprint."
+				},
+				{
+					"ID": 14,
+					"Time": 540,
+					"Message": "GO! GO! GO!"
+				},
+				{
+					"ID": 15,
+					"Time": 560,
+					"Message": "Now for a very easy 6min recovery period. Aim to keep power within zones 1 and 2."
+				},
+				{
+					"ID": 16,
+					"Time": 840,
+					"Message": "Our 3rd sprint starts in 1min."
+				},
+				{
+					"ID": 17,
+					"Time": 860,
+					"Message": "Start getting ready. Select the gear you will sprint in."
+				},
+				{
+					"ID": 18,
+					"Time": 880,
+					"Message": "We want maximal power here!"
+				},
+				{
+					"ID": 19,
+					"Time": 890,
+					"Message": "10sec, then we sprint."
+				},
+				{
+					"ID": 20,
+					"Time": 900,
+					"Message": "GO! GO! GO!"
+				},
+				{
+					"ID": 21,
+					"Time": 920,
+					"Message": "Now for a very easy 6min recovery period. Aim to keep power within zones 1 and 2."
+				},
+				{
+					"ID": 22,
+					"Time": 1200,
+					"Message": "Our 4th sprint starts in 1min."
+				},
+				{
+					"ID": 23,
+					"Time": 1220,
+					"Message": "Start getting ready. Select the gear you will sprint in."
+				},
+				{
+					"ID": 24,
+					"Time": 1240,
+					"Message": "We want maximal power here!"
+				},
+				{
+					"ID": 25,
+					"Time": 1250,
+					"Message": "10sec, then we sprint."
+				},
+				{
+					"ID": 26,
+					"Time": 1260,
+					"Message": "GO! GO! GO!"
+				},
+				{
+					"ID": 27,
+					"Time": 1280,
+					"Message": "Now for a very easy 6min recovery period. Aim to keep power within zones 1 and 2."
+				},
+				{
+					"ID": 28,
+					"Time": 1560,
+					"Message": "Our 5th sprint starts in 1min."
+				},
+				{
+					"ID": 29,
+					"Time": 1580,
+					"Message": "Start getting ready. Select the gear you will sprint in."
+				},
+				{
+					"ID": 30,
+					"Time": 1600,
+					"Message": "We want maximal power here!"
+				},
+				{
+					"ID": 31,
+					"Time": 1610,
+					"Message": "10sec, then we sprint."
+				},
+				{
+					"ID": 32,
+					"Time": 1620,
+					"Message": "GO! GO! GO!"
+				},
+				{
+					"ID": 33,
+					"Time": 1640,
+					"Message": "Now for a very easy 6min recovery period. Aim to keep power within zones 1 and 2."
+				},
+				{
+					"ID": 34,
+					"Time": 1920,
+					"Message": "Our 6th sprint starts in 1min."
+				},
+				{
+					"ID": 35,
+					"Time": 1940,
+					"Message": "Start getting ready. Select the gear you will sprint in."
+				},
+				{
+					"ID": 36,
+					"Time": 1960,
+					"Message": "We want maximal power here!"
+				},
+				{
+					"ID": 37,
+					"Time": 1970,
+					"Message": "10sec, then we sprint."
+				},
+				{
+					"ID": 38,
+					"Time": 1980,
+					"Message": "GO! GO! GO!"
+				},
+				{
+					"ID": 39,
+					"Time": 2000,
+					"Message": "Now for a very easy 6min recovery period. Aim to keep power within zones 1 and 2."
+				},
+				{
+					"ID": 40,
+					"Time": 2280,
+					"Message": "Our 7th sprint starts in 1min."
+				},
+				{
+					"ID": 41,
+					"Time": 2300,
+					"Message": "Start getting ready. Select the gear you will sprint in."
+				},
+				{
+					"ID": 42,
+					"Time": 2320,
+					"Message": "We want maximal power here!"
+				},
+				{
+					"ID": 43,
+					"Time": 2330,
+					"Message": "10sec, then we sprint."
+				},
+				{
+					"ID": 44,
+					"Time": 2340,
+					"Message": "GO! GO! GO!"
+				},
+				{
+					"ID": 45,
+					"Time": 2360,
+					"Message": "Great work! Were you able to hit the same peak power in each sprint?"
+				},
+				{
+					"ID": 46,
+					"Time": 2390,
+					"Message": "Enjoy some relaxed riding now."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 2700,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"14":
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		}
+	},
+	"WorkoutstepsTMap": [],
+	"WokoutAssociationId": 0,
+	"IF": 0.59488022327423096,
+	"TSS": 25,
+	"KJ": 117.41761016845703,
+	"IsVODAvailable": false,
+	"ScheduledDate": ""
+}

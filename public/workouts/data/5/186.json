@@ -1,0 +1,1433 @@
+{
+	"ID": 186,
+	"Name": "FTP Test - MyWhoosh",
+	"Description": "Welcome to the MyWhoosh 20min FTP test! \n\nRegular testing is essential to maintain accurate training zones and evaluate your training response. It requires maximal focus and effort from you to ensure you are capturing a precise measure of your current fitness. \n\nToday's workout will take you through a long warmup before completing a high-intensity 5min 'primer' effort, followed by the 20min test effort. Once you have completed the workout, you will be notified of any changes to your current FTP. \n\nNOTE: ERG mode MUST be on. It will automatically turn off for free-ride intervals.",
+	"Mode": "E_Ride",
+	"ERGMode": "E_OFF",
+	"IsRecovery": false,
+	"Environment": "E_Outside",
+	"IsIntervals": false,
+	"FTPMode": "E_NoFTP",
+	"IsTT": false,
+	"IsTSS": false,
+	"IsIF": false,
+	"FTPMultiplier": 1,
+	"StressPoint": 0,
+	"Time": 4500,
+	"CustomTagDescription": "2",
+	"CategoryId": 5,
+	"SubcategoryId": 1,
+	"Type": "E_Normal",
+	"DisplayType": "E_byWatts",
+	"StepCount": 11,
+	"IsFavorite": false,
+	"CompletedCount": 0,
+	"WorkoutStepsArray": [
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Welcome to the MyWhoosh FTP test!"
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "Testing is always hard, but it plays a vital part in monitoring your response to training."
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "By choosing this workout today, you already know it will be a tough session."
+				},
+				{
+					"ID": 4,
+					"Time": 100,
+					"Message": "But let's first take a look at the test protocol."
+				},
+				{
+					"ID": 5,
+					"Time": 150,
+					"Message": "You will be provided with a long warmup, followed by a few high cadence 1min efforts."
+				},
+				{
+					"ID": 6,
+					"Time": 180,
+					"Message": "Then we perform a maximal 5min interval as part of the preparation for the main test effort."
+				},
+				{
+					"ID": 7,
+					"Time": 210,
+					"Message": "This 5min effort is vital in capturing your true FTP."
+				},
+				{
+					"ID": 8,
+					"Time": 240,
+					"Message": "By completing a maximal 5min effort prior to the 20min test interval, we remove a large anaerobic component from the 20min test effort."
+				},
+				{
+					"ID": 9,
+					"Time": 270,
+					"Message": "The aim of the 20min effort is to assess your threshold power, with minimal anaerobic contribution."
+				},
+				{
+					"ID": 10,
+					"Time": 400,
+					"Message": "Enjoy this long warmup. The serious work is not too far ahead."
+				},
+				{
+					"ID": 11,
+					"Time": 450,
+					"Message": "Testing is one of those things that we get better at as we become more familiar with the test protocol."
+				},
+				{
+					"ID": 12,
+					"Time": 480,
+					"Message": "There is an element of 'learning' how to pace the effort over the 20min duration."
+				},
+				{
+					"ID": 13,
+					"Time": 510,
+					"Message": "If this is your first time completing the 20min FTP test, it is recommended that you repeat the test in 2-3 weeks."
+				},
+				{
+					"ID": 14,
+					"Time": 540,
+					"Message": "If you are a seasoned FTP tester, then generally we aim to test every 6-8 weeks."
+				},
+				{
+					"ID": 15,
+					"Time": 700,
+					"Message": "There are a range of different protocols to test your FTP. Each method has its pros and cons."
+				},
+				{
+					"ID": 16,
+					"Time": 730,
+					"Message": "But what is important, is that you give your best effort in any test to ensure you are capturing your current fitness."
+				},
+				{
+					"ID": 17,
+					"Time": 800,
+					"Message": "Keep in mind that testing is just a measure of your fitness at a current point in time."
+				},
+				{
+					"ID": 18,
+					"Time": 830,
+					"Message": "Your FTP value will fluctuate throughout the season, which is normal."
+				},
+				{
+					"ID": 19,
+					"Time": 850,
+					"Message": "By testing regularly, your subsequent workouts are more beneficial."
+				},
+				{
+					"ID": 20,
+					"Time": 900,
+					"Message": "How are you feeling now?"
+				},
+				{
+					"ID": 21,
+					"Time": 930,
+					"Message": "We are about to move into the next phase of the warmup."
+				},
+				{
+					"ID": 22,
+					"Time": 980,
+					"Message": "In this next phase we complete 3 x 1min high cadence efforts."
+				},
+				{
+					"ID": 23,
+					"Time": 1080,
+					"Message": "For these 1min efforts, the aim is to stay seated, spinning at a nice high cadence."
+				},
+				{
+					"ID": 24,
+					"Time": 1110,
+					"Message": "The target power is up into zone 3 and 4 for these efforts."
+				},
+				{
+					"ID": 25,
+					"Time": 1180,
+					"Message": "Here we go with the 1st effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.44999998807907104,
+			"EndPower": 0.64999997615814209,
+			"Time": 1200,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Bring the cadence up higher than what is normal for you."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.81000000238418579,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Just a quick rest and then we start the next effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Back up to a high cadence."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.94999998807907104,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "This last effort has a little more intensity."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Spin those legs!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.0345000028610229,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "That completes our warmup efforts."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "Now for the serious work!"
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "You should be feeling warmed up and ready to give your best effort now."
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "To accurately assess your FTP, we want to capture your best 20min power produced with minimal anaerobic contribution."
+				},
+				{
+					"ID": 5,
+					"Time": 150,
+					"Message": "To achieve this, it is important to complete a 5min maximal effort prior to the 20min effort."
+				},
+				{
+					"ID": 6,
+					"Time": 180,
+					"Message": "To truly gauge your FTP, you will need to go maximal in this 5min effort."
+				},
+				{
+					"ID": 7,
+					"Time": 210,
+					"Message": "Pacing is important in this effort."
+				},
+				{
+					"ID": 8,
+					"Time": 240,
+					"Message": "Aim to start at around 105% of your current FTP. Then in the middle portion of the interval aim to lift this power."
+				},
+				{
+					"ID": 9,
+					"Time": 270,
+					"Message": "We start in 30sec!"
+				},
+				{
+					"ID": 10,
+					"Time": 290,
+					"Message": "Here we go!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Start out hard, but comfortable."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "We want a nice, well-paced maximal effort here."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "Keep that average power up."
+				},
+				{
+					"ID": 4,
+					"Time": 150,
+					"Message": "That's halfway!"
+				},
+				{
+					"ID": 5,
+					"Time": 180,
+					"Message": "Try to lift the power a little."
+				},
+				{
+					"ID": 6,
+					"Time": 210,
+					"Message": "This is a great effort from you!"
+				},
+				{
+					"ID": 7,
+					"Time": 240,
+					"Message": "Into the final minute now. Give it everything here!"
+				},
+				{
+					"ID": 8,
+					"Time": 270,
+					"Message": "GO, GO, GO!"
+				},
+				{
+					"ID": 9,
+					"Time": 290,
+					"Message": "As hard as you can right to the line!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 1
+		},
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Nice work!"
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "That was a big effort."
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "Now we have a good recovery period before the main test effort."
+				},
+				{
+					"ID": 4,
+					"Time": 150,
+					"Message": "That 5min effort you just completed, validates the result of your FTP."
+				},
+				{
+					"ID": 5,
+					"Time": 180,
+					"Message": "Now we get a true measure of your FTP."
+				},
+				{
+					"ID": 6,
+					"Time": 330,
+					"Message": "Let's start preparing for this 20min maximal effort."
+				},
+				{
+					"ID": 7,
+					"Time": 360,
+					"Message": "This is going to be hard. But it needs to be controlled."
+				},
+				{
+					"ID": 8,
+					"Time": 390,
+					"Message": "From your 5 min effort, you should have a good idea of a target power for this effort."
+				},
+				{
+					"ID": 9,
+					"Time": 420,
+					"Message": "This should allow you to start hard, but comfortable."
+				},
+				{
+					"ID": 10,
+					"Time": 450,
+					"Message": "This is a long interval. Be prepared to produce a controlled effort."
+				},
+				{
+					"ID": 11,
+					"Time": 480,
+					"Message": "Then, aim to lift over the middle portion. This should be hard!"
+				},
+				{
+					"ID": 12,
+					"Time": 510,
+					"Message": "And finally, aim to maintain your avg power over the closing minutes, or lift again."
+				},
+				{
+					"ID": 13,
+					"Time": 540,
+					"Message": "Good luck! You've got this!"
+				},
+				{
+					"ID": 14,
+					"Time": 570,
+					"Message": "Ready... Here we go!"
+				},
+				{
+					"ID": 15,
+					"Time": 590,
+					"Message": "In 10 sec!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.60000002384185791,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Go!"
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Great start!"
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "Looking for hard, but comfortable here."
+				},
+				{
+					"ID": 4,
+					"Time": 140,
+					"Message": "Settle into a nice rhythm."
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "Judge your effort here."
+				},
+				{
+					"ID": 6,
+					"Time": 240,
+					"Message": "Have a look at your avg power."
+				},
+				{
+					"ID": 7,
+					"Time": 280,
+					"Message": "Don't go out too hard! Controlled effort here."
+				},
+				{
+					"ID": 8,
+					"Time": 300,
+					"Message": "That's 5 min down!"
+				},
+				{
+					"ID": 9,
+					"Time": 440,
+					"Message": "You are doing great!"
+				},
+				{
+					"ID": 10,
+					"Time": 520,
+					"Message": "This is where things start to get serious."
+				},
+				{
+					"ID": 11,
+					"Time": 600,
+					"Message": "Halfway! Look at the avg power on the screen."
+				},
+				{
+					"ID": 12,
+					"Time": 620,
+					"Message": "You are not going below this!"
+				},
+				{
+					"ID": 13,
+					"Time": 660,
+					"Message": "Keep your cadence up."
+				},
+				{
+					"ID": 14,
+					"Time": 700,
+					"Message": "Come on! Give me your best!"
+				},
+				{
+					"ID": 15,
+					"Time": 760,
+					"Message": "How is your avg power? Rising or falling?"
+				},
+				{
+					"ID": 16,
+					"Time": 800,
+					"Message": "Fight to hold this power."
+				},
+				{
+					"ID": 17,
+					"Time": 880,
+					"Message": "Focus on controlled breathing."
+				},
+				{
+					"ID": 18,
+					"Time": 900,
+					"Message": "5min to go! Stay focused."
+				},
+				{
+					"ID": 19,
+					"Time": 960,
+					"Message": "Try to lift the power a little now!"
+				},
+				{
+					"ID": 20,
+					"Time": 1000,
+					"Message": "Not far to go now. Dig in!"
+				},
+				{
+					"ID": 21,
+					"Time": 1040,
+					"Message": "Let's go! Give me some good data here!"
+				},
+				{
+					"ID": 22,
+					"Time": 1140,
+					"Message": "Into the final minute. Hold this power!"
+				},
+				{
+					"ID": 23,
+					"Time": 1170,
+					"Message": "Last 30 sec. Give it everything!!!"
+				},
+				{
+					"ID": 24,
+					"Time": 1190,
+					"Message": "There's the line!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 1200,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 1
+		},
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "That was good!"
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "Testing is always hard and unpleasant!"
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "That completes the MyWhoosh FTP test."
+				},
+				{
+					"ID": 4,
+					"Time": 100,
+					"Message": "You have produced some excellent results."
+				},
+				{
+					"ID": 5,
+					"Time": 170,
+					"Message": "We have a very long cool down now."
+				},
+				{
+					"ID": 6,
+					"Time": 190,
+					"Message": "Enjoy an easy spin after all the hard work you just completed."
+				},
+				{
+					"ID": 7,
+					"Time": 290,
+					"Message": "At the completion of this workout you will be notified of any changes to your FTP."
+				},
+				{
+					"ID": 8,
+					"Time": 320,
+					"Message": "Use today's test results to guide your next block of training."
+				},
+				{
+					"ID": 9,
+					"Time": 350,
+					"Message": "What are your current training goals? Are you training for a specific event? For fitness?"
+				},
+				{
+					"ID": 10,
+					"Time": 380,
+					"Message": "There are a range of training plans available in MyWhoosh to suit all types of riders."
+				},
+				{
+					"ID": 11,
+					"Time": 510,
+					"Message": "Maybe have a recovery day tomorrow!"
+				},
+				{
+					"ID": 12,
+					"Time": 540,
+					"Message": "If you feel you need a longer cool down feel free to stay in MyWhoosh and ride a little longer."
+				},
+				{
+					"ID": 13,
+					"Time": 570,
+					"Message": "Good luck with your training and we hope to see you re-testing in 4-8 weeks."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 1
+		}
+	],
+	"AuthorName": "Kevin Poulton",
+	"WorkoutSteps":
+	{
+		"1":
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Welcome to the MyWhoosh FTP test!"
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "Testing is always hard, but it plays a vital part in monitoring your response to training."
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "By choosing this workout today, you already know it will be a tough session."
+				},
+				{
+					"ID": 4,
+					"Time": 100,
+					"Message": "But let's first take a look at the test protocol."
+				},
+				{
+					"ID": 5,
+					"Time": 150,
+					"Message": "You will be provided with a long warmup, followed by a few high cadence 1min efforts."
+				},
+				{
+					"ID": 6,
+					"Time": 180,
+					"Message": "Then we perform a maximal 5min interval as part of the preparation for the main test effort."
+				},
+				{
+					"ID": 7,
+					"Time": 210,
+					"Message": "This 5min effort is vital in capturing your true FTP."
+				},
+				{
+					"ID": 8,
+					"Time": 240,
+					"Message": "By completing a maximal 5min effort prior to the 20min test interval, we remove a large anaerobic component from the 20min test effort."
+				},
+				{
+					"ID": 9,
+					"Time": 270,
+					"Message": "The aim of the 20min effort is to assess your threshold power, with minimal anaerobic contribution."
+				},
+				{
+					"ID": 10,
+					"Time": 400,
+					"Message": "Enjoy this long warmup. The serious work is not too far ahead."
+				},
+				{
+					"ID": 11,
+					"Time": 450,
+					"Message": "Testing is one of those things that we get better at as we become more familiar with the test protocol."
+				},
+				{
+					"ID": 12,
+					"Time": 480,
+					"Message": "There is an element of 'learning' how to pace the effort over the 20min duration."
+				},
+				{
+					"ID": 13,
+					"Time": 510,
+					"Message": "If this is your first time completing the 20min FTP test, it is recommended that you repeat the test in 2-3 weeks."
+				},
+				{
+					"ID": 14,
+					"Time": 540,
+					"Message": "If you are a seasoned FTP tester, then generally we aim to test every 6-8 weeks."
+				},
+				{
+					"ID": 15,
+					"Time": 700,
+					"Message": "There are a range of different protocols to test your FTP. Each method has its pros and cons."
+				},
+				{
+					"ID": 16,
+					"Time": 730,
+					"Message": "But what is important, is that you give your best effort in any test to ensure you are capturing your current fitness."
+				},
+				{
+					"ID": 17,
+					"Time": 800,
+					"Message": "Keep in mind that testing is just a measure of your fitness at a current point in time."
+				},
+				{
+					"ID": 18,
+					"Time": 830,
+					"Message": "Your FTP value will fluctuate throughout the season, which is normal."
+				},
+				{
+					"ID": 19,
+					"Time": 850,
+					"Message": "By testing regularly, your subsequent workouts are more beneficial."
+				},
+				{
+					"ID": 20,
+					"Time": 900,
+					"Message": "How are you feeling now?"
+				},
+				{
+					"ID": 21,
+					"Time": 930,
+					"Message": "We are about to move into the next phase of the warmup."
+				},
+				{
+					"ID": 22,
+					"Time": 980,
+					"Message": "In this next phase we complete 3 x 1min high cadence efforts."
+				},
+				{
+					"ID": 23,
+					"Time": 1080,
+					"Message": "For these 1min efforts, the aim is to stay seated, spinning at a nice high cadence."
+				},
+				{
+					"ID": 24,
+					"Time": 1110,
+					"Message": "The target power is up into zone 3 and 4 for these efforts."
+				},
+				{
+					"ID": 25,
+					"Time": 1180,
+					"Message": "Here we go with the 1st effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.44999998807907104,
+			"EndPower": 0.64999997615814209,
+			"Time": 1200,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"2":
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Bring the cadence up higher than what is normal for you."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.81000000238418579,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"3":
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Just a quick rest and then we start the next effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"4":
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Back up to a high cadence."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.94999998807907104,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"5":
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "This last effort has a little more intensity."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"6":
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Spin those legs!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.0345000028610229,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"7":
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "That completes our warmup efforts."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "Now for the serious work!"
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "You should be feeling warmed up and ready to give your best effort now."
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "To accurately assess your FTP, we want to capture your best 20min power produced with minimal anaerobic contribution."
+				},
+				{
+					"ID": 5,
+					"Time": 150,
+					"Message": "To achieve this, it is important to complete a 5min maximal effort prior to the 20min effort."
+				},
+				{
+					"ID": 6,
+					"Time": 180,
+					"Message": "To truly gauge your FTP, you will need to go maximal in this 5min effort."
+				},
+				{
+					"ID": 7,
+					"Time": 210,
+					"Message": "Pacing is important in this effort."
+				},
+				{
+					"ID": 8,
+					"Time": 240,
+					"Message": "Aim to start at around 105% of your current FTP. Then in the middle portion of the interval aim to lift this power."
+				},
+				{
+					"ID": 9,
+					"Time": 270,
+					"Message": "We start in 30sec!"
+				},
+				{
+					"ID": 10,
+					"Time": 290,
+					"Message": "Here we go!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"8":
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Start out hard, but comfortable."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "We want a nice, well-paced maximal effort here."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "Keep that average power up."
+				},
+				{
+					"ID": 4,
+					"Time": 150,
+					"Message": "That's halfway!"
+				},
+				{
+					"ID": 5,
+					"Time": 180,
+					"Message": "Try to lift the power a little."
+				},
+				{
+					"ID": 6,
+					"Time": 210,
+					"Message": "This is a great effort from you!"
+				},
+				{
+					"ID": 7,
+					"Time": 240,
+					"Message": "Into the final minute now. Give it everything here!"
+				},
+				{
+					"ID": 8,
+					"Time": 270,
+					"Message": "GO, GO, GO!"
+				},
+				{
+					"ID": 9,
+					"Time": 290,
+					"Message": "As hard as you can right to the line!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 1
+		},
+		"9":
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Nice work!"
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "That was a big effort."
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "Now we have a good recovery period before the main test effort."
+				},
+				{
+					"ID": 4,
+					"Time": 150,
+					"Message": "That 5min effort you just completed, validates the result of your FTP."
+				},
+				{
+					"ID": 5,
+					"Time": 180,
+					"Message": "Now we get a true measure of your FTP."
+				},
+				{
+					"ID": 6,
+					"Time": 330,
+					"Message": "Let's start preparing for this 20min maximal effort."
+				},
+				{
+					"ID": 7,
+					"Time": 360,
+					"Message": "This is going to be hard. But it needs to be controlled."
+				},
+				{
+					"ID": 8,
+					"Time": 390,
+					"Message": "From your 5 min effort, you should have a good idea of a target power for this effort."
+				},
+				{
+					"ID": 9,
+					"Time": 420,
+					"Message": "This should allow you to start hard, but comfortable."
+				},
+				{
+					"ID": 10,
+					"Time": 450,
+					"Message": "This is a long interval. Be prepared to produce a controlled effort."
+				},
+				{
+					"ID": 11,
+					"Time": 480,
+					"Message": "Then, aim to lift over the middle portion. This should be hard!"
+				},
+				{
+					"ID": 12,
+					"Time": 510,
+					"Message": "And finally, aim to maintain your avg power over the closing minutes, or lift again."
+				},
+				{
+					"ID": 13,
+					"Time": 540,
+					"Message": "Good luck! You've got this!"
+				},
+				{
+					"ID": 14,
+					"Time": 570,
+					"Message": "Ready... Here we go!"
+				},
+				{
+					"ID": 15,
+					"Time": 590,
+					"Message": "In 10 sec!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.60000002384185791,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"10":
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Go!"
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Great start!"
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "Looking for hard, but comfortable here."
+				},
+				{
+					"ID": 4,
+					"Time": 140,
+					"Message": "Settle into a nice rhythm."
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "Judge your effort here."
+				},
+				{
+					"ID": 6,
+					"Time": 240,
+					"Message": "Have a look at your avg power."
+				},
+				{
+					"ID": 7,
+					"Time": 280,
+					"Message": "Don't go out too hard! Controlled effort here."
+				},
+				{
+					"ID": 8,
+					"Time": 300,
+					"Message": "That's 5 min down!"
+				},
+				{
+					"ID": 9,
+					"Time": 440,
+					"Message": "You are doing great!"
+				},
+				{
+					"ID": 10,
+					"Time": 520,
+					"Message": "This is where things start to get serious."
+				},
+				{
+					"ID": 11,
+					"Time": 600,
+					"Message": "Halfway! Look at the avg power on the screen."
+				},
+				{
+					"ID": 12,
+					"Time": 620,
+					"Message": "You are not going below this!"
+				},
+				{
+					"ID": 13,
+					"Time": 660,
+					"Message": "Keep your cadence up."
+				},
+				{
+					"ID": 14,
+					"Time": 700,
+					"Message": "Come on! Give me your best!"
+				},
+				{
+					"ID": 15,
+					"Time": 760,
+					"Message": "How is your avg power? Rising or falling?"
+				},
+				{
+					"ID": 16,
+					"Time": 800,
+					"Message": "Fight to hold this power."
+				},
+				{
+					"ID": 17,
+					"Time": 880,
+					"Message": "Focus on controlled breathing."
+				},
+				{
+					"ID": 18,
+					"Time": 900,
+					"Message": "5min to go! Stay focused."
+				},
+				{
+					"ID": 19,
+					"Time": 960,
+					"Message": "Try to lift the power a little now!"
+				},
+				{
+					"ID": 20,
+					"Time": 1000,
+					"Message": "Not far to go now. Dig in!"
+				},
+				{
+					"ID": 21,
+					"Time": 1040,
+					"Message": "Let's go! Give me some good data here!"
+				},
+				{
+					"ID": 22,
+					"Time": 1140,
+					"Message": "Into the final minute. Hold this power!"
+				},
+				{
+					"ID": 23,
+					"Time": 1170,
+					"Message": "Last 30 sec. Give it everything!!!"
+				},
+				{
+					"ID": 24,
+					"Time": 1190,
+					"Message": "There's the line!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 1200,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 1
+		},
+		"11":
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "That was good!"
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "Testing is always hard and unpleasant!"
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "That completes the MyWhoosh FTP test."
+				},
+				{
+					"ID": 4,
+					"Time": 100,
+					"Message": "You have produced some excellent results."
+				},
+				{
+					"ID": 5,
+					"Time": 170,
+					"Message": "We have a very long cool down now."
+				},
+				{
+					"ID": 6,
+					"Time": 190,
+					"Message": "Enjoy an easy spin after all the hard work you just completed."
+				},
+				{
+					"ID": 7,
+					"Time": 290,
+					"Message": "At the completion of this workout you will be notified of any changes to your FTP."
+				},
+				{
+					"ID": 8,
+					"Time": 320,
+					"Message": "Use today's test results to guide your next block of training."
+				},
+				{
+					"ID": 9,
+					"Time": 350,
+					"Message": "What are your current training goals? Are you training for a specific event? For fitness?"
+				},
+				{
+					"ID": 10,
+					"Time": 380,
+					"Message": "There are a range of training plans available in MyWhoosh to suit all types of riders."
+				},
+				{
+					"ID": 11,
+					"Time": 510,
+					"Message": "Maybe have a recovery day tomorrow!"
+				},
+				{
+					"ID": 12,
+					"Time": 540,
+					"Message": "If you feel you need a longer cool down feel free to stay in MyWhoosh and ride a little longer."
+				},
+				{
+					"ID": 13,
+					"Time": 570,
+					"Message": "Good luck with your training and we hope to see you re-testing in 4-8 weeks."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 1
+		}
+	},
+	"WorkoutstepsTMap": [],
+	"WokoutAssociationId": 0,
+	"IF": 0.53346538543701172,
+	"TSS": 34,
+	"KJ": 223.61103820800781,
+	"IsVODAvailable": false,
+	"ScheduledDate": ""
+}

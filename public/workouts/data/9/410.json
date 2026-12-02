@@ -1,0 +1,2048 @@
+{
+	"ID": 410,
+	"Name": "Lactate Clearance",
+	"Description": "After completing a good warmup, today we have three repetitions of the following cycle: 30sec ' all-out ' followed by a 90sec at a brisk pace below FTP but still hard enough that it will stress the aerobic system to use lactate produced, and then a further 2min at a more comfortable pace before repeating the cycle. \n\nWe complete two sets of this work before ending the session with 5min in Zone 3 to shuttle lactate that remains in the legs.",
+	"Mode": "E_Ride",
+	"ERGMode": "E_OFF",
+	"IsRecovery": false,
+	"Environment": "E_Outside",
+	"IsIntervals": false,
+	"FTPMode": "E_NoFTP",
+	"IsTT": false,
+	"IsTSS": false,
+	"IsIF": false,
+	"FTPMultiplier": 1,
+	"StressPoint": 0,
+	"Time": 4200,
+	"CustomTagDescription": "2",
+	"CategoryId": 9,
+	"SubcategoryId": 1,
+	"Type": "E_Normal",
+	"DisplayType": "E_byWatts",
+	"StepCount": 28,
+	"IsFavorite": false,
+	"CompletedCount": 0,
+	"WorkoutStepsArray": [
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 40,
+					"Message": "Lactate Clearance work involves performing high intensity efforts above threshold to accumulate lactate."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "Followed by a period of steady zone 3 work , where the aerobic system is able to use the accumulated lactate as fuel."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "The period above threshold will see you accumulate lactate."
+				},
+				{
+					"ID": 4,
+					"Time": 110,
+					"Message": "While the period below will give you time to clear some lactate."
+				},
+				{
+					"ID": 5,
+					"Time": 130,
+					"Message": "This will be a challenging workout. But definitely achievable by you."
+				},
+				{
+					"ID": 6,
+					"Time": 180,
+					"Message": "A nice long warmup to begin the session."
+				},
+				{
+					"ID": 7,
+					"Time": 230,
+					"Message": "Everyone can benefit from this type of training."
+				},
+				{
+					"ID": 8,
+					"Time": 300,
+					"Message": "The main set of work today consists of 2 x 12min efforts."
+				},
+				{
+					"ID": 9,
+					"Time": 320,
+					"Message": "With a good rest between the sets!"
+				},
+				{
+					"ID": 10,
+					"Time": 550,
+					"Message": "In the next phase our warmup will gradually step up the power every 2min."
+				},
+				{
+					"ID": 11,
+					"Time": 590,
+					"Message": "Into the next phase of the warmup now."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.40489101409912109,
+			"EndPower": 0.55000001192092896,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Aim to keep your cadence a little higher than normal during the warmup. Spin the gear!"
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 0.60000002384185791,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Up a step in power here. But still a very comfortable effort for you."
+				},
+				{
+					"ID": 2,
+					"Time": 100,
+					"Message": "Now we are going up into zone 3."
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 0.69999998807907104,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 45,
+					"Message": "Keep relaxed and control your breathing."
+				},
+				{
+					"ID": 2,
+					"Time": 100,
+					"Message": "Into the last step of our warmup now."
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 0.80000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 50,
+					"Message": "This is the level of intensity that you will use to clear the accumulated lactate in the main set."
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 0.89999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "We have a good rest period here."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "We want you to hit the main set nice and fresh."
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "Be sure to take some fluid onboard during these recovery periods."
+				},
+				{
+					"ID": 4,
+					"Time": 200,
+					"Message": "The main set will consist of completing a high intensity 30sec effort."
+				},
+				{
+					"ID": 5,
+					"Time": 220,
+					"Message": "Followed by 90sec at zone 3."
+				},
+				{
+					"ID": 6,
+					"Time": 240,
+					"Message": "Then 2min at a nice zone 2 aerobic level."
+				},
+				{
+					"ID": 7,
+					"Time": 260,
+					"Message": "And we repeat this 3 times to complete 1 set of work!"
+				},
+				{
+					"ID": 8,
+					"Time": 290,
+					"Message": "Start getting ready for your opening 30sec effort!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 5,
+					"Message": "Hit that target power!"
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "This is where you build the lactate."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.2000000476837158,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Now settle into a nice rhythm here."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Stay seated and spin the gear with a nice high cadence."
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "This is where you train your body to utilise the accumulated lactate."
+				},
+				{
+					"ID": 4,
+					"Time": 80,
+					"Message": "Just 10sec to go!"
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 0.89999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 90,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Great work!"
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "We keep some pressure on the pedals here."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "At this level of intensity we are able to clear lactate as well as recover a little."
+				},
+				{
+					"ID": 4,
+					"Time": 110,
+					"Message": "We go again in 10sec!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.75,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 5,
+					"Message": "Back to the high intensity effort"
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "This is where you build the lactate."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.2000000476837158,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Control your breathing and find your rhythm here."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Stay seated and spin the gear with a nice high cadence."
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "How does this effort feel compared to the 1st?"
+				},
+				{
+					"ID": 4,
+					"Time": 80,
+					"Message": "Just 10sec to go!"
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 0.89999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 90,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "That was good!"
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Keep the pressure on the pedals."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "Do you feel that you are able to fully recover during this period?"
+				},
+				{
+					"ID": 4,
+					"Time": 90,
+					"Message": "It's fine to drop your cadence a little during this period."
+				},
+				{
+					"ID": 5,
+					"Time": 110,
+					"Message": "We go again in 10sec!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.75,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 5,
+					"Message": "Back to the high intensity effort"
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "This is where you build the lactate."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.2000000476837158,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "We want a strong tempo effort from you here."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Stay seated and spin the gear with a nice high cadence."
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "This has been a fantastic block of work from you."
+				},
+				{
+					"ID": 4,
+					"Time": 80,
+					"Message": "Just 10sec to go!"
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 0.89999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 90,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 15,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Perfect! Well done."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "We can start to recover a little through this interval."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "How did each effort feel? Progressively harder? or were you recovering well?"
+				},
+				{
+					"ID": 4,
+					"Time": 110,
+					"Message": "Now we have a good recovery period before repeating the set."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.75,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 16,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "relax and grab a drink here."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "This is quality work from you."
+				},
+				{
+					"ID": 3,
+					"Time": 200,
+					"Message": "We want this next set to feel as strong as the 1st."
+				},
+				{
+					"ID": 4,
+					"Time": 290,
+					"Message": "Ready to go in 10sec!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 17,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 5,
+					"Message": "Hit that target power!"
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "This is where you build the lactate."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.2000000476837158,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 18,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Now settle into a nice rhythm here."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Stay seated and spin the gear with a nice high cadence."
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "This is where you train your body to utilise the accumulated lactate."
+				},
+				{
+					"ID": 4,
+					"Time": 80,
+					"Message": "Just 10sec to go!"
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 0.89999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 90,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 19,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Great work!"
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "We keep some pressure on the pedals here."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "At this level of intensity we are able to clear lactate as well as recover a little."
+				},
+				{
+					"ID": 4,
+					"Time": 110,
+					"Message": "We go again in 10sec!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.75,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 20,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 5,
+					"Message": "Back to the high intensity effort"
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "This is where you build the lactate."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.2000000476837158,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 21,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Control your breathing and find your rhythm here."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Stay seated and spin the gear with a nice high cadence."
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "How does this effort feel compared to the 1st?"
+				},
+				{
+					"ID": 4,
+					"Time": 80,
+					"Message": "Just 10sec to go!"
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 0.89999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 90,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 22,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "That was good!"
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Keep the pressure on the pedals."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "Do you feel that you are able to fully recover during this period?"
+				},
+				{
+					"ID": 4,
+					"Time": 90,
+					"Message": "It's fine to drop your cadence a little during this period."
+				},
+				{
+					"ID": 5,
+					"Time": 110,
+					"Message": "We go again in 10sec!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.75,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 23,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 5,
+					"Message": "Back to the high intensity effort"
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "This is where you build the lactate."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.2000000476837158,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 24,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "We want a strong tempo effort from you here."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Stay seated and spin the gear with a nice high cadence."
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "This has been a fantastic block of work from you."
+				},
+				{
+					"ID": 4,
+					"Time": 80,
+					"Message": "Just 10sec to go!"
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 0.89999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 90,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 25,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Perfect! Well done."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "We can start to recover a little through this interval."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "How did each effort feel? Progressively harder? or were you recovering well?"
+				},
+				{
+					"ID": 4,
+					"Time": 110,
+					"Message": "Now we have a good recovery period."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.75,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 26,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "That completes 2 very good sets of work."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "but we aren't finished yet!"
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "We finish the session with a steady zone 2 aerobic effort."
+				},
+				{
+					"ID": 4,
+					"Time": 170,
+					"Message": "Here we go."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 27,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "This should be a comfortable interval of work for you."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "With a bit of pressure on the pedals we are able to utilise any lactate remaining."
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "Hard enough to clear lactate. Yet low enough to promote recovery."
+				},
+				{
+					"ID": 4,
+					"Time": 200,
+					"Message": "Is your chosen cadence the same for this period as it was for the earlier zone 2 work?"
+				},
+				{
+					"ID": 5,
+					"Time": 290,
+					"Message": "That completes a very good block of work today."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.75,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 28,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Nice work from you today."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "That was a really good session from you."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "We complete the session with a nice long cool down."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_CoolDown",
+			"Power": 0,
+			"StartPower": 0.55000001192092896,
+			"EndPower": 0.34999999403953552,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		}
+	],
+	"AuthorName": "Kevin Poulton",
+	"WorkoutSteps":
+	{
+		"1":
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 40,
+					"Message": "Lactate Clearance work involves performing high intensity efforts above threshold to accumulate lactate."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "Followed by a period of steady zone 3 work , where the aerobic system is able to use the accumulated lactate as fuel."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "The period above threshold will see you accumulate lactate."
+				},
+				{
+					"ID": 4,
+					"Time": 110,
+					"Message": "While the period below will give you time to clear some lactate."
+				},
+				{
+					"ID": 5,
+					"Time": 130,
+					"Message": "This will be a challenging workout. But definitely achievable by you."
+				},
+				{
+					"ID": 6,
+					"Time": 180,
+					"Message": "A nice long warmup to begin the session."
+				},
+				{
+					"ID": 7,
+					"Time": 230,
+					"Message": "Everyone can benefit from this type of training."
+				},
+				{
+					"ID": 8,
+					"Time": 300,
+					"Message": "The main set of work today consists of 2 x 12min efforts."
+				},
+				{
+					"ID": 9,
+					"Time": 320,
+					"Message": "With a good rest between the sets!"
+				},
+				{
+					"ID": 10,
+					"Time": 550,
+					"Message": "In the next phase our warmup will gradually step up the power every 2min."
+				},
+				{
+					"ID": 11,
+					"Time": 590,
+					"Message": "Into the next phase of the warmup now."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.40489101409912109,
+			"EndPower": 0.55000001192092896,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"2":
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Aim to keep your cadence a little higher than normal during the warmup. Spin the gear!"
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 0.60000002384185791,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"3":
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Up a step in power here. But still a very comfortable effort for you."
+				},
+				{
+					"ID": 2,
+					"Time": 100,
+					"Message": "Now we are going up into zone 3."
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 0.69999998807907104,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"4":
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 45,
+					"Message": "Keep relaxed and control your breathing."
+				},
+				{
+					"ID": 2,
+					"Time": 100,
+					"Message": "Into the last step of our warmup now."
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 0.80000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"5":
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 50,
+					"Message": "This is the level of intensity that you will use to clear the accumulated lactate in the main set."
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 0.89999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"6":
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "We have a good rest period here."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "We want you to hit the main set nice and fresh."
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "Be sure to take some fluid onboard during these recovery periods."
+				},
+				{
+					"ID": 4,
+					"Time": 200,
+					"Message": "The main set will consist of completing a high intensity 30sec effort."
+				},
+				{
+					"ID": 5,
+					"Time": 220,
+					"Message": "Followed by 90sec at zone 3."
+				},
+				{
+					"ID": 6,
+					"Time": 240,
+					"Message": "Then 2min at a nice zone 2 aerobic level."
+				},
+				{
+					"ID": 7,
+					"Time": 260,
+					"Message": "And we repeat this 3 times to complete 1 set of work!"
+				},
+				{
+					"ID": 8,
+					"Time": 290,
+					"Message": "Start getting ready for your opening 30sec effort!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"7":
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 5,
+					"Message": "Hit that target power!"
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "This is where you build the lactate."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.2000000476837158,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"8":
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Now settle into a nice rhythm here."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Stay seated and spin the gear with a nice high cadence."
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "This is where you train your body to utilise the accumulated lactate."
+				},
+				{
+					"ID": 4,
+					"Time": 80,
+					"Message": "Just 10sec to go!"
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 0.89999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 90,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"9":
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Great work!"
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "We keep some pressure on the pedals here."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "At this level of intensity we are able to clear lactate as well as recover a little."
+				},
+				{
+					"ID": 4,
+					"Time": 110,
+					"Message": "We go again in 10sec!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.75,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"10":
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 5,
+					"Message": "Back to the high intensity effort"
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "This is where you build the lactate."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.2000000476837158,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"11":
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Control your breathing and find your rhythm here."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Stay seated and spin the gear with a nice high cadence."
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "How does this effort feel compared to the 1st?"
+				},
+				{
+					"ID": 4,
+					"Time": 80,
+					"Message": "Just 10sec to go!"
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 0.89999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 90,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"12":
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "That was good!"
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Keep the pressure on the pedals."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "Do you feel that you are able to fully recover during this period?"
+				},
+				{
+					"ID": 4,
+					"Time": 90,
+					"Message": "It's fine to drop your cadence a little during this period."
+				},
+				{
+					"ID": 5,
+					"Time": 110,
+					"Message": "We go again in 10sec!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.75,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"13":
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 5,
+					"Message": "Back to the high intensity effort"
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "This is where you build the lactate."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.2000000476837158,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"14":
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "We want a strong tempo effort from you here."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Stay seated and spin the gear with a nice high cadence."
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "This has been a fantastic block of work from you."
+				},
+				{
+					"ID": 4,
+					"Time": 80,
+					"Message": "Just 10sec to go!"
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 0.89999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 90,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"15":
+		{
+			"ID": 15,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Perfect! Well done."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "We can start to recover a little through this interval."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "How did each effort feel? Progressively harder? or were you recovering well?"
+				},
+				{
+					"ID": 4,
+					"Time": 110,
+					"Message": "Now we have a good recovery period before repeating the set."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.75,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"16":
+		{
+			"ID": 16,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "relax and grab a drink here."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "This is quality work from you."
+				},
+				{
+					"ID": 3,
+					"Time": 200,
+					"Message": "We want this next set to feel as strong as the 1st."
+				},
+				{
+					"ID": 4,
+					"Time": 290,
+					"Message": "Ready to go in 10sec!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"17":
+		{
+			"ID": 17,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 5,
+					"Message": "Hit that target power!"
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "This is where you build the lactate."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.2000000476837158,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"18":
+		{
+			"ID": 18,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Now settle into a nice rhythm here."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Stay seated and spin the gear with a nice high cadence."
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "This is where you train your body to utilise the accumulated lactate."
+				},
+				{
+					"ID": 4,
+					"Time": 80,
+					"Message": "Just 10sec to go!"
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 0.89999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 90,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"19":
+		{
+			"ID": 19,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Great work!"
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "We keep some pressure on the pedals here."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "At this level of intensity we are able to clear lactate as well as recover a little."
+				},
+				{
+					"ID": 4,
+					"Time": 110,
+					"Message": "We go again in 10sec!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.75,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"20":
+		{
+			"ID": 20,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 5,
+					"Message": "Back to the high intensity effort"
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "This is where you build the lactate."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.2000000476837158,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"21":
+		{
+			"ID": 21,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Control your breathing and find your rhythm here."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Stay seated and spin the gear with a nice high cadence."
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "How does this effort feel compared to the 1st?"
+				},
+				{
+					"ID": 4,
+					"Time": 80,
+					"Message": "Just 10sec to go!"
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 0.89999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 90,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"22":
+		{
+			"ID": 22,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "That was good!"
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Keep the pressure on the pedals."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "Do you feel that you are able to fully recover during this period?"
+				},
+				{
+					"ID": 4,
+					"Time": 90,
+					"Message": "It's fine to drop your cadence a little during this period."
+				},
+				{
+					"ID": 5,
+					"Time": 110,
+					"Message": "We go again in 10sec!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.75,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"23":
+		{
+			"ID": 23,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 5,
+					"Message": "Back to the high intensity effort"
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "This is where you build the lactate."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.2000000476837158,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"24":
+		{
+			"ID": 24,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "We want a strong tempo effort from you here."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Stay seated and spin the gear with a nice high cadence."
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "This has been a fantastic block of work from you."
+				},
+				{
+					"ID": 4,
+					"Time": 80,
+					"Message": "Just 10sec to go!"
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 0.89999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 90,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"25":
+		{
+			"ID": 25,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Perfect! Well done."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "We can start to recover a little through this interval."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "How did each effort feel? Progressively harder? or were you recovering well?"
+				},
+				{
+					"ID": 4,
+					"Time": 110,
+					"Message": "Now we have a good recovery period."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.75,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"26":
+		{
+			"ID": 26,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "That completes 2 very good sets of work."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "but we aren't finished yet!"
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "We finish the session with a steady zone 2 aerobic effort."
+				},
+				{
+					"ID": 4,
+					"Time": 170,
+					"Message": "Here we go."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"27":
+		{
+			"ID": 27,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "This should be a comfortable interval of work for you."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "With a bit of pressure on the pedals we are able to utilise any lactate remaining."
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "Hard enough to clear lactate. Yet low enough to promote recovery."
+				},
+				{
+					"ID": 4,
+					"Time": 200,
+					"Message": "Is your chosen cadence the same for this period as it was for the earlier zone 2 work?"
+				},
+				{
+					"ID": 5,
+					"Time": 290,
+					"Message": "That completes a very good block of work today."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.75,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"28":
+		{
+			"ID": 28,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Nice work from you today."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "That was a really good session from you."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "We complete the session with a nice long cool down."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_CoolDown",
+			"Power": 0,
+			"StartPower": 0.55000001192092896,
+			"EndPower": 0.34999999403953552,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		}
+	},
+	"WorkoutstepsTMap": [],
+	"WokoutAssociationId": 0,
+	"IF": 0.75351870059967041,
+	"TSS": 65,
+	"KJ": 450.21481323242188,
+	"IsVODAvailable": false,
+	"ScheduledDate": ""
+}

@@ -1,0 +1,2023 @@
+{
+	"ID": 299,
+	"Name": "Low Cadence Power",
+	"Description": "The first targeted session of the Early Base Phase of this Climb Focus Program. The aim is to introduce you to some intensity and cadences typically experienced when climbing. \n\nWe will talk you through the intervals, explaining the rationale of the session and how you can begin to become a better climber!",
+	"Mode": "E_Ride",
+	"ERGMode": "E_OFF",
+	"IsRecovery": false,
+	"Environment": "E_Outside",
+	"IsIntervals": false,
+	"FTPMode": "E_NoFTP",
+	"IsTT": false,
+	"IsTSS": false,
+	"IsIF": false,
+	"FTPMultiplier": 1,
+	"StressPoint": 0,
+	"Time": 3360,
+	"CustomTagDescription": "2",
+	"CategoryId": 7,
+	"SubcategoryId": 1,
+	"Type": "E_Normal",
+	"DisplayType": "E_byWatts",
+	"StepCount": 11,
+	"IsFavorite": false,
+	"CompletedCount": 0,
+	"WorkoutStepsArray": [
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Starting with a progressive Warm Up"
+				},
+				{
+					"ID": 2,
+					"Time": 10,
+					"Message": "Going through the zones"
+				},
+				{
+					"ID": 3,
+					"Time": 20,
+					"Message": "This is a short session..."
+				},
+				{
+					"ID": 4,
+					"Time": 30,
+					"Message": "But one that we will build on in the coming weeks."
+				},
+				{
+					"ID": 5,
+					"Time": 40,
+					"Message": "Time in the Zone is important"
+				},
+				{
+					"ID": 6,
+					"Time": 50,
+					"Message": "Whilst sometimes it can feel monotonous"
+				},
+				{
+					"ID": 7,
+					"Time": 60,
+					"Message": "By understanding the reasons why"
+				},
+				{
+					"ID": 8,
+					"Time": 70,
+					"Message": "And How..."
+				},
+				{
+					"ID": 9,
+					"Time": 80,
+					"Message": "Sessions such as this one"
+				},
+				{
+					"ID": 10,
+					"Time": 90,
+					"Message": "Will make you a better climber"
+				},
+				{
+					"ID": 11,
+					"Time": 100,
+					"Message": "Will make the time pass more quickly!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.44999998807907104,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Progressing through the zones,"
+				},
+				{
+					"ID": 2,
+					"Time": 10,
+					"Message": "To ensure you are prepared for the session to come."
+				},
+				{
+					"ID": 3,
+					"Time": 20,
+					"Message": "Throughout this plan you will experience different types of warm ups"
+				},
+				{
+					"ID": 4,
+					"Time": 30,
+					"Message": "Some are stepped like this"
+				},
+				{
+					"ID": 5,
+					"Time": 40,
+					"Message": "Some continuous"
+				},
+				{
+					"ID": 6,
+					"Time": 50,
+					"Message": "Some include hard efforts"
+				},
+				{
+					"ID": 7,
+					"Time": 60,
+					"Message": "And some are very short"
+				},
+				{
+					"ID": 8,
+					"Time": 90,
+					"Message": "Each one is designed to prime you for the session ahead"
+				},
+				{
+					"ID": 9,
+					"Time": 110,
+					"Message": "Try and identify throughout this plan..."
+				},
+				{
+					"ID": 10,
+					"Time": 120,
+					"Message": "...Which type of warm up you feel best from"
+				},
+				{
+					"ID": 11,
+					"Time": 130,
+					"Message": "You can refine this and use it for future races"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "This part of the warm up is a taste of what is to come."
+				},
+				{
+					"ID": 2,
+					"Time": 10,
+					"Message": "Low cadence here please!"
+				},
+				{
+					"ID": 3,
+					"Time": 20,
+					"Message": "Use your gears to modulate the power"
+				},
+				{
+					"ID": 4,
+					"Time": 30,
+					"Message": "The resistance of the trainer will increase"
+				},
+				{
+					"ID": 5,
+					"Time": 40,
+					"Message": "Keep a smooth pedalling action"
+				}
+			],
+			"Rpm": 75,
+			"StepType": "E_Normal",
+			"Power": 0.76999998092651367,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "This effort is to ensure you kick-start your oxygen carrying capacity and utilisation."
+				},
+				{
+					"ID": 2,
+					"Time": 10,
+					"Message": "Priming this system now..."
+				},
+				{
+					"ID": 3,
+					"Time": 20,
+					"Message": "...Will make it easier later"
+				},
+				{
+					"ID": 4,
+					"Time": 30,
+					"Message": "You will have a quicker uptake of oxygen"
+				},
+				{
+					"ID": 5,
+					"Time": 40,
+					"Message": "And be able to produce more power, for longer"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.85000002384185791,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "3 minutes easy ahead of the main session."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": " Make sure you have a drink at this point if you have not done so already. "
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "Spin the legs freely now"
+				},
+				{
+					"ID": 4,
+					"Time": 90,
+					"Message": "You will spend a lot of time at low cadences today"
+				},
+				{
+					"ID": 5,
+					"Time": 120,
+					"Message": "So when possible, bring up the rpms to above 90"
+				},
+				{
+					"ID": 6,
+					"Time": 130,
+					"Message": "The first effort will begin shortly"
+				},
+				{
+					"ID": 7,
+					"Time": 140,
+					"Message": "We start at 70 rpm"
+				},
+				{
+					"ID": 8,
+					"Time": 170,
+					"Message": "Start to reduce the cadence now"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "The efforts should feel tough..."
+				},
+				{
+					"ID": 2,
+					"Time": 10,
+					"Message": "...But sustainable"
+				},
+				{
+					"ID": 3,
+					"Time": 20,
+					"Message": " with the first effort perhaps being the most difficult..."
+				},
+				{
+					"ID": 4,
+					"Time": 30,
+					"Message": "...as it will come as a bit of a shock to the system"
+				},
+				{
+					"ID": 5,
+					"Time": 40,
+					"Message": "Keep the power consistent and cadence smooth. "
+				},
+				{
+					"ID": 6,
+					"Time": 50,
+					"Message": "The power should be below your FTP,"
+				},
+				{
+					"ID": 7,
+					"Time": 60,
+					"Message": "But you should feel as though you are struggling to maintain the effort,"
+				},
+				{
+					"ID": 8,
+					"Time": 70,
+					"Message": "especially in the final few minutes of each interval."
+				},
+				{
+					"ID": 9,
+					"Time": 180,
+					"Message": "These sustained, low cadence efforts..."
+				},
+				{
+					"ID": 10,
+					"Time": 190,
+					"Message": "...Simulate climbing"
+				},
+				{
+					"ID": 11,
+					"Time": 200,
+					"Message": "Typically completed at lower cadences than you would ride on the flat"
+				},
+				{
+					"ID": 12,
+					"Time": 210,
+					"Message": "Why is this..."
+				},
+				{
+					"ID": 13,
+					"Time": 220,
+					"Message": "...It could be a number of reasons,"
+				},
+				{
+					"ID": 14,
+					"Time": 230,
+					"Message": "Typically the gradient, gravity and your weight acting against you"
+				},
+				{
+					"ID": 15,
+					"Time": 240,
+					"Message": "Often you run out of gears"
+				},
+				{
+					"ID": 16,
+					"Time": 250,
+					"Message": "And have to grind your way up"
+				},
+				{
+					"ID": 17,
+					"Time": 260,
+					"Message": "Riding lower cadences is not necessarily a bad thing"
+				},
+				{
+					"ID": 18,
+					"Time": 270,
+					"Message": "But it is important to train in a range that you eventually will ride the climbs at"
+				},
+				{
+					"ID": 19,
+					"Time": 280,
+					"Message": "As you will train this"
+				},
+				{
+					"ID": 20,
+					"Time": 290,
+					"Message": "And become more efficient at this cadence range"
+				},
+				{
+					"ID": 21,
+					"Time": 400,
+					"Message": "Throughout today's session, we will ride at slightly different cadences"
+				},
+				{
+					"ID": 22,
+					"Time": 410,
+					"Message": "But always with the same power"
+				},
+				{
+					"ID": 23,
+					"Time": 420,
+					"Message": "You might notice that you will have different Heart Rates in each interval"
+				},
+				{
+					"ID": 24,
+					"Time": 430,
+					"Message": "This could be because of the accumulated effort..."
+				},
+				{
+					"ID": 25,
+					"Time": 440,
+					"Message": "Or even from the different cadences"
+				},
+				{
+					"ID": 26,
+					"Time": 450,
+					"Message": "Typically with a higher cadence, you will have a slightly higher HR..."
+				},
+				{
+					"ID": 27,
+					"Time": 460,
+					"Message": "...For the same power"
+				},
+				{
+					"ID": 28,
+					"Time": 470,
+					"Message": "Especially as we are in the early stage of this program..."
+				},
+				{
+					"ID": 29,
+					"Time": 480,
+					"Message": "You might experience quite large differences"
+				},
+				{
+					"ID": 30,
+					"Time": 550,
+					"Message": "Almost at the end of the first block"
+				},
+				{
+					"ID": 31,
+					"Time": 560,
+					"Message": "Keep going right to the last second"
+				}
+			],
+			"Rpm": 70,
+			"StepType": "E_Normal",
+			"Power": 0.76999998092651367,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Bring your cadence back up to 90+ rpm. "
+				},
+				{
+					"ID": 2,
+					"Time": 10,
+					"Message": "Change your gears to a lighter gear initially"
+				},
+				{
+					"ID": 3,
+					"Time": 20,
+					"Message": "This will help bring the cadence up whilst keeping the power low"
+				},
+				{
+					"ID": 4,
+					"Time": 30,
+					"Message": "Allowing you to recover"
+				},
+				{
+					"ID": 5,
+					"Time": 40,
+					"Message": "Take a drink"
+				},
+				{
+					"ID": 6,
+					"Time": 50,
+					"Message": "and, or a bite to eat if you can"
+				},
+				{
+					"ID": 7,
+					"Time": 190,
+					"Message": "The next interval will be completed 5 rpm lower than the last"
+				},
+				{
+					"ID": 8,
+					"Time": 200,
+					"Message": "Only 5..."
+				},
+				{
+					"ID": 9,
+					"Time": 210,
+					"Message": "...But you may notice a large difference"
+				},
+				{
+					"ID": 10,
+					"Time": 220,
+					"Message": "Try and focus on keeping the cadence at 65rpm"
+				},
+				{
+					"ID": 11,
+					"Time": 230,
+					"Message": "Here we go..."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Ok, here we go again"
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "You should be hitting your stride now"
+				},
+				{
+					"ID": 3,
+					"Time": 40,
+					"Message": "Slightly lower rpm than the last interval"
+				},
+				{
+					"ID": 4,
+					"Time": 60,
+					"Message": "But a similar feeling"
+				},
+				{
+					"ID": 5,
+					"Time": 80,
+					"Message": "Try and remain seated throughout the interval"
+				},
+				{
+					"ID": 6,
+					"Time": 100,
+					"Message": "Throughout this training plan, we will alternate with seated and standing"
+				},
+				{
+					"ID": 7,
+					"Time": 120,
+					"Message": "But for today, we try to remain seated"
+				},
+				{
+					"ID": 8,
+					"Time": 140,
+					"Message": "Hold a solid position on the bicycle"
+				},
+				{
+					"ID": 9,
+					"Time": 160,
+					"Message": "Lock your shoulders, lower back and let the big muscle groups do the work"
+				},
+				{
+					"ID": 10,
+					"Time": 180,
+					"Message": "Your Glutes,"
+				},
+				{
+					"ID": 11,
+					"Time": 200,
+					"Message": "Hamstrings"
+				},
+				{
+					"ID": 12,
+					"Time": 220,
+					"Message": "Quadriceps"
+				},
+				{
+					"ID": 13,
+					"Time": 240,
+					"Message": "And lower back"
+				},
+				{
+					"ID": 14,
+					"Time": 260,
+					"Message": "All contributing "
+				},
+				{
+					"ID": 15,
+					"Time": 300,
+					"Message": "One reason we are staying seated today"
+				},
+				{
+					"ID": 16,
+					"Time": 310,
+					"Message": "Is that studies have shown..."
+				},
+				{
+					"ID": 17,
+					"Time": 320,
+					"Message": "..at power less than 75 percent..."
+				},
+				{
+					"ID": 18,
+					"Time": 330,
+					"Message": "...of VO2max your economy drops"
+				},
+				{
+					"ID": 19,
+					"Time": 340,
+					"Message": "This is likely down to the upper body..."
+				},
+				{
+					"ID": 20,
+					"Time": 350,
+					"Message": "...contributing greatly when out of the saddle"
+				},
+				{
+					"ID": 21,
+					"Time": 360,
+					"Message": "This is something we want to train..."
+				},
+				{
+					"ID": 22,
+					"Time": 370,
+					"Message": "To limit the negative effects of this"
+				},
+				{
+					"ID": 23,
+					"Time": 380,
+					"Message": "But at this early stage of the training plan"
+				},
+				{
+					"ID": 24,
+					"Time": 390,
+					"Message": "The focus is on improving your muscular strength"
+				},
+				{
+					"ID": 25,
+					"Time": 400,
+					"Message": "And efficiency during the effort, seated."
+				}
+			],
+			"Rpm": 65,
+			"StepType": "E_Normal",
+			"Power": 0.76999998092651367,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Bring your cadence back up to 90+ rpm. "
+				},
+				{
+					"ID": 2,
+					"Time": 10,
+					"Message": "Change your gears to a lighter gear initially"
+				},
+				{
+					"ID": 3,
+					"Time": 20,
+					"Message": "This will help bring the cadence up whilst keeping the power low"
+				},
+				{
+					"ID": 4,
+					"Time": 30,
+					"Message": "Allowing you to recover"
+				},
+				{
+					"ID": 5,
+					"Time": 40,
+					"Message": "Take a drink"
+				},
+				{
+					"ID": 6,
+					"Time": 50,
+					"Message": "and, or a bite to eat if you can"
+				},
+				{
+					"ID": 7,
+					"Time": 190,
+					"Message": "The next interval will be completed 5 rpm lower than the last"
+				},
+				{
+					"ID": 8,
+					"Time": 200,
+					"Message": "So 60 rpm compared to 70 of the first interval"
+				},
+				{
+					"ID": 9,
+					"Time": 210,
+					"Message": "...But you may notice a large difference"
+				},
+				{
+					"ID": 10,
+					"Time": 220,
+					"Message": "Try and focus on keeping the cadence at 60rpm"
+				},
+				{
+					"ID": 11,
+					"Time": 230,
+					"Message": "Here we go..."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Last Interval of the day"
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "The legs should be feeling it by now"
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "Check your Heart Rate..."
+				},
+				{
+					"ID": 4,
+					"Time": 70,
+					"Message": "How does it compare to the previous two intervals"
+				},
+				{
+					"ID": 5,
+					"Time": 80,
+					"Message": "As we progress with this session in the coming weeks..."
+				},
+				{
+					"ID": 6,
+					"Time": 90,
+					"Message": "look to see how your HR responds"
+				},
+				{
+					"ID": 7,
+					"Time": 100,
+					"Message": "Typically I would expect a lower HR across all intervals"
+				},
+				{
+					"ID": 8,
+					"Time": 110,
+					"Message": "AND a more consistent HR from 1 to 3"
+				},
+				{
+					"ID": 9,
+					"Time": 260,
+					"Message": "What about your perception of effort?"
+				},
+				{
+					"ID": 10,
+					"Time": 270,
+					"Message": "How does this effort compare to the first interval?"
+				},
+				{
+					"ID": 11,
+					"Time": 280,
+					"Message": "Easier"
+				},
+				{
+					"ID": 12,
+					"Time": 290,
+					"Message": "More difficult"
+				},
+				{
+					"ID": 13,
+					"Time": 300,
+					"Message": "The same"
+				},
+				{
+					"ID": 14,
+					"Time": 310,
+					"Message": "I would expect at this early stage of the plan"
+				},
+				{
+					"ID": 15,
+					"Time": 320,
+					"Message": "That you are suffering more now,"
+				},
+				{
+					"ID": 16,
+					"Time": 330,
+					"Message": "Than you were in the first interval"
+				},
+				{
+					"ID": 17,
+					"Time": 340,
+					"Message": "But also..."
+				},
+				{
+					"ID": 18,
+					"Time": 350,
+					"Message": "As we progress with this session..."
+				},
+				{
+					"ID": 19,
+					"Time": 360,
+					"Message": "Note if your RPE..."
+				},
+				{
+					"ID": 20,
+					"Time": 370,
+					"Message": "...that stands for..."
+				},
+				{
+					"ID": 21,
+					"Time": 380,
+					"Message": "...Rating of Perceived Effort"
+				},
+				{
+					"ID": 22,
+					"Time": 390,
+					"Message": "How does it change"
+				},
+				{
+					"ID": 23,
+					"Time": 400,
+					"Message": "Think of a scale of 1 to 10"
+				},
+				{
+					"ID": 24,
+					"Time": 410,
+					"Message": "1 being the easiest possible"
+				},
+				{
+					"ID": 25,
+					"Time": 420,
+					"Message": "Walking to the bicycle, for example"
+				},
+				{
+					"ID": 26,
+					"Time": 430,
+					"Message": "and 10 being the hardest you have ever ridden"
+				},
+				{
+					"ID": 27,
+					"Time": 440,
+					"Message": "What are you now"
+				},
+				{
+					"ID": 28,
+					"Time": 450,
+					"Message": "and how does it compare to the first interval"
+				},
+				{
+					"ID": 29,
+					"Time": 500,
+					"Message": "10 minutes can feel like a long time at a low cadence"
+				},
+				{
+					"ID": 30,
+					"Time": 510,
+					"Message": "but picture yourself on a climb"
+				},
+				{
+					"ID": 31,
+					"Time": 520,
+					"Message": "this is part of the journey towards conquering that climb"
+				},
+				{
+					"ID": 32,
+					"Time": 550,
+					"Message": "Nearly there!"
+				}
+			],
+			"Rpm": 60,
+			"StepType": "E_Normal",
+			"Power": 0.76999998092651367,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Great job!"
+				},
+				{
+					"ID": 2,
+					"Time": 10,
+					"Message": "Spin easy for the next few minutes"
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "In the coming weeks we will progress this session"
+				},
+				{
+					"ID": 4,
+					"Time": 70,
+					"Message": "Sometimes we will increase the power"
+				},
+				{
+					"ID": 5,
+					"Time": 80,
+					"Message": "Sometimes we will increase the duration"
+				},
+				{
+					"ID": 6,
+					"Time": 90,
+					"Message": "seated vs standing"
+				},
+				{
+					"ID": 7,
+					"Time": 100,
+					"Message": "different cadences"
+				},
+				{
+					"ID": 8,
+					"Time": 110,
+					"Message": "All designed to improve your performance"
+				},
+				{
+					"ID": 9,
+					"Time": 120,
+					"Message": "All designed to improve your climbing"
+				},
+				{
+					"ID": 10,
+					"Time": 200,
+					"Message": "Great job!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		}
+	],
+	"AuthorName": "Elliot Lipski",
+	"WorkoutSteps":
+	{
+		"1":
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Starting with a progressive Warm Up"
+				},
+				{
+					"ID": 2,
+					"Time": 10,
+					"Message": "Going through the zones"
+				},
+				{
+					"ID": 3,
+					"Time": 20,
+					"Message": "This is a short session..."
+				},
+				{
+					"ID": 4,
+					"Time": 30,
+					"Message": "But one that we will build on in the coming weeks."
+				},
+				{
+					"ID": 5,
+					"Time": 40,
+					"Message": "Time in the Zone is important"
+				},
+				{
+					"ID": 6,
+					"Time": 50,
+					"Message": "Whilst sometimes it can feel monotonous"
+				},
+				{
+					"ID": 7,
+					"Time": 60,
+					"Message": "By understanding the reasons why"
+				},
+				{
+					"ID": 8,
+					"Time": 70,
+					"Message": "And How..."
+				},
+				{
+					"ID": 9,
+					"Time": 80,
+					"Message": "Sessions such as this one"
+				},
+				{
+					"ID": 10,
+					"Time": 90,
+					"Message": "Will make you a better climber"
+				},
+				{
+					"ID": 11,
+					"Time": 100,
+					"Message": "Will make the time pass more quickly!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.44999998807907104,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"2":
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Progressing through the zones,"
+				},
+				{
+					"ID": 2,
+					"Time": 10,
+					"Message": "To ensure you are prepared for the session to come."
+				},
+				{
+					"ID": 3,
+					"Time": 20,
+					"Message": "Throughout this plan you will experience different types of warm ups"
+				},
+				{
+					"ID": 4,
+					"Time": 30,
+					"Message": "Some are stepped like this"
+				},
+				{
+					"ID": 5,
+					"Time": 40,
+					"Message": "Some continuous"
+				},
+				{
+					"ID": 6,
+					"Time": 50,
+					"Message": "Some include hard efforts"
+				},
+				{
+					"ID": 7,
+					"Time": 60,
+					"Message": "And some are very short"
+				},
+				{
+					"ID": 8,
+					"Time": 90,
+					"Message": "Each one is designed to prime you for the session ahead"
+				},
+				{
+					"ID": 9,
+					"Time": 110,
+					"Message": "Try and identify throughout this plan..."
+				},
+				{
+					"ID": 10,
+					"Time": 120,
+					"Message": "...Which type of warm up you feel best from"
+				},
+				{
+					"ID": 11,
+					"Time": 130,
+					"Message": "You can refine this and use it for future races"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"3":
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "This part of the warm up is a taste of what is to come."
+				},
+				{
+					"ID": 2,
+					"Time": 10,
+					"Message": "Low cadence here please!"
+				},
+				{
+					"ID": 3,
+					"Time": 20,
+					"Message": "Use your gears to modulate the power"
+				},
+				{
+					"ID": 4,
+					"Time": 30,
+					"Message": "The resistance of the trainer will increase"
+				},
+				{
+					"ID": 5,
+					"Time": 40,
+					"Message": "Keep a smooth pedalling action"
+				}
+			],
+			"Rpm": 75,
+			"StepType": "E_Normal",
+			"Power": 0.76999998092651367,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"4":
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "This effort is to ensure you kick-start your oxygen carrying capacity and utilisation."
+				},
+				{
+					"ID": 2,
+					"Time": 10,
+					"Message": "Priming this system now..."
+				},
+				{
+					"ID": 3,
+					"Time": 20,
+					"Message": "...Will make it easier later"
+				},
+				{
+					"ID": 4,
+					"Time": 30,
+					"Message": "You will have a quicker uptake of oxygen"
+				},
+				{
+					"ID": 5,
+					"Time": 40,
+					"Message": "And be able to produce more power, for longer"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.85000002384185791,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"5":
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "3 minutes easy ahead of the main session."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": " Make sure you have a drink at this point if you have not done so already. "
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "Spin the legs freely now"
+				},
+				{
+					"ID": 4,
+					"Time": 90,
+					"Message": "You will spend a lot of time at low cadences today"
+				},
+				{
+					"ID": 5,
+					"Time": 120,
+					"Message": "So when possible, bring up the rpms to above 90"
+				},
+				{
+					"ID": 6,
+					"Time": 130,
+					"Message": "The first effort will begin shortly"
+				},
+				{
+					"ID": 7,
+					"Time": 140,
+					"Message": "We start at 70 rpm"
+				},
+				{
+					"ID": 8,
+					"Time": 170,
+					"Message": "Start to reduce the cadence now"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"6":
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "The efforts should feel tough..."
+				},
+				{
+					"ID": 2,
+					"Time": 10,
+					"Message": "...But sustainable"
+				},
+				{
+					"ID": 3,
+					"Time": 20,
+					"Message": " with the first effort perhaps being the most difficult..."
+				},
+				{
+					"ID": 4,
+					"Time": 30,
+					"Message": "...as it will come as a bit of a shock to the system"
+				},
+				{
+					"ID": 5,
+					"Time": 40,
+					"Message": "Keep the power consistent and cadence smooth. "
+				},
+				{
+					"ID": 6,
+					"Time": 50,
+					"Message": "The power should be below your FTP,"
+				},
+				{
+					"ID": 7,
+					"Time": 60,
+					"Message": "But you should feel as though you are struggling to maintain the effort,"
+				},
+				{
+					"ID": 8,
+					"Time": 70,
+					"Message": "especially in the final few minutes of each interval."
+				},
+				{
+					"ID": 9,
+					"Time": 180,
+					"Message": "These sustained, low cadence efforts..."
+				},
+				{
+					"ID": 10,
+					"Time": 190,
+					"Message": "...Simulate climbing"
+				},
+				{
+					"ID": 11,
+					"Time": 200,
+					"Message": "Typically completed at lower cadences than you would ride on the flat"
+				},
+				{
+					"ID": 12,
+					"Time": 210,
+					"Message": "Why is this..."
+				},
+				{
+					"ID": 13,
+					"Time": 220,
+					"Message": "...It could be a number of reasons,"
+				},
+				{
+					"ID": 14,
+					"Time": 230,
+					"Message": "Typically the gradient, gravity and your weight acting against you"
+				},
+				{
+					"ID": 15,
+					"Time": 240,
+					"Message": "Often you run out of gears"
+				},
+				{
+					"ID": 16,
+					"Time": 250,
+					"Message": "And have to grind your way up"
+				},
+				{
+					"ID": 17,
+					"Time": 260,
+					"Message": "Riding lower cadences is not necessarily a bad thing"
+				},
+				{
+					"ID": 18,
+					"Time": 270,
+					"Message": "But it is important to train in a range that you eventually will ride the climbs at"
+				},
+				{
+					"ID": 19,
+					"Time": 280,
+					"Message": "As you will train this"
+				},
+				{
+					"ID": 20,
+					"Time": 290,
+					"Message": "And become more efficient at this cadence range"
+				},
+				{
+					"ID": 21,
+					"Time": 400,
+					"Message": "Throughout today's session, we will ride at slightly different cadences"
+				},
+				{
+					"ID": 22,
+					"Time": 410,
+					"Message": "But always with the same power"
+				},
+				{
+					"ID": 23,
+					"Time": 420,
+					"Message": "You might notice that you will have different Heart Rates in each interval"
+				},
+				{
+					"ID": 24,
+					"Time": 430,
+					"Message": "This could be because of the accumulated effort..."
+				},
+				{
+					"ID": 25,
+					"Time": 440,
+					"Message": "Or even from the different cadences"
+				},
+				{
+					"ID": 26,
+					"Time": 450,
+					"Message": "Typically with a higher cadence, you will have a slightly higher HR..."
+				},
+				{
+					"ID": 27,
+					"Time": 460,
+					"Message": "...For the same power"
+				},
+				{
+					"ID": 28,
+					"Time": 470,
+					"Message": "Especially as we are in the early stage of this program..."
+				},
+				{
+					"ID": 29,
+					"Time": 480,
+					"Message": "You might experience quite large differences"
+				},
+				{
+					"ID": 30,
+					"Time": 550,
+					"Message": "Almost at the end of the first block"
+				},
+				{
+					"ID": 31,
+					"Time": 560,
+					"Message": "Keep going right to the last second"
+				}
+			],
+			"Rpm": 70,
+			"StepType": "E_Normal",
+			"Power": 0.76999998092651367,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"7":
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Bring your cadence back up to 90+ rpm. "
+				},
+				{
+					"ID": 2,
+					"Time": 10,
+					"Message": "Change your gears to a lighter gear initially"
+				},
+				{
+					"ID": 3,
+					"Time": 20,
+					"Message": "This will help bring the cadence up whilst keeping the power low"
+				},
+				{
+					"ID": 4,
+					"Time": 30,
+					"Message": "Allowing you to recover"
+				},
+				{
+					"ID": 5,
+					"Time": 40,
+					"Message": "Take a drink"
+				},
+				{
+					"ID": 6,
+					"Time": 50,
+					"Message": "and, or a bite to eat if you can"
+				},
+				{
+					"ID": 7,
+					"Time": 190,
+					"Message": "The next interval will be completed 5 rpm lower than the last"
+				},
+				{
+					"ID": 8,
+					"Time": 200,
+					"Message": "Only 5..."
+				},
+				{
+					"ID": 9,
+					"Time": 210,
+					"Message": "...But you may notice a large difference"
+				},
+				{
+					"ID": 10,
+					"Time": 220,
+					"Message": "Try and focus on keeping the cadence at 65rpm"
+				},
+				{
+					"ID": 11,
+					"Time": 230,
+					"Message": "Here we go..."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"8":
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Ok, here we go again"
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "You should be hitting your stride now"
+				},
+				{
+					"ID": 3,
+					"Time": 40,
+					"Message": "Slightly lower rpm than the last interval"
+				},
+				{
+					"ID": 4,
+					"Time": 60,
+					"Message": "But a similar feeling"
+				},
+				{
+					"ID": 5,
+					"Time": 80,
+					"Message": "Try and remain seated throughout the interval"
+				},
+				{
+					"ID": 6,
+					"Time": 100,
+					"Message": "Throughout this training plan, we will alternate with seated and standing"
+				},
+				{
+					"ID": 7,
+					"Time": 120,
+					"Message": "But for today, we try to remain seated"
+				},
+				{
+					"ID": 8,
+					"Time": 140,
+					"Message": "Hold a solid position on the bicycle"
+				},
+				{
+					"ID": 9,
+					"Time": 160,
+					"Message": "Lock your shoulders, lower back and let the big muscle groups do the work"
+				},
+				{
+					"ID": 10,
+					"Time": 180,
+					"Message": "Your Glutes,"
+				},
+				{
+					"ID": 11,
+					"Time": 200,
+					"Message": "Hamstrings"
+				},
+				{
+					"ID": 12,
+					"Time": 220,
+					"Message": "Quadriceps"
+				},
+				{
+					"ID": 13,
+					"Time": 240,
+					"Message": "And lower back"
+				},
+				{
+					"ID": 14,
+					"Time": 260,
+					"Message": "All contributing "
+				},
+				{
+					"ID": 15,
+					"Time": 300,
+					"Message": "One reason we are staying seated today"
+				},
+				{
+					"ID": 16,
+					"Time": 310,
+					"Message": "Is that studies have shown..."
+				},
+				{
+					"ID": 17,
+					"Time": 320,
+					"Message": "..at power less than 75 percent..."
+				},
+				{
+					"ID": 18,
+					"Time": 330,
+					"Message": "...of VO2max your economy drops"
+				},
+				{
+					"ID": 19,
+					"Time": 340,
+					"Message": "This is likely down to the upper body..."
+				},
+				{
+					"ID": 20,
+					"Time": 350,
+					"Message": "...contributing greatly when out of the saddle"
+				},
+				{
+					"ID": 21,
+					"Time": 360,
+					"Message": "This is something we want to train..."
+				},
+				{
+					"ID": 22,
+					"Time": 370,
+					"Message": "To limit the negative effects of this"
+				},
+				{
+					"ID": 23,
+					"Time": 380,
+					"Message": "But at this early stage of the training plan"
+				},
+				{
+					"ID": 24,
+					"Time": 390,
+					"Message": "The focus is on improving your muscular strength"
+				},
+				{
+					"ID": 25,
+					"Time": 400,
+					"Message": "And efficiency during the effort, seated."
+				}
+			],
+			"Rpm": 65,
+			"StepType": "E_Normal",
+			"Power": 0.76999998092651367,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"9":
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Bring your cadence back up to 90+ rpm. "
+				},
+				{
+					"ID": 2,
+					"Time": 10,
+					"Message": "Change your gears to a lighter gear initially"
+				},
+				{
+					"ID": 3,
+					"Time": 20,
+					"Message": "This will help bring the cadence up whilst keeping the power low"
+				},
+				{
+					"ID": 4,
+					"Time": 30,
+					"Message": "Allowing you to recover"
+				},
+				{
+					"ID": 5,
+					"Time": 40,
+					"Message": "Take a drink"
+				},
+				{
+					"ID": 6,
+					"Time": 50,
+					"Message": "and, or a bite to eat if you can"
+				},
+				{
+					"ID": 7,
+					"Time": 190,
+					"Message": "The next interval will be completed 5 rpm lower than the last"
+				},
+				{
+					"ID": 8,
+					"Time": 200,
+					"Message": "So 60 rpm compared to 70 of the first interval"
+				},
+				{
+					"ID": 9,
+					"Time": 210,
+					"Message": "...But you may notice a large difference"
+				},
+				{
+					"ID": 10,
+					"Time": 220,
+					"Message": "Try and focus on keeping the cadence at 60rpm"
+				},
+				{
+					"ID": 11,
+					"Time": 230,
+					"Message": "Here we go..."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"10":
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Last Interval of the day"
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "The legs should be feeling it by now"
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "Check your Heart Rate..."
+				},
+				{
+					"ID": 4,
+					"Time": 70,
+					"Message": "How does it compare to the previous two intervals"
+				},
+				{
+					"ID": 5,
+					"Time": 80,
+					"Message": "As we progress with this session in the coming weeks..."
+				},
+				{
+					"ID": 6,
+					"Time": 90,
+					"Message": "look to see how your HR responds"
+				},
+				{
+					"ID": 7,
+					"Time": 100,
+					"Message": "Typically I would expect a lower HR across all intervals"
+				},
+				{
+					"ID": 8,
+					"Time": 110,
+					"Message": "AND a more consistent HR from 1 to 3"
+				},
+				{
+					"ID": 9,
+					"Time": 260,
+					"Message": "What about your perception of effort?"
+				},
+				{
+					"ID": 10,
+					"Time": 270,
+					"Message": "How does this effort compare to the first interval?"
+				},
+				{
+					"ID": 11,
+					"Time": 280,
+					"Message": "Easier"
+				},
+				{
+					"ID": 12,
+					"Time": 290,
+					"Message": "More difficult"
+				},
+				{
+					"ID": 13,
+					"Time": 300,
+					"Message": "The same"
+				},
+				{
+					"ID": 14,
+					"Time": 310,
+					"Message": "I would expect at this early stage of the plan"
+				},
+				{
+					"ID": 15,
+					"Time": 320,
+					"Message": "That you are suffering more now,"
+				},
+				{
+					"ID": 16,
+					"Time": 330,
+					"Message": "Than you were in the first interval"
+				},
+				{
+					"ID": 17,
+					"Time": 340,
+					"Message": "But also..."
+				},
+				{
+					"ID": 18,
+					"Time": 350,
+					"Message": "As we progress with this session..."
+				},
+				{
+					"ID": 19,
+					"Time": 360,
+					"Message": "Note if your RPE..."
+				},
+				{
+					"ID": 20,
+					"Time": 370,
+					"Message": "...that stands for..."
+				},
+				{
+					"ID": 21,
+					"Time": 380,
+					"Message": "...Rating of Perceived Effort"
+				},
+				{
+					"ID": 22,
+					"Time": 390,
+					"Message": "How does it change"
+				},
+				{
+					"ID": 23,
+					"Time": 400,
+					"Message": "Think of a scale of 1 to 10"
+				},
+				{
+					"ID": 24,
+					"Time": 410,
+					"Message": "1 being the easiest possible"
+				},
+				{
+					"ID": 25,
+					"Time": 420,
+					"Message": "Walking to the bicycle, for example"
+				},
+				{
+					"ID": 26,
+					"Time": 430,
+					"Message": "and 10 being the hardest you have ever ridden"
+				},
+				{
+					"ID": 27,
+					"Time": 440,
+					"Message": "What are you now"
+				},
+				{
+					"ID": 28,
+					"Time": 450,
+					"Message": "and how does it compare to the first interval"
+				},
+				{
+					"ID": 29,
+					"Time": 500,
+					"Message": "10 minutes can feel like a long time at a low cadence"
+				},
+				{
+					"ID": 30,
+					"Time": 510,
+					"Message": "but picture yourself on a climb"
+				},
+				{
+					"ID": 31,
+					"Time": 520,
+					"Message": "this is part of the journey towards conquering that climb"
+				},
+				{
+					"ID": 32,
+					"Time": 550,
+					"Message": "Nearly there!"
+				}
+			],
+			"Rpm": 60,
+			"StepType": "E_Normal",
+			"Power": 0.76999998092651367,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"11":
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Great job!"
+				},
+				{
+					"ID": 2,
+					"Time": 10,
+					"Message": "Spin easy for the next few minutes"
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "In the coming weeks we will progress this session"
+				},
+				{
+					"ID": 4,
+					"Time": 70,
+					"Message": "Sometimes we will increase the power"
+				},
+				{
+					"ID": 5,
+					"Time": 80,
+					"Message": "Sometimes we will increase the duration"
+				},
+				{
+					"ID": 6,
+					"Time": 90,
+					"Message": "seated vs standing"
+				},
+				{
+					"ID": 7,
+					"Time": 100,
+					"Message": "different cadences"
+				},
+				{
+					"ID": 8,
+					"Time": 110,
+					"Message": "All designed to improve your performance"
+				},
+				{
+					"ID": 9,
+					"Time": 120,
+					"Message": "All designed to improve your climbing"
+				},
+				{
+					"ID": 10,
+					"Time": 200,
+					"Message": "Great job!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		}
+	},
+	"WorkoutstepsTMap": [],
+	"WokoutAssociationId": 0,
+	"IF": 0.70676404237747192,
+	"TSS": 46,
+	"KJ": 363.74017333984375,
+	"IsVODAvailable": false,
+	"ScheduledDate": ""
+}

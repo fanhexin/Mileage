@@ -1,0 +1,1078 @@
+{
+	"ID": 648,
+	"Name": "2023 TDF George Bennett - Climbing",
+	"Description": "George Bennett, a seasoned General Classification rider, understands the significance of perfecting his climbing fitness. The workout scheduled for today entails three 10-minute climbs, with every ascent executed at a target cadence.\r\n\r\nLike an outdoor climb, the power demanded will escalate for 10 minutes, culminating in 1 minute above the threshold at the climb's summit.\r\n\r\nAssume a bike position as you would during a long climb.",
+	"Mode": "E_Ride",
+	"ERGMode": "E_OFF",
+	"IsRecovery": false,
+	"Environment": "E_Outside",
+	"IsIntervals": false,
+	"FTPMode": "E_NoFTP",
+	"IsTT": false,
+	"IsTSS": false,
+	"IsIF": false,
+	"FTPMultiplier": 1,
+	"StressPoint": 0,
+	"Time": 3240,
+	"CustomTagDescription": "2",
+	"CategoryId": 13,
+	"SubcategoryId": 1,
+	"Type": "E_Normal",
+	"DisplayType": "E_byWatts",
+	"StepCount": 14,
+	"IsFavorite": false,
+	"CompletedCount": 0,
+	"WorkoutStepsArray": [
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 60,
+					"Message": "Welcome to George Bennett's Grand Tour workout."
+				},
+				{
+					"ID": 2,
+					"Time": 120,
+					"Message": "George has a successful stage racing career himself."
+				},
+				{
+					"ID": 3,
+					"Time": 180,
+					"Message": "But he is also one of Pogacar's trusted domestiques."
+				},
+				{
+					"ID": 4,
+					"Time": 240,
+					"Message": "To be competitive in stage racing, Bennett knows the importance of improving his climbing fitness."
+				},
+				{
+					"ID": 5,
+					"Time": 300,
+					"Message": "Today we are going to experience the type of training Bennett completes to hit the start of a Grand Tour race, in top form."
+				},
+				{
+					"ID": 6,
+					"Time": 360,
+					"Message": "Today we will complete 3, ten-minute climbs."
+				},
+				{
+					"ID": 7,
+					"Time": 420,
+					"Message": "But as the climb continues, we increase the power."
+				},
+				{
+					"ID": 8,
+					"Time": 480,
+					"Message": "To simulate the demands of climbing, we have a target cadence for each step of the climb."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.50449997186660767,
+			"EndPower": 0.75449997186660767,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Here we go. Into the first climb."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Hit the target cadence of 85rpm and let the smart trainer adjust the power."
+				},
+				{
+					"ID": 2,
+					"Time": 80,
+					"Message": "Being in zone 3, this effort should feel relatively comfortable for you."
+				},
+				{
+					"ID": 3,
+					"Time": 140,
+					"Message": "Just like in a Tour de France climb, we are going to increase the intensity as we near the summit."
+				},
+				{
+					"ID": 4,
+					"Time": 200,
+					"Message": "It's on these early slopes that Bennett controls the pace at the front of the peloton."
+				},
+				{
+					"ID": 5,
+					"Time": 260,
+					"Message": "It's time to up the effort as we approach halfway."
+				}
+			],
+			"Rpm": 85,
+			"StepType": "E_Normal",
+			"Power": 0.80449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Hit the target cadence of 85rpm and let the smart trainer adjust the power."
+				},
+				{
+					"ID": 2,
+					"Time": 80,
+					"Message": "We are in zone 4 now. The climbing begins to take its toll."
+				},
+				{
+					"ID": 3,
+					"Time": 140,
+					"Message": "This is where Bennett shows his strength by riding a solid effort on the front."
+				},
+				{
+					"ID": 4,
+					"Time": 190,
+					"Message": "Relax your hands on the bars. Focus on maintaining a good climbing position."
+				},
+				{
+					"ID": 5,
+					"Time": 210,
+					"Message": "To be well positioned for the descent, it's time to increase the pace."
+				}
+			],
+			"Rpm": 85,
+			"StepType": "E_Normal",
+			"Power": 0.95450001955032349,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Just 1 minute in Zone 5 to hold your place at the front of the group."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "There's the summit!"
+				}
+			],
+			"Rpm": 85,
+			"StepType": "E_Normal",
+			"Power": 1.0544999837875366,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Grab a drink during this recovery period."
+				},
+				{
+					"ID": 2,
+					"Time": 220,
+					"Message": "This time we are targeting 80rpm on the climb."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Hit the target cadence of 80rpm and let the smart trainer adjust the power."
+				},
+				{
+					"ID": 2,
+					"Time": 80,
+					"Message": "Being in zone 3, this effort should feel relatively comfortable for you."
+				},
+				{
+					"ID": 3,
+					"Time": 140,
+					"Message": "Just like in a Tour de France climb, we are going to increase the intensity as we near the summit."
+				},
+				{
+					"ID": 4,
+					"Time": 200,
+					"Message": "Bennett knows the importance of being able to ride multiple climbs at a steady pace in a single stage."
+				},
+				{
+					"ID": 5,
+					"Time": 260,
+					"Message": "This type of training allows him to be good on the first climb. And good on the last climb!"
+				}
+			],
+			"Rpm": 80,
+			"StepType": "E_Normal",
+			"Power": 0.80449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Hit the target cadence of 80rpm and let the smart trainer adjust the power."
+				},
+				{
+					"ID": 2,
+					"Time": 80,
+					"Message": "We are in zone 4 now. The climbing begins to take its toll."
+				},
+				{
+					"ID": 3,
+					"Time": 140,
+					"Message": "This is where Bennett shows his strength by riding a solid effort on the front."
+				},
+				{
+					"ID": 4,
+					"Time": 190,
+					"Message": "Relax your hands on the bars. Focus on maintaining a good climbing position."
+				},
+				{
+					"ID": 5,
+					"Time": 210,
+					"Message": "To be well positioned for the descent, it's time to increase the pace."
+				}
+			],
+			"Rpm": 80,
+			"StepType": "E_Normal",
+			"Power": 0.95450001955032349,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Just 1 minute in Zone 5 to hold your place at the front of the group."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "There's the summit!"
+				}
+			],
+			"Rpm": 80,
+			"StepType": "E_Normal",
+			"Power": 1.0544999837875366,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Grab a drink during this recovery period."
+				},
+				{
+					"ID": 2,
+					"Time": 220,
+					"Message": "This time, we are targeting 75rpm on the climb."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Here we go into the final climb of the day!"
+				},
+				{
+					"ID": 2,
+					"Time": 80,
+					"Message": "Hit the target cadence of 75rpm and let the smart trainer adjust the power."
+				},
+				{
+					"ID": 3,
+					"Time": 140,
+					"Message": "Just like in a Tour de France climb, we are going to increase the intensity as we near the summit."
+				},
+				{
+					"ID": 4,
+					"Time": 200,
+					"Message": "It's on these early slopes that Bennett controls the pace at the front of the peloton."
+				},
+				{
+					"ID": 5,
+					"Time": 260,
+					"Message": "It's time to up the effort as we approach halfway."
+				}
+			],
+			"Rpm": 75,
+			"StepType": "E_Normal",
+			"Power": 0.80449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Hit the target cadence of 75rpm and let the smart trainer adjust the power."
+				},
+				{
+					"ID": 2,
+					"Time": 80,
+					"Message": "We are in zone 4 now. The climbing begins to take its toll."
+				},
+				{
+					"ID": 3,
+					"Time": 140,
+					"Message": "This is where Bennett shows his strength by riding a solid effort on the front."
+				},
+				{
+					"ID": 4,
+					"Time": 190,
+					"Message": "Relax your hands on the bars. Focus on maintaining a good climbing position."
+				},
+				{
+					"ID": 5,
+					"Time": 210,
+					"Message": "To be well positioned for the descent, it's time to increase the pace."
+				}
+			],
+			"Rpm": 75,
+			"StepType": "E_Normal",
+			"Power": 0.95450001955032349,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Just 1 minute in Zone 5 to hold your place at the front of the group."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "There's the summit!"
+				}
+			],
+			"Rpm": 75,
+			"StepType": "E_Normal",
+			"Power": 1.0544999837875366,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Well done. That completes the work for today."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "Now we have a nice long recovery period to spin the legs out a little."
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "We hope you have enjoyed completing this Grand Tour session from George Bennett."
+				},
+				{
+					"ID": 4,
+					"Time": 210,
+					"Message": "Bennett certainly knows how to bring himself into good form for a Grand Tour."
+				},
+				{
+					"ID": 5,
+					"Time": 240,
+					"Message": "His long career is testament to that."
+				},
+				{
+					"ID": 6,
+					"Time": 280,
+					"Message": "We hope to see you in the other UAE Team Emirates Grand Tour workouts."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_CoolDown",
+			"Power": 0,
+			"StartPower": 0.50449997186660767,
+			"EndPower": 0.40450000762939453,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		}
+	],
+	"AuthorName": "Kevin Poulton",
+	"WorkoutSteps":
+	{
+		"1":
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 60,
+					"Message": "Welcome to George Bennett's Grand Tour workout."
+				},
+				{
+					"ID": 2,
+					"Time": 120,
+					"Message": "George has a successful stage racing career himself."
+				},
+				{
+					"ID": 3,
+					"Time": 180,
+					"Message": "But he is also one of Pogacar's trusted domestiques."
+				},
+				{
+					"ID": 4,
+					"Time": 240,
+					"Message": "To be competitive in stage racing, Bennett knows the importance of improving his climbing fitness."
+				},
+				{
+					"ID": 5,
+					"Time": 300,
+					"Message": "Today we are going to experience the type of training Bennett completes to hit the start of a Grand Tour race, in top form."
+				},
+				{
+					"ID": 6,
+					"Time": 360,
+					"Message": "Today we will complete 3, ten-minute climbs."
+				},
+				{
+					"ID": 7,
+					"Time": 420,
+					"Message": "But as the climb continues, we increase the power."
+				},
+				{
+					"ID": 8,
+					"Time": 480,
+					"Message": "To simulate the demands of climbing, we have a target cadence for each step of the climb."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.50449997186660767,
+			"EndPower": 0.75449997186660767,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"2":
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Here we go. Into the first climb."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"3":
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Hit the target cadence of 85rpm and let the smart trainer adjust the power."
+				},
+				{
+					"ID": 2,
+					"Time": 80,
+					"Message": "Being in zone 3, this effort should feel relatively comfortable for you."
+				},
+				{
+					"ID": 3,
+					"Time": 140,
+					"Message": "Just like in a Tour de France climb, we are going to increase the intensity as we near the summit."
+				},
+				{
+					"ID": 4,
+					"Time": 200,
+					"Message": "It's on these early slopes that Bennett controls the pace at the front of the peloton."
+				},
+				{
+					"ID": 5,
+					"Time": 260,
+					"Message": "It's time to up the effort as we approach halfway."
+				}
+			],
+			"Rpm": 85,
+			"StepType": "E_Normal",
+			"Power": 0.80449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"4":
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Hit the target cadence of 85rpm and let the smart trainer adjust the power."
+				},
+				{
+					"ID": 2,
+					"Time": 80,
+					"Message": "We are in zone 4 now. The climbing begins to take its toll."
+				},
+				{
+					"ID": 3,
+					"Time": 140,
+					"Message": "This is where Bennett shows his strength by riding a solid effort on the front."
+				},
+				{
+					"ID": 4,
+					"Time": 190,
+					"Message": "Relax your hands on the bars. Focus on maintaining a good climbing position."
+				},
+				{
+					"ID": 5,
+					"Time": 210,
+					"Message": "To be well positioned for the descent, it's time to increase the pace."
+				}
+			],
+			"Rpm": 85,
+			"StepType": "E_Normal",
+			"Power": 0.95450001955032349,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"5":
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Just 1 minute in Zone 5 to hold your place at the front of the group."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "There's the summit!"
+				}
+			],
+			"Rpm": 85,
+			"StepType": "E_Normal",
+			"Power": 1.0544999837875366,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"6":
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Grab a drink during this recovery period."
+				},
+				{
+					"ID": 2,
+					"Time": 220,
+					"Message": "This time we are targeting 80rpm on the climb."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"7":
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Hit the target cadence of 80rpm and let the smart trainer adjust the power."
+				},
+				{
+					"ID": 2,
+					"Time": 80,
+					"Message": "Being in zone 3, this effort should feel relatively comfortable for you."
+				},
+				{
+					"ID": 3,
+					"Time": 140,
+					"Message": "Just like in a Tour de France climb, we are going to increase the intensity as we near the summit."
+				},
+				{
+					"ID": 4,
+					"Time": 200,
+					"Message": "Bennett knows the importance of being able to ride multiple climbs at a steady pace in a single stage."
+				},
+				{
+					"ID": 5,
+					"Time": 260,
+					"Message": "This type of training allows him to be good on the first climb. And good on the last climb!"
+				}
+			],
+			"Rpm": 80,
+			"StepType": "E_Normal",
+			"Power": 0.80449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"8":
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Hit the target cadence of 80rpm and let the smart trainer adjust the power."
+				},
+				{
+					"ID": 2,
+					"Time": 80,
+					"Message": "We are in zone 4 now. The climbing begins to take its toll."
+				},
+				{
+					"ID": 3,
+					"Time": 140,
+					"Message": "This is where Bennett shows his strength by riding a solid effort on the front."
+				},
+				{
+					"ID": 4,
+					"Time": 190,
+					"Message": "Relax your hands on the bars. Focus on maintaining a good climbing position."
+				},
+				{
+					"ID": 5,
+					"Time": 210,
+					"Message": "To be well positioned for the descent, it's time to increase the pace."
+				}
+			],
+			"Rpm": 80,
+			"StepType": "E_Normal",
+			"Power": 0.95450001955032349,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"9":
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Just 1 minute in Zone 5 to hold your place at the front of the group."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "There's the summit!"
+				}
+			],
+			"Rpm": 80,
+			"StepType": "E_Normal",
+			"Power": 1.0544999837875366,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"10":
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Grab a drink during this recovery period."
+				},
+				{
+					"ID": 2,
+					"Time": 220,
+					"Message": "This time, we are targeting 75rpm on the climb."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"11":
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Here we go into the final climb of the day!"
+				},
+				{
+					"ID": 2,
+					"Time": 80,
+					"Message": "Hit the target cadence of 75rpm and let the smart trainer adjust the power."
+				},
+				{
+					"ID": 3,
+					"Time": 140,
+					"Message": "Just like in a Tour de France climb, we are going to increase the intensity as we near the summit."
+				},
+				{
+					"ID": 4,
+					"Time": 200,
+					"Message": "It's on these early slopes that Bennett controls the pace at the front of the peloton."
+				},
+				{
+					"ID": 5,
+					"Time": 260,
+					"Message": "It's time to up the effort as we approach halfway."
+				}
+			],
+			"Rpm": 75,
+			"StepType": "E_Normal",
+			"Power": 0.80449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"12":
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Hit the target cadence of 75rpm and let the smart trainer adjust the power."
+				},
+				{
+					"ID": 2,
+					"Time": 80,
+					"Message": "We are in zone 4 now. The climbing begins to take its toll."
+				},
+				{
+					"ID": 3,
+					"Time": 140,
+					"Message": "This is where Bennett shows his strength by riding a solid effort on the front."
+				},
+				{
+					"ID": 4,
+					"Time": 190,
+					"Message": "Relax your hands on the bars. Focus on maintaining a good climbing position."
+				},
+				{
+					"ID": 5,
+					"Time": 210,
+					"Message": "To be well positioned for the descent, it's time to increase the pace."
+				}
+			],
+			"Rpm": 75,
+			"StepType": "E_Normal",
+			"Power": 0.95450001955032349,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"13":
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Just 1 minute in Zone 5 to hold your place at the front of the group."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "There's the summit!"
+				}
+			],
+			"Rpm": 75,
+			"StepType": "E_Normal",
+			"Power": 1.0544999837875366,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"14":
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Well done. That completes the work for today."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "Now we have a nice long recovery period to spin the legs out a little."
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "We hope you have enjoyed completing this Grand Tour session from George Bennett."
+				},
+				{
+					"ID": 4,
+					"Time": 210,
+					"Message": "Bennett certainly knows how to bring himself into good form for a Grand Tour."
+				},
+				{
+					"ID": 5,
+					"Time": 240,
+					"Message": "His long career is testament to that."
+				},
+				{
+					"ID": 6,
+					"Time": 280,
+					"Message": "We hope to see you in the other UAE Team Emirates Grand Tour workouts."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_CoolDown",
+			"Power": 0,
+			"StartPower": 0.50449997186660767,
+			"EndPower": 0.40450000762939453,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		}
+	},
+	"WorkoutstepsTMap": [],
+	"WokoutAssociationId": 0,
+	"IF": 0.80511796474456787,
+	"TSS": 58,
+	"KJ": 241.34764099121094,
+	"IsVODAvailable": false,
+	"ScheduledDate": ""
+}

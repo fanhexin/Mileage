@@ -1,0 +1,1724 @@
+{
+	"ID": 540,
+	"Name": "Tempo-Surges #4",
+	"Description": "In addition to the standard completion of long tempo intervals, adding in some high-power bursts or surges throughout will help in several ways. Your Heart rate will remain elevated for longer, and your blood lactate will go above threshold levels for short periods. \n\nThis session replicates the burst of power you need to ascend punchy climbs, get through a technical uphill section or move past another rider on a climb.",
+	"Mode": "E_Ride",
+	"ERGMode": "E_OFF",
+	"IsRecovery": false,
+	"Environment": "E_Outside",
+	"IsIntervals": false,
+	"FTPMode": "E_NoFTP",
+	"IsTT": false,
+	"IsTSS": false,
+	"IsIF": false,
+	"FTPMultiplier": 1,
+	"StressPoint": 0,
+	"Time": 3960,
+	"CustomTagDescription": "2",
+	"CategoryId": 11,
+	"SubcategoryId": 1,
+	"Type": "E_Normal",
+	"DisplayType": "E_byWatts",
+	"StepCount": 24,
+	"IsFavorite": false,
+	"CompletedCount": 0,
+	"WorkoutStepsArray": [
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Tempo work is perfect for building fatigue resistance."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "But when we add in some high intensity surges at low cadence, we get a whole different training effect."
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "Today's session is a mild tempo workout..."
+				},
+				{
+					"ID": 4,
+					"Time": 140,
+					"Message": "...but the low cadence surges will bring the lactate levels up!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.60000002384185791,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "A nice steady warmup to get ready for a good session."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.64999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Spin the legs at a higher than normal cadence for you through these efforts."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.81000000238418579,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.0900000333786011,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 80,
+					"Message": "To complete the warmup we have a steady state low threshold effort."
+				},
+				{
+					"ID": 2,
+					"Time": 100,
+					"Message": "Again, spin a little higher than normal here."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "This intensity is as hard as the main set gets."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "Settle into a nice rhythm here."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.89999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Ahead we have a block of tempo work that steps up every 3min."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "But the effort starts with a 40sec high power, low cadence surge."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "This has the effect of building up some lactate."
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "Be sure to hit the target rpm in the 40sec effort."
+				},
+				{
+					"ID": 5,
+					"Time": 160,
+					"Message": "Let's go!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Straight to 70rpm."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Out of the saddle if you need to!"
+				}
+			],
+			"Rpm": 70,
+			"StepType": "E_Normal",
+			"Power": 1.25,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 40,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Now straight into a steady tempo effort."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Choose your own cadence here."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "Settle into a nice rhythm."
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "You'll be able to feel the lactate clearing and the effort changing."
+				},
+				{
+					"ID": 5,
+					"Time": 160,
+					"Message": "This is also a good day for getting some zone 3 volume in."
+				},
+				{
+					"ID": 6,
+					"Time": 290,
+					"Message": "Here we go with the next surge!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.75999999046325684,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Straight to 70rpm."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Out of the saddle if you need to!"
+				}
+			],
+			"Rpm": 70,
+			"StepType": "E_Normal",
+			"Power": 1.25,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 40,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "We step the power up a little now."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "How fast are you recovering from that initial surge?"
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "Keep the cadence high through this section."
+				},
+				{
+					"ID": 4,
+					"Time": 180,
+					"Message": "Start getting ready for the next punchy climb."
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "Big power with low rpm."
+				},
+				{
+					"ID": 6,
+					"Time": 290,
+					"Message": "Here we go!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.85000002384185791,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Straight to 70rpm."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Out of the saddle if you need to!"
+				}
+			],
+			"Rpm": 70,
+			"StepType": "E_Normal",
+			"Power": 1.25,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 40,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "High cadence and clear the lactate now"
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "The power is a little higher again."
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "Settle into a nice rhythm now."
+				},
+				{
+					"ID": 4,
+					"Time": 180,
+					"Message": "Control your breathing and relax as much as possible."
+				},
+				{
+					"ID": 5,
+					"Time": 240,
+					"Message": "This has been a great block of tempo riding with attacking efforts."
+				},
+				{
+					"ID": 6,
+					"Time": 260,
+					"Message": "Just as you would find outdoors."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.9100000262260437,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 15,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 40,
+					"Message": "Time to recover here, then we repeat the block."
+				},
+				{
+					"ID": 2,
+					"Time": 100,
+					"Message": "Again we begin each tempo effort with a high power, low cadence burst."
+				},
+				{
+					"ID": 3,
+					"Time": 170,
+					"Message": "Here we go!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 16,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Straight to 70rpm."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Out of the saddle if you need to!"
+				}
+			],
+			"Rpm": 70,
+			"StepType": "E_Normal",
+			"Power": 1.25,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 40,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 17,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Now straight into a steady tempo effort."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Choose your own cadence here."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "Settle into a nice rhythm."
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "You'll be able to feel the lactate clearing and the effort changing."
+				},
+				{
+					"ID": 5,
+					"Time": 160,
+					"Message": "This is also a good day for getting some zone 3 volume in."
+				},
+				{
+					"ID": 6,
+					"Time": 290,
+					"Message": "Here we go with the next surge!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.75999999046325684,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 18,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Straight to 70rpm."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Out of the saddle if you need to!"
+				}
+			],
+			"Rpm": 70,
+			"StepType": "E_Normal",
+			"Power": 1.25,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 40,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 19,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "We step the power up a little now."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "How fast are you recovering from that initial surge?"
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "Keep the cadence high through this section."
+				},
+				{
+					"ID": 4,
+					"Time": 180,
+					"Message": "Start getting ready for the next punchy climb."
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "Big power with low rpm."
+				},
+				{
+					"ID": 6,
+					"Time": 290,
+					"Message": "Here we go!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.85000002384185791,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 20,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Straight to 70rpm."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Out of the saddle if you need to!"
+				}
+			],
+			"Rpm": 70,
+			"StepType": "E_Normal",
+			"Power": 1.25,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 40,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 21,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "High cadence and clear the lactate now"
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "The power is a little higher again."
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "Settle into a nice rhythm now."
+				},
+				{
+					"ID": 4,
+					"Time": 180,
+					"Message": "Control your breathing and relax as much as possible."
+				},
+				{
+					"ID": 5,
+					"Time": 240,
+					"Message": "This has been a great block of tempo riding with attacking efforts."
+				},
+				{
+					"ID": 6,
+					"Time": 260,
+					"Message": "Just as you would find outdoors."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.9100000262260437,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 22,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "It's not over yet!"
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "But I'll give you time to recover first."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "Next we have another tempo effort, but without the preceding high intensity."
+				},
+				{
+					"ID": 4,
+					"Time": 90,
+					"Message": "This will allow you to feel the impact that going above threshold has on a tempo interval."
+				},
+				{
+					"ID": 5,
+					"Time": 170,
+					"Message": "Let's get it done!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 23,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Self select your cadence here."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "Settle into a nice rhythm."
+				},
+				{
+					"ID": 3,
+					"Time": 130,
+					"Message": "How much difference does the preceding high intensity effort make?"
+				},
+				{
+					"ID": 4,
+					"Time": 150,
+					"Message": "Is this much easier?"
+				},
+				{
+					"ID": 5,
+					"Time": 180,
+					"Message": "The high intensity burst also influences the fuel used for the following tempo effort."
+				},
+				{
+					"ID": 6,
+					"Time": 200,
+					"Message": "The short explanation is that high intensity efforts above threshold, push fat aside as a fuel source."
+				},
+				{
+					"ID": 7,
+					"Time": 220,
+					"Message": "If aiming to burn predominately fats during a ride..."
+				},
+				{
+					"ID": 8,
+					"Time": 240,
+					"Message": "Avoid spikes in power above threshold."
+				},
+				{
+					"ID": 9,
+					"Time": 270,
+					"Message": "Into the final 30sec!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.85000002384185791,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 24,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "This has been a great session!"
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "That's 35min at a tempo level..."
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "...plus the added effect of the high intensity surges."
+				},
+				{
+					"ID": 4,
+					"Time": 100,
+					"Message": "You should be feeling very good about yourself today!"
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "Have a nice spin down and hydrate."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		}
+	],
+	"AuthorName": "Kevin Poulton",
+	"WorkoutSteps":
+	{
+		"1":
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Tempo work is perfect for building fatigue resistance."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "But when we add in some high intensity surges at low cadence, we get a whole different training effect."
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "Today's session is a mild tempo workout..."
+				},
+				{
+					"ID": 4,
+					"Time": 140,
+					"Message": "...but the low cadence surges will bring the lactate levels up!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"2":
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.60000002384185791,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"3":
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "A nice steady warmup to get ready for a good session."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.64999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"4":
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Spin the legs at a higher than normal cadence for you through these efforts."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.81000000238418579,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"5":
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.0900000333786011,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"6":
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 80,
+					"Message": "To complete the warmup we have a steady state low threshold effort."
+				},
+				{
+					"ID": 2,
+					"Time": 100,
+					"Message": "Again, spin a little higher than normal here."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"7":
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "This intensity is as hard as the main set gets."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "Settle into a nice rhythm here."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.89999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"8":
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Ahead we have a block of tempo work that steps up every 3min."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "But the effort starts with a 40sec high power, low cadence surge."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "This has the effect of building up some lactate."
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "Be sure to hit the target rpm in the 40sec effort."
+				},
+				{
+					"ID": 5,
+					"Time": 160,
+					"Message": "Let's go!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"9":
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Straight to 70rpm."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Out of the saddle if you need to!"
+				}
+			],
+			"Rpm": 70,
+			"StepType": "E_Normal",
+			"Power": 1.25,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 40,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"10":
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Now straight into a steady tempo effort."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Choose your own cadence here."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "Settle into a nice rhythm."
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "You'll be able to feel the lactate clearing and the effort changing."
+				},
+				{
+					"ID": 5,
+					"Time": 160,
+					"Message": "This is also a good day for getting some zone 3 volume in."
+				},
+				{
+					"ID": 6,
+					"Time": 290,
+					"Message": "Here we go with the next surge!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.75999999046325684,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"11":
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Straight to 70rpm."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Out of the saddle if you need to!"
+				}
+			],
+			"Rpm": 70,
+			"StepType": "E_Normal",
+			"Power": 1.25,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 40,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"12":
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "We step the power up a little now."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "How fast are you recovering from that initial surge?"
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "Keep the cadence high through this section."
+				},
+				{
+					"ID": 4,
+					"Time": 180,
+					"Message": "Start getting ready for the next punchy climb."
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "Big power with low rpm."
+				},
+				{
+					"ID": 6,
+					"Time": 290,
+					"Message": "Here we go!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.85000002384185791,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"13":
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Straight to 70rpm."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Out of the saddle if you need to!"
+				}
+			],
+			"Rpm": 70,
+			"StepType": "E_Normal",
+			"Power": 1.25,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 40,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"14":
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "High cadence and clear the lactate now"
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "The power is a little higher again."
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "Settle into a nice rhythm now."
+				},
+				{
+					"ID": 4,
+					"Time": 180,
+					"Message": "Control your breathing and relax as much as possible."
+				},
+				{
+					"ID": 5,
+					"Time": 240,
+					"Message": "This has been a great block of tempo riding with attacking efforts."
+				},
+				{
+					"ID": 6,
+					"Time": 260,
+					"Message": "Just as you would find outdoors."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.9100000262260437,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"15":
+		{
+			"ID": 15,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 40,
+					"Message": "Time to recover here, then we repeat the block."
+				},
+				{
+					"ID": 2,
+					"Time": 100,
+					"Message": "Again we begin each tempo effort with a high power, low cadence burst."
+				},
+				{
+					"ID": 3,
+					"Time": 170,
+					"Message": "Here we go!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"16":
+		{
+			"ID": 16,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Straight to 70rpm."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Out of the saddle if you need to!"
+				}
+			],
+			"Rpm": 70,
+			"StepType": "E_Normal",
+			"Power": 1.25,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 40,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"17":
+		{
+			"ID": 17,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Now straight into a steady tempo effort."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Choose your own cadence here."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "Settle into a nice rhythm."
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "You'll be able to feel the lactate clearing and the effort changing."
+				},
+				{
+					"ID": 5,
+					"Time": 160,
+					"Message": "This is also a good day for getting some zone 3 volume in."
+				},
+				{
+					"ID": 6,
+					"Time": 290,
+					"Message": "Here we go with the next surge!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.75999999046325684,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"18":
+		{
+			"ID": 18,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Straight to 70rpm."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Out of the saddle if you need to!"
+				}
+			],
+			"Rpm": 70,
+			"StepType": "E_Normal",
+			"Power": 1.25,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 40,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"19":
+		{
+			"ID": 19,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "We step the power up a little now."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "How fast are you recovering from that initial surge?"
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "Keep the cadence high through this section."
+				},
+				{
+					"ID": 4,
+					"Time": 180,
+					"Message": "Start getting ready for the next punchy climb."
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "Big power with low rpm."
+				},
+				{
+					"ID": 6,
+					"Time": 290,
+					"Message": "Here we go!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.85000002384185791,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"20":
+		{
+			"ID": 20,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Straight to 70rpm."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Out of the saddle if you need to!"
+				}
+			],
+			"Rpm": 70,
+			"StepType": "E_Normal",
+			"Power": 1.25,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 40,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"21":
+		{
+			"ID": 21,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "High cadence and clear the lactate now"
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "The power is a little higher again."
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "Settle into a nice rhythm now."
+				},
+				{
+					"ID": 4,
+					"Time": 180,
+					"Message": "Control your breathing and relax as much as possible."
+				},
+				{
+					"ID": 5,
+					"Time": 240,
+					"Message": "This has been a great block of tempo riding with attacking efforts."
+				},
+				{
+					"ID": 6,
+					"Time": 260,
+					"Message": "Just as you would find outdoors."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.9100000262260437,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"22":
+		{
+			"ID": 22,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "It's not over yet!"
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "But I'll give you time to recover first."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "Next we have another tempo effort, but without the preceding high intensity."
+				},
+				{
+					"ID": 4,
+					"Time": 90,
+					"Message": "This will allow you to feel the impact that going above threshold has on a tempo interval."
+				},
+				{
+					"ID": 5,
+					"Time": 170,
+					"Message": "Let's get it done!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"23":
+		{
+			"ID": 23,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Self select your cadence here."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "Settle into a nice rhythm."
+				},
+				{
+					"ID": 3,
+					"Time": 130,
+					"Message": "How much difference does the preceding high intensity effort make?"
+				},
+				{
+					"ID": 4,
+					"Time": 150,
+					"Message": "Is this much easier?"
+				},
+				{
+					"ID": 5,
+					"Time": 180,
+					"Message": "The high intensity burst also influences the fuel used for the following tempo effort."
+				},
+				{
+					"ID": 6,
+					"Time": 200,
+					"Message": "The short explanation is that high intensity efforts above threshold, push fat aside as a fuel source."
+				},
+				{
+					"ID": 7,
+					"Time": 220,
+					"Message": "If aiming to burn predominately fats during a ride..."
+				},
+				{
+					"ID": 8,
+					"Time": 240,
+					"Message": "Avoid spikes in power above threshold."
+				},
+				{
+					"ID": 9,
+					"Time": 270,
+					"Message": "Into the final 30sec!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.85000002384185791,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"24":
+		{
+			"ID": 24,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "This has been a great session!"
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "That's 35min at a tempo level..."
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "...plus the added effect of the high intensity surges."
+				},
+				{
+					"ID": 4,
+					"Time": 100,
+					"Message": "You should be feeling very good about yourself today!"
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "Have a nice spin down and hydrate."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		}
+	},
+	"WorkoutstepsTMap": [],
+	"WokoutAssociationId": 0,
+	"IF": 0.84545409679412842,
+	"TSS": 76,
+	"KJ": 486.71371459960938,
+	"IsVODAvailable": false,
+	"ScheduledDate": ""
+}

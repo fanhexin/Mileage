@@ -1,0 +1,1423 @@
+{
+	"ID": 649,
+	"Name": "Train like Tadej -Pre-race",
+	"Description": "How does Tadej Pogacar prepare for racing? This workout, designed by one of the coaches of the UAE Team Emirates, is the session completed the day before racing.\r\n\r\nThis is your opportunity to work through the same intervals that Tadej performs to prepare for a hard day of racing.\r\n\r\nThese efforts are designed as 'openers' to wake the legs from a rest period in preparation for high-intensity racing.",
+	"Mode": "E_Ride",
+	"ERGMode": "E_OFF",
+	"IsRecovery": false,
+	"Environment": "E_Outside",
+	"IsIntervals": false,
+	"FTPMode": "E_NoFTP",
+	"IsTT": false,
+	"IsTSS": false,
+	"IsIF": false,
+	"FTPMultiplier": 1,
+	"StressPoint": 0,
+	"Time": 3210,
+	"CustomTagDescription": "2",
+	"CategoryId": 13,
+	"SubcategoryId": 1,
+	"Type": "E_Normal",
+	"DisplayType": "E_byWatts",
+	"StepCount": 19,
+	"IsFavorite": false,
+	"CompletedCount": 0,
+	"WorkoutStepsArray": [
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Welcome to our specific workout as designed by Dr Inigo San Millan, DSc."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Inigo is the personal coach to Tour de France Champion Tadej Pogacar"
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "In today's session, we will complete Tadej's pre-race workout."
+				},
+				{
+					"ID": 4,
+					"Time": 80,
+					"Message": "This is what we refer to as an 'opener' session."
+				},
+				{
+					"ID": 5,
+					"Time": 100,
+					"Message": "A session that wakes the legs from the previous days of light recovery riding."
+				},
+				{
+					"ID": 6,
+					"Time": 280,
+					"Message": "As part of our warm-up, we complete some 1min efforts."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.44999998807907104,
+			"EndPower": 0.69999998807907104,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 50,
+					"Message": "Just a quick minute into zone 3"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "This is a comfortable effort for you."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.80000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "A quick recovery, then we go again for a minute."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "You should feel that you are working a little now."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.93000000715255737,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "This next effort is all about Zone 2."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "We will discuss this in detail during the effort."
+				},
+				{
+					"ID": 3,
+					"Time": 110,
+					"Message": "Here we go with a long Zone 2 effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Inigo is well known for promoting the many benefits of Zone 2 training."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "This simple yet hugely effective training is the staple of Tadej's program."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "Zone 2 training is an essential aspect of any training program."
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "But what are the benefits?"
+				},
+				{
+					"ID": 5,
+					"Time": 160,
+					"Message": "In this training zone, we stimulate Type 1 muscle fibres."
+				},
+				{
+					"ID": 6,
+					"Time": 190,
+					"Message": "Therefore we stimulate mitochondrial growth and function, which will improve the ability to utilise fat."
+				},
+				{
+					"ID": 7,
+					"Time": 210,
+					"Message": "By improving fat utilisation, we preserve glycogen throughout the entire competition."
+				},
+				{
+					"ID": 8,
+					"Time": 240,
+					"Message": "Athletes can then use that glycogen to perform high-intensity efforts at the end of the race."
+				},
+				{
+					"ID": 9,
+					"Time": 270,
+					"Message": "Besides fat utilisation, type I muscle fibres are also responsible for lactate clearance."
+				},
+				{
+					"ID": 10,
+					"Time": 300,
+					"Message": "Zone 2 training increases mitochondrial density, improving the ability to clear lactate."
+				},
+				{
+					"ID": 11,
+					"Time": 330,
+					"Message": "How are you feeling during this effort?"
+				},
+				{
+					"ID": 12,
+					"Time": 360,
+					"Message": "This should be reasonably comfortable for you."
+				},
+				{
+					"ID": 13,
+					"Time": 400,
+					"Message": "What advice does Inigo provide in relation to your own training?"
+				},
+				{
+					"ID": 14,
+					"Time": 430,
+					"Message": "An endurance athlete should never stop training in zone 2."
+				},
+				{
+					"ID": 15,
+					"Time": 460,
+					"Message": "The ideal training plan should include 3-4 days a week of zone 2 training in the first 2-3 months of pre-season training."
+				},
+				{
+					"ID": 16,
+					"Time": 490,
+					"Message": "Followed by 2-3 days a week as the season gets closer and two days of maintenance once the season is underway."
+				},
+				{
+					"ID": 17,
+					"Time": 510,
+					"Message": "We don't want to give away too many secrets here!...."
+				},
+				{
+					"ID": 18,
+					"Time": 540,
+					"Message": "But, Tadej does a LOT of Zone 2 training!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.73000001907348633,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Excellent work with that Zone 2 interval."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "When performing Zone 2 outdoors, the interval length can be 2-3 hours."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "Next we are going to perform a good tempo effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Settle into a nice rhythm here."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "We are halfway now."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.87999999523162842,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Now to prepare for the primary set of work for the day."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "We will perform 3 intervals that ramp up from Zone 3 to Zone 5 and end with a 10sec sprint."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "These are our 'opener' efforts."
+				},
+				{
+					"ID": 4,
+					"Time": 150,
+					"Message": "Start getting ready for the first ramp."
+				},
+				{
+					"ID": 5,
+					"Time": 170,
+					"Message": "Here we go!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Settle into a nice high cadence."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Find a good rhythm and let the smart trainer increase the power."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "That's halfway."
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "This is some serious power!"
+				},
+				{
+					"ID": 5,
+					"Time": 170,
+					"Message": "Get ready for the 10sec sprint."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.75,
+			"EndPower": 1.1000000238418579,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 2,
+					"Message": "Go Go Go!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "That was nice."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "But we aren't quite race-ready yet. So let's do that again!"
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "Grab a drink here and recover as best you can."
+				},
+				{
+					"ID": 4,
+					"Time": 240,
+					"Message": "We start the next effort in 1min."
+				},
+				{
+					"ID": 5,
+					"Time": 280,
+					"Message": "Here we go into the 2nd effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Settle into a nice high cadence."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Find a good rhythm and let the smart trainer increase the power."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "That's halfway."
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "This is some serious power!"
+				},
+				{
+					"ID": 5,
+					"Time": 170,
+					"Message": "Get ready for the 10sec sprint."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.75,
+			"EndPower": 1.1000000238418579,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 15,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 2,
+					"Message": "Go Go Go!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 16,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "That was nice."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "Almost race ready. One more effort from you!"
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "Grab a drink here and recover as best you can."
+				},
+				{
+					"ID": 4,
+					"Time": 240,
+					"Message": "We start the next effort in 1min."
+				},
+				{
+					"ID": 5,
+					"Time": 280,
+					"Message": "Here we go into the final effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 17,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Settle into a nice high cadence."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Find a good rhythm and let the smart trainer increase the power."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "That's halfway."
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "This is some serious power!"
+				},
+				{
+					"ID": 5,
+					"Time": 170,
+					"Message": "Finish the set with a strong 10sec sprint."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.75,
+			"EndPower": 1.1000000238418579,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 18,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 2,
+					"Message": "Go Go Go!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 19,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "That was a great workout from you!"
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "You have just trained in the same fashion as Tour de France Champion Tadej Pogacar."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "We hope you enjoyed this session and complete the other workouts by Dr Inigo San Millan, PhD in this series."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		}
+	],
+	"AuthorName": "Kevin Poulton",
+	"WorkoutSteps":
+	{
+		"1":
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Welcome to our specific workout as designed by Dr Inigo San Millan, DSc."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Inigo is the personal coach to Tour de France Champion Tadej Pogacar"
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "In today's session, we will complete Tadej's pre-race workout."
+				},
+				{
+					"ID": 4,
+					"Time": 80,
+					"Message": "This is what we refer to as an 'opener' session."
+				},
+				{
+					"ID": 5,
+					"Time": 100,
+					"Message": "A session that wakes the legs from the previous days of light recovery riding."
+				},
+				{
+					"ID": 6,
+					"Time": 280,
+					"Message": "As part of our warm-up, we complete some 1min efforts."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.44999998807907104,
+			"EndPower": 0.69999998807907104,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"2":
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 50,
+					"Message": "Just a quick minute into zone 3"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"3":
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "This is a comfortable effort for you."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.80000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"4":
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "A quick recovery, then we go again for a minute."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"5":
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "You should feel that you are working a little now."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.93000000715255737,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"6":
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "This next effort is all about Zone 2."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "We will discuss this in detail during the effort."
+				},
+				{
+					"ID": 3,
+					"Time": 110,
+					"Message": "Here we go with a long Zone 2 effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"7":
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Inigo is well known for promoting the many benefits of Zone 2 training."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "This simple yet hugely effective training is the staple of Tadej's program."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "Zone 2 training is an essential aspect of any training program."
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "But what are the benefits?"
+				},
+				{
+					"ID": 5,
+					"Time": 160,
+					"Message": "In this training zone, we stimulate Type 1 muscle fibres."
+				},
+				{
+					"ID": 6,
+					"Time": 190,
+					"Message": "Therefore we stimulate mitochondrial growth and function, which will improve the ability to utilise fat."
+				},
+				{
+					"ID": 7,
+					"Time": 210,
+					"Message": "By improving fat utilisation, we preserve glycogen throughout the entire competition."
+				},
+				{
+					"ID": 8,
+					"Time": 240,
+					"Message": "Athletes can then use that glycogen to perform high-intensity efforts at the end of the race."
+				},
+				{
+					"ID": 9,
+					"Time": 270,
+					"Message": "Besides fat utilisation, type I muscle fibres are also responsible for lactate clearance."
+				},
+				{
+					"ID": 10,
+					"Time": 300,
+					"Message": "Zone 2 training increases mitochondrial density, improving the ability to clear lactate."
+				},
+				{
+					"ID": 11,
+					"Time": 330,
+					"Message": "How are you feeling during this effort?"
+				},
+				{
+					"ID": 12,
+					"Time": 360,
+					"Message": "This should be reasonably comfortable for you."
+				},
+				{
+					"ID": 13,
+					"Time": 400,
+					"Message": "What advice does Inigo provide in relation to your own training?"
+				},
+				{
+					"ID": 14,
+					"Time": 430,
+					"Message": "An endurance athlete should never stop training in zone 2."
+				},
+				{
+					"ID": 15,
+					"Time": 460,
+					"Message": "The ideal training plan should include 3-4 days a week of zone 2 training in the first 2-3 months of pre-season training."
+				},
+				{
+					"ID": 16,
+					"Time": 490,
+					"Message": "Followed by 2-3 days a week as the season gets closer and two days of maintenance once the season is underway."
+				},
+				{
+					"ID": 17,
+					"Time": 510,
+					"Message": "We don't want to give away too many secrets here!...."
+				},
+				{
+					"ID": 18,
+					"Time": 540,
+					"Message": "But, Tadej does a LOT of Zone 2 training!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.73000001907348633,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"8":
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Excellent work with that Zone 2 interval."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "When performing Zone 2 outdoors, the interval length can be 2-3 hours."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "Next we are going to perform a good tempo effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"9":
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Settle into a nice rhythm here."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "We are halfway now."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.87999999523162842,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"10":
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Now to prepare for the primary set of work for the day."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "We will perform 3 intervals that ramp up from Zone 3 to Zone 5 and end with a 10sec sprint."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "These are our 'opener' efforts."
+				},
+				{
+					"ID": 4,
+					"Time": 150,
+					"Message": "Start getting ready for the first ramp."
+				},
+				{
+					"ID": 5,
+					"Time": 170,
+					"Message": "Here we go!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"11":
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Settle into a nice high cadence."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Find a good rhythm and let the smart trainer increase the power."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "That's halfway."
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "This is some serious power!"
+				},
+				{
+					"ID": 5,
+					"Time": 170,
+					"Message": "Get ready for the 10sec sprint."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.75,
+			"EndPower": 1.1000000238418579,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"12":
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 2,
+					"Message": "Go Go Go!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"13":
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "That was nice."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "But we aren't quite race-ready yet. So let's do that again!"
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "Grab a drink here and recover as best you can."
+				},
+				{
+					"ID": 4,
+					"Time": 240,
+					"Message": "We start the next effort in 1min."
+				},
+				{
+					"ID": 5,
+					"Time": 280,
+					"Message": "Here we go into the 2nd effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"14":
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Settle into a nice high cadence."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Find a good rhythm and let the smart trainer increase the power."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "That's halfway."
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "This is some serious power!"
+				},
+				{
+					"ID": 5,
+					"Time": 170,
+					"Message": "Get ready for the 10sec sprint."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.75,
+			"EndPower": 1.1000000238418579,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"15":
+		{
+			"ID": 15,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 2,
+					"Message": "Go Go Go!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"16":
+		{
+			"ID": 16,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "That was nice."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "Almost race ready. One more effort from you!"
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "Grab a drink here and recover as best you can."
+				},
+				{
+					"ID": 4,
+					"Time": 240,
+					"Message": "We start the next effort in 1min."
+				},
+				{
+					"ID": 5,
+					"Time": 280,
+					"Message": "Here we go into the final effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"17":
+		{
+			"ID": 17,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Settle into a nice high cadence."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Find a good rhythm and let the smart trainer increase the power."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "That's halfway."
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "This is some serious power!"
+				},
+				{
+					"ID": 5,
+					"Time": 170,
+					"Message": "Finish the set with a strong 10sec sprint."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.75,
+			"EndPower": 1.1000000238418579,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"18":
+		{
+			"ID": 18,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 2,
+					"Message": "Go Go Go!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"19":
+		{
+			"ID": 19,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "That was a great workout from you!"
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "You have just trained in the same fashion as Tour de France Champion Tadej Pogacar."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "We hope you enjoyed this session and complete the other workouts by Dr Inigo San Millan, PhD in this series."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		}
+	},
+	"WorkoutstepsTMap": [],
+	"WokoutAssociationId": 0,
+	"IF": 0.75548028945922852,
+	"TSS": 48,
+	"KJ": 213.65501403808594,
+	"IsVODAvailable": false,
+	"ScheduledDate": ""
+}

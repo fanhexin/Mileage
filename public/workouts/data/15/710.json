@@ -1,0 +1,1597 @@
+{
+	"ID": 710,
+	"Name": "VO2max #6",
+	"Description": "Training to develop our VO2max requires high-intensity intervals where the majority (but not all) of the power produced comes from aerobic energy pathways. Athletes who excel in this area are generally able to climb and Time Trial well. \n\nOn its own, VO2max interval training is an effective method to increase fitness. It also serves as a good indication of an athlete's potential.",
+	"Mode": "E_Ride",
+	"ERGMode": "E_OFF",
+	"IsRecovery": false,
+	"Environment": "E_Outside",
+	"IsIntervals": false,
+	"FTPMode": "E_NoFTP",
+	"IsTT": false,
+	"IsTSS": false,
+	"IsIF": false,
+	"FTPMultiplier": 1,
+	"StressPoint": 0,
+	"Time": 3630,
+	"CustomTagDescription": "2",
+	"CategoryId": 15,
+	"SubcategoryId": 1,
+	"Type": "E_Normal",
+	"DisplayType": "E_byWatts",
+	"StepCount": 21,
+	"IsFavorite": false,
+	"CompletedCount": 0,
+	"WorkoutStepsArray": [
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Today we are going to look at training methods to develop our VO2max."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "As always though, a great workout starts off with a good warm up. Are you ready?"
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "Put simply... VO2max is the greatest amount of oxygen that can be used by the working muscles."
+				},
+				{
+					"ID": 4,
+					"Time": 70,
+					"Message": "More oxygen being delivered to the working muscles, along with the muscles' ability to use more of this oxygen..."
+				},
+				{
+					"ID": 5,
+					"Time": 90,
+					"Message": "...equals improved performance - which is what it's all about!"
+				},
+				{
+					"ID": 6,
+					"Time": 180,
+					"Message": "VO2max training performed correctly will provide significant gains in performance."
+				},
+				{
+					"ID": 7,
+					"Time": 190,
+					"Message": "However, it requires high intensity intervals above threshold level."
+				},
+				{
+					"ID": 8,
+					"Time": 240,
+					"Message": "There is an infinite combination of work:rest intervals available to target VO2max training. "
+				},
+				{
+					"ID": 9,
+					"Time": 250,
+					"Message": "However, there are a few basic guidelines to follow when training your VO2max."
+				},
+				{
+					"ID": 10,
+					"Time": 260,
+					"Message": "We can adjust either the work period or the recovery period to provide the targeted progressive overload."
+				},
+				{
+					"ID": 11,
+					"Time": 270,
+					"Message": "Generally, VO2 max intervals are longer at 3 to 8 minutes in duration, with a 1:1/2, or 1:1 work to rest ratio."
+				},
+				{
+					"ID": 12,
+					"Time": 280,
+					"Message": "However, it is also possible to target VO2max fitness with multiple intervals of shorter duration with little recovery."
+				},
+				{
+					"ID": 13,
+					"Time": 350,
+					"Message": "We're going to drop the power just slightly next, keep your cadence comfortable."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.4544999897480011,
+			"EndPower": 0.70450001955032349,
+			"Time": 360,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Take a few breaths here, we have some higher intensity efforts coming up next."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "All right, to continue the warmup we next dip our toes into the intensity of VO2max efforts."
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "Aim for a high cadence for this - 100+ RPM - start spinning those legs up."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "GO! Get that leg speed up, and keep it up. No bouncing in that saddle here."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "This is the intensity you will be focusing on in the upcoming intervals."
+				},
+				{
+					"ID": 3,
+					"Time": 40,
+					"Message": "How comfortable does this feel for you?"
+				},
+				{
+					"ID": 4,
+					"Time": 50,
+					"Message": "10 more seconds here, then we'll recover for a couple minutes."
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 1.094499945640564,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Great work!"
+				},
+				{
+					"ID": 2,
+					"Time": 10,
+					"Message": "After this recovery period we complete the warmup with a steady threshold interval."
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "Take a few deep breaths here...1 more effort to go to finish this warm up."
+				},
+				{
+					"ID": 4,
+					"Time": 110,
+					"Message": "Okay, in 10 seconds, we're bringing the effort up to 90% FTP for 4 minutes - keep your cadence 90+ RPM."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Steadily ramp up the effort here, get those legs and mind READY for what's to come!"
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "This 4 minute threshold effort is similar to the duration you can expect of the VO2max efforts."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "However, the intensity is A LOT higher for the VO2max work!"
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "Today's intervals range in duration from 2 to 5 minutes."
+				},
+				{
+					"ID": 5,
+					"Time": 130,
+					"Message": "And we will be adjusting the recovery periods to give you an idea of the effect this has on performance."
+				},
+				{
+					"ID": 6,
+					"Time": 180,
+					"Message": "You should have a nice sweat going now. This indicates you are ready for the hard work ahead!"
+				},
+				{
+					"ID": 7,
+					"Time": 230,
+					"Message": "10 more seconds here, then we'll recover before starting VO2max work."
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 0.90450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Awesome work! Warm up DONE!"
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "Coming up is our 1st set of VO2max intervals which comprises of 2 minutes on:2 minutes off."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "Remember, a common work:rest ratio for VO2max training is 1:1, and this first set is no different."
+				},
+				{
+					"ID": 4,
+					"Time": 110,
+					"Message": "We normally aim for a total of 12-30 minutes of VO2max work in a training session."
+				},
+				{
+					"ID": 5,
+					"Time": 120,
+					"Message": "Today we have 19minutes of VO2max work."
+				},
+				{
+					"ID": 6,
+					"Time": 170,
+					"Message": "Here we go with the 1st efforts!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 7,
+			"WorkoutMessage": [],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 1.0844999551773071,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 7,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.60449999570846558,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 7,
+			"WorkoutMessage": [],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 1.0844999551773071,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 7,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.60449999570846558,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Steadily drop that effort down now for a few minutes."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "That was a good effort."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "In this next interval set, we increase the work period to 3 minutes."
+				},
+				{
+					"ID": 4,
+					"Time": 100,
+					"Message": "But this time the rest period is half of the work period."
+				},
+				{
+					"ID": 5,
+					"Time": 120,
+					"Message": "The target power remains the same as the 1st set."
+				},
+				{
+					"ID": 6,
+					"Time": 130,
+					"Message": "Changing the rest will give you an idea of the effect of changing the recovery period."
+				},
+				{
+					"ID": 7,
+					"Time": 170,
+					"Message": "Here we go! Spin those legs up again to 90+ RPM."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 12,
+			"WorkoutMessage": [],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 1.0844999551773071,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 12,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.60449999570846558,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 90,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 12,
+			"WorkoutMessage": [],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 1.0844999551773071,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 15,
+			"Pace": 0,
+			"IntervalId": 12,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.60449999570846558,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 90,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 16,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "All right, bring that power way down to recovery now, keep that cadence comfortable."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Great work so far! This is very effective training."
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "How did the longer work interval feel for you?"
+				},
+				{
+					"ID": 4,
+					"Time": 130,
+					"Message": "Remember, we sometimes perform VO2max intervals of 8 minutes!"
+				},
+				{
+					"ID": 5,
+					"Time": 140,
+					"Message": "But not today! The longest is 5 minutes - which is the finale."
+				},
+				{
+					"ID": 6,
+					"Time": 180,
+					"Message": "Coming up next, we extend the interval out to 4 minutes."
+				},
+				{
+					"ID": 7,
+					"Time": 190,
+					"Message": "However, this is a one off effort, so no repeats."
+				},
+				{
+					"ID": 8,
+					"Time": 200,
+					"Message": "Let's get into it! Spin those legs up to 90+ RPM again - You've got this!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 210,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 17,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Ease into things here, this one is going to feel long and it's best to start in control."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "1 minute down! 3 to go! You've already done this for 3 minutes twice today, make it happen again!!"
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "Stay in control here - steady breathing, consistent cadence. YOU GOT THIS!"
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "HALFWAY!"
+				},
+				{
+					"ID": 5,
+					"Time": 150,
+					"Message": "90 seconds remaining."
+				},
+				{
+					"ID": 6,
+					"Time": 180,
+					"Message": "FINAL MINUTE!"
+				},
+				{
+					"ID": 7,
+					"Time": 210,
+					"Message": "30 seconds!!"
+				},
+				{
+					"ID": 8,
+					"Time": 230,
+					"Message": "ALL THE WAY!! C'MON!!!"
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 1.0844999551773071,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 18,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "You have now completed 14 minutes of VO2max work."
+				},
+				{
+					"ID": 2,
+					"Time": 150,
+					"Message": "We have just one more interval to go, and we've saved the best for last!"
+				},
+				{
+					"ID": 3,
+					"Time": 160,
+					"Message": "VO2max interval intensity can range from 105% FTP, right up to 120% FTP."
+				},
+				{
+					"ID": 4,
+					"Time": 170,
+					"Message": "And this next effort will gradually ramp up through this range over the course of 5 minutes."
+				},
+				{
+					"ID": 5,
+					"Time": 240,
+					"Message": "There's no denying this will be a hard effort."
+				},
+				{
+					"ID": 6,
+					"Time": 250,
+					"Message": "Start preparing yourself for the work ahead!"
+				},
+				{
+					"ID": 7,
+					"Time": 290,
+					"Message": "Let's go!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 19,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Nice and steady to start. Remember, we steadily ramp up the intensity over 5 minutes."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Great start. Settle into a rhythm now. The rhythm may be different now since you're fatigued, but find one you can stick to!"
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "1 minute DONE already! Keep the pressure on here."
+				},
+				{
+					"ID": 4,
+					"Time": 90,
+					"Message": "Breathe, stay in control here. We're 90 seconds into the effort now!"
+				},
+				{
+					"ID": 5,
+					"Time": 120,
+					"Message": "2 minutes down, just 3 to go! Now repeat that same 3 minute effort you've done many times today."
+				},
+				{
+					"ID": 6,
+					"Time": 150,
+					"Message": "That's HALFWAY. Keep the power up!"
+				},
+				{
+					"ID": 7,
+					"Time": 180,
+					"Message": "2 minutes to go!! The work starts NOW!"
+				},
+				{
+					"ID": 8,
+					"Time": 210,
+					"Message": "This is a FANTASTIC effort from you!"
+				},
+				{
+					"ID": 9,
+					"Time": 240,
+					"Message": "LAST MINUTE!! You're there!! HANG ON!"
+				},
+				{
+					"ID": 10,
+					"Time": 270,
+					"Message": "Into the final 30 seconds. You've got this!"
+				},
+				{
+					"ID": 11,
+					"Time": 290,
+					"Message": "POWER!!"
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 1.0544999837875366,
+			"EndPower": 1.2044999599456787,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 20,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Great work!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 21,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "The cool down consists of ramping the power down over 5 minutes."
+				},
+				{
+					"ID": 2,
+					"Time": 10,
+					"Message": "Just like before, a bit of pressure on the pedals helps the recovery."
+				},
+				{
+					"ID": 3,
+					"Time": 20,
+					"Message": "That was a TOUGH session today."
+				},
+				{
+					"ID": 4,
+					"Time": 30,
+					"Message": "VO2max training is always tough, but you can be proud of what you completed today."
+				},
+				{
+					"ID": 5,
+					"Time": 40,
+					"Message": "Hopefully, today's session provided a range of ideas you can use in your VO2max training."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_CoolDown",
+			"Power": 0,
+			"StartPower": 0.55449998378753662,
+			"EndPower": 0.4544999897480011,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		}
+	],
+	"AuthorName": "Kevin Poulton",
+	"WorkoutSteps":
+	{
+		"1":
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Today we are going to look at training methods to develop our VO2max."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "As always though, a great workout starts off with a good warm up. Are you ready?"
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "Put simply... VO2max is the greatest amount of oxygen that can be used by the working muscles."
+				},
+				{
+					"ID": 4,
+					"Time": 70,
+					"Message": "More oxygen being delivered to the working muscles, along with the muscles' ability to use more of this oxygen..."
+				},
+				{
+					"ID": 5,
+					"Time": 90,
+					"Message": "...equals improved performance - which is what it's all about!"
+				},
+				{
+					"ID": 6,
+					"Time": 180,
+					"Message": "VO2max training performed correctly will provide significant gains in performance."
+				},
+				{
+					"ID": 7,
+					"Time": 190,
+					"Message": "However, it requires high intensity intervals above threshold level."
+				},
+				{
+					"ID": 8,
+					"Time": 240,
+					"Message": "There is an infinite combination of work:rest intervals available to target VO2max training. "
+				},
+				{
+					"ID": 9,
+					"Time": 250,
+					"Message": "However, there are a few basic guidelines to follow when training your VO2max."
+				},
+				{
+					"ID": 10,
+					"Time": 260,
+					"Message": "We can adjust either the work period or the recovery period to provide the targeted progressive overload."
+				},
+				{
+					"ID": 11,
+					"Time": 270,
+					"Message": "Generally, VO2 max intervals are longer at 3 to 8 minutes in duration, with a 1:1/2, or 1:1 work to rest ratio."
+				},
+				{
+					"ID": 12,
+					"Time": 280,
+					"Message": "However, it is also possible to target VO2max fitness with multiple intervals of shorter duration with little recovery."
+				},
+				{
+					"ID": 13,
+					"Time": 350,
+					"Message": "We're going to drop the power just slightly next, keep your cadence comfortable."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.4544999897480011,
+			"EndPower": 0.70450001955032349,
+			"Time": 360,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"2":
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Take a few breaths here, we have some higher intensity efforts coming up next."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "All right, to continue the warmup we next dip our toes into the intensity of VO2max efforts."
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "Aim for a high cadence for this - 100+ RPM - start spinning those legs up."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"3":
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "GO! Get that leg speed up, and keep it up. No bouncing in that saddle here."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "This is the intensity you will be focusing on in the upcoming intervals."
+				},
+				{
+					"ID": 3,
+					"Time": 40,
+					"Message": "How comfortable does this feel for you?"
+				},
+				{
+					"ID": 4,
+					"Time": 50,
+					"Message": "10 more seconds here, then we'll recover for a couple minutes."
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 1.094499945640564,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"4":
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Great work!"
+				},
+				{
+					"ID": 2,
+					"Time": 10,
+					"Message": "After this recovery period we complete the warmup with a steady threshold interval."
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "Take a few deep breaths here...1 more effort to go to finish this warm up."
+				},
+				{
+					"ID": 4,
+					"Time": 110,
+					"Message": "Okay, in 10 seconds, we're bringing the effort up to 90% FTP for 4 minutes - keep your cadence 90+ RPM."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"5":
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Steadily ramp up the effort here, get those legs and mind READY for what's to come!"
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "This 4 minute threshold effort is similar to the duration you can expect of the VO2max efforts."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "However, the intensity is A LOT higher for the VO2max work!"
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "Today's intervals range in duration from 2 to 5 minutes."
+				},
+				{
+					"ID": 5,
+					"Time": 130,
+					"Message": "And we will be adjusting the recovery periods to give you an idea of the effect this has on performance."
+				},
+				{
+					"ID": 6,
+					"Time": 180,
+					"Message": "You should have a nice sweat going now. This indicates you are ready for the hard work ahead!"
+				},
+				{
+					"ID": 7,
+					"Time": 230,
+					"Message": "10 more seconds here, then we'll recover before starting VO2max work."
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 0.90450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"6":
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Awesome work! Warm up DONE!"
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "Coming up is our 1st set of VO2max intervals which comprises of 2 minutes on:2 minutes off."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "Remember, a common work:rest ratio for VO2max training is 1:1, and this first set is no different."
+				},
+				{
+					"ID": 4,
+					"Time": 110,
+					"Message": "We normally aim for a total of 12-30 minutes of VO2max work in a training session."
+				},
+				{
+					"ID": 5,
+					"Time": 120,
+					"Message": "Today we have 19minutes of VO2max work."
+				},
+				{
+					"ID": 6,
+					"Time": 170,
+					"Message": "Here we go with the 1st efforts!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"7":
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 7,
+			"WorkoutMessage": [],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 1.0844999551773071,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"8":
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 7,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.60449999570846558,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"9":
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 7,
+			"WorkoutMessage": [],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 1.0844999551773071,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"10":
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 7,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.60449999570846558,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"11":
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Steadily drop that effort down now for a few minutes."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "That was a good effort."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "In this next interval set, we increase the work period to 3 minutes."
+				},
+				{
+					"ID": 4,
+					"Time": 100,
+					"Message": "But this time the rest period is half of the work period."
+				},
+				{
+					"ID": 5,
+					"Time": 120,
+					"Message": "The target power remains the same as the 1st set."
+				},
+				{
+					"ID": 6,
+					"Time": 130,
+					"Message": "Changing the rest will give you an idea of the effect of changing the recovery period."
+				},
+				{
+					"ID": 7,
+					"Time": 170,
+					"Message": "Here we go! Spin those legs up again to 90+ RPM."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"12":
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 12,
+			"WorkoutMessage": [],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 1.0844999551773071,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"13":
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 12,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.60449999570846558,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 90,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"14":
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 12,
+			"WorkoutMessage": [],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 1.0844999551773071,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"15":
+		{
+			"ID": 15,
+			"Pace": 0,
+			"IntervalId": 12,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.60449999570846558,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 90,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"16":
+		{
+			"ID": 16,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "All right, bring that power way down to recovery now, keep that cadence comfortable."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Great work so far! This is very effective training."
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "How did the longer work interval feel for you?"
+				},
+				{
+					"ID": 4,
+					"Time": 130,
+					"Message": "Remember, we sometimes perform VO2max intervals of 8 minutes!"
+				},
+				{
+					"ID": 5,
+					"Time": 140,
+					"Message": "But not today! The longest is 5 minutes - which is the finale."
+				},
+				{
+					"ID": 6,
+					"Time": 180,
+					"Message": "Coming up next, we extend the interval out to 4 minutes."
+				},
+				{
+					"ID": 7,
+					"Time": 190,
+					"Message": "However, this is a one off effort, so no repeats."
+				},
+				{
+					"ID": 8,
+					"Time": 200,
+					"Message": "Let's get into it! Spin those legs up to 90+ RPM again - You've got this!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 210,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"17":
+		{
+			"ID": 17,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Ease into things here, this one is going to feel long and it's best to start in control."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "1 minute down! 3 to go! You've already done this for 3 minutes twice today, make it happen again!!"
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "Stay in control here - steady breathing, consistent cadence. YOU GOT THIS!"
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "HALFWAY!"
+				},
+				{
+					"ID": 5,
+					"Time": 150,
+					"Message": "90 seconds remaining."
+				},
+				{
+					"ID": 6,
+					"Time": 180,
+					"Message": "FINAL MINUTE!"
+				},
+				{
+					"ID": 7,
+					"Time": 210,
+					"Message": "30 seconds!!"
+				},
+				{
+					"ID": 8,
+					"Time": 230,
+					"Message": "ALL THE WAY!! C'MON!!!"
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 1.0844999551773071,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"18":
+		{
+			"ID": 18,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "You have now completed 14 minutes of VO2max work."
+				},
+				{
+					"ID": 2,
+					"Time": 150,
+					"Message": "We have just one more interval to go, and we've saved the best for last!"
+				},
+				{
+					"ID": 3,
+					"Time": 160,
+					"Message": "VO2max interval intensity can range from 105% FTP, right up to 120% FTP."
+				},
+				{
+					"ID": 4,
+					"Time": 170,
+					"Message": "And this next effort will gradually ramp up through this range over the course of 5 minutes."
+				},
+				{
+					"ID": 5,
+					"Time": 240,
+					"Message": "There's no denying this will be a hard effort."
+				},
+				{
+					"ID": 6,
+					"Time": 250,
+					"Message": "Start preparing yourself for the work ahead!"
+				},
+				{
+					"ID": 7,
+					"Time": 290,
+					"Message": "Let's go!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"19":
+		{
+			"ID": 19,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Nice and steady to start. Remember, we steadily ramp up the intensity over 5 minutes."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Great start. Settle into a rhythm now. The rhythm may be different now since you're fatigued, but find one you can stick to!"
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "1 minute DONE already! Keep the pressure on here."
+				},
+				{
+					"ID": 4,
+					"Time": 90,
+					"Message": "Breathe, stay in control here. We're 90 seconds into the effort now!"
+				},
+				{
+					"ID": 5,
+					"Time": 120,
+					"Message": "2 minutes down, just 3 to go! Now repeat that same 3 minute effort you've done many times today."
+				},
+				{
+					"ID": 6,
+					"Time": 150,
+					"Message": "That's HALFWAY. Keep the power up!"
+				},
+				{
+					"ID": 7,
+					"Time": 180,
+					"Message": "2 minutes to go!! The work starts NOW!"
+				},
+				{
+					"ID": 8,
+					"Time": 210,
+					"Message": "This is a FANTASTIC effort from you!"
+				},
+				{
+					"ID": 9,
+					"Time": 240,
+					"Message": "LAST MINUTE!! You're there!! HANG ON!"
+				},
+				{
+					"ID": 10,
+					"Time": 270,
+					"Message": "Into the final 30 seconds. You've got this!"
+				},
+				{
+					"ID": 11,
+					"Time": 290,
+					"Message": "POWER!!"
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 1.0544999837875366,
+			"EndPower": 1.2044999599456787,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"20":
+		{
+			"ID": 20,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Great work!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"21":
+		{
+			"ID": 21,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "The cool down consists of ramping the power down over 5 minutes."
+				},
+				{
+					"ID": 2,
+					"Time": 10,
+					"Message": "Just like before, a bit of pressure on the pedals helps the recovery."
+				},
+				{
+					"ID": 3,
+					"Time": 20,
+					"Message": "That was a TOUGH session today."
+				},
+				{
+					"ID": 4,
+					"Time": 30,
+					"Message": "VO2max training is always tough, but you can be proud of what you completed today."
+				},
+				{
+					"ID": 5,
+					"Time": 40,
+					"Message": "Hopefully, today's session provided a range of ideas you can use in your VO2max training."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_CoolDown",
+			"Power": 0,
+			"StartPower": 0.55449998378753662,
+			"EndPower": 0.4544999897480011,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		}
+	},
+	"WorkoutstepsTMap": [],
+	"WokoutAssociationId": 0,
+	"IF": 0.87126058340072632,
+	"TSS": 75,
+	"KJ": 270.63449096679688,
+	"IsVODAvailable": false,
+	"ScheduledDate": ""
+}

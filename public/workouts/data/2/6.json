@@ -1,0 +1,1088 @@
+{
+	"ID": 6,
+	"Name": "Active Recovery",
+	"Description": "Don't discount the importance of today! This is where the magic happens, and the gains are realised. Recovery rides allow your body to recuperate and adapt, increasing your fitness. \r\n\r\nEnjoy today. You deserve it!",
+	"Mode": "E_Ride",
+	"ERGMode": "E_OFF",
+	"IsRecovery": false,
+	"Environment": "E_Outside",
+	"IsIntervals": false,
+	"FTPMode": "E_NoFTP",
+	"IsTT": false,
+	"IsTSS": false,
+	"IsIF": false,
+	"FTPMultiplier": 1,
+	"StressPoint": 0,
+	"Time": 2880,
+	"CustomTagDescription": "2",
+	"CategoryId": 2,
+	"SubcategoryId": 1,
+	"Type": "E_Normal",
+	"DisplayType": "E_byWatts",
+	"StepCount": 18,
+	"IsFavorite": false,
+	"CompletedCount": 0,
+	"WorkoutStepsArray": [
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "You've worked hard and now it's time for a well deserved easy ride."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "Sometimes a recovery ride is more effective than a day off the bike."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "A recovery spin allows you to keep the momentum going with your training."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "It's also fine to have a little intensity in recovery rides."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.69999998807907104,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Throughout this ride, we will move the power around a little."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.69999998807907104,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 6,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Stepping up into zone 3 for brief periods is fine."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.80000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 6,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "just be sure to have a nice cadence, spinning along."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "If we get bogged down in a low cadence, the effort becomes more muscular endurance."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 6,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Reducing the ability to recover."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.80000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 6,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 40,
+					"Message": "Most of today will be low intensity."
+				},
+				{
+					"ID": 2,
+					"Time": 70,
+					"Message": "But to keep you engaged, we gradually move the power up. "
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "And perform some 1min zone 3 intervals."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Starting very gently here."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "This is a good day to watch a movie or listen to a podcast."
+				},
+				{
+					"ID": 3,
+					"Time": 200,
+					"Message": "During the ride, this is also a good time to reflect on your recent training."
+				},
+				{
+					"ID": 4,
+					"Time": 220,
+					"Message": "What has worked well for you?"
+				},
+				{
+					"ID": 5,
+					"Time": 240,
+					"Message": "Are you responding to the training?"
+				},
+				{
+					"ID": 6,
+					"Time": 260,
+					"Message": "Do you feel you are improving?"
+				},
+				{
+					"ID": 7,
+					"Time": 300,
+					"Message": "Anything you can do better in training?"
+				},
+				{
+					"ID": 8,
+					"Time": 320,
+					"Message": "Is your nutrition complementing your hard work on the bike?"
+				},
+				{
+					"ID": 9,
+					"Time": 340,
+					"Message": "Are you sleeping well?"
+				},
+				{
+					"ID": 10,
+					"Time": 400,
+					"Message": "When we get all the factors implemented appropriately, that's when the gains are made."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.60000002384185791,
+			"EndPower": 0.75,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 40,
+					"Message": "Really easy for a few minutes here."
+				},
+				{
+					"ID": 2,
+					"Time": 70,
+					"Message": "Then we have a brief effort at zone 3."
+				},
+				{
+					"ID": 3,
+					"Time": 160,
+					"Message": "Spin the legs during this effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.80000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "How did that feel?"
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "It's fine to have a little intensity like this during a recovery ride."
+				},
+				{
+					"ID": 3,
+					"Time": 160,
+					"Message": "Now we are going to ramp up the effort again."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 15,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Same thing again. A nice steady effort"
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "Let your mind wander a little."
+				},
+				{
+					"ID": 3,
+					"Time": 110,
+					"Message": "Sometimes our clearest thinking is performed on the trainer!"
+				},
+				{
+					"ID": 4,
+					"Time": 200,
+					"Message": "Are you hitting all your targets in the high intensity efforts?"
+				},
+				{
+					"ID": 5,
+					"Time": 220,
+					"Message": "Are you confident your threshold is set correctly?"
+				},
+				{
+					"ID": 6,
+					"Time": 300,
+					"Message": "Recovery rides are sometimes best followed up with a day off the bike."
+				},
+				{
+					"ID": 7,
+					"Time": 320,
+					"Message": "For some people. They benefit from having an easy spin after a block of hard work."
+				},
+				{
+					"ID": 8,
+					"Time": 340,
+					"Message": "Then the day off."
+				},
+				{
+					"ID": 9,
+					"Time": 360,
+					"Message": "For others, a day off followed by a recovery spin works best."
+				},
+				{
+					"ID": 10,
+					"Time": 400,
+					"Message": "Experiment with both options and see which works best for you."
+				},
+				{
+					"ID": 11,
+					"Time": 430,
+					"Message": "Either way... a 2 day block of low intensity will see you come back firing and with improved fitness."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.60000002384185791,
+			"EndPower": 0.75,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 16,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 60,
+					"Message": "Again, we have a brief low intensity effort before the zone 3 interval."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 17,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.80000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 18,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Nice work today."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "Today might not have been high intensity."
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "But it was hugely beneficial."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		}
+	],
+	"AuthorName": "Kevin Poulton",
+	"WorkoutSteps":
+	{
+		"1":
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "You've worked hard and now it's time for a well deserved easy ride."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "Sometimes a recovery ride is more effective than a day off the bike."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "A recovery spin allows you to keep the momentum going with your training."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"2":
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "It's also fine to have a little intensity in recovery rides."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.69999998807907104,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"3":
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Throughout this ride, we will move the power around a little."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"4":
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.69999998807907104,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"5":
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"6":
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 6,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Stepping up into zone 3 for brief periods is fine."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.80000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"7":
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 6,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "just be sure to have a nice cadence, spinning along."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "If we get bogged down in a low cadence, the effort becomes more muscular endurance."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"8":
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 6,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Reducing the ability to recover."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.80000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"9":
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 6,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"10":
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 40,
+					"Message": "Most of today will be low intensity."
+				},
+				{
+					"ID": 2,
+					"Time": 70,
+					"Message": "But to keep you engaged, we gradually move the power up. "
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "And perform some 1min zone 3 intervals."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"11":
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Starting very gently here."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "This is a good day to watch a movie or listen to a podcast."
+				},
+				{
+					"ID": 3,
+					"Time": 200,
+					"Message": "During the ride, this is also a good time to reflect on your recent training."
+				},
+				{
+					"ID": 4,
+					"Time": 220,
+					"Message": "What has worked well for you?"
+				},
+				{
+					"ID": 5,
+					"Time": 240,
+					"Message": "Are you responding to the training?"
+				},
+				{
+					"ID": 6,
+					"Time": 260,
+					"Message": "Do you feel you are improving?"
+				},
+				{
+					"ID": 7,
+					"Time": 300,
+					"Message": "Anything you can do better in training?"
+				},
+				{
+					"ID": 8,
+					"Time": 320,
+					"Message": "Is your nutrition complementing your hard work on the bike?"
+				},
+				{
+					"ID": 9,
+					"Time": 340,
+					"Message": "Are you sleeping well?"
+				},
+				{
+					"ID": 10,
+					"Time": 400,
+					"Message": "When we get all the factors implemented appropriately, that's when the gains are made."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.60000002384185791,
+			"EndPower": 0.75,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"12":
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 40,
+					"Message": "Really easy for a few minutes here."
+				},
+				{
+					"ID": 2,
+					"Time": 70,
+					"Message": "Then we have a brief effort at zone 3."
+				},
+				{
+					"ID": 3,
+					"Time": 160,
+					"Message": "Spin the legs during this effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"13":
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.80000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"14":
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "How did that feel?"
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "It's fine to have a little intensity like this during a recovery ride."
+				},
+				{
+					"ID": 3,
+					"Time": 160,
+					"Message": "Now we are going to ramp up the effort again."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"15":
+		{
+			"ID": 15,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Same thing again. A nice steady effort"
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "Let your mind wander a little."
+				},
+				{
+					"ID": 3,
+					"Time": 110,
+					"Message": "Sometimes our clearest thinking is performed on the trainer!"
+				},
+				{
+					"ID": 4,
+					"Time": 200,
+					"Message": "Are you hitting all your targets in the high intensity efforts?"
+				},
+				{
+					"ID": 5,
+					"Time": 220,
+					"Message": "Are you confident your threshold is set correctly?"
+				},
+				{
+					"ID": 6,
+					"Time": 300,
+					"Message": "Recovery rides are sometimes best followed up with a day off the bike."
+				},
+				{
+					"ID": 7,
+					"Time": 320,
+					"Message": "For some people. They benefit from having an easy spin after a block of hard work."
+				},
+				{
+					"ID": 8,
+					"Time": 340,
+					"Message": "Then the day off."
+				},
+				{
+					"ID": 9,
+					"Time": 360,
+					"Message": "For others, a day off followed by a recovery spin works best."
+				},
+				{
+					"ID": 10,
+					"Time": 400,
+					"Message": "Experiment with both options and see which works best for you."
+				},
+				{
+					"ID": 11,
+					"Time": 430,
+					"Message": "Either way... a 2 day block of low intensity will see you come back firing and with improved fitness."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.60000002384185791,
+			"EndPower": 0.75,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"16":
+		{
+			"ID": 16,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 60,
+					"Message": "Again, we have a brief low intensity effort before the zone 3 interval."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"17":
+		{
+			"ID": 17,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.80000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"18":
+		{
+			"ID": 18,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Nice work today."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "Today might not have been high intensity."
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "But it was hugely beneficial."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		}
+	},
+	"WorkoutstepsTMap": [],
+	"WokoutAssociationId": 0,
+	"IF": 0.63317084312438965,
+	"TSS": 32,
+	"KJ": 279.33599853515625,
+	"IsVODAvailable": false,
+	"ScheduledDate": ""
+}

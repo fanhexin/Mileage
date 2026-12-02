@@ -1,0 +1,382 @@
+{
+	"ID": 271,
+	"Name": "Base Miles #2",
+	"Description": "It is essential to allow for recovery between higher intensity sessions while still maintaining your training volume. \n\nBase training (or Zone 2) allows you to work on your aerobic fitness while still enabling you to recover for the next higher intensity session.",
+	"Mode": "E_Ride",
+	"ERGMode": "E_OFF",
+	"IsRecovery": false,
+	"Environment": "E_Outside",
+	"IsIntervals": false,
+	"FTPMode": "E_NoFTP",
+	"IsTT": false,
+	"IsTSS": false,
+	"IsIF": false,
+	"FTPMultiplier": 1,
+	"StressPoint": 0,
+	"Time": 2675,
+	"CustomTagDescription": "2",
+	"CategoryId": 7,
+	"SubcategoryId": 1,
+	"Type": "E_Normal",
+	"DisplayType": "E_byWatts",
+	"StepCount": 8,
+	"IsFavorite": false,
+	"CompletedCount": 0,
+	"WorkoutStepsArray": [
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 180,
+					"Message": "During the 'endurance' portion of today's workout you will have a target cadence to aim for."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.40450000762939453,
+			"EndPower": 0.75449997186660767,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 50,
+					"Message": "The intensity slowly increases for 10min."
+				}
+			],
+			"Rpm": 90,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.6445000171661377,
+			"EndPower": 0.71450001001358032,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 12,
+					"Message": "Now we bring the intensity down"
+				}
+			],
+			"Rpm": 85,
+			"StepType": "E_CoolDown",
+			"Power": 0,
+			"StartPower": 0.71450001001358032,
+			"EndPower": 0.62449997663497925,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Change in cadence, along with increasing the intensity."
+				},
+				{
+					"ID": 2,
+					"Time": 280,
+					"Message": "Up next we are working at the top of Zone 2 for 5min."
+				}
+			],
+			"Rpm": 90,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.62449997663497925,
+			"EndPower": 0.71450001001358032,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [],
+			"Rpm": 95,
+			"StepType": "E_Normal",
+			"Power": 0.74449998140335083,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [],
+			"Rpm": 90,
+			"StepType": "E_CoolDown",
+			"Power": 0,
+			"StartPower": 0.71450001001358032,
+			"EndPower": 0.6445000171661377,
+			"Time": 420,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Cool down now."
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "Ready for tomorrow!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_CoolDown",
+			"Power": 0,
+			"StartPower": 0.6445000171661377,
+			"EndPower": 0.50449997186660767,
+			"Time": 395,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		}
+	],
+	"AuthorName": "Kevin Poulton",
+	"WorkoutSteps":
+	{
+		"1":
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 180,
+					"Message": "During the 'endurance' portion of today's workout you will have a target cadence to aim for."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.40450000762939453,
+			"EndPower": 0.75449997186660767,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"2":
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"3":
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 50,
+					"Message": "The intensity slowly increases for 10min."
+				}
+			],
+			"Rpm": 90,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.6445000171661377,
+			"EndPower": 0.71450001001358032,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"4":
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 12,
+					"Message": "Now we bring the intensity down"
+				}
+			],
+			"Rpm": 85,
+			"StepType": "E_CoolDown",
+			"Power": 0,
+			"StartPower": 0.71450001001358032,
+			"EndPower": 0.62449997663497925,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"5":
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Change in cadence, along with increasing the intensity."
+				},
+				{
+					"ID": 2,
+					"Time": 280,
+					"Message": "Up next we are working at the top of Zone 2 for 5min."
+				}
+			],
+			"Rpm": 90,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.62449997663497925,
+			"EndPower": 0.71450001001358032,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"6":
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [],
+			"Rpm": 95,
+			"StepType": "E_Normal",
+			"Power": 0.74449998140335083,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"7":
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [],
+			"Rpm": 90,
+			"StepType": "E_CoolDown",
+			"Power": 0,
+			"StartPower": 0.71450001001358032,
+			"EndPower": 0.6445000171661377,
+			"Time": 420,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"8":
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Cool down now."
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "Ready for tomorrow!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_CoolDown",
+			"Power": 0,
+			"StartPower": 0.6445000171661377,
+			"EndPower": 0.50449997186660767,
+			"Time": 395,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		}
+	},
+	"WorkoutstepsTMap": [],
+	"WokoutAssociationId": 0,
+	"IF": 0.66355788707733154,
+	"TSS": 33,
+	"KJ": 279.85479736328125,
+	"IsVODAvailable": false,
+	"ScheduledDate": ""
+}

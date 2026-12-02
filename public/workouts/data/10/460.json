@@ -1,0 +1,1215 @@
+{
+	"ID": 460,
+	"Name": "Taper #3",
+	"Description": "Performing high-intensity workouts leading into your peak race period can be an effective way to increase fitness. With adequate recovery before and after high-intensity workouts, this is the ideal way to finish your race preparation. \n\nIdeally, this workout would be completed 3-4 days before your event, with adequate recovery before and after the session.",
+	"Mode": "E_Ride",
+	"ERGMode": "E_OFF",
+	"IsRecovery": false,
+	"Environment": "E_Outside",
+	"IsIntervals": false,
+	"FTPMode": "E_NoFTP",
+	"IsTT": false,
+	"IsTSS": false,
+	"IsIF": false,
+	"FTPMultiplier": 1,
+	"StressPoint": 0,
+	"Time": 3460,
+	"CustomTagDescription": "2",
+	"CategoryId": 10,
+	"SubcategoryId": 1,
+	"Type": "E_Normal",
+	"DisplayType": "E_byWatts",
+	"StepCount": 17,
+	"IsFavorite": false,
+	"CompletedCount": 0,
+	"WorkoutStepsArray": [
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 110,
+					"Message": "The focus of this session is activation of the muscles, while allowing for plenty of recovery."
+				},
+				{
+					"ID": 2,
+					"Time": 170,
+					"Message": "Today is all about preparing the body for a maximal effort in a few days."
+				},
+				{
+					"ID": 3,
+					"Time": 210,
+					"Message": "Before we hit the main set of work, we need to warm up thoroughly."
+				},
+				{
+					"ID": 4,
+					"Time": 270,
+					"Message": "The next part of the warmup will ramp up the power before completing a high intensity 1min effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "As the intensity gradually increases here, you should feel your pedal stroke becoming more fluid."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "There is a large amount of easy riding today. We don't want any fatigue from this session."
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "The session comprises of intervals that touch on race specific power, but only for very brief periods."
+				},
+				{
+					"ID": 4,
+					"Time": 180,
+					"Message": "You should be finishing this session feeling very fresh!"
+				},
+				{
+					"ID": 5,
+					"Time": 240,
+					"Message": "Another minute of increasing power in this opening warmup interval."
+				},
+				{
+					"ID": 6,
+					"Time": 290,
+					"Message": "You should have a good sweat up by now indicating you're ready for the work ahead."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.50449997186660767,
+			"EndPower": 0.70450001955032349,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Grab a drink during the recovery periods."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "In this next interval, we are going up into zone 3 for 4min."
+				},
+				{
+					"ID": 3,
+					"Time": 110,
+					"Message": "Ready to go."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "A good taper session will bring you up into higher power zones for brief periods."
+				},
+				{
+					"ID": 2,
+					"Time": 80,
+					"Message": "Stay as relaxed as possible and find a nice rhythm to ride at."
+				},
+				{
+					"ID": 3,
+					"Time": 140,
+					"Message": "With all the hard work behind you, these taper sessions can usually be enjoyed."
+				},
+				{
+					"ID": 4,
+					"Time": 200,
+					"Message": "In the period leading up to goal events, training volume is always reduced."
+				},
+				{
+					"ID": 5,
+					"Time": 230,
+					"Message": "But we need to keep in touch with the required intensity."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.81449997425079346,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "The key to this session is the recovery."
+				},
+				{
+					"ID": 2,
+					"Time": 150,
+					"Message": "Quite often the athlete feels guilty during the taper period for not doing enough hard training."
+				},
+				{
+					"ID": 3,
+					"Time": 200,
+					"Message": "It's easy to come into your peak racing period carrying fatigue still."
+				},
+				{
+					"ID": 4,
+					"Time": 230,
+					"Message": "This is where good coaching and advice will find the balance between maintaining fitness and gaining freshness."
+				},
+				{
+					"ID": 5,
+					"Time": 290,
+					"Message": "We are going to touch on threshold power next. Just briefly."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Keep a nice high cadence throughout this effort."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "This is where you gain confidence in your form. The legs feel good and you know you could go longer."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.95450001955032349,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Really relax here."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "Grab a drink and bring your cadence down."
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "In this next block of work we will perform 2 high cadence, high power surges."
+				},
+				{
+					"ID": 4,
+					"Time": 180,
+					"Message": "Stay seated and spin the gear up to the high power."
+				},
+				{
+					"ID": 5,
+					"Time": 210,
+					"Message": "These short, high power surges activate the fast twitch muscles and remind them to be ready in a few days!"
+				},
+				{
+					"ID": 6,
+					"Time": 290,
+					"Message": "Get ready for the 1st surge. Fast legs!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 8,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.2044999599456787,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 8,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "That was perfect."
+				},
+				{
+					"ID": 2,
+					"Time": 70,
+					"Message": "Another really good recovery period."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "At no point should you feel you're not ready for the next effort."
+				},
+				{
+					"ID": 4,
+					"Time": 160,
+					"Message": "During these recovery periods it's the perfect time to think about your target event."
+				},
+				{
+					"ID": 5,
+					"Time": 190,
+					"Message": "Visualize yourself in your event. What are the key moments?"
+				},
+				{
+					"ID": 6,
+					"Time": 290,
+					"Message": "Another fast surge in 10sec."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 8,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.2044999599456787,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 8,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 50,
+					"Message": "From the work you have completed the legs should be feeling good and ready to perform."
+				},
+				{
+					"ID": 2,
+					"Time": 280,
+					"Message": "In this next effort, we are going back to touching on zone 3 tempo."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "This effort should feel better than the previous zone 3 effort."
+				},
+				{
+					"ID": 2,
+					"Time": 80,
+					"Message": "Stay as relaxed as possible and find a nice rhythm to ride at."
+				},
+				{
+					"ID": 3,
+					"Time": 140,
+					"Message": "This is where your confidence builds from feeling great on the bike!"
+				},
+				{
+					"ID": 4,
+					"Time": 200,
+					"Message": "Keep hydrating during the session. Grab a drink."
+				},
+				{
+					"ID": 5,
+					"Time": 230,
+					"Message": "It's ok to complete some measured intensity in the days before your key event."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.81449997425079346,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Now we are back to relaxed riding."
+				},
+				{
+					"ID": 2,
+					"Time": 100,
+					"Message": "One of the key points to tapering, is maintaining routine."
+				},
+				{
+					"ID": 3,
+					"Time": 130,
+					"Message": "Your body gets used to waking up and training at a certain time."
+				},
+				{
+					"ID": 4,
+					"Time": 160,
+					"Message": "If we start to sleep in and have days off, the body can become lethargic."
+				},
+				{
+					"ID": 5,
+					"Time": 230,
+					"Message": "We are going to complete a couple more fast surges in this next block."
+				},
+				{
+					"ID": 6,
+					"Time": 290,
+					"Message": "Get ready for the 1st surge. Fast legs!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 14,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.2044999599456787,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 15,
+			"Pace": 0,
+			"IntervalId": 14,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Nice work. How did that feel compared to the 1st set?"
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "These surges should feel nice and quick, with the body responding well to the change in pace."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "Have you been hitting the same high cadence in each surge?"
+				},
+				{
+					"ID": 4,
+					"Time": 280,
+					"Message": "A good sign that you're fresh and ready to race, is when the power comes easily in these short efforts."
+				},
+				{
+					"ID": 5,
+					"Time": 280,
+					"Message": "Just 1 more quick sprint to go."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 16,
+			"Pace": 0,
+			"IntervalId": 14,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.2044999599456787,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 17,
+			"Pace": 0,
+			"IntervalId": 14,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Great work."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "You're ready to race!"
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "Now we have a nice long recovery period to spin the legs out a little."
+				},
+				{
+					"ID": 4,
+					"Time": 220,
+					"Message": "Keep taking fluid onboard during the cool down and after the session."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		}
+	],
+	"AuthorName": "Kevin Poulton",
+	"WorkoutSteps":
+	{
+		"1":
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 110,
+					"Message": "The focus of this session is activation of the muscles, while allowing for plenty of recovery."
+				},
+				{
+					"ID": 2,
+					"Time": 170,
+					"Message": "Today is all about preparing the body for a maximal effort in a few days."
+				},
+				{
+					"ID": 3,
+					"Time": 210,
+					"Message": "Before we hit the main set of work, we need to warm up thoroughly."
+				},
+				{
+					"ID": 4,
+					"Time": 270,
+					"Message": "The next part of the warmup will ramp up the power before completing a high intensity 1min effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"2":
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "As the intensity gradually increases here, you should feel your pedal stroke becoming more fluid."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "There is a large amount of easy riding today. We don't want any fatigue from this session."
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "The session comprises of intervals that touch on race specific power, but only for very brief periods."
+				},
+				{
+					"ID": 4,
+					"Time": 180,
+					"Message": "You should be finishing this session feeling very fresh!"
+				},
+				{
+					"ID": 5,
+					"Time": 240,
+					"Message": "Another minute of increasing power in this opening warmup interval."
+				},
+				{
+					"ID": 6,
+					"Time": 290,
+					"Message": "You should have a good sweat up by now indicating you're ready for the work ahead."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.50449997186660767,
+			"EndPower": 0.70450001955032349,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"3":
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Grab a drink during the recovery periods."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "In this next interval, we are going up into zone 3 for 4min."
+				},
+				{
+					"ID": 3,
+					"Time": 110,
+					"Message": "Ready to go."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"4":
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "A good taper session will bring you up into higher power zones for brief periods."
+				},
+				{
+					"ID": 2,
+					"Time": 80,
+					"Message": "Stay as relaxed as possible and find a nice rhythm to ride at."
+				},
+				{
+					"ID": 3,
+					"Time": 140,
+					"Message": "With all the hard work behind you, these taper sessions can usually be enjoyed."
+				},
+				{
+					"ID": 4,
+					"Time": 200,
+					"Message": "In the period leading up to goal events, training volume is always reduced."
+				},
+				{
+					"ID": 5,
+					"Time": 230,
+					"Message": "But we need to keep in touch with the required intensity."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.81449997425079346,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"5":
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "The key to this session is the recovery."
+				},
+				{
+					"ID": 2,
+					"Time": 150,
+					"Message": "Quite often the athlete feels guilty during the taper period for not doing enough hard training."
+				},
+				{
+					"ID": 3,
+					"Time": 200,
+					"Message": "It's easy to come into your peak racing period carrying fatigue still."
+				},
+				{
+					"ID": 4,
+					"Time": 230,
+					"Message": "This is where good coaching and advice will find the balance between maintaining fitness and gaining freshness."
+				},
+				{
+					"ID": 5,
+					"Time": 290,
+					"Message": "We are going to touch on threshold power next. Just briefly."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"6":
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Keep a nice high cadence throughout this effort."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "This is where you gain confidence in your form. The legs feel good and you know you could go longer."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.95450001955032349,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"7":
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Really relax here."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "Grab a drink and bring your cadence down."
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "In this next block of work we will perform 2 high cadence, high power surges."
+				},
+				{
+					"ID": 4,
+					"Time": 180,
+					"Message": "Stay seated and spin the gear up to the high power."
+				},
+				{
+					"ID": 5,
+					"Time": 210,
+					"Message": "These short, high power surges activate the fast twitch muscles and remind them to be ready in a few days!"
+				},
+				{
+					"ID": 6,
+					"Time": 290,
+					"Message": "Get ready for the 1st surge. Fast legs!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"8":
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 8,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.2044999599456787,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"9":
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 8,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "That was perfect."
+				},
+				{
+					"ID": 2,
+					"Time": 70,
+					"Message": "Another really good recovery period."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "At no point should you feel you're not ready for the next effort."
+				},
+				{
+					"ID": 4,
+					"Time": 160,
+					"Message": "During these recovery periods it's the perfect time to think about your target event."
+				},
+				{
+					"ID": 5,
+					"Time": 190,
+					"Message": "Visualize yourself in your event. What are the key moments?"
+				},
+				{
+					"ID": 6,
+					"Time": 290,
+					"Message": "Another fast surge in 10sec."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"10":
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 8,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.2044999599456787,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"11":
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 8,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 50,
+					"Message": "From the work you have completed the legs should be feeling good and ready to perform."
+				},
+				{
+					"ID": 2,
+					"Time": 280,
+					"Message": "In this next effort, we are going back to touching on zone 3 tempo."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"12":
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "This effort should feel better than the previous zone 3 effort."
+				},
+				{
+					"ID": 2,
+					"Time": 80,
+					"Message": "Stay as relaxed as possible and find a nice rhythm to ride at."
+				},
+				{
+					"ID": 3,
+					"Time": 140,
+					"Message": "This is where your confidence builds from feeling great on the bike!"
+				},
+				{
+					"ID": 4,
+					"Time": 200,
+					"Message": "Keep hydrating during the session. Grab a drink."
+				},
+				{
+					"ID": 5,
+					"Time": 230,
+					"Message": "It's ok to complete some measured intensity in the days before your key event."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.81449997425079346,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"13":
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Now we are back to relaxed riding."
+				},
+				{
+					"ID": 2,
+					"Time": 100,
+					"Message": "One of the key points to tapering, is maintaining routine."
+				},
+				{
+					"ID": 3,
+					"Time": 130,
+					"Message": "Your body gets used to waking up and training at a certain time."
+				},
+				{
+					"ID": 4,
+					"Time": 160,
+					"Message": "If we start to sleep in and have days off, the body can become lethargic."
+				},
+				{
+					"ID": 5,
+					"Time": 230,
+					"Message": "We are going to complete a couple more fast surges in this next block."
+				},
+				{
+					"ID": 6,
+					"Time": 290,
+					"Message": "Get ready for the 1st surge. Fast legs!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"14":
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 14,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.2044999599456787,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"15":
+		{
+			"ID": 15,
+			"Pace": 0,
+			"IntervalId": 14,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Nice work. How did that feel compared to the 1st set?"
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "These surges should feel nice and quick, with the body responding well to the change in pace."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "Have you been hitting the same high cadence in each surge?"
+				},
+				{
+					"ID": 4,
+					"Time": 280,
+					"Message": "A good sign that you're fresh and ready to race, is when the power comes easily in these short efforts."
+				},
+				{
+					"ID": 5,
+					"Time": 280,
+					"Message": "Just 1 more quick sprint to go."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"16":
+		{
+			"ID": 16,
+			"Pace": 0,
+			"IntervalId": 14,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.2044999599456787,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"17":
+		{
+			"ID": 17,
+			"Pace": 0,
+			"IntervalId": 14,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Great work."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "You're ready to race!"
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "Now we have a nice long recovery period to spin the legs out a little."
+				},
+				{
+					"ID": 4,
+					"Time": 220,
+					"Message": "Keep taking fluid onboard during the cool down and after the session."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		}
+	},
+	"WorkoutstepsTMap": [],
+	"WokoutAssociationId": 0,
+	"IF": 0.64493143558502197,
+	"TSS": 38,
+	"KJ": 320.99856567382812,
+	"IsVODAvailable": false,
+	"ScheduledDate": ""
+}

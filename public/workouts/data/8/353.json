@@ -1,0 +1,1898 @@
+{
+	"ID": 353,
+	"Name": "Champs-Elysees",
+	"Description": "Perhaps the most famous road for any sprinter, the Champs-Elysees, indeed the most coveted victory you could have as a sprinter. Winning the final stage of the Tour de France, in Paris, on this famous 1.9Km section of the cobbled avenue. \n\nAs we head into the preparation phase of this Sprint Focussed Programme, we simulate the final stage of the Tour de France with a series of strenuous efforts, culminating in a sprint for the win!",
+	"Mode": "E_Ride",
+	"ERGMode": "E_OFF",
+	"IsRecovery": false,
+	"Environment": "E_Outside",
+	"IsIntervals": false,
+	"FTPMode": "E_NoFTP",
+	"IsTT": false,
+	"IsTSS": false,
+	"IsIF": false,
+	"FTPMultiplier": 1,
+	"StressPoint": 0,
+	"Time": 3600,
+	"CustomTagDescription": "2",
+	"CategoryId": 8,
+	"SubcategoryId": 1,
+	"Type": "E_Normal",
+	"DisplayType": "E_byWatts",
+	"StepCount": 28,
+	"IsFavorite": false,
+	"CompletedCount": 0,
+	"WorkoutStepsArray": [
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "The warm up is a good routine to get into the habit of. "
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "Starting easy"
+				},
+				{
+					"ID": 3,
+					"Time": 30,
+					"Message": "traditionally the final stage of the Tour de France is a procession"
+				},
+				{
+					"ID": 4,
+					"Time": 40,
+					"Message": "With an opportunity for the teams to take photos"
+				},
+				{
+					"ID": 5,
+					"Time": 50,
+					"Message": "Toast some champagne and celebrate an amazing feat of endurance"
+				},
+				{
+					"ID": 6,
+					"Time": 60,
+					"Message": "The general classification has usually been decided"
+				},
+				{
+					"ID": 7,
+					"Time": 70,
+					"Message": "And all that is left is to decide the final sprint"
+				},
+				{
+					"ID": 8,
+					"Time": 80,
+					"Message": "The stage is typically a short one"
+				},
+				{
+					"ID": 9,
+					"Time": 90,
+					"Message": "Starting outside of Paris"
+				},
+				{
+					"ID": 10,
+					"Time": 100,
+					"Message": "And finishing in the shadow of the Arc de Triomphe"
+				},
+				{
+					"ID": 11,
+					"Time": 110,
+					"Message": "Usually 8 complete laps of the finishing circuit of around 7 Km"
+				},
+				{
+					"ID": 12,
+					"Time": 120,
+					"Message": "Today however, we will jump in for the final few laps"
+				},
+				{
+					"ID": 13,
+					"Time": 130,
+					"Message": "At this point chaos ensues"
+				},
+				{
+					"ID": 14,
+					"Time": 140,
+					"Message": "With attacks from teams without a sprinter"
+				},
+				{
+					"ID": 15,
+					"Time": 150,
+					"Message": "Whilst the sprint teams try to control the race"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Progressing through the zones,"
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "to ensure you are prepared for the race to come."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.64999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Lower your cadence and increase the gear to raise the power here!"
+				}
+			],
+			"Rpm": 75,
+			"StepType": "E_Normal",
+			"Power": 0.8399999737739563,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "This effort is to ensure you kick-start your oxygen carrying capacity and utilisation. If your legs are hurting by now, it is NOT a bad thing! "
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "3 minutes easy before some sprints to prime the legs"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Full-Gas, like you are sprinting for the finish line!!! "
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 2,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Catch your breath..."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 50,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Full-Gas, like you are sprinting for the finish line!!! "
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 2,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Catch your breath..."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 50,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "The shorter the race/event, the longer and more intense the warm up should be"
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Getting ready to jump into the race"
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "You should be well warmed up now"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Starting with a fast pace as riders try and go for the break. "
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "As we get towards the final few circuits, there will be big attacks"
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "We have to follow them all"
+				},
+				{
+					"ID": 4,
+					"Time": 90,
+					"Message": "As having a breakaway go at this point in the race is dangerous"
+				},
+				{
+					"ID": 5,
+					"Time": 110,
+					"Message": "Don't worry, your team will do most of the work, you just have to follow"
+				},
+				{
+					"ID": 6,
+					"Time": 130,
+					"Message": "Sounds easy right..."
+				},
+				{
+					"ID": 7,
+					"Time": 150,
+					"Message": "Not quite!"
+				},
+				{
+					"ID": 8,
+					"Time": 200,
+					"Message": "There is a drag up to the Arc de Triomphe after the finish line"
+				},
+				{
+					"ID": 9,
+					"Time": 230,
+					"Message": "It is always a launch pad for attacks"
+				},
+				{
+					"ID": 10,
+					"Time": 260,
+					"Message": "And will get more and more difficult with each lap"
+				},
+				{
+					"ID": 11,
+					"Time": 290,
+					"Message": "On the cobbles it is double as tough on the body"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.94999998807907104,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "If the selection of riders in the break is not ideal we will need to bring it back. "
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "Here you have to press on"
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "It is a dangerous group of riders"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.2000000476837158,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Good job, brought it back "
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "A slight lull as we come down the back straight of the circuit"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "With an intermediate sprint coming up, the sprinters' teams start to place themselves at the head of the field"
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "the intermediate sprint is on the back straight"
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "It will be fast after the finish line"
+				},
+				{
+					"ID": 4,
+					"Time": 80,
+					"Message": "Then the roundabout"
+				},
+				{
+					"ID": 5,
+					"Time": 100,
+					"Message": "then the small sprint"
+				},
+				{
+					"ID": 6,
+					"Time": 150,
+					"Message": "just follow the wheels in the sprint, we are focussing on the final"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.94999998807907104,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 15,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "The pace is ramping up, we are sprinting straight after this effort with loaded legs. "
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Pick up the cadence here"
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "This should be a speed sprint"
+				},
+				{
+					"ID": 4,
+					"Time": 90,
+					"Message": "high cadence, slightly lower power"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.2000000476837158,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 16,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Sprint to follow the wheels "
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.7000000476837158,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 17,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Good job"
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Another lull in the peloton"
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "No one is breaking away now"
+				},
+				{
+					"ID": 4,
+					"Time": 90,
+					"Message": "Take this moment to drink and relax a bit"
+				},
+				{
+					"ID": 5,
+					"Time": 150,
+					"Message": "But not too much, it could kick off at any moment"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 18,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Sprint for Position"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 2,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 19,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Sprint stages are often a series of max efforts to get in position"
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "especially on this coveted stage"
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "nerves are running high"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.60000002384185791,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 20,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "We go again!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.7000000476837158,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 21,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Ok, final few Km of the stage, "
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "there are lots of changes in pace here,"
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "so be sure to pay attention!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.60000002384185791,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 22,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Starting to ramp up, an effort to come. "
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "As the last gasp attacks go"
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "Hold a good cadence"
+				},
+				{
+					"ID": 4,
+					"Time": 90,
+					"Message": "Stay seated"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.85000002384185791,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 23,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "In the final few Km the pace is often full of surges."
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "Push to hold your position"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 24,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Ramping up!"
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "Come on, hold on"
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "Last race of the Tour de France"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.9100000262260437,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 25,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Final Km of the stage, get ready to unleash the Watts for the sprint finish."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "Imagine crossing the line first, in Paris!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.94999998807907104,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 26,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "300m to go, the sprint is coming!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.0499999523162842,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 27,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "GO-GO-GO "
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 2.0999999046325684,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 28,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Great job! Be sure to practice your sprint technique, especially when fatigued. "
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "That was a great session"
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "A combination of everything that we have worked on in the Sprint Plan"
+				},
+				{
+					"ID": 4,
+					"Time": 150,
+					"Message": "With some steady state efforts"
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "Short, anaerobic work"
+				},
+				{
+					"ID": 6,
+					"Time": 220,
+					"Message": "And high power, high speed sprints"
+				},
+				{
+					"ID": 7,
+					"Time": 300,
+					"Message": "Spin nice and easy for the remainder"
+				},
+				{
+					"ID": 8,
+					"Time": 350,
+					"Message": "Catch your breath"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 400,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		}
+	],
+	"AuthorName": "Elliot Lipski",
+	"WorkoutSteps":
+	{
+		"1":
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "The warm up is a good routine to get into the habit of. "
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "Starting easy"
+				},
+				{
+					"ID": 3,
+					"Time": 30,
+					"Message": "traditionally the final stage of the Tour de France is a procession"
+				},
+				{
+					"ID": 4,
+					"Time": 40,
+					"Message": "With an opportunity for the teams to take photos"
+				},
+				{
+					"ID": 5,
+					"Time": 50,
+					"Message": "Toast some champagne and celebrate an amazing feat of endurance"
+				},
+				{
+					"ID": 6,
+					"Time": 60,
+					"Message": "The general classification has usually been decided"
+				},
+				{
+					"ID": 7,
+					"Time": 70,
+					"Message": "And all that is left is to decide the final sprint"
+				},
+				{
+					"ID": 8,
+					"Time": 80,
+					"Message": "The stage is typically a short one"
+				},
+				{
+					"ID": 9,
+					"Time": 90,
+					"Message": "Starting outside of Paris"
+				},
+				{
+					"ID": 10,
+					"Time": 100,
+					"Message": "And finishing in the shadow of the Arc de Triomphe"
+				},
+				{
+					"ID": 11,
+					"Time": 110,
+					"Message": "Usually 8 complete laps of the finishing circuit of around 7 Km"
+				},
+				{
+					"ID": 12,
+					"Time": 120,
+					"Message": "Today however, we will jump in for the final few laps"
+				},
+				{
+					"ID": 13,
+					"Time": 130,
+					"Message": "At this point chaos ensues"
+				},
+				{
+					"ID": 14,
+					"Time": 140,
+					"Message": "With attacks from teams without a sprinter"
+				},
+				{
+					"ID": 15,
+					"Time": 150,
+					"Message": "Whilst the sprint teams try to control the race"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"2":
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Progressing through the zones,"
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "to ensure you are prepared for the race to come."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.64999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"3":
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Lower your cadence and increase the gear to raise the power here!"
+				}
+			],
+			"Rpm": 75,
+			"StepType": "E_Normal",
+			"Power": 0.8399999737739563,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"4":
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "This effort is to ensure you kick-start your oxygen carrying capacity and utilisation. If your legs are hurting by now, it is NOT a bad thing! "
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"5":
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "3 minutes easy before some sprints to prime the legs"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"6":
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Full-Gas, like you are sprinting for the finish line!!! "
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 2,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"7":
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Catch your breath..."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 50,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"8":
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Full-Gas, like you are sprinting for the finish line!!! "
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 2,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"9":
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Catch your breath..."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 50,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"10":
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "The shorter the race/event, the longer and more intense the warm up should be"
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Getting ready to jump into the race"
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "You should be well warmed up now"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"11":
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Starting with a fast pace as riders try and go for the break. "
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "As we get towards the final few circuits, there will be big attacks"
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "We have to follow them all"
+				},
+				{
+					"ID": 4,
+					"Time": 90,
+					"Message": "As having a breakaway go at this point in the race is dangerous"
+				},
+				{
+					"ID": 5,
+					"Time": 110,
+					"Message": "Don't worry, your team will do most of the work, you just have to follow"
+				},
+				{
+					"ID": 6,
+					"Time": 130,
+					"Message": "Sounds easy right..."
+				},
+				{
+					"ID": 7,
+					"Time": 150,
+					"Message": "Not quite!"
+				},
+				{
+					"ID": 8,
+					"Time": 200,
+					"Message": "There is a drag up to the Arc de Triomphe after the finish line"
+				},
+				{
+					"ID": 9,
+					"Time": 230,
+					"Message": "It is always a launch pad for attacks"
+				},
+				{
+					"ID": 10,
+					"Time": 260,
+					"Message": "And will get more and more difficult with each lap"
+				},
+				{
+					"ID": 11,
+					"Time": 290,
+					"Message": "On the cobbles it is double as tough on the body"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.94999998807907104,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"12":
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "If the selection of riders in the break is not ideal we will need to bring it back. "
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "Here you have to press on"
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "It is a dangerous group of riders"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.2000000476837158,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"13":
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Good job, brought it back "
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "A slight lull as we come down the back straight of the circuit"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"14":
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "With an intermediate sprint coming up, the sprinters' teams start to place themselves at the head of the field"
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "the intermediate sprint is on the back straight"
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "It will be fast after the finish line"
+				},
+				{
+					"ID": 4,
+					"Time": 80,
+					"Message": "Then the roundabout"
+				},
+				{
+					"ID": 5,
+					"Time": 100,
+					"Message": "then the small sprint"
+				},
+				{
+					"ID": 6,
+					"Time": 150,
+					"Message": "just follow the wheels in the sprint, we are focussing on the final"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.94999998807907104,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"15":
+		{
+			"ID": 15,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "The pace is ramping up, we are sprinting straight after this effort with loaded legs. "
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Pick up the cadence here"
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "This should be a speed sprint"
+				},
+				{
+					"ID": 4,
+					"Time": 90,
+					"Message": "high cadence, slightly lower power"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.2000000476837158,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"16":
+		{
+			"ID": 16,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Sprint to follow the wheels "
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.7000000476837158,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"17":
+		{
+			"ID": 17,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Good job"
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Another lull in the peloton"
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "No one is breaking away now"
+				},
+				{
+					"ID": 4,
+					"Time": 90,
+					"Message": "Take this moment to drink and relax a bit"
+				},
+				{
+					"ID": 5,
+					"Time": 150,
+					"Message": "But not too much, it could kick off at any moment"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"18":
+		{
+			"ID": 18,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Sprint for Position"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 2,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"19":
+		{
+			"ID": 19,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Sprint stages are often a series of max efforts to get in position"
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "especially on this coveted stage"
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "nerves are running high"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.60000002384185791,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"20":
+		{
+			"ID": 20,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "We go again!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.7000000476837158,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"21":
+		{
+			"ID": 21,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Ok, final few Km of the stage, "
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "there are lots of changes in pace here,"
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "so be sure to pay attention!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.60000002384185791,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"22":
+		{
+			"ID": 22,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Starting to ramp up, an effort to come. "
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "As the last gasp attacks go"
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "Hold a good cadence"
+				},
+				{
+					"ID": 4,
+					"Time": 90,
+					"Message": "Stay seated"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.85000002384185791,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"23":
+		{
+			"ID": 23,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "In the final few Km the pace is often full of surges."
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "Push to hold your position"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"24":
+		{
+			"ID": 24,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Ramping up!"
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "Come on, hold on"
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "Last race of the Tour de France"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.9100000262260437,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"25":
+		{
+			"ID": 25,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Final Km of the stage, get ready to unleash the Watts for the sprint finish."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "Imagine crossing the line first, in Paris!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.94999998807907104,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"26":
+		{
+			"ID": 26,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "300m to go, the sprint is coming!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.0499999523162842,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"27":
+		{
+			"ID": 27,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "GO-GO-GO "
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 2.0999999046325684,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 10,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"28":
+		{
+			"ID": 28,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Great job! Be sure to practice your sprint technique, especially when fatigued. "
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "That was a great session"
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "A combination of everything that we have worked on in the Sprint Plan"
+				},
+				{
+					"ID": 4,
+					"Time": 150,
+					"Message": "With some steady state efforts"
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "Short, anaerobic work"
+				},
+				{
+					"ID": 6,
+					"Time": 220,
+					"Message": "And high power, high speed sprints"
+				},
+				{
+					"ID": 7,
+					"Time": 300,
+					"Message": "Spin nice and easy for the remainder"
+				},
+				{
+					"ID": 8,
+					"Time": 350,
+					"Message": "Catch your breath"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 400,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		}
+	},
+	"WorkoutstepsTMap": [],
+	"WokoutAssociationId": 0,
+	"IF": 0.92997133731842041,
+	"TSS": 74,
+	"KJ": 433.90298461914062,
+	"IsVODAvailable": false,
+	"ScheduledDate": ""
+}

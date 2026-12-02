@@ -1,0 +1,81 @@
+# Mileage · 骑行台连接 + 课程选择 PWA
+
+基于 MyWhoosh 外设连接代码与本地课程缓存逆向实现的 React PWA。
+
+## 当前流程
+
+1. **连接页面（第 1 步）**
+   - 骑行台为必选项：识别 FTMS、Cycling Power、Tacx FEC、Wahoo 等设备，未连接时“下一步”不可用。
+   - 心率带、功率计、踏频、速度、跑步机、划船机为可选项，可分别扫描并同时连接多台设备。
+   - 每台设备展示识别结果、实时指标、GATT 特征与订阅状态；FTMS 设备可发送 MyWhoosh 同款初始化序列。
+2. **课程页面（第 2 步）**
+   - 从 MyWhoosh 本地缓存提取的 **776 节课程 / 15 个分类**，分类顺序与名称沿用 MyWhoosh 的 `WorkoutCategory.json`。
+   - 清单包含简介、作者、TSS / IF / kJ、训练时长、TTS 语音提示和功率变化曲线，卡片直接绘制曲线缩略图。
+   - 支持按课程名、描述、教练、语音提示全文检索。
+   - 排序：名称 / TSS / 训练时长 / IF / 消耗 kJ / 阶段数 / 教练，正序与倒序切换（同名同值按名称稳定排序）。
+   - 收藏夹：课程卡片右上角星标或详情弹窗中收藏；收藏列表存于浏览器 `localStorage`（键 `mileage:favorites:v1`），刷新后保留。
+   - 点击课程后从本地加载完整训练 JSON 并显示阶段预览，点“进入训练”转到训练页。
+3. **训练页面（第 3 步）**
+   - 按课程各阶段的 `Power / StartPower / EndPower` 与 FTP 计算目标功率，通过 ERG 模式实时发送给骑行台。
+   - 展示实际功率、目标功率、心率、踏频、速度、已用/剩余时间、当前阶段与下一阶段、功率曲线与当前位置。
+   - 统计平均/最大功率、累计 kJ、实际 IF；支持 FTP 设置、目标功率微调、暂停/继续/结束、TTS 语音提示（Web Speech）。
+   - ERG 指令按 MyWhoosh 逆向实现：FTMS `05 Lo Hi`、Wahoo `42 Lo Hi`、Tacx FEC 13 字节帧（功率 ×4 + XOR 校验）。
+   - 不包含排行榜、多人连线等社交功能。
+
+## 课程数据来源与提取
+
+MyWhoosh 将课程缓存为普通 JSON：
+
+```
+%LOCALAPPDATA%\Packages\MyWhooshTechnologyService.*\
+  LocalCache\Local\MyWhoosh\Saved\PersistentDownloadDir\DefaultCache\Cycling\Workouts\
+    WorkoutCategory.json          # 分类顺序、名称、颜色
+    Categories\<Name>_Category_<id>\<workout>.json
+```
+
+重新提取：
+
+```bash
+node scripts/extract-workouts.mjs
+```
+
+输出：
+
+- `public/workouts/manifest.json`：课程清单（约 2.7 MB），含摘要 + TTS + 降采样功率曲线
+- `public/workouts/data/<categoryId>/<workoutId>.json`：原始完整训练 JSON（共 23 MB，点击课程时才加载）
+
+完整逆向说明见 [RESEARCH.md](RESEARCH.md)。
+
+## 运行
+
+```bash
+npm install
+npm run dev       # http://localhost:5173
+npm run build
+npm run preview
+```
+
+开发时可用 `?page=courses` 直接进入课程页。Web Bluetooth 需要 Chrome / Edge（HTTPS 或 localhost）。
+
+## 目录
+
+```
+src/
+  App.tsx                 连接页 / 流程状态
+  CoursesPage.tsx         课程列表、检索、课程详情弹窗
+  lib/bluetooth.ts        多设备连接、识别、订阅
+  lib/courses.ts          课程清单加载与格式化
+  lib/parsers.ts          MyWhoosh 数据解析器 TS 移植
+  lib/constants.ts        BLE UUID 与扫描过滤器
+public/workouts/          从 MyWhoosh 提取的课程 JSON 与清单
+scripts/extract-workouts.mjs  提取脚本
+re/                        逆向提取的 DLL 与反编译 C# 源码
+```
+
+## 限制
+
+- Web Bluetooth 不提供被动广播扫描，设备由浏览器原生选择器选取；ANT+ USB 与 Wahoo DirCon 无法在浏览器中复现。
+- Tacx FEC、Concept2、Favero 等厂商私有帧目前只识别并记录原始帧。
+- 源缓存中有 5 个损坏/无内容的课程 JSON 被跳过，因此为 776 节而非目录中的 781 个文件。
+- 训练页面在无实体骑行台时仍可预览流程，但 ERG 控制需要真实可控制的 BLE 骑行台；Wahoo DirCon / ANT+ 训练台无法在浏览器里控制。
+- 语音提示依赖浏览器的 Web Speech API 和英文语音包。

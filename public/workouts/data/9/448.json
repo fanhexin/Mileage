@@ -1,0 +1,521 @@
+{
+	"ID": 448,
+	"Name": "What is Sweetspot Training?",
+	"Description": "Sweetspot Training (SST) is the area that typically provides the Most Bang for your buck! It targets many key physiological regions at once in a short amount of time. SST training falls between Upper Zone 3 and Lower Zone 4. \n\nIt is a balanced amount of intensity and duration that improves your FTP. Sweetspot intervals can generally be completed up to twice a week. Interval duration is typically long, between 5-20 minutes, with similar recovery periods.",
+	"Mode": "E_Ride",
+	"ERGMode": "E_OFF",
+	"IsRecovery": false,
+	"Environment": "E_Outside",
+	"IsIntervals": false,
+	"FTPMode": "E_NoFTP",
+	"IsTT": false,
+	"IsTSS": false,
+	"IsIF": false,
+	"FTPMultiplier": 1,
+	"StressPoint": 0,
+	"Time": 2460,
+	"CustomTagDescription": "2",
+	"CategoryId": 9,
+	"SubcategoryId": 1,
+	"Type": "E_Normal",
+	"DisplayType": "E_byWatts",
+	"StepCount": 9,
+	"IsFavorite": false,
+	"CompletedCount": 0,
+	"WorkoutStepsArray": [
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 89,
+					"Message": "Today you have 3x5min SST."
+				},
+				{
+					"ID": 2,
+					"Time": 100,
+					"Message": "With 5min recovery"
+				},
+				{
+					"ID": 3,
+					"Time": 168,
+					"Message": "We need a good warm up first."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.40450000762939453,
+			"EndPower": 0.70450001955032349,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 50,
+					"Message": "Let's get started."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 36,
+					"Message": "Settle into a nice rhythm."
+				},
+				{
+					"ID": 2,
+					"Time": 46,
+					"Message": "Control your breathing."
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "That's half way."
+				},
+				{
+					"ID": 4,
+					"Time": 184,
+					"Message": "Still comfortable?"
+				},
+				{
+					"ID": 5,
+					"Time": 270,
+					"Message": "30sec to go."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.86449998617172241,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 21,
+					"Message": "The same recovery period now."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Keep in mind it should feel a little uncomfortable."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "But the gains are great"
+				},
+				{
+					"ID": 3,
+					"Time": 270,
+					"Message": "30sec to go."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.86449998617172241,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 285,
+					"Message": "Ok, last effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 65,
+					"Message": "Controlled breathing."
+				},
+				{
+					"ID": 2,
+					"Time": 270,
+					"Message": "30sec to go."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.86449998617172241,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 21,
+					"Message": "Great work!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_CoolDown",
+			"Power": 0,
+			"StartPower": 0.70450001955032349,
+			"EndPower": 0.40450000762939453,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		}
+	],
+	"AuthorName": "Kevin Poulton",
+	"WorkoutSteps":
+	{
+		"1":
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 89,
+					"Message": "Today you have 3x5min SST."
+				},
+				{
+					"ID": 2,
+					"Time": 100,
+					"Message": "With 5min recovery"
+				},
+				{
+					"ID": 3,
+					"Time": 168,
+					"Message": "We need a good warm up first."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.40450000762939453,
+			"EndPower": 0.70450001955032349,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"2":
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 50,
+					"Message": "Let's get started."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"3":
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 36,
+					"Message": "Settle into a nice rhythm."
+				},
+				{
+					"ID": 2,
+					"Time": 46,
+					"Message": "Control your breathing."
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "That's half way."
+				},
+				{
+					"ID": 4,
+					"Time": 184,
+					"Message": "Still comfortable?"
+				},
+				{
+					"ID": 5,
+					"Time": 270,
+					"Message": "30sec to go."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.86449998617172241,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"4":
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 21,
+					"Message": "The same recovery period now."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"5":
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Keep in mind it should feel a little uncomfortable."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "But the gains are great"
+				},
+				{
+					"ID": 3,
+					"Time": 270,
+					"Message": "30sec to go."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.86449998617172241,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"6":
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 285,
+					"Message": "Ok, last effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"7":
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 65,
+					"Message": "Controlled breathing."
+				},
+				{
+					"ID": 2,
+					"Time": 270,
+					"Message": "30sec to go."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.86449998617172241,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"8":
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 21,
+					"Message": "Great work!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"9":
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_CoolDown",
+			"Power": 0,
+			"StartPower": 0.70450001955032349,
+			"EndPower": 0.40450000762939453,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		}
+	},
+	"WorkoutstepsTMap": [],
+	"WokoutAssociationId": 0,
+	"IF": 0.71111595630645752,
+	"TSS": 34,
+	"KJ": 255.2076416015625,
+	"IsVODAvailable": false,
+	"ScheduledDate": ""
+}

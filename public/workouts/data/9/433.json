@@ -1,0 +1,1316 @@
+{
+	"ID": 433,
+	"Name": "Sub Threshold #3",
+	"Description": "Sub-threshold intervals are an integral part of building aerobic endurance. By training at an intensity slightly lower than the Anaerobic Threshold, you can complete large volumes of work with minimal anaerobic impact. \n\nCompleting sub-threshold intervals results in high oxygen consumption, boosting your aerobic system.",
+	"Mode": "E_Ride",
+	"ERGMode": "E_OFF",
+	"IsRecovery": false,
+	"Environment": "E_Outside",
+	"IsIntervals": false,
+	"FTPMode": "E_NoFTP",
+	"IsTT": false,
+	"IsTSS": false,
+	"IsIF": false,
+	"FTPMultiplier": 1,
+	"StressPoint": 0,
+	"Time": 3300,
+	"CustomTagDescription": "2",
+	"CategoryId": 9,
+	"SubcategoryId": 1,
+	"Type": "E_Normal",
+	"DisplayType": "E_byWatts",
+	"StepCount": 22,
+	"IsFavorite": false,
+	"CompletedCount": 0,
+	"WorkoutStepsArray": [
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 90,
+					"Message": "Sub-threshold intervals are an integral part of building aerobic endurance."
+				},
+				{
+					"ID": 2,
+					"Time": 120,
+					"Message": "By training at an intensity slightly lower than threshold, you are able to complete large volumes of work with minimal anaerobic impact."
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "Completing sub-threshold intervals results in a high oxygen consumption which provides the boost to your aerobic system."
+				},
+				{
+					"ID": 4,
+					"Time": 200,
+					"Message": "Before we get to the main set, it's important to warm up appropriately."
+				},
+				{
+					"ID": 5,
+					"Time": 220,
+					"Message": "The 1st part of the warmup involves some low intensity 30/30 efforts."
+				},
+				{
+					"ID": 6,
+					"Time": 240,
+					"Message": "30sec at high zone 3 followed by 30sec zone 2."
+				},
+				{
+					"ID": 7,
+					"Time": 280,
+					"Message": "Here we go."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.44999998807907104,
+			"EndPower": 0.75,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "This will be a comfortable effort for you."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.65450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "You should feel your breathing rate increase slightly towards the end of the effort."
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 0.8945000171661377,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Aim for a nice high cadence of around 100rpm for these efforts."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.65450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 0.8945000171661377,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.65450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 0.8945000171661377,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Just 2 more to go. Working up a sweat yet?"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.65450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 0.8945000171661377,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.65450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 0.8945000171661377,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 55,
+					"Message": "To complete the warmup before the main set we next have a steady state Zone 3 effort"
+				},
+				{
+					"ID": 2,
+					"Time": 750,
+					"Message": "This will be a comfortable effort for you."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Again, aiming for a nice high cadence of around 100rpm."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "Relax your hands on the bars."
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "A good sweat indicates that the muscles are warmed up and ready for more intensive work."
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 0.81449997425079346,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Today's main set consists of 4 x 6min sub-threshold efforts."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "These are steady state efforts. However the target power does slightly increase within the target power range."
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "Target power ranges from 88-94% FTP."
+				},
+				{
+					"ID": 4,
+					"Time": 80,
+					"Message": "This will be a 'comfortable' session for you."
+				},
+				{
+					"ID": 5,
+					"Time": 110,
+					"Message": "Into the 1st effort now."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 15,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 60,
+					"Message": "This level of intensity just under your threshold can be maintained for long periods of time."
+				},
+				{
+					"ID": 2,
+					"Time": 80,
+					"Message": "But we need to train appropriately to achieve this."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "This is where the benefits of long steady efforts come into effect."
+				},
+				{
+					"ID": 4,
+					"Time": 200,
+					"Message": "Sub-threshold intervals improve your aerobic performance."
+				},
+				{
+					"ID": 5,
+					"Time": 250,
+					"Message": "At this level of intensity, you are able to clear lactate as fast as it is produced."
+				},
+				{
+					"ID": 6,
+					"Time": 270,
+					"Message": "Meaning that with appropriate training and nutrition, these intervals can be performed for long periods of time."
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.88450002670288086,
+			"EndPower": 0.94450002908706665,
+			"Time": 360,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 16,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 70,
+					"Message": "Because there is no lactate accumulated in the intervals, we don't need low intensity for the recovery period."
+				},
+				{
+					"ID": 2,
+					"Time": 160,
+					"Message": "Just 3 more efforts to go."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.65450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 17,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 60,
+					"Message": "How do you find the slight increase in target power?"
+				},
+				{
+					"ID": 2,
+					"Time": 80,
+					"Message": "It should hardly be noticeable."
+				},
+				{
+					"ID": 3,
+					"Time": 220,
+					"Message": "By starting the early slopes in a comfortable and controlled manner."
+				},
+				{
+					"ID": 4,
+					"Time": 240,
+					"Message": "And gradually increasing the power."
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.88450002670288086,
+			"EndPower": 0.94450002908706665,
+			"Time": 360,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 18,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "That's 12min of sub-threshold work completed now."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "Halfway through the set."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.65450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 19,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Picture yourself beginning a long Alpine climb."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "You're going to increase the effort over the course of the climb."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "Aim to maintain the same cadence throughout the effort."
+				},
+				{
+					"ID": 4,
+					"Time": 200,
+					"Message": "Sub-threshold workouts are specifically designed to improve your body's ability to utilize fuel more efficiently for long rides."
+				},
+				{
+					"ID": 5,
+					"Time": 220,
+					"Message": "You are training your body to access fat as a preferred fuel, which essentially spares limited muscle glycogen."
+				},
+				{
+					"ID": 6,
+					"Time": 300,
+					"Message": "Into the last minute now."
+				},
+				{
+					"ID": 7,
+					"Time": 320,
+					"Message": "How is your cadence? The same as when you started?"
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.88450002670288086,
+			"EndPower": 0.94450002908706665,
+			"Time": 360,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 20,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "That's 18min of sub-threshold work completed now."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "Just 1 more effort to go."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.65450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 21,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Long, steady efforts can be mentally challenging."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "But there are great gains in endurance to be made from this style of training."
+				},
+				{
+					"ID": 3,
+					"Time": 130,
+					"Message": "Riding at sub-threshold pace also increases your muscle glycogen storage capacity."
+				},
+				{
+					"ID": 4,
+					"Time": 230,
+					"Message": "This has been a great block of work completed."
+				},
+				{
+					"ID": 5,
+					"Time": 260,
+					"Message": "24 minutes of sub-threshold work!"
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.88450002670288086,
+			"EndPower": 0.94450002908706665,
+			"Time": 360,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 22,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Well done!"
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "Today's session isn't overly taxing on the legs."
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "Meaning recovery will be completed within 24 hours."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		}
+	],
+	"AuthorName": "Kevin Poulton",
+	"WorkoutSteps":
+	{
+		"1":
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 90,
+					"Message": "Sub-threshold intervals are an integral part of building aerobic endurance."
+				},
+				{
+					"ID": 2,
+					"Time": 120,
+					"Message": "By training at an intensity slightly lower than threshold, you are able to complete large volumes of work with minimal anaerobic impact."
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "Completing sub-threshold intervals results in a high oxygen consumption which provides the boost to your aerobic system."
+				},
+				{
+					"ID": 4,
+					"Time": 200,
+					"Message": "Before we get to the main set, it's important to warm up appropriately."
+				},
+				{
+					"ID": 5,
+					"Time": 220,
+					"Message": "The 1st part of the warmup involves some low intensity 30/30 efforts."
+				},
+				{
+					"ID": 6,
+					"Time": 240,
+					"Message": "30sec at high zone 3 followed by 30sec zone 2."
+				},
+				{
+					"ID": 7,
+					"Time": 280,
+					"Message": "Here we go."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.44999998807907104,
+			"EndPower": 0.75,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"2":
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "This will be a comfortable effort for you."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.65450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"3":
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "You should feel your breathing rate increase slightly towards the end of the effort."
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 0.8945000171661377,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"4":
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Aim for a nice high cadence of around 100rpm for these efforts."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.65450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"5":
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 0.8945000171661377,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"6":
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.65450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"7":
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 0.8945000171661377,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"8":
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Just 2 more to go. Working up a sweat yet?"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.65450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"9":
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 0.8945000171661377,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"10":
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.65450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"11":
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 0.8945000171661377,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"12":
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 55,
+					"Message": "To complete the warmup before the main set we next have a steady state Zone 3 effort"
+				},
+				{
+					"ID": 2,
+					"Time": 750,
+					"Message": "This will be a comfortable effort for you."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"13":
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Again, aiming for a nice high cadence of around 100rpm."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "Relax your hands on the bars."
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "A good sweat indicates that the muscles are warmed up and ready for more intensive work."
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_Normal",
+			"Power": 0.81449997425079346,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"14":
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Today's main set consists of 4 x 6min sub-threshold efforts."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "These are steady state efforts. However the target power does slightly increase within the target power range."
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "Target power ranges from 88-94% FTP."
+				},
+				{
+					"ID": 4,
+					"Time": 80,
+					"Message": "This will be a 'comfortable' session for you."
+				},
+				{
+					"ID": 5,
+					"Time": 110,
+					"Message": "Into the 1st effort now."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"15":
+		{
+			"ID": 15,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 60,
+					"Message": "This level of intensity just under your threshold can be maintained for long periods of time."
+				},
+				{
+					"ID": 2,
+					"Time": 80,
+					"Message": "But we need to train appropriately to achieve this."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "This is where the benefits of long steady efforts come into effect."
+				},
+				{
+					"ID": 4,
+					"Time": 200,
+					"Message": "Sub-threshold intervals improve your aerobic performance."
+				},
+				{
+					"ID": 5,
+					"Time": 250,
+					"Message": "At this level of intensity, you are able to clear lactate as fast as it is produced."
+				},
+				{
+					"ID": 6,
+					"Time": 270,
+					"Message": "Meaning that with appropriate training and nutrition, these intervals can be performed for long periods of time."
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.88450002670288086,
+			"EndPower": 0.94450002908706665,
+			"Time": 360,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"16":
+		{
+			"ID": 16,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 70,
+					"Message": "Because there is no lactate accumulated in the intervals, we don't need low intensity for the recovery period."
+				},
+				{
+					"ID": 2,
+					"Time": 160,
+					"Message": "Just 3 more efforts to go."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.65450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"17":
+		{
+			"ID": 17,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 60,
+					"Message": "How do you find the slight increase in target power?"
+				},
+				{
+					"ID": 2,
+					"Time": 80,
+					"Message": "It should hardly be noticeable."
+				},
+				{
+					"ID": 3,
+					"Time": 220,
+					"Message": "By starting the early slopes in a comfortable and controlled manner."
+				},
+				{
+					"ID": 4,
+					"Time": 240,
+					"Message": "And gradually increasing the power."
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.88450002670288086,
+			"EndPower": 0.94450002908706665,
+			"Time": 360,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"18":
+		{
+			"ID": 18,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "That's 12min of sub-threshold work completed now."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "Halfway through the set."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.65450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"19":
+		{
+			"ID": 19,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Picture yourself beginning a long Alpine climb."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "You're going to increase the effort over the course of the climb."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "Aim to maintain the same cadence throughout the effort."
+				},
+				{
+					"ID": 4,
+					"Time": 200,
+					"Message": "Sub-threshold workouts are specifically designed to improve your body's ability to utilize fuel more efficiently for long rides."
+				},
+				{
+					"ID": 5,
+					"Time": 220,
+					"Message": "You are training your body to access fat as a preferred fuel, which essentially spares limited muscle glycogen."
+				},
+				{
+					"ID": 6,
+					"Time": 300,
+					"Message": "Into the last minute now."
+				},
+				{
+					"ID": 7,
+					"Time": 320,
+					"Message": "How is your cadence? The same as when you started?"
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.88450002670288086,
+			"EndPower": 0.94450002908706665,
+			"Time": 360,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"20":
+		{
+			"ID": 20,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "That's 18min of sub-threshold work completed now."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "Just 1 more effort to go."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.65450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"21":
+		{
+			"ID": 21,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Long, steady efforts can be mentally challenging."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "But there are great gains in endurance to be made from this style of training."
+				},
+				{
+					"ID": 3,
+					"Time": 130,
+					"Message": "Riding at sub-threshold pace also increases your muscle glycogen storage capacity."
+				},
+				{
+					"ID": 4,
+					"Time": 230,
+					"Message": "This has been a great block of work completed."
+				},
+				{
+					"ID": 5,
+					"Time": 260,
+					"Message": "24 minutes of sub-threshold work!"
+				}
+			],
+			"Rpm": 100,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.88450002670288086,
+			"EndPower": 0.94450002908706665,
+			"Time": 360,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"22":
+		{
+			"ID": 22,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Well done!"
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "Today's session isn't overly taxing on the legs."
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "Meaning recovery will be completed within 24 hours."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		}
+	},
+	"WorkoutstepsTMap": [],
+	"WokoutAssociationId": 0,
+	"IF": 0.80525702238082886,
+	"TSS": 59,
+	"KJ": 400.22747802734375,
+	"IsVODAvailable": false,
+	"ScheduledDate": ""
+}

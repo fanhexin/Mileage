@@ -1,0 +1,848 @@
+{
+	"ID": 450,
+	"Name": "Race Ready Pronto",
+	"Description": "For riders who prefer a shorter warmup, our Race Ready Pronto warmup offers the same benefits as the extended version. It is crucial to warmup properly before any event to prepare your body for the work ahead. Gradually increasing your heart rate, blood flow, and body temperature will make your muscles more efficient.The benefits of warming up, however, extend beyond physical preparation. Mentally, a warmup boosts your focus, concentration, and confidence, allowing you to perform at your best and achieve your goals.Remember to complete your warmup 10 minutes before your race starts to ensure optimal performance. This will provide enough time for hydration, entering the start pen, and getting ready to crush your race!",
+	"Mode": "E_Ride",
+	"ERGMode": "E_OFF",
+	"IsRecovery": false,
+	"Environment": "E_Outside",
+	"IsIntervals": false,
+	"FTPMode": "E_NoFTP",
+	"IsTT": false,
+	"IsTSS": false,
+	"IsIF": false,
+	"FTPMultiplier": 1,
+	"StressPoint": 0,
+	"Time": 900,
+	"CustomTagDescription": "2",
+	"CategoryId": 10,
+	"SubcategoryId": 1,
+	"Type": "E_Normal",
+	"DisplayType": "E_byWatts",
+	"StepCount": 12,
+	"IsFavorite": false,
+	"CompletedCount": 0,
+	"WorkoutStepsArray": [
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Welcome to the MyWhoosh Race Ready Pronto warmup."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Chances are, you're here because you have a race coming up soon."
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "MyWhoosh is here to assist you in achieving your peak performance by guiding you through the perfect warmup routine."
+				},
+				{
+					"ID": 4,
+					"Time": 70,
+					"Message": "Experienced racers are aware of the need for a quick start."
+				},
+				{
+					"ID": 5,
+					"Time": 90,
+					"Message": "Starting strong is key, and a proper warmup can help you achieve just that."
+				},
+				{
+					"ID": 6,
+					"Time": 120,
+					"Message": "The duration of our warmup is 15 minutes."
+				},
+				{
+					"ID": 7,
+					"Time": 140,
+					"Message": "Ideally, you will finish this warmup 10min before your race starts."
+				},
+				{
+					"ID": 8,
+					"Time": 160,
+					"Message": "This will give you time to relax a little and enter the start pen with ample time."
+				},
+				{
+					"ID": 9,
+					"Time": 180,
+					"Message": "Grab a fresh bottle before your race also."
+				},
+				{
+					"ID": 10,
+					"Time": 200,
+					"Message": "As we warm up, we are going to look a little at the science behind an effective warmup."
+				},
+				{
+					"ID": 11,
+					"Time": 210,
+					"Message": "Up next, we are going to perform 3 x 30sec Zone 3 efforts."
+				},
+				{
+					"ID": 12,
+					"Time": 230,
+					"Message": "A high cadence is the key here."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.4544999897480011,
+			"EndPower": 0.75,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Nice high cadence here. Spin that gear!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.85449999570846558,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "The power should feel comfortable for you."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.65450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Can you increase your cadence a bit more compared to the first effort?"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.85449999570846558,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "As you warm up, you will notice that your cadence naturally increases."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.65450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Fast legs again here!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.85449999570846558,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "The legs should be feeling warmed up now."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.65450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "A warmup aims to prepare you for racing without wearing you out."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "The goal of a good warmup is to jump-start your metabolic engine."
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "Next, we have a steady Zone 3 effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Performing a longer Tempo effort will enhance your warmup."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "First, the core body temperature rises."
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "With an increased core body temperature, oxygen can be better transported through your haemoglobin."
+				},
+				{
+					"ID": 4,
+					"Time": 90,
+					"Message": "After a warmup, the energy supply switches from burning fat to mostly burning carbs."
+				},
+				{
+					"ID": 5,
+					"Time": 110,
+					"Message": "This increased use of carbs reduces the oxygen debt that can occur from a hard start."
+				},
+				{
+					"ID": 6,
+					"Time": 130,
+					"Message": "Basically, it's much easier to put the hammer down right from the start!"
+				},
+				{
+					"ID": 7,
+					"Time": 170,
+					"Message": "As we progress our warmup, we will briefly touch on threshold power."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.85449999570846558,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "We provide you with ample recovery during the warmup."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "A warmup isn't a workout!"
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "Up next, we touch on threshold power."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Spin the legs exactly as you did in the earlier efforts."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "1min at threshold is easy for you. The legs are good today!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.0245000123977661,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "That completes the main work of the warmup."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "What is your goal for this race?"
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "Do you have a race strategy?"
+				},
+				{
+					"ID": 4,
+					"Time": 70,
+					"Message": "What is your strength, and how will you use this in racing?"
+				},
+				{
+					"ID": 5,
+					"Time": 90,
+					"Message": "Ideally you will have 10min until your race starts after completing this warmup."
+				},
+				{
+					"ID": 6,
+					"Time": 110,
+					"Message": "Have a great race! Good luck!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		}
+	],
+	"AuthorName": "Kevin Poulton",
+	"WorkoutSteps":
+	{
+		"1":
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Welcome to the MyWhoosh Race Ready Pronto warmup."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Chances are, you're here because you have a race coming up soon."
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "MyWhoosh is here to assist you in achieving your peak performance by guiding you through the perfect warmup routine."
+				},
+				{
+					"ID": 4,
+					"Time": 70,
+					"Message": "Experienced racers are aware of the need for a quick start."
+				},
+				{
+					"ID": 5,
+					"Time": 90,
+					"Message": "Starting strong is key, and a proper warmup can help you achieve just that."
+				},
+				{
+					"ID": 6,
+					"Time": 120,
+					"Message": "The duration of our warmup is 15 minutes."
+				},
+				{
+					"ID": 7,
+					"Time": 140,
+					"Message": "Ideally, you will finish this warmup 10min before your race starts."
+				},
+				{
+					"ID": 8,
+					"Time": 160,
+					"Message": "This will give you time to relax a little and enter the start pen with ample time."
+				},
+				{
+					"ID": 9,
+					"Time": 180,
+					"Message": "Grab a fresh bottle before your race also."
+				},
+				{
+					"ID": 10,
+					"Time": 200,
+					"Message": "As we warm up, we are going to look a little at the science behind an effective warmup."
+				},
+				{
+					"ID": 11,
+					"Time": 210,
+					"Message": "Up next, we are going to perform 3 x 30sec Zone 3 efforts."
+				},
+				{
+					"ID": 12,
+					"Time": 230,
+					"Message": "A high cadence is the key here."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.4544999897480011,
+			"EndPower": 0.75,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"2":
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Nice high cadence here. Spin that gear!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.85449999570846558,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"3":
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "The power should feel comfortable for you."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.65450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"4":
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Can you increase your cadence a bit more compared to the first effort?"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.85449999570846558,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"5":
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "As you warm up, you will notice that your cadence naturally increases."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.65450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"6":
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Fast legs again here!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.85449999570846558,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"7":
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "The legs should be feeling warmed up now."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.65450000762939453,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"8":
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "A warmup aims to prepare you for racing without wearing you out."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "The goal of a good warmup is to jump-start your metabolic engine."
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "Next, we have a steady Zone 3 effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"9":
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Performing a longer Tempo effort will enhance your warmup."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "First, the core body temperature rises."
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "With an increased core body temperature, oxygen can be better transported through your haemoglobin."
+				},
+				{
+					"ID": 4,
+					"Time": 90,
+					"Message": "After a warmup, the energy supply switches from burning fat to mostly burning carbs."
+				},
+				{
+					"ID": 5,
+					"Time": 110,
+					"Message": "This increased use of carbs reduces the oxygen debt that can occur from a hard start."
+				},
+				{
+					"ID": 6,
+					"Time": 130,
+					"Message": "Basically, it's much easier to put the hammer down right from the start!"
+				},
+				{
+					"ID": 7,
+					"Time": 170,
+					"Message": "As we progress our warmup, we will briefly touch on threshold power."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.85449999570846558,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"10":
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "We provide you with ample recovery during the warmup."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "A warmup isn't a workout!"
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "Up next, we touch on threshold power."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"11":
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Spin the legs exactly as you did in the earlier efforts."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "1min at threshold is easy for you. The legs are good today!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.0245000123977661,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"12":
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "That completes the main work of the warmup."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "What is your goal for this race?"
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "Do you have a race strategy?"
+				},
+				{
+					"ID": 4,
+					"Time": 70,
+					"Message": "What is your strength, and how will you use this in racing?"
+				},
+				{
+					"ID": 5,
+					"Time": 90,
+					"Message": "Ideally you will have 10min until your race starts after completing this warmup."
+				},
+				{
+					"ID": 6,
+					"Time": 110,
+					"Message": "Have a great race! Good luck!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		}
+	},
+	"WorkoutstepsTMap": [],
+	"WokoutAssociationId": 0,
+	"IF": 0.74381887912750244,
+	"TSS": 13,
+	"KJ": 98.649482727050781,
+	"IsVODAvailable": false,
+	"ScheduledDate": ""
+}

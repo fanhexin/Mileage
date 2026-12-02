@@ -1,0 +1,893 @@
+{
+	"ID": 804,
+	"Name": "VO2 Launch Lets Go",
+	"Description": "Ready to push your limits?\n\nThis workout introduces one of the most effective ways to improve your aerobic power and raise your fitness ceiling. Five sustained efforts at 112% of FTP challenge your cardiovascular system, helping you develop the ability to ride harder for longer.\n\nThe recoveries are generous enough to allow quality efforts throughout the session, making this an ideal introduction to VO2 Max training.\n\nFocus Areas\n\nVO2 Max Development\n\nAerobic Power\n\nHigh-Intensity Fitness\n\nClimbing Performance",
+	"Mode": "E_Ride",
+	"ERGMode": "E_OFF",
+	"IsRecovery": false,
+	"Environment": "E_Outside",
+	"IsIntervals": false,
+	"FTPMode": "E_NoFTP",
+	"IsTT": false,
+	"IsTSS": false,
+	"IsIF": false,
+	"FTPMultiplier": 1,
+	"StressPoint": 0,
+	"Time": 3660,
+	"CustomTagDescription": "2",
+	"CategoryId": 15,
+	"SubcategoryId": 1,
+	"Type": "E_Normal",
+	"DisplayType": "E_byWatts",
+	"StepCount": 13,
+	"IsFavorite": false,
+	"CompletedCount": 0,
+	"WorkoutStepsArray": [
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Hi, Coach Si here. Welcome to VO2 Launch. We've got time to warm up gradually."
+				},
+				{
+					"ID": 2,
+					"Time": 180,
+					"Message": "Five three-minute efforts at 112% FTP today, with three-minute recoveries."
+				},
+				{
+					"ID": 3,
+					"Time": 420,
+					"Message": "Find a comfortable cadence. Aim to carry that rhythm into the harder efforts."
+				},
+				{
+					"ID": 4,
+					"Time": 660,
+					"Message": "The warm-up is getting firmer. Keep your grip light and your shoulders relaxed."
+				},
+				{
+					"ID": 5,
+					"Time": 840,
+					"Message": "One minute left in the warm-up, then an easy minute before we start."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.55000001192092896,
+			"EndPower": 0.89999997615814209,
+			"Time": 900,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Ease back. The first effort is at 112%. Start at the target and keep it controlled."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "First effort. Settle at 112%."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "Breathing will be working harder. Keep your shoulders relaxed and your pedalling smooth."
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "Thirty seconds left. Hold your rhythm, then take the recovery."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.1200000047683716,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 15,
+					"Message": "1 effort complete. Ease back and let your breathing settle."
+				},
+				{
+					"ID": 2,
+					"Time": 100,
+					"Message": "Take a sip and reset. Aim for the same controlled pacing next time."
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "Next effort in 30 seconds. Prepare to build smoothly to the target."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Second effort. Find that rhythm again."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "Let the effort build without adding extra power. Stay with the target."
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "Thirty seconds left. Hold your rhythm, then take the recovery."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.1200000047683716,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 15,
+					"Message": "2 efforts complete. Ease back and let your breathing settle."
+				},
+				{
+					"ID": 2,
+					"Time": 100,
+					"Message": "Take a sip and reset. Aim for the same controlled pacing next time."
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "Next effort in 30 seconds. Prepare to build smoothly to the target."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Third effort. Controlled from the start."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "Halfway through this effort. Focus on the next few pedal strokes."
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "Thirty seconds left. Hold your rhythm, then take the recovery."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.1200000047683716,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 15,
+					"Message": "3 efforts complete. Ease back and let your breathing settle."
+				},
+				{
+					"ID": 2,
+					"Time": 100,
+					"Message": "Take a sip and reset. Aim for the same controlled pacing next time."
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "Next effort in 30 seconds. Prepare to build smoothly to the target."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Fourth effort. Keep your form."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "The legs may feel heavier. Keep your upper body quiet and your pressure consistent."
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "Thirty seconds left. Hold your rhythm, then take the recovery."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.1200000047683716,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 15,
+					"Message": "4 efforts complete. Ease back and let your breathing settle."
+				},
+				{
+					"ID": 2,
+					"Time": 100,
+					"Message": "Take a sip and reset. Aim for the same controlled pacing next time."
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "Next effort in 30 seconds. Prepare to build smoothly to the target."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Last effort. Start smoothly and stay focused."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "Halfway through the final effort. Stay with me and hold your rhythm."
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "Final 30 seconds of work. Hold the target, then ease off."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.1200000047683716,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 15,
+					"Message": "All five efforts done. Good work. Easy pedalling now."
+				},
+				{
+					"ID": 2,
+					"Time": 100,
+					"Message": "Stay easy. A gradual cooldown follows this recovery."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Follow the cooldown target as it falls. Ease down gradually."
+				},
+				{
+					"ID": 2,
+					"Time": 240,
+					"Message": "Relax your hands and shoulders. Keep the legs turning comfortably."
+				},
+				{
+					"ID": 3,
+					"Time": 480,
+					"Message": "Think about your pacing. Did you finish each effort with your form still controlled?"
+				},
+				{
+					"ID": 4,
+					"Time": 720,
+					"Message": "Keep this last part easy. Let your breathing settle."
+				},
+				{
+					"ID": 5,
+					"Time": 870,
+					"Message": "Well ridden today. Thanks for joining me. Coach Si signing off."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_CoolDown",
+			"Power": 0,
+			"StartPower": 0.89999997615814209,
+			"EndPower": 0.5,
+			"Time": 900,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		}
+	],
+	"AuthorName": "Si Bradeley",
+	"WorkoutSteps":
+	{
+		"1":
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Hi, Coach Si here. Welcome to VO2 Launch. We've got time to warm up gradually."
+				},
+				{
+					"ID": 2,
+					"Time": 180,
+					"Message": "Five three-minute efforts at 112% FTP today, with three-minute recoveries."
+				},
+				{
+					"ID": 3,
+					"Time": 420,
+					"Message": "Find a comfortable cadence. Aim to carry that rhythm into the harder efforts."
+				},
+				{
+					"ID": 4,
+					"Time": 660,
+					"Message": "The warm-up is getting firmer. Keep your grip light and your shoulders relaxed."
+				},
+				{
+					"ID": 5,
+					"Time": 840,
+					"Message": "One minute left in the warm-up, then an easy minute before we start."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.55000001192092896,
+			"EndPower": 0.89999997615814209,
+			"Time": 900,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"2":
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Ease back. The first effort is at 112%. Start at the target and keep it controlled."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"3":
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "First effort. Settle at 112%."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "Breathing will be working harder. Keep your shoulders relaxed and your pedalling smooth."
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "Thirty seconds left. Hold your rhythm, then take the recovery."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.1200000047683716,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"4":
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 15,
+					"Message": "1 effort complete. Ease back and let your breathing settle."
+				},
+				{
+					"ID": 2,
+					"Time": 100,
+					"Message": "Take a sip and reset. Aim for the same controlled pacing next time."
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "Next effort in 30 seconds. Prepare to build smoothly to the target."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"5":
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Second effort. Find that rhythm again."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "Let the effort build without adding extra power. Stay with the target."
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "Thirty seconds left. Hold your rhythm, then take the recovery."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.1200000047683716,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"6":
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 15,
+					"Message": "2 efforts complete. Ease back and let your breathing settle."
+				},
+				{
+					"ID": 2,
+					"Time": 100,
+					"Message": "Take a sip and reset. Aim for the same controlled pacing next time."
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "Next effort in 30 seconds. Prepare to build smoothly to the target."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"7":
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Third effort. Controlled from the start."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "Halfway through this effort. Focus on the next few pedal strokes."
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "Thirty seconds left. Hold your rhythm, then take the recovery."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.1200000047683716,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"8":
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 15,
+					"Message": "3 efforts complete. Ease back and let your breathing settle."
+				},
+				{
+					"ID": 2,
+					"Time": 100,
+					"Message": "Take a sip and reset. Aim for the same controlled pacing next time."
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "Next effort in 30 seconds. Prepare to build smoothly to the target."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"9":
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Fourth effort. Keep your form."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "The legs may feel heavier. Keep your upper body quiet and your pressure consistent."
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "Thirty seconds left. Hold your rhythm, then take the recovery."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.1200000047683716,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"10":
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 15,
+					"Message": "4 efforts complete. Ease back and let your breathing settle."
+				},
+				{
+					"ID": 2,
+					"Time": 100,
+					"Message": "Take a sip and reset. Aim for the same controlled pacing next time."
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "Next effort in 30 seconds. Prepare to build smoothly to the target."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"11":
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Last effort. Start smoothly and stay focused."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "Halfway through the final effort. Stay with me and hold your rhythm."
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "Final 30 seconds of work. Hold the target, then ease off."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.1200000047683716,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"12":
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 3,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 15,
+					"Message": "All five efforts done. Good work. Easy pedalling now."
+				},
+				{
+					"ID": 2,
+					"Time": 100,
+					"Message": "Stay easy. A gradual cooldown follows this recovery."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"13":
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Follow the cooldown target as it falls. Ease down gradually."
+				},
+				{
+					"ID": 2,
+					"Time": 240,
+					"Message": "Relax your hands and shoulders. Keep the legs turning comfortably."
+				},
+				{
+					"ID": 3,
+					"Time": 480,
+					"Message": "Think about your pacing. Did you finish each effort with your form still controlled?"
+				},
+				{
+					"ID": 4,
+					"Time": 720,
+					"Message": "Keep this last part easy. Let your breathing settle."
+				},
+				{
+					"ID": 5,
+					"Time": 870,
+					"Message": "Well ridden today. Thanks for joining me. Coach Si signing off."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_CoolDown",
+			"Power": 0,
+			"StartPower": 0.89999997615814209,
+			"EndPower": 0.5,
+			"Time": 900,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		}
+	},
+	"WorkoutstepsTMap": [],
+	"WokoutAssociationId": 0,
+	"IF": 0.85699999332427979,
+	"TSS": 74,
+	"KJ": 655.6500244140625,
+	"IsVODAvailable": false,
+	"ScheduledDate": ""
+}

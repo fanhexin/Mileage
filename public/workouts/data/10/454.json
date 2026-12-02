@@ -1,0 +1,818 @@
+{
+	"ID": 454,
+	"Name": "Pre-Race Session #2",
+	"Description": "The 'Pre-Race' session is an essential aspect of your taper. Generally, your taper will involve a period of reduced volume and low-intensity training. But it's necessary to have that final workout of high intensity before your event. \n\nThe 'Pre-Race' session serves to activate the muscles and prepare you for the high intensity of racing. Ideally, you have had two days of light training before completing this session.",
+	"Mode": "E_Ride",
+	"ERGMode": "E_OFF",
+	"IsRecovery": false,
+	"Environment": "E_Outside",
+	"IsIntervals": false,
+	"FTPMode": "E_NoFTP",
+	"IsTT": false,
+	"IsTSS": false,
+	"IsIF": false,
+	"FTPMultiplier": 1,
+	"StressPoint": 0,
+	"Time": 2760,
+	"CustomTagDescription": "2",
+	"CategoryId": 10,
+	"SubcategoryId": 1,
+	"Type": "E_Normal",
+	"DisplayType": "E_byWatts",
+	"StepCount": 10,
+	"IsFavorite": false,
+	"CompletedCount": 0,
+	"WorkoutStepsArray": [
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "The 'Pre-Start' workout is an important aspect of tapering for any race."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "Generally your taper will involve some light training sessions leading up to your event."
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "The 'Pre-Start' session serves the purpose of activating the muscles and preparing you for the high intensity of racing."
+				},
+				{
+					"ID": 4,
+					"Time": 210,
+					"Message": "Ideally, the 'Pre-Start' session would be performed 2 days out from your event."
+				},
+				{
+					"ID": 5,
+					"Time": 270,
+					"Message": "Give yourself another recovery session after this 'Pre-Start' session before your event."
+				},
+				{
+					"ID": 6,
+					"Time": 330,
+					"Message": "We start this session with a period of 'free-riding'."
+				},
+				{
+					"ID": 7,
+					"Time": 390,
+					"Message": "Keep the power within zones 1 & 2 and the cadence high during this period."
+				},
+				{
+					"ID": 8,
+					"Time": 450,
+					"Message": "You will be guided through some higher intensity efforts later in the session."
+				},
+				{
+					"ID": 9,
+					"Time": 510,
+					"Message": "This is also a good time to think about your event and how you want to perform."
+				},
+				{
+					"ID": 10,
+					"Time": 570,
+					"Message": "Set yourself a goal for the event and think of different scenarios that may occur and how you will respond."
+				},
+				{
+					"ID": 11,
+					"Time": 630,
+					"Message": "The efforts you will complete today will activate the muscles and get you ready for racing."
+				},
+				{
+					"ID": 12,
+					"Time": 690,
+					"Message": "However, they are short efforts that will not cause you any fatigue."
+				},
+				{
+					"ID": 13,
+					"Time": 750,
+					"Message": "Parts of this session will seem very easy!"
+				},
+				{
+					"ID": 14,
+					"Time": 810,
+					"Message": "The session consists of short intervals in all training zones."
+				},
+				{
+					"ID": 15,
+					"Time": 1180,
+					"Message": "This first structured effort is low intensity."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 1200,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 60,
+					"Message": "The aim today is to activate the muscles without building fatigue."
+				},
+				{
+					"ID": 2,
+					"Time": 120,
+					"Message": "We also want to avoid wasting energy which we can use on race day."
+				},
+				{
+					"ID": 3,
+					"Time": 180,
+					"Message": "This will be a low kJ session."
+				},
+				{
+					"ID": 4,
+					"Time": 220,
+					"Message": "Next we perform a steady, high zone 1 effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.40000000596046448,
+			"EndPower": 0.60000002384185791,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Keep the legs nice and supple by spinning the gear."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "It may feel like you are not working hard, but today is all about preparing for race day."
+				},
+				{
+					"ID": 3,
+					"Time": 160,
+					"Message": "Next, we step up to high Zone 2."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "You should still feel well in control."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "Keep spinning the gear and relax on the bike."
+				},
+				{
+					"ID": 3,
+					"Time": 160,
+					"Message": "Next, we start to touch on a little intensity."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.64999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "We are up into race power now."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "But it's only a short effort, so there is no build up of fatigue."
+				},
+				{
+					"ID": 3,
+					"Time": 110,
+					"Message": "Now for a couple of short high intensity efforts."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.80449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 13,
+					"Message": "Aim to keep the cadence as high as it was in the earlier efforts."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.89999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 9,
+					"Message": "Now we step up into threshold power briefly."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "A good recovery period now before 1 final effort."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "A key effort in any 'Pre-Start' session is the VO2 effort."
+				},
+				{
+					"ID": 3,
+					"Time": 130,
+					"Message": "This will be a hard effort, but it's just 3min in duration."
+				},
+				{
+					"ID": 4,
+					"Time": 160,
+					"Message": "Think of this interval as your final hit out before your race!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Settle into a nice rhythm."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "That's halfway. Control your breathing and relax on the bike."
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "Don't let your cadence drop. Keep the power up right to the end!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.2545000314712524,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 60,
+					"Message": "Great work! How did that feel?"
+				},
+				{
+					"ID": 2,
+					"Time": 150,
+					"Message": "A long cool down now to spin the legs out."
+				},
+				{
+					"ID": 3,
+					"Time": 210,
+					"Message": "This session completes your taper and race preparation."
+				},
+				{
+					"ID": 4,
+					"Time": 270,
+					"Message": "You're ready for your event now."
+				},
+				{
+					"ID": 5,
+					"Time": 330,
+					"Message": "Be confident in the work you have done and the form you have."
+				},
+				{
+					"ID": 6,
+					"Time": 390,
+					"Message": "Good luck in your race!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_CoolDown",
+			"Power": 0,
+			"StartPower": 0.60449999570846558,
+			"EndPower": 0.40450000762939453,
+			"Time": 480,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		}
+	],
+	"AuthorName": "Kevin Poulton",
+	"WorkoutSteps":
+	{
+		"1":
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "The 'Pre-Start' workout is an important aspect of tapering for any race."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "Generally your taper will involve some light training sessions leading up to your event."
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "The 'Pre-Start' session serves the purpose of activating the muscles and preparing you for the high intensity of racing."
+				},
+				{
+					"ID": 4,
+					"Time": 210,
+					"Message": "Ideally, the 'Pre-Start' session would be performed 2 days out from your event."
+				},
+				{
+					"ID": 5,
+					"Time": 270,
+					"Message": "Give yourself another recovery session after this 'Pre-Start' session before your event."
+				},
+				{
+					"ID": 6,
+					"Time": 330,
+					"Message": "We start this session with a period of 'free-riding'."
+				},
+				{
+					"ID": 7,
+					"Time": 390,
+					"Message": "Keep the power within zones 1 & 2 and the cadence high during this period."
+				},
+				{
+					"ID": 8,
+					"Time": 450,
+					"Message": "You will be guided through some higher intensity efforts later in the session."
+				},
+				{
+					"ID": 9,
+					"Time": 510,
+					"Message": "This is also a good time to think about your event and how you want to perform."
+				},
+				{
+					"ID": 10,
+					"Time": 570,
+					"Message": "Set yourself a goal for the event and think of different scenarios that may occur and how you will respond."
+				},
+				{
+					"ID": 11,
+					"Time": 630,
+					"Message": "The efforts you will complete today will activate the muscles and get you ready for racing."
+				},
+				{
+					"ID": 12,
+					"Time": 690,
+					"Message": "However, they are short efforts that will not cause you any fatigue."
+				},
+				{
+					"ID": 13,
+					"Time": 750,
+					"Message": "Parts of this session will seem very easy!"
+				},
+				{
+					"ID": 14,
+					"Time": 810,
+					"Message": "The session consists of short intervals in all training zones."
+				},
+				{
+					"ID": 15,
+					"Time": 1180,
+					"Message": "This first structured effort is low intensity."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 1200,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"2":
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 60,
+					"Message": "The aim today is to activate the muscles without building fatigue."
+				},
+				{
+					"ID": 2,
+					"Time": 120,
+					"Message": "We also want to avoid wasting energy which we can use on race day."
+				},
+				{
+					"ID": 3,
+					"Time": 180,
+					"Message": "This will be a low kJ session."
+				},
+				{
+					"ID": 4,
+					"Time": 220,
+					"Message": "Next we perform a steady, high zone 1 effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.40000000596046448,
+			"EndPower": 0.60000002384185791,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"3":
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Keep the legs nice and supple by spinning the gear."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "It may feel like you are not working hard, but today is all about preparing for race day."
+				},
+				{
+					"ID": 3,
+					"Time": 160,
+					"Message": "Next, we step up to high Zone 2."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"4":
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "You should still feel well in control."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "Keep spinning the gear and relax on the bike."
+				},
+				{
+					"ID": 3,
+					"Time": 160,
+					"Message": "Next, we start to touch on a little intensity."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.64999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"5":
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "We are up into race power now."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "But it's only a short effort, so there is no build up of fatigue."
+				},
+				{
+					"ID": 3,
+					"Time": 110,
+					"Message": "Now for a couple of short high intensity efforts."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.80449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"6":
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 13,
+					"Message": "Aim to keep the cadence as high as it was in the earlier efforts."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.89999997615814209,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"7":
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 9,
+					"Message": "Now we step up into threshold power briefly."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 30,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"8":
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "A good recovery period now before 1 final effort."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "A key effort in any 'Pre-Start' session is the VO2 effort."
+				},
+				{
+					"ID": 3,
+					"Time": 130,
+					"Message": "This will be a hard effort, but it's just 3min in duration."
+				},
+				{
+					"ID": 4,
+					"Time": 160,
+					"Message": "Think of this interval as your final hit out before your race!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"9":
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Settle into a nice rhythm."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "That's halfway. Control your breathing and relax on the bike."
+				},
+				{
+					"ID": 3,
+					"Time": 150,
+					"Message": "Don't let your cadence drop. Keep the power up right to the end!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.2545000314712524,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"10":
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 60,
+					"Message": "Great work! How did that feel?"
+				},
+				{
+					"ID": 2,
+					"Time": 150,
+					"Message": "A long cool down now to spin the legs out."
+				},
+				{
+					"ID": 3,
+					"Time": 210,
+					"Message": "This session completes your taper and race preparation."
+				},
+				{
+					"ID": 4,
+					"Time": 270,
+					"Message": "You're ready for your event now."
+				},
+				{
+					"ID": 5,
+					"Time": 330,
+					"Message": "Be confident in the work you have done and the form you have."
+				},
+				{
+					"ID": 6,
+					"Time": 390,
+					"Message": "Good luck in your race!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_CoolDown",
+			"Power": 0,
+			"StartPower": 0.60449999570846558,
+			"EndPower": 0.40450000762939453,
+			"Time": 480,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		}
+	},
+	"WorkoutstepsTMap": [],
+	"WokoutAssociationId": 0,
+	"IF": 0.65433132648468018,
+	"TSS": 32,
+	"KJ": 155.55801391601562,
+	"IsVODAvailable": false,
+	"ScheduledDate": ""
+}

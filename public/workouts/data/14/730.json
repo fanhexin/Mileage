@@ -1,0 +1,1108 @@
+{
+	"ID": 730,
+	"Name": "2023 TDF Mikayla Harvey - ITT",
+	"Description": "Mikayla is a skilled ITT and GC specialist who has achieved remarkable results in her career. She secured fifth place in GC at the 2020 Giro d'Italia and seventh at La Fleche Wallone Femenine in the same year. She also previously won the Oceania ITT championship and New Zealand national ITT championship in the Under-23 Women and Junior categories. \r\n\r\nIn this workout. We guide you through a crucial session that Mikayla undertakes to gear up for the ITT of a Grand Tour. The initial 8-minute sub-threshold efforts will help you prepare for the final 5-minute FTP interval.",
+	"Mode": "E_Ride",
+	"ERGMode": "E_OFF",
+	"IsRecovery": false,
+	"Environment": "E_Outside",
+	"IsIntervals": false,
+	"FTPMode": "E_NoFTP",
+	"IsTT": false,
+	"IsTSS": false,
+	"IsIF": false,
+	"FTPMultiplier": 1,
+	"StressPoint": 0,
+	"Time": 2820,
+	"CustomTagDescription": "2",
+	"CategoryId": 14,
+	"SubcategoryId": 1,
+	"Type": "E_Normal",
+	"DisplayType": "E_byWatts",
+	"StepCount": 12,
+	"IsFavorite": false,
+	"CompletedCount": 0,
+	"WorkoutStepsArray": [
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Welcome to Mikayla Harvey's Grand Tour ITT workout."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "Mikayla is one of the most promising young GC riders on the international scene."
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "She is a strong all-rounder cyclist with her strength being the ITT."
+				},
+				{
+					"ID": 4,
+					"Time": 110,
+					"Message": "The focus in this session is to complete a strong 5min FTP interval at the end of the workout."
+				},
+				{
+					"ID": 5,
+					"Time": 170,
+					"Message": "Our objective for today is to execute two sub-threshold efforts in readiness for the FTP interval."
+				},
+				{
+					"ID": 6,
+					"Time": 200,
+					"Message": "Before we start the main set of work it's important to warm up properly."
+				},
+				{
+					"ID": 7,
+					"Time": 230,
+					"Message": "Push yourself to complete two one-minute intervals above threshold before the main set. You can do it!"
+				},
+				{
+					"ID": 8,
+					"Time": 250,
+					"Message": "Keep a high cadence during the one-minute intervals."
+				},
+				{
+					"ID": 9,
+					"Time": 290,
+					"Message": "Let's get started! If you're on your TT bike assume your racing position for all the intervals. "
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.50449997186660767,
+			"EndPower": 0.75449997186660767,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 50,
+					"Message": "Here we go!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Bring your cadence up."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.90219897031784058,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 50,
+					"Message": "Prepare for zone 5. Adopt your racing position on the TT bike."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "It's only a minute in zone 5. Challenging yet doable!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.0644999742507935,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "You should be warmed up now and ready for the main set."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "We allow for plenty of recovery between the efforts today."
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "Two sets of 8 minutes at sub-threshold. You're doing great after your warm-up."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "As Mikayla knows pacing is crucial for a strong ITT."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "Settle into a nice rhythm here."
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "This type of training has helped Mikayla win both the Oceania and New Zealand National ITT."
+				},
+				{
+					"ID": 4,
+					"Time": 180,
+					"Message": "During these efforts observe your heart rate."
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "Does your HR plateau during the effort?"
+				},
+				{
+					"ID": 6,
+					"Time": 220,
+					"Message": "Or is your HR continually rising?"
+				},
+				{
+					"ID": 7,
+					"Time": 240,
+					"Message": "That's halfway. Nice work!"
+				},
+				{
+					"ID": 8,
+					"Time": 280,
+					"Message": "For a zone 3 effort we would be looking for a plateau in HR."
+				},
+				{
+					"ID": 9,
+					"Time": 360,
+					"Message": "Not all ITT training needs to be completed at or above threshold."
+				},
+				{
+					"ID": 10,
+					"Time": 380,
+					"Message": "Multiple efforts in zone 3 with a short recovery will also improve your ITT performance."
+				},
+				{
+					"ID": 11,
+					"Time": 420,
+					"Message": "Into the last minute now."
+				},
+				{
+					"ID": 12,
+					"Time": 440,
+					"Message": "Take note of your HR here. We will come back to this during the next interval."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.88450002670288086,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 480,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "We keep a little pressure on the pedals during the recovery period."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "This helps to clear the hydrogen ions."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "Keep in mind that lactate is a fuel source."
+				},
+				{
+					"ID": 4,
+					"Time": 150,
+					"Message": "The next interval is a repeat of the previous."
+				},
+				{
+					"ID": 5,
+					"Time": 170,
+					"Message": "8min in zone 3."
+				},
+				{
+					"ID": 6,
+					"Time": 200,
+					"Message": "Like before assume your TT position for the efforts."
+				},
+				{
+					"ID": 7,
+					"Time": 290,
+					"Message": "Here we go into the next effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.62999999523162842,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Settle into your TT position and find a nice rhythm."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "This is something Mikayla is very good at. Getting into a race rhythm early."
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "Despite her young age Mikayla has achieved some outstanding results in TTs."
+				},
+				{
+					"ID": 4,
+					"Time": 140,
+					"Message": "These results are the outcome of excellent training."
+				},
+				{
+					"ID": 5,
+					"Time": 160,
+					"Message": "And talent!"
+				},
+				{
+					"ID": 6,
+					"Time": 240,
+					"Message": "That's halfway. Nice work!"
+				},
+				{
+					"ID": 7,
+					"Time": 280,
+					"Message": "How is your HR?"
+				},
+				{
+					"ID": 8,
+					"Time": 300,
+					"Message": "Is it similar to the previous interval?"
+				},
+				{
+					"ID": 9,
+					"Time": 320,
+					"Message": "Or a little higher?"
+				},
+				{
+					"ID": 10,
+					"Time": 340,
+					"Message": "The ability to repeat intervals with the same HR is a good sign of aerobic fitness."
+				},
+				{
+					"ID": 11,
+					"Time": 420,
+					"Message": "Into the last minute."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.88590002059936523,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 480,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "That was nice work from you in the opening set."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "Recovery time now before we start the main effort."
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "This time we are up into zone 4 FTP."
+				},
+				{
+					"ID": 4,
+					"Time": 150,
+					"Message": "It's a 5min interval."
+				},
+				{
+					"ID": 5,
+					"Time": 170,
+					"Message": "I think a 5-minute interval should be no problem for you!"
+				},
+				{
+					"ID": 6,
+					"Time": 280,
+					"Message": "Time to get started!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.62999999523162842,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Like the previous efforts settle into a nice rhythm."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "This is where you make the gains!"
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "TT's are all about judging your effort."
+				},
+				{
+					"ID": 4,
+					"Time": 110,
+					"Message": "By completing efforts in zone 3 and 4 you learn to pace your effort."
+				},
+				{
+					"ID": 5,
+					"Time": 150,
+					"Message": "That's halfway. Nice work here!"
+				},
+				{
+					"ID": 6,
+					"Time": 200,
+					"Message": "How does your HR compare to the zone 3 efforts?"
+				},
+				{
+					"ID": 7,
+					"Time": 220,
+					"Message": "We would expect an increased HR here."
+				},
+				{
+					"ID": 8,
+					"Time": 240,
+					"Message": "Into the final minute now. Let's finish this effort strong!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.98449999094009399,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 50,
+					"Message": "That was a challenging session but you did well."
+				},
+				{
+					"ID": 2,
+					"Time": 80,
+					"Message": "TT riding is certainly not easy."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "But with effective training you can greatly improve your ability in this area."
+				},
+				{
+					"ID": 4,
+					"Time": 190,
+					"Message": "We hope you have enjoyed completing this Grand Tour session from Mikayla Harvey."
+				},
+				{
+					"ID": 5,
+					"Time": 210,
+					"Message": "See you in the other UAE Team ADQ Grand Tour workouts."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		}
+	],
+	"AuthorName": "Kevin Poulton",
+	"WorkoutSteps":
+	{
+		"1":
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Welcome to Mikayla Harvey's Grand Tour ITT workout."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "Mikayla is one of the most promising young GC riders on the international scene."
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "She is a strong all-rounder cyclist with her strength being the ITT."
+				},
+				{
+					"ID": 4,
+					"Time": 110,
+					"Message": "The focus in this session is to complete a strong 5min FTP interval at the end of the workout."
+				},
+				{
+					"ID": 5,
+					"Time": 170,
+					"Message": "Our objective for today is to execute two sub-threshold efforts in readiness for the FTP interval."
+				},
+				{
+					"ID": 6,
+					"Time": 200,
+					"Message": "Before we start the main set of work it's important to warm up properly."
+				},
+				{
+					"ID": 7,
+					"Time": 230,
+					"Message": "Push yourself to complete two one-minute intervals above threshold before the main set. You can do it!"
+				},
+				{
+					"ID": 8,
+					"Time": 250,
+					"Message": "Keep a high cadence during the one-minute intervals."
+				},
+				{
+					"ID": 9,
+					"Time": 290,
+					"Message": "Let's get started! If you're on your TT bike assume your racing position for all the intervals. "
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.50449997186660767,
+			"EndPower": 0.75449997186660767,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"2":
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 50,
+					"Message": "Here we go!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"3":
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Bring your cadence up."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.90219897031784058,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"4":
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 50,
+					"Message": "Prepare for zone 5. Adopt your racing position on the TT bike."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"5":
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "It's only a minute in zone 5. Challenging yet doable!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.0644999742507935,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 60,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"6":
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "You should be warmed up now and ready for the main set."
+				},
+				{
+					"ID": 2,
+					"Time": 90,
+					"Message": "We allow for plenty of recovery between the efforts today."
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "Two sets of 8 minutes at sub-threshold. You're doing great after your warm-up."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"7":
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "As Mikayla knows pacing is crucial for a strong ITT."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "Settle into a nice rhythm here."
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "This type of training has helped Mikayla win both the Oceania and New Zealand National ITT."
+				},
+				{
+					"ID": 4,
+					"Time": 180,
+					"Message": "During these efforts observe your heart rate."
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "Does your HR plateau during the effort?"
+				},
+				{
+					"ID": 6,
+					"Time": 220,
+					"Message": "Or is your HR continually rising?"
+				},
+				{
+					"ID": 7,
+					"Time": 240,
+					"Message": "That's halfway. Nice work!"
+				},
+				{
+					"ID": 8,
+					"Time": 280,
+					"Message": "For a zone 3 effort we would be looking for a plateau in HR."
+				},
+				{
+					"ID": 9,
+					"Time": 360,
+					"Message": "Not all ITT training needs to be completed at or above threshold."
+				},
+				{
+					"ID": 10,
+					"Time": 380,
+					"Message": "Multiple efforts in zone 3 with a short recovery will also improve your ITT performance."
+				},
+				{
+					"ID": 11,
+					"Time": 420,
+					"Message": "Into the last minute now."
+				},
+				{
+					"ID": 12,
+					"Time": 440,
+					"Message": "Take note of your HR here. We will come back to this during the next interval."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.88450002670288086,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 480,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"8":
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "We keep a little pressure on the pedals during the recovery period."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "This helps to clear the hydrogen ions."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "Keep in mind that lactate is a fuel source."
+				},
+				{
+					"ID": 4,
+					"Time": 150,
+					"Message": "The next interval is a repeat of the previous."
+				},
+				{
+					"ID": 5,
+					"Time": 170,
+					"Message": "8min in zone 3."
+				},
+				{
+					"ID": 6,
+					"Time": 200,
+					"Message": "Like before assume your TT position for the efforts."
+				},
+				{
+					"ID": 7,
+					"Time": 290,
+					"Message": "Here we go into the next effort."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.62999999523162842,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"9":
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "Settle into your TT position and find a nice rhythm."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "This is something Mikayla is very good at. Getting into a race rhythm early."
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "Despite her young age Mikayla has achieved some outstanding results in TTs."
+				},
+				{
+					"ID": 4,
+					"Time": 140,
+					"Message": "These results are the outcome of excellent training."
+				},
+				{
+					"ID": 5,
+					"Time": 160,
+					"Message": "And talent!"
+				},
+				{
+					"ID": 6,
+					"Time": 240,
+					"Message": "That's halfway. Nice work!"
+				},
+				{
+					"ID": 7,
+					"Time": 280,
+					"Message": "How is your HR?"
+				},
+				{
+					"ID": 8,
+					"Time": 300,
+					"Message": "Is it similar to the previous interval?"
+				},
+				{
+					"ID": 9,
+					"Time": 320,
+					"Message": "Or a little higher?"
+				},
+				{
+					"ID": 10,
+					"Time": 340,
+					"Message": "The ability to repeat intervals with the same HR is a good sign of aerobic fitness."
+				},
+				{
+					"ID": 11,
+					"Time": 420,
+					"Message": "Into the last minute."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.88590002059936523,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 480,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"10":
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "That was nice work from you in the opening set."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "Recovery time now before we start the main effort."
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "This time we are up into zone 4 FTP."
+				},
+				{
+					"ID": 4,
+					"Time": 150,
+					"Message": "It's a 5min interval."
+				},
+				{
+					"ID": 5,
+					"Time": 170,
+					"Message": "I think a 5-minute interval should be no problem for you!"
+				},
+				{
+					"ID": 6,
+					"Time": 280,
+					"Message": "Time to get started!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.62999999523162842,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"11":
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Like the previous efforts settle into a nice rhythm."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "This is where you make the gains!"
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "TT's are all about judging your effort."
+				},
+				{
+					"ID": 4,
+					"Time": 110,
+					"Message": "By completing efforts in zone 3 and 4 you learn to pace your effort."
+				},
+				{
+					"ID": 5,
+					"Time": 150,
+					"Message": "That's halfway. Nice work here!"
+				},
+				{
+					"ID": 6,
+					"Time": 200,
+					"Message": "How does your HR compare to the zone 3 efforts?"
+				},
+				{
+					"ID": 7,
+					"Time": 220,
+					"Message": "We would expect an increased HR here."
+				},
+				{
+					"ID": 8,
+					"Time": 240,
+					"Message": "Into the final minute now. Let's finish this effort strong!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.98449999094009399,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"12":
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 50,
+					"Message": "That was a challenging session but you did well."
+				},
+				{
+					"ID": 2,
+					"Time": 80,
+					"Message": "TT riding is certainly not easy."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "But with effective training you can greatly improve your ability in this area."
+				},
+				{
+					"ID": 4,
+					"Time": 190,
+					"Message": "We hope you have enjoyed completing this Grand Tour session from Mikayla Harvey."
+				},
+				{
+					"ID": 5,
+					"Time": 210,
+					"Message": "See you in the other UAE Team ADQ Grand Tour workouts."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.50449997186660767,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		}
+	},
+	"WorkoutstepsTMap": [],
+	"WokoutAssociationId": 0,
+	"IF": 0.80348289012908936,
+	"TSS": 50,
+	"KJ": 211.73384094238281,
+	"IsVODAvailable": false,
+	"ScheduledDate": ""
+}

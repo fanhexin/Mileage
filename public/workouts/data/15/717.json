@@ -1,0 +1,1613 @@
+{
+	"ID": 717,
+	"Name": "VO2max Climbing #2",
+	"Description": "Simulating the demands of climbing at a VO2 Max intensity, today, you will complete 5 x 3min intervals, followed by 3 x 2min intervals. However, the target cadence is reduced from 85rpm in the 3min intervals to 70rpm in the 2min intervals. \n\nComplete the 3min intervals seated, and the 2min intervals are standing if possible.",
+	"Mode": "E_Ride",
+	"ERGMode": "E_OFF",
+	"IsRecovery": false,
+	"Environment": "E_Outside",
+	"IsIntervals": false,
+	"FTPMode": "E_NoFTP",
+	"IsTT": false,
+	"IsTSS": false,
+	"IsIF": false,
+	"FTPMultiplier": 1,
+	"StressPoint": 0,
+	"Time": 4800,
+	"CustomTagDescription": "2",
+	"CategoryId": 15,
+	"SubcategoryId": 1,
+	"Type": "E_Normal",
+	"DisplayType": "E_byWatts",
+	"StepCount": 21,
+	"IsFavorite": false,
+	"CompletedCount": 0,
+	"WorkoutStepsArray": [
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 50,
+					"Message": "The warmup gradually steps up to a high zone 2 effort."
+				},
+				{
+					"ID": 2,
+					"Time": 150,
+					"Message": "This is a challenging session today."
+				},
+				{
+					"ID": 3,
+					"Time": 170,
+					"Message": "The target power is within the normal range of a high intensity effort."
+				},
+				{
+					"ID": 4,
+					"Time": 190,
+					"Message": "It's the low cadence that adds an extra stimulus to the efforts."
+				},
+				{
+					"ID": 5,
+					"Time": 300,
+					"Message": "As with any interval that has a target cadence."
+				},
+				{
+					"ID": 6,
+					"Time": 310,
+					"Message": "You hit the target cadence. Let the smart trainer adjust the power."
+				},
+				{
+					"ID": 7,
+					"Time": 570,
+					"Message": "We now step straight into a 5min threshold effort to complete the warmup."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.50948798656463623,
+			"EndPower": 0.75,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 40,
+					"Message": "This effort will help prepare you for the high intensity intervals to come."
+				},
+				{
+					"ID": 2,
+					"Time": 100,
+					"Message": "Settle into a nice rhythm."
+				},
+				{
+					"ID": 3,
+					"Time": 160,
+					"Message": "Over halfway now. This should be a fairly comfortable effort for you."
+				},
+				{
+					"ID": 4,
+					"Time": 280,
+					"Message": "Good work. A good recovery now, then into the main sets."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.0499999523162842,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 150,
+					"Message": "Remember the target cadence is 85 for this 1st set."
+				},
+				{
+					"ID": 2,
+					"Time": 210,
+					"Message": "Hit the target rpm and let the smart trainer adjust the power."
+				},
+				{
+					"ID": 3,
+					"Time": 250,
+					"Message": "Maintain good form on the bike. Drive the pedals. Relax your hands."
+				},
+				{
+					"ID": 4,
+					"Time": 280,
+					"Message": "Here we go. 1st set."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Aim for 85 rpm."
+				},
+				{
+					"ID": 2,
+					"Time": 70,
+					"Message": "Relax your hands on top of the bars."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "Focus on controlled breathing"
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "3min should be challenging."
+				},
+				{
+					"ID": 5,
+					"Time": 150,
+					"Message": "But definitely achievable."
+				},
+				{
+					"ID": 6,
+					"Time": 170,
+					"Message": "Note your finishing HR."
+				}
+			],
+			"Rpm": 85,
+			"StepType": "E_Normal",
+			"Power": 1.0609769821166992,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "A short recovery now. Just enough to be ready for the next effort."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "Self select your cadence for the recovery period."
+				},
+				{
+					"ID": 3,
+					"Time": 160,
+					"Message": "Ready to go again."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Aim for 85 rpm."
+				},
+				{
+					"ID": 2,
+					"Time": 70,
+					"Message": "Relax your hands on top of the bars."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "Focus on controlled breathing"
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "3min should be challenging."
+				},
+				{
+					"ID": 5,
+					"Time": 150,
+					"Message": "But definitely achievable."
+				},
+				{
+					"ID": 6,
+					"Time": 170,
+					"Message": "Note your finishing HR."
+				}
+			],
+			"Rpm": 85,
+			"StepType": "E_Normal",
+			"Power": 1.0609769821166992,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "A short recovery now. Just enough to be ready for the next effort."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "Self select your cadence for the recovery period."
+				},
+				{
+					"ID": 3,
+					"Time": 160,
+					"Message": "Ready to go again."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Aim for 85 rpm."
+				},
+				{
+					"ID": 2,
+					"Time": 70,
+					"Message": "Relax your hands on top of the bars."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "Focus on controlled breathing"
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "3min should be challenging."
+				},
+				{
+					"ID": 5,
+					"Time": 150,
+					"Message": "But definitely achievable."
+				},
+				{
+					"ID": 6,
+					"Time": 170,
+					"Message": "Note your finishing HR."
+				}
+			],
+			"Rpm": 85,
+			"StepType": "E_Normal",
+			"Power": 1.0609769821166992,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "A short recovery now. Just enough to be ready for the next effort."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "Self select your cadence for the recovery period."
+				},
+				{
+					"ID": 3,
+					"Time": 160,
+					"Message": "Ready to go again."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Aim for 85 rpm."
+				},
+				{
+					"ID": 2,
+					"Time": 70,
+					"Message": "Relax your hands on top of the bars."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "Focus on controlled breathing"
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "3min should be challenging."
+				},
+				{
+					"ID": 5,
+					"Time": 150,
+					"Message": "But definitely achievable."
+				},
+				{
+					"ID": 6,
+					"Time": 170,
+					"Message": "Note your finishing HR."
+				}
+			],
+			"Rpm": 85,
+			"StepType": "E_Normal",
+			"Power": 1.0609769821166992,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "A short recovery now. Just enough to be ready for the next effort."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "Self select your cadence for the recovery period."
+				},
+				{
+					"ID": 3,
+					"Time": 160,
+					"Message": "Ready to go again."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Aim for 85 rpm."
+				},
+				{
+					"ID": 2,
+					"Time": 70,
+					"Message": "Relax your hands on top of the bars."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "Focus on controlled breathing"
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "3min should be challenging."
+				},
+				{
+					"ID": 5,
+					"Time": 150,
+					"Message": "But definitely achievable."
+				},
+				{
+					"ID": 6,
+					"Time": 170,
+					"Message": "Note your finishing HR."
+				}
+			],
+			"Rpm": 85,
+			"StepType": "E_Normal",
+			"Power": 1.0609769821166992,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "A longer recovery now."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "In the next set we are targeting 75rpm."
+				},
+				{
+					"ID": 3,
+					"Time": 160,
+					"Message": "Ready to go again."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Try to complete these intervals standing."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Or stand for extended periods."
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "These will be a little more difficult than the 1st set."
+				},
+				{
+					"ID": 4,
+					"Time": 100,
+					"Message": "Ready to go."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 15,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Aim for 70 rpm."
+				},
+				{
+					"ID": 2,
+					"Time": 70,
+					"Message": "Stand as much as possible."
+				},
+				{
+					"ID": 3,
+					"Time": 110,
+					"Message": "Note your finishing HR."
+				}
+			],
+			"Rpm": 70,
+			"StepType": "E_Normal",
+			"Power": 1.0644999742507935,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 16,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "A longer recovery this time."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "Self select your cadence for the recovery period."
+				},
+				{
+					"ID": 3,
+					"Time": 220,
+					"Message": "Ready to go again."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 17,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Aim for 70 rpm."
+				},
+				{
+					"ID": 2,
+					"Time": 70,
+					"Message": "Stand as much as possible."
+				},
+				{
+					"ID": 3,
+					"Time": 110,
+					"Message": "Note your finishing HR."
+				}
+			],
+			"Rpm": 70,
+			"StepType": "E_Normal",
+			"Power": 1.0644999742507935,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 18,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "A longer recovery this time."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "Self select your cadence for the recovery period."
+				},
+				{
+					"ID": 3,
+					"Time": 220,
+					"Message": "Ready to go again."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 19,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Aim for 70 rpm."
+				},
+				{
+					"ID": 2,
+					"Time": 70,
+					"Message": "Stand as much as possible."
+				},
+				{
+					"ID": 3,
+					"Time": 110,
+					"Message": "Note your finishing HR."
+				}
+			],
+			"Rpm": 70,
+			"StepType": "E_Normal",
+			"Power": 1.0644999742507935,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 20,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "A longer recovery this time."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "Self select your cadence for the recovery period."
+				},
+				{
+					"ID": 3,
+					"Time": 220,
+					"Message": "Ready to go again."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 21,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "We need a good cool down after that session."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "Important to bring the HR down from high to low gradually."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_CoolDown",
+			"Power": 0,
+			"StartPower": 0.55449998378753662,
+			"EndPower": 0.50449997186660767,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		}
+	],
+	"AuthorName": "Kevin Poulton",
+	"WorkoutSteps":
+	{
+		"1":
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 50,
+					"Message": "The warmup gradually steps up to a high zone 2 effort."
+				},
+				{
+					"ID": 2,
+					"Time": 150,
+					"Message": "This is a challenging session today."
+				},
+				{
+					"ID": 3,
+					"Time": 170,
+					"Message": "The target power is within the normal range of a high intensity effort."
+				},
+				{
+					"ID": 4,
+					"Time": 190,
+					"Message": "It's the low cadence that adds an extra stimulus to the efforts."
+				},
+				{
+					"ID": 5,
+					"Time": 300,
+					"Message": "As with any interval that has a target cadence."
+				},
+				{
+					"ID": 6,
+					"Time": 310,
+					"Message": "You hit the target cadence. Let the smart trainer adjust the power."
+				},
+				{
+					"ID": 7,
+					"Time": 570,
+					"Message": "We now step straight into a 5min threshold effort to complete the warmup."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.50948798656463623,
+			"EndPower": 0.75,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"2":
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 40,
+					"Message": "This effort will help prepare you for the high intensity intervals to come."
+				},
+				{
+					"ID": 2,
+					"Time": 100,
+					"Message": "Settle into a nice rhythm."
+				},
+				{
+					"ID": 3,
+					"Time": 160,
+					"Message": "Over halfway now. This should be a fairly comfortable effort for you."
+				},
+				{
+					"ID": 4,
+					"Time": 280,
+					"Message": "Good work. A good recovery now, then into the main sets."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.0499999523162842,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"3":
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 150,
+					"Message": "Remember the target cadence is 85 for this 1st set."
+				},
+				{
+					"ID": 2,
+					"Time": 210,
+					"Message": "Hit the target rpm and let the smart trainer adjust the power."
+				},
+				{
+					"ID": 3,
+					"Time": 250,
+					"Message": "Maintain good form on the bike. Drive the pedals. Relax your hands."
+				},
+				{
+					"ID": 4,
+					"Time": 280,
+					"Message": "Here we go. 1st set."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"4":
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Aim for 85 rpm."
+				},
+				{
+					"ID": 2,
+					"Time": 70,
+					"Message": "Relax your hands on top of the bars."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "Focus on controlled breathing"
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "3min should be challenging."
+				},
+				{
+					"ID": 5,
+					"Time": 150,
+					"Message": "But definitely achievable."
+				},
+				{
+					"ID": 6,
+					"Time": 170,
+					"Message": "Note your finishing HR."
+				}
+			],
+			"Rpm": 85,
+			"StepType": "E_Normal",
+			"Power": 1.0609769821166992,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"5":
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "A short recovery now. Just enough to be ready for the next effort."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "Self select your cadence for the recovery period."
+				},
+				{
+					"ID": 3,
+					"Time": 160,
+					"Message": "Ready to go again."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"6":
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Aim for 85 rpm."
+				},
+				{
+					"ID": 2,
+					"Time": 70,
+					"Message": "Relax your hands on top of the bars."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "Focus on controlled breathing"
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "3min should be challenging."
+				},
+				{
+					"ID": 5,
+					"Time": 150,
+					"Message": "But definitely achievable."
+				},
+				{
+					"ID": 6,
+					"Time": 170,
+					"Message": "Note your finishing HR."
+				}
+			],
+			"Rpm": 85,
+			"StepType": "E_Normal",
+			"Power": 1.0609769821166992,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"7":
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "A short recovery now. Just enough to be ready for the next effort."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "Self select your cadence for the recovery period."
+				},
+				{
+					"ID": 3,
+					"Time": 160,
+					"Message": "Ready to go again."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"8":
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Aim for 85 rpm."
+				},
+				{
+					"ID": 2,
+					"Time": 70,
+					"Message": "Relax your hands on top of the bars."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "Focus on controlled breathing"
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "3min should be challenging."
+				},
+				{
+					"ID": 5,
+					"Time": 150,
+					"Message": "But definitely achievable."
+				},
+				{
+					"ID": 6,
+					"Time": 170,
+					"Message": "Note your finishing HR."
+				}
+			],
+			"Rpm": 85,
+			"StepType": "E_Normal",
+			"Power": 1.0609769821166992,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"9":
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "A short recovery now. Just enough to be ready for the next effort."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "Self select your cadence for the recovery period."
+				},
+				{
+					"ID": 3,
+					"Time": 160,
+					"Message": "Ready to go again."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"10":
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Aim for 85 rpm."
+				},
+				{
+					"ID": 2,
+					"Time": 70,
+					"Message": "Relax your hands on top of the bars."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "Focus on controlled breathing"
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "3min should be challenging."
+				},
+				{
+					"ID": 5,
+					"Time": 150,
+					"Message": "But definitely achievable."
+				},
+				{
+					"ID": 6,
+					"Time": 170,
+					"Message": "Note your finishing HR."
+				}
+			],
+			"Rpm": 85,
+			"StepType": "E_Normal",
+			"Power": 1.0609769821166992,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"11":
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "A short recovery now. Just enough to be ready for the next effort."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "Self select your cadence for the recovery period."
+				},
+				{
+					"ID": 3,
+					"Time": 160,
+					"Message": "Ready to go again."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"12":
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Aim for 85 rpm."
+				},
+				{
+					"ID": 2,
+					"Time": 70,
+					"Message": "Relax your hands on top of the bars."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "Focus on controlled breathing"
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "3min should be challenging."
+				},
+				{
+					"ID": 5,
+					"Time": 150,
+					"Message": "But definitely achievable."
+				},
+				{
+					"ID": 6,
+					"Time": 170,
+					"Message": "Note your finishing HR."
+				}
+			],
+			"Rpm": 85,
+			"StepType": "E_Normal",
+			"Power": 1.0609769821166992,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"13":
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "A longer recovery now."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "In the next set we are targeting 75rpm."
+				},
+				{
+					"ID": 3,
+					"Time": 160,
+					"Message": "Ready to go again."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"14":
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Try to complete these intervals standing."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Or stand for extended periods."
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "These will be a little more difficult than the 1st set."
+				},
+				{
+					"ID": 4,
+					"Time": 100,
+					"Message": "Ready to go."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"15":
+		{
+			"ID": 15,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Aim for 70 rpm."
+				},
+				{
+					"ID": 2,
+					"Time": 70,
+					"Message": "Stand as much as possible."
+				},
+				{
+					"ID": 3,
+					"Time": 110,
+					"Message": "Note your finishing HR."
+				}
+			],
+			"Rpm": 70,
+			"StepType": "E_Normal",
+			"Power": 1.0644999742507935,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"16":
+		{
+			"ID": 16,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "A longer recovery this time."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "Self select your cadence for the recovery period."
+				},
+				{
+					"ID": 3,
+					"Time": 220,
+					"Message": "Ready to go again."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"17":
+		{
+			"ID": 17,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Aim for 70 rpm."
+				},
+				{
+					"ID": 2,
+					"Time": 70,
+					"Message": "Stand as much as possible."
+				},
+				{
+					"ID": 3,
+					"Time": 110,
+					"Message": "Note your finishing HR."
+				}
+			],
+			"Rpm": 70,
+			"StepType": "E_Normal",
+			"Power": 1.0644999742507935,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"18":
+		{
+			"ID": 18,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "A longer recovery this time."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "Self select your cadence for the recovery period."
+				},
+				{
+					"ID": 3,
+					"Time": 220,
+					"Message": "Ready to go again."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"19":
+		{
+			"ID": 19,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Aim for 70 rpm."
+				},
+				{
+					"ID": 2,
+					"Time": 70,
+					"Message": "Stand as much as possible."
+				},
+				{
+					"ID": 3,
+					"Time": 110,
+					"Message": "Note your finishing HR."
+				}
+			],
+			"Rpm": 70,
+			"StepType": "E_Normal",
+			"Power": 1.0644999742507935,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"20":
+		{
+			"ID": 20,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "A longer recovery this time."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "Self select your cadence for the recovery period."
+				},
+				{
+					"ID": 3,
+					"Time": 220,
+					"Message": "Ready to go again."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 240,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"21":
+		{
+			"ID": 21,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 30,
+					"Message": "We need a good cool down after that session."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "Important to bring the HR down from high to low gradually."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_CoolDown",
+			"Power": 0,
+			"StartPower": 0.55449998378753662,
+			"EndPower": 0.50449997186660767,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		}
+	},
+	"WorkoutstepsTMap": [],
+	"WokoutAssociationId": 0,
+	"IF": 0.83205527067184448,
+	"TSS": 90,
+	"KJ": 347.05148315429688,
+	"IsVODAvailable": false,
+	"ScheduledDate": ""
+}

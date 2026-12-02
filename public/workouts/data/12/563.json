@@ -1,0 +1,1458 @@
+{
+	"ID": 563,
+	"Name": "12min Over-Under's",
+	"Description": "Today's workout focuses on developing threshold power. We complete 2 x 12-minute intervals with the target power moving just above and below your FTP. \n\nThis is a high-intensity workout requiring you to concentrate on the changes in target power and the increased fatigue as the interval progresses.",
+	"Mode": "E_Ride",
+	"ERGMode": "E_OFF",
+	"IsRecovery": false,
+	"Environment": "E_Outside",
+	"IsIntervals": false,
+	"FTPMode": "E_NoFTP",
+	"IsTT": false,
+	"IsTSS": false,
+	"IsIF": false,
+	"FTPMultiplier": 1,
+	"StressPoint": 0,
+	"Time": 4140,
+	"CustomTagDescription": "2",
+	"CategoryId": 12,
+	"SubcategoryId": 1,
+	"Type": "E_Normal",
+	"DisplayType": "E_byWatts",
+	"StepCount": 18,
+	"IsFavorite": false,
+	"CompletedCount": 0,
+	"WorkoutStepsArray": [
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Welcome to the Whoosh Over-Under workout."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Over-Under intervals refer to working for short periods above threshold, followed by short periods below."
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "These are challenging intervals that require good concentration."
+				},
+				{
+					"ID": 4,
+					"Time": 70,
+					"Message": "By moving above and below threshold we are able to maintain a high level of lactate for a longer period."
+				},
+				{
+					"ID": 5,
+					"Time": 90,
+					"Message": "The period above threshold will see you accumulate lactate."
+				},
+				{
+					"ID": 6,
+					"Time": 110,
+					"Message": "While the period below will give you time to clear some lactate."
+				},
+				{
+					"ID": 7,
+					"Time": 130,
+					"Message": "This all means that it's going to get uncomfortable!"
+				},
+				{
+					"ID": 8,
+					"Time": 180,
+					"Message": "A nice long warmup to begin the session."
+				},
+				{
+					"ID": 9,
+					"Time": 230,
+					"Message": "Everyone can benefit from this type of training."
+				},
+				{
+					"ID": 10,
+					"Time": 300,
+					"Message": "The main set of work today consists of 2 x 12min efforts."
+				},
+				{
+					"ID": 11,
+					"Time": 320,
+					"Message": "However, every 2min the target power will change from above threshold to below threshold."
+				},
+				{
+					"ID": 12,
+					"Time": 340,
+					"Message": "During the Over-Under intervals, assume your race position on the bike."
+				},
+				{
+					"ID": 13,
+					"Time": 550,
+					"Message": "To help prepare for the work ahead we have a nice little priming effort."
+				},
+				{
+					"ID": 14,
+					"Time": 570,
+					"Message": "Take note of the target cadence for the warmup intervals."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.34999999403953552,
+			"EndPower": 0.55000001192092896,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Hit the target cadence of 85rpm for this interval."
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "The smart trainer will adjust the power for you. 85rpm here."
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "This is a steady zone 2 effort here. Should be nice and comfortable for you."
+				},
+				{
+					"ID": 4,
+					"Time": 140,
+					"Message": "The hard work will come later in the session. Enjoy this moment!"
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "You should be working up a nice sweat by now. This indicates you're ready for the harder work ahead."
+				},
+				{
+					"ID": 6,
+					"Time": 260,
+					"Message": "Between intervals, we allow for plenty of recovery time today."
+				},
+				{
+					"ID": 7,
+					"Time": 290,
+					"Message": "That completes the warmup. Now we have a good recovery period to ensure we hit the 1st effort fresh."
+				}
+			],
+			"Rpm": 85,
+			"StepType": "E_Normal",
+			"Power": 0.73449999094009399,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "We still have a target cadence for this period."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Bring your cadence and effort right down. 65rpm here."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "Ahead of you are 2 x 12min intervals."
+				},
+				{
+					"ID": 4,
+					"Time": 110,
+					"Message": "The 12min is comprised of 2min above FTP, followed by 2min below FTP."
+				},
+				{
+					"ID": 5,
+					"Time": 170,
+					"Message": "You will self select your cadence for the main set."
+				},
+				{
+					"ID": 6,
+					"Time": 270,
+					"Message": "30sec to go and then we start the 1st interval."
+				},
+				{
+					"ID": 7,
+					"Time": 290,
+					"Message": "Here we go!"
+				}
+			],
+			"Rpm": 65,
+			"StepType": "E_Normal",
+			"Power": 0.55449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 4,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Straight to the target power just above threshold."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Self select your cadence here."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "You should feel in control here still. The 1st effort is the easiest!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.0345000028610229,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 4,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Now we bring the target power back under threshold."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "This should still feel like you are working. But in control."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.89526098966598511,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 4,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Back up above threshold now."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "How does this feel compared to the 1st effort above threshold?"
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "Each time above threshold the lactate will increase a little more."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.0345000028610229,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 4,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Back under threshold now. It certainly isn't a recovery interval!"
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "You should be able to catch your breath a little here."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.89526098966598511,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 4,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Here we go again. Back above threshold."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Be sure to hold a good race position on the bike here."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "This is where we get the training effect. Constantly producing and clearing lactate."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.0345000028610229,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 4,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Back to under threshold here. But keep the pressure on the pedals."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "This is a nice way to finish a good block of Over-Under's."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "Just 20sec to go!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.89526098966598511,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Fantastic work from you!"
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "We have a long recovery period here now."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "Looking for quality efforts today. Hence the long recovery."
+				},
+				{
+					"ID": 4,
+					"Time": 160,
+					"Message": "How did you feel during that 1st Over-Under effort?"
+				},
+				{
+					"ID": 5,
+					"Time": 180,
+					"Message": "Did the effort get progressively harder for you?"
+				},
+				{
+					"ID": 6,
+					"Time": 200,
+					"Message": "Or, did you feel some level of recovery during the Under period?"
+				},
+				{
+					"ID": 7,
+					"Time": 300,
+					"Message": "Did you notice any changes to your self selected cadence during the effort?"
+				},
+				{
+					"ID": 8,
+					"Time": 320,
+					"Message": "Were you pedaling at the same cadence for the last effort as you were for the 1st?"
+				},
+				{
+					"ID": 9,
+					"Time": 420,
+					"Message": "Grab a drink here while you can."
+				},
+				{
+					"ID": 10,
+					"Time": 480,
+					"Message": "We start the next set in 2min."
+				},
+				{
+					"ID": 11,
+					"Time": 590,
+					"Message": "Here we go. Let's complete another quality set of Over-Under's."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 11,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Straight to the target power just above threshold."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Self select your cadence here."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "You should feel in control here still. The 1st effort is the easiest!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.0345000028610229,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 11,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Now we bring the target power back under threshold."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "This should still feel like you are working. But in control."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.89526098966598511,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 11,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Back up above threshold now."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "How does this feel compared to the 1st effort above threshold?"
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "Each time above threshold the lactate will increase a little more."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.0345000028610229,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 11,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Back under threshold now. It certainly isn't a recovery interval!"
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "You should be able to catch your breath a little here."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.89526098966598511,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 15,
+			"Pace": 0,
+			"IntervalId": 11,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Here we go again. Back above threshold."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Be sure to hold a good race position on the bike here."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "This is where we get the training effect. Constantly producing and clearing lactate."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.0345000028610229,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 16,
+			"Pace": 0,
+			"IntervalId": 11,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Back to under threshold here. But keep the pressure on the pedals."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "This is a nice way to finish a good block of Over-Under's."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "Just 20sec to go!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.89526098966598511,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 17,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Great work!"
+				},
+				{
+					"ID": 2,
+					"Time": 80,
+					"Message": "That completes the main set of work for today."
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "How did that 2nd set feel compared to the 1st?"
+				},
+				{
+					"ID": 4,
+					"Time": 140,
+					"Message": "If it felt a little harder, that's fine. It means you will adapt and become stronger!"
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "Be sure to hydrate adequately after a workout like that."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 18,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Nice work from you today."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "That was a really good session from you."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "We complete the session with a nice long cool down."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_CoolDown",
+			"Power": 0,
+			"StartPower": 0.55000001192092896,
+			"EndPower": 0.34999999403953552,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		}
+	],
+	"AuthorName": "Kevin Poulton",
+	"WorkoutSteps":
+	{
+		"1":
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Welcome to the Whoosh Over-Under workout."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Over-Under intervals refer to working for short periods above threshold, followed by short periods below."
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "These are challenging intervals that require good concentration."
+				},
+				{
+					"ID": 4,
+					"Time": 70,
+					"Message": "By moving above and below threshold we are able to maintain a high level of lactate for a longer period."
+				},
+				{
+					"ID": 5,
+					"Time": 90,
+					"Message": "The period above threshold will see you accumulate lactate."
+				},
+				{
+					"ID": 6,
+					"Time": 110,
+					"Message": "While the period below will give you time to clear some lactate."
+				},
+				{
+					"ID": 7,
+					"Time": 130,
+					"Message": "This all means that it's going to get uncomfortable!"
+				},
+				{
+					"ID": 8,
+					"Time": 180,
+					"Message": "A nice long warmup to begin the session."
+				},
+				{
+					"ID": 9,
+					"Time": 230,
+					"Message": "Everyone can benefit from this type of training."
+				},
+				{
+					"ID": 10,
+					"Time": 300,
+					"Message": "The main set of work today consists of 2 x 12min efforts."
+				},
+				{
+					"ID": 11,
+					"Time": 320,
+					"Message": "However, every 2min the target power will change from above threshold to below threshold."
+				},
+				{
+					"ID": 12,
+					"Time": 340,
+					"Message": "During the Over-Under intervals, assume your race position on the bike."
+				},
+				{
+					"ID": 13,
+					"Time": 550,
+					"Message": "To help prepare for the work ahead we have a nice little priming effort."
+				},
+				{
+					"ID": 14,
+					"Time": 570,
+					"Message": "Take note of the target cadence for the warmup intervals."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.34999999403953552,
+			"EndPower": 0.55000001192092896,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"2":
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Hit the target cadence of 85rpm for this interval."
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "The smart trainer will adjust the power for you. 85rpm here."
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "This is a steady zone 2 effort here. Should be nice and comfortable for you."
+				},
+				{
+					"ID": 4,
+					"Time": 140,
+					"Message": "The hard work will come later in the session. Enjoy this moment!"
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "You should be working up a nice sweat by now. This indicates you're ready for the harder work ahead."
+				},
+				{
+					"ID": 6,
+					"Time": 260,
+					"Message": "Between intervals, we allow for plenty of recovery time today."
+				},
+				{
+					"ID": 7,
+					"Time": 290,
+					"Message": "That completes the warmup. Now we have a good recovery period to ensure we hit the 1st effort fresh."
+				}
+			],
+			"Rpm": 85,
+			"StepType": "E_Normal",
+			"Power": 0.73449999094009399,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"3":
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 2,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "We still have a target cadence for this period."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Bring your cadence and effort right down. 65rpm here."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "Ahead of you are 2 x 12min intervals."
+				},
+				{
+					"ID": 4,
+					"Time": 110,
+					"Message": "The 12min is comprised of 2min above FTP, followed by 2min below FTP."
+				},
+				{
+					"ID": 5,
+					"Time": 170,
+					"Message": "You will self select your cadence for the main set."
+				},
+				{
+					"ID": 6,
+					"Time": 270,
+					"Message": "30sec to go and then we start the 1st interval."
+				},
+				{
+					"ID": 7,
+					"Time": 290,
+					"Message": "Here we go!"
+				}
+			],
+			"Rpm": 65,
+			"StepType": "E_Normal",
+			"Power": 0.55449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"4":
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 4,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Straight to the target power just above threshold."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Self select your cadence here."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "You should feel in control here still. The 1st effort is the easiest!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.0345000028610229,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"5":
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 4,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Now we bring the target power back under threshold."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "This should still feel like you are working. But in control."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.89526098966598511,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"6":
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 4,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Back up above threshold now."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "How does this feel compared to the 1st effort above threshold?"
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "Each time above threshold the lactate will increase a little more."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.0345000028610229,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"7":
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 4,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Back under threshold now. It certainly isn't a recovery interval!"
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "You should be able to catch your breath a little here."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.89526098966598511,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"8":
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 4,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Here we go again. Back above threshold."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Be sure to hold a good race position on the bike here."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "This is where we get the training effect. Constantly producing and clearing lactate."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.0345000028610229,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"9":
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 4,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Back to under threshold here. But keep the pressure on the pedals."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "This is a nice way to finish a good block of Over-Under's."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "Just 20sec to go!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.89526098966598511,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"10":
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Fantastic work from you!"
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "We have a long recovery period here now."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "Looking for quality efforts today. Hence the long recovery."
+				},
+				{
+					"ID": 4,
+					"Time": 160,
+					"Message": "How did you feel during that 1st Over-Under effort?"
+				},
+				{
+					"ID": 5,
+					"Time": 180,
+					"Message": "Did the effort get progressively harder for you?"
+				},
+				{
+					"ID": 6,
+					"Time": 200,
+					"Message": "Or, did you feel some level of recovery during the Under period?"
+				},
+				{
+					"ID": 7,
+					"Time": 300,
+					"Message": "Did you notice any changes to your self selected cadence during the effort?"
+				},
+				{
+					"ID": 8,
+					"Time": 320,
+					"Message": "Were you pedaling at the same cadence for the last effort as you were for the 1st?"
+				},
+				{
+					"ID": 9,
+					"Time": 420,
+					"Message": "Grab a drink here while you can."
+				},
+				{
+					"ID": 10,
+					"Time": 480,
+					"Message": "We start the next set in 2min."
+				},
+				{
+					"ID": 11,
+					"Time": 590,
+					"Message": "Here we go. Let's complete another quality set of Over-Under's."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55449998378753662,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"11":
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 11,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Straight to the target power just above threshold."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Self select your cadence here."
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "You should feel in control here still. The 1st effort is the easiest!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.0345000028610229,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"12":
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 11,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Now we bring the target power back under threshold."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "This should still feel like you are working. But in control."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.89526098966598511,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"13":
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 11,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Back up above threshold now."
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "How does this feel compared to the 1st effort above threshold?"
+				},
+				{
+					"ID": 3,
+					"Time": 80,
+					"Message": "Each time above threshold the lactate will increase a little more."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.0345000028610229,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"14":
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 11,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Back under threshold now. It certainly isn't a recovery interval!"
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "You should be able to catch your breath a little here."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.89526098966598511,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"15":
+		{
+			"ID": 15,
+			"Pace": 0,
+			"IntervalId": 11,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Here we go again. Back above threshold."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Be sure to hold a good race position on the bike here."
+				},
+				{
+					"ID": 3,
+					"Time": 70,
+					"Message": "This is where we get the training effect. Constantly producing and clearing lactate."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 1.0345000028610229,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"16":
+		{
+			"ID": 16,
+			"Pace": 0,
+			"IntervalId": 11,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Back to under threshold here. But keep the pressure on the pedals."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "This is a nice way to finish a good block of Over-Under's."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "Just 20sec to go!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.89526098966598511,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 120,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"17":
+		{
+			"ID": 17,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 20,
+					"Message": "Great work!"
+				},
+				{
+					"ID": 2,
+					"Time": 80,
+					"Message": "That completes the main set of work for today."
+				},
+				{
+					"ID": 3,
+					"Time": 120,
+					"Message": "How did that 2nd set feel compared to the 1st?"
+				},
+				{
+					"ID": 4,
+					"Time": 140,
+					"Message": "If it felt a little harder, that's fine. It means you will adapt and become stronger!"
+				},
+				{
+					"ID": 5,
+					"Time": 200,
+					"Message": "Be sure to hydrate adequately after a workout like that."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 300,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"18":
+		{
+			"ID": 18,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Nice work from you today."
+				},
+				{
+					"ID": 2,
+					"Time": 50,
+					"Message": "That was a really good session from you."
+				},
+				{
+					"ID": 3,
+					"Time": 100,
+					"Message": "We complete the session with a nice long cool down."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_CoolDown",
+			"Power": 0,
+			"StartPower": 0.55000001192092896,
+			"EndPower": 0.34999999403953552,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		}
+	},
+	"WorkoutstepsTMap": [],
+	"WokoutAssociationId": 0,
+	"IF": 0.78104138374328613,
+	"TSS": 70,
+	"KJ": 450.2156982421875,
+	"IsVODAvailable": false,
+	"ScheduledDate": ""
+}

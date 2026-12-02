@@ -1,0 +1,3118 @@
+{
+	"ID": 185,
+	"Name": "MyWhoosh INSCYD Power Performance Decoder",
+	"Description": "MyWhoosh has partnered with INSCYD to provide you with the most advanced tool to analyze your performance. The Power Performance Decoder test protocol will provide you with a complete metabolic performance profile. \n\nYour performance relies on more than just Anaerobic Threshold (FTP). Other areas to consider Aerobic Capacity (VO2max) and Anaerobic Capacity (Vlamax). This testing should not be carried out immediately after a hard training block. \n\nFor better reliability, one or two rest days are ideal. \n\nNOTE: ERG mode MUST be on. It will automatically turn off for free-ride intervals.",
+	"Mode": "E_Ride",
+	"ERGMode": "E_OFF",
+	"IsRecovery": false,
+	"Environment": "E_Outside",
+	"IsIntervals": false,
+	"FTPMode": "E_NoFTP",
+	"IsTT": false,
+	"IsTSS": false,
+	"IsIF": false,
+	"FTPMultiplier": 1,
+	"StressPoint": 0,
+	"Time": 5550,
+	"CustomTagDescription": "2",
+	"CategoryId": 5,
+	"SubcategoryId": 1,
+	"Type": "E_Normal",
+	"DisplayType": "E_byWatts",
+	"StepCount": 16,
+	"IsFavorite": false,
+	"CompletedCount": 0,
+	"WorkoutStepsArray": [
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Welcome to the INSCYD - Power Performance Decoder test protocol. The most advanced physiological testing model available."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Please ensure you have ERG mode ON."
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "INSCYD is more than just testing."
+				},
+				{
+					"ID": 4,
+					"Time": 80,
+					"Message": "INSCYD is about applying your results to your training and racing!"
+				},
+				{
+					"ID": 5,
+					"Time": 110,
+					"Message": "There is much more to your performance than just FTP."
+				},
+				{
+					"ID": 6,
+					"Time": 130,
+					"Message": "INSCYD takes into account the most important metrics for performance, including:"
+				},
+				{
+					"ID": 7,
+					"Time": 140,
+					"Message": "Your maximum aerobic capacity (VO2max)"
+				},
+				{
+					"ID": 8,
+					"Time": 150,
+					"Message": "and your maximum anaerobic capacity (VLamax)."
+				},
+				{
+					"ID": 9,
+					"Time": 170,
+					"Message": "Of course we also look at your anaerobic threshold (FTP)."
+				},
+				{
+					"ID": 10,
+					"Time": 200,
+					"Message": "The test protocol requires you to complete 4 maximal efforts. ALWAYS SEATED!"
+				},
+				{
+					"ID": 11,
+					"Time": 220,
+					"Message": "The intervals required are 20sec, 3min, 6min & 10min."
+				},
+				{
+					"ID": 12,
+					"Time": 240,
+					"Message": "These efforts will be completed as free-ride efforts on a flat road."
+				},
+				{
+					"ID": 13,
+					"Time": 250,
+					"Message": "Regardless of the terrain you see on MyWhoosh, you will be provided with the feeling of a flat road."
+				},
+				{
+					"ID": 14,
+					"Time": 260,
+					"Message": "Your smart trainer will provide resistance."
+				},
+				{
+					"ID": 15,
+					"Time": 290,
+					"Message": "You may feel that there is a lot of easy riding today."
+				},
+				{
+					"ID": 16,
+					"Time": 300,
+					"Message": "This is necessary to ensure you are in a recovered state and that lactate has returned to resting levels."
+				},
+				{
+					"ID": 17,
+					"Time": 320,
+					"Message": "The first test interval is a 20sec maximal SEATED sprint."
+				},
+				{
+					"ID": 18,
+					"Time": 340,
+					"Message": "The test sprint is performed in a free-ride section, with the resistance coming from the trainer."
+				},
+				{
+					"ID": 19,
+					"Time": 350,
+					"Message": "You MUST begin the sprint from a period of pedaling below 0.5 w/kg. Think, slow walking pace."
+				},
+				{
+					"ID": 20,
+					"Time": 360,
+					"Message": "You MUST stay SEATED for the entire sprint. Performing any test out of the seat will lead to incorrect results."
+				},
+				{
+					"ID": 21,
+					"Time": 370,
+					"Message": "Absolutely no gear changes in the sprint effort."
+				},
+				{
+					"ID": 22,
+					"Time": 380,
+					"Message": "It is important that you choose a gear that allows you to reach maximum power as quickly as possible."
+				},
+				{
+					"ID": 23,
+					"Time": 390,
+					"Message": "We are looking for peak power to occur in the opening 6sec. Then hang on for as long as you can!"
+				},
+				{
+					"ID": 24,
+					"Time": 400,
+					"Message": "The next phase of the warm up will allow you to experiment with the gear you will sprint in."
+				},
+				{
+					"ID": 25,
+					"Time": 410,
+					"Message": "These 6sec sprints are just practice to give you an idea of the gear required and the sprint test format coming up."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.44999998807907104,
+			"EndPower": 0.60000002384185791,
+			"Time": 420,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 5,
+					"Message": "In this free-ride portion, you will be guided through 2 x 6sec SEATED sprints to get a feel for the resistance."
+				},
+				{
+					"ID": 2,
+					"Time": 15,
+					"Message": "You MUST start the test sprint from a period of easy pedaling under 0.5 w/kg."
+				},
+				{
+					"ID": 3,
+					"Time": 25,
+					"Message": "Bring your power down to under 0.5 w/kg now. This is imperative."
+				},
+				{
+					"ID": 4,
+					"Time": 40,
+					"Message": "Choose a gear that will allow you to reach maximum power as quickly as possible. Remember - NO gear changes."
+				},
+				{
+					"ID": 5,
+					"Time": 50,
+					"Message": "Ensure your power is under 0.5 w/kg."
+				},
+				{
+					"ID": 6,
+					"Time": 65,
+					"Message": "Ready... Here we go! In 10 sec!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 75,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 1
+		},
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "GO!"
+				},
+				{
+					"ID": 2,
+					"Time": 6,
+					"Message": "Finish!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 7,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 1
+		},
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 3,
+					"Message": "And easy!"
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "How did that gear feel? Too big? Too small?"
+				},
+				{
+					"ID": 3,
+					"Time": 30,
+					"Message": "Try a different gear in this next sprint just to be sure you have the best gear to perform the test sprint in."
+				},
+				{
+					"ID": 4,
+					"Time": 40,
+					"Message": "Bring your power down to under 0.5 w/kg now."
+				},
+				{
+					"ID": 5,
+					"Time": 50,
+					"Message": "Nice and slow here. Under 0.5 w/kg."
+				},
+				{
+					"ID": 6,
+					"Time": 65,
+					"Message": "Ready... Here we go! In 10 sec!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 75,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 1
+		},
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "GO!"
+				},
+				{
+					"ID": 2,
+					"Time": 6,
+					"Message": "Finish!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 7,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 1
+		},
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 3,
+					"Message": "And easy!"
+				},
+				{
+					"ID": 2,
+					"Time": 15,
+					"Message": "Select the gear you will sprint in now. ERG mode will take you through the next phase and you will be ready to sprint."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 20,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 1
+		},
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Now we continue the warmup with a good period of easy pedaling."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Ensure you are drinking the appropriate amount of fluid to your conditions."
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "We don't want dehydration affecting the data collected."
+				},
+				{
+					"ID": 4,
+					"Time": 70,
+					"Message": "It is important that we allow for a long period of easy pedaling before the 1st test interval."
+				},
+				{
+					"ID": 5,
+					"Time": 100,
+					"Message": "Your test will provide you with a wealth of accurate and performance relevant metrics."
+				},
+				{
+					"ID": 6,
+					"Time": 120,
+					"Message": "One of the key metrics we test today is VLamax."
+				},
+				{
+					"ID": 7,
+					"Time": 130,
+					"Message": "VLamax stands for the maximum production rate of lactate in your muscles."
+				},
+				{
+					"ID": 8,
+					"Time": 140,
+					"Message": "The sprinter needs a lot of energy very quickly."
+				},
+				{
+					"ID": 9,
+					"Time": 150,
+					"Message": "The endurance athlete needs a good amount of energy for a long time."
+				},
+				{
+					"ID": 10,
+					"Time": 170,
+					"Message": "A higher VLamax value indicates that more carbohydrates are burnt during exercise, resulting in higher lactate production."
+				},
+				{
+					"ID": 11,
+					"Time": 190,
+					"Message": "This is a good thing for the sprinter!"
+				},
+				{
+					"ID": 12,
+					"Time": 210,
+					"Message": "On the other hand, if your VLamax is lower, it means that less carbohydrates are burnt during exercise."
+				},
+				{
+					"ID": 13,
+					"Time": 230,
+					"Message": "And carbohydrates are a precious fuel that you want to preserve during endurance events."
+				},
+				{
+					"ID": 14,
+					"Time": 240,
+					"Message": "A good thing for triathletes, climbers and endurance athletes."
+				},
+				{
+					"ID": 15,
+					"Time": 260,
+					"Message": "Monitoring the effect of training on your VLamax results in improved performance."
+				},
+				{
+					"ID": 16,
+					"Time": 270,
+					"Message": "The sprinter wants a higher VLamax. While the triathlete wants a lower VLamax."
+				},
+				{
+					"ID": 17,
+					"Time": 320,
+					"Message": "First up is the 20 sec SEATED MAXIMAL sprint."
+				},
+				{
+					"ID": 18,
+					"Time": 340,
+					"Message": "There are some key points to remember for this interval."
+				},
+				{
+					"ID": 19,
+					"Time": 350,
+					"Message": "1. You MUST complete 90sec of very easy pedaling below 0.5 w/kg prior to the sprint."
+				},
+				{
+					"ID": 20,
+					"Time": 360,
+					"Message": "3. You MUST stay SEATED for the entire sprint. Performing the test out of the seat will lead to incorrect results."
+				},
+				{
+					"ID": 21,
+					"Time": 370,
+					"Message": "4. Absolutely no gear changes."
+				},
+				{
+					"ID": 22,
+					"Time": 380,
+					"Message": "5. Push as hard as you can for the full 20sec."
+				},
+				{
+					"ID": 23,
+					"Time": 400,
+					"Message": "You should already be in the gear you will conduct the sprint test in."
+				},
+				{
+					"ID": 24,
+					"Time": 420,
+					"Message": "You will be provided with a 2.5 min free-ride block to perform the 20 sec effort within."
+				},
+				{
+					"ID": 25,
+					"Time": 440,
+					"Message": "This will allow you to complete 90sec below 0.5 w/kg prior to sprinting."
+				},
+				{
+					"ID": 26,
+					"Time": 460,
+					"Message": "You will be instructed when to start the 20 sec sprint."
+				},
+				{
+					"ID": 27,
+					"Time": 470,
+					"Message": "You should reach your peak power in the opening 5-6sec. Then hang on as best you can!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 480,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 5,
+					"Message": "Bring your power down to under 0.5 w/kg. "
+				},
+				{
+					"ID": 2,
+					"Time": 15,
+					"Message": "It is imperative that power is under 0.5 w/kg here."
+				},
+				{
+					"ID": 3,
+					"Time": 30,
+					"Message": "To ensure we are measuring your maximum anaerobic capacity..."
+				},
+				{
+					"ID": 4,
+					"Time": 40,
+					"Message": "... you must complete 90sec of VERY low effort prior to the sprint."
+				},
+				{
+					"ID": 5,
+					"Time": 50,
+					"Message": "Otherwise we have an aerobic contribution to the sprint."
+				},
+				{
+					"ID": 6,
+					"Time": 60,
+					"Message": "The aim is to measure your anaerobic system with minimal aerobic contribution."
+				},
+				{
+					"ID": 7,
+					"Time": 70,
+					"Message": "Under 0.5 w/kg here!"
+				},
+				{
+					"ID": 8,
+					"Time": 90,
+					"Message": "You should already be in your sprint gear."
+				},
+				{
+					"ID": 9,
+					"Time": 100,
+					"Message": "You MUST stay SEATED."
+				},
+				{
+					"ID": 10,
+					"Time": 110,
+					"Message": "We start in 20sec."
+				},
+				{
+					"ID": 11,
+					"Time": 120,
+					"Message": "Ready... Here we go! In 10 sec!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 130,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 1
+		},
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "GO GO GO!"
+				},
+				{
+					"ID": 2,
+					"Time": 5,
+					"Message": "Stay SEATED!"
+				},
+				{
+					"ID": 3,
+					"Time": 15,
+					"Message": "Maximal effort all the way to the line!"
+				},
+				{
+					"ID": 4,
+					"Time": 20,
+					"Message": "Finished!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 21,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 1
+		},
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Great work!"
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "How did that feel?"
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "Were you able to produce a maximal effort?"
+				},
+				{
+					"ID": 4,
+					"Time": 80,
+					"Message": "After an effort like that, we need a long period of recovery now."
+				},
+				{
+					"ID": 5,
+					"Time": 100,
+					"Message": "Before commencing the next phase of the test!"
+				},
+				{
+					"ID": 6,
+					"Time": 120,
+					"Message": "Ensure you are remaining hydrated and fueled."
+				},
+				{
+					"ID": 7,
+					"Time": 140,
+					"Message": "As athletes, we sometimes become fixated on FTP and w/kg."
+				},
+				{
+					"ID": 8,
+					"Time": 160,
+					"Message": "However, both are highly dependent on your V02max."
+				},
+				{
+					"ID": 9,
+					"Time": 180,
+					"Message": "VO2max is often mentioned as the most important measurement for endurance sport."
+				},
+				{
+					"ID": 10,
+					"Time": 200,
+					"Message": "VO2max is the maximum volume of oxygen that you can utilize during exercise."
+				},
+				{
+					"ID": 11,
+					"Time": 220,
+					"Message": "A higher VO2max number corresponds to a better aerobic metabolism."
+				},
+				{
+					"ID": 12,
+					"Time": 240,
+					"Message": "That means a better capacity to use oxygen and fat as fuel for the workout."
+				},
+				{
+					"ID": 13,
+					"Time": 280,
+					"Message": "INSCYD will enable you to compare the effect of high-intensity interval training over endurance training on VO2max."
+				},
+				{
+					"ID": 14,
+					"Time": 300,
+					"Message": "We can now monitor the effect your training has had on your performance."
+				},
+				{
+					"ID": 15,
+					"Time": 320,
+					"Message": "Part 2 of the test requires you to complete a 3 min maximal effort."
+				},
+				{
+					"ID": 16,
+					"Time": 340,
+					"Message": "Like before, you will be presented with a flat road for the interval period."
+				},
+				{
+					"ID": 17,
+					"Time": 360,
+					"Message": "Resistance will be provided from your smart trainer."
+				},
+				{
+					"ID": 18,
+					"Time": 380,
+					"Message": "You will need to change gears to provide the resistance you desire to produce the power."
+				},
+				{
+					"ID": 19,
+					"Time": 400,
+					"Message": "Self select your cadence for these test intervals."
+				},
+				{
+					"ID": 20,
+					"Time": 420,
+					"Message": "Any increase or decrease in power should be gradual. From the maximal effort."
+				},
+				{
+					"ID": 21,
+					"Time": 440,
+					"Message": "Are you feeling fully recovered yet?"
+				},
+				{
+					"ID": 22,
+					"Time": 490,
+					"Message": "If you are sprinting at the end, you have more than likely not gone hard enough earlier."
+				},
+				{
+					"ID": 23,
+					"Time": 510,
+					"Message": "Try to pace your effort."
+				},
+				{
+					"ID": 24,
+					"Time": 530,
+					"Message": "While this is a maximal effort. The opening 30 sec should feel hard, but in control."
+				},
+				{
+					"ID": 25,
+					"Time": 550,
+					"Message": "Then try to maintain or even lift this effort in the middle portion."
+				},
+				{
+					"ID": 26,
+					"Time": 570,
+					"Message": "And finally, give it everything you have in the closing minute!"
+				},
+				{
+					"ID": 27,
+					"Time": 600,
+					"Message": "Unlike the previous 20 sec test, this effort is from a normal rolling speed start."
+				},
+				{
+					"ID": 28,
+					"Time": 630,
+					"Message": "Start preparing yourself mentally for a maximal effort!"
+				},
+				{
+					"ID": 29,
+					"Time": 670,
+					"Message": "You are aiming to produce 3 min of steady, maximal power."
+				},
+				{
+					"ID": 30,
+					"Time": 680,
+					"Message": "You MUST remain SEATED for this effort."
+				},
+				{
+					"ID": 31,
+					"Time": 700,
+					"Message": "Ready... Here we go!"
+				},
+				{
+					"ID": 32,
+					"Time": 710,
+					"Message": "In 10 sec!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 720,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Go!"
+				},
+				{
+					"ID": 2,
+					"Time": 10,
+					"Message": "Great start! Looking for hard, but comfortable here."
+				},
+				{
+					"ID": 3,
+					"Time": 20,
+					"Message": "Pace your effort here."
+				},
+				{
+					"ID": 4,
+					"Time": 30,
+					"Message": "Aim to maintain or lift a little here."
+				},
+				{
+					"ID": 5,
+					"Time": 40,
+					"Message": "This is very good!"
+				},
+				{
+					"ID": 6,
+					"Time": 60,
+					"Message": "Look at the avg power on the screen."
+				},
+				{
+					"ID": 7,
+					"Time": 70,
+					"Message": "You are not going below this!"
+				},
+				{
+					"ID": 8,
+					"Time": 90,
+					"Message": "Try to lift the power a little now!"
+				},
+				{
+					"ID": 9,
+					"Time": 120,
+					"Message": "Give it everything!!!"
+				},
+				{
+					"ID": 10,
+					"Time": 150,
+					"Message": "Final 30 sec. Hold this power!"
+				},
+				{
+					"ID": 11,
+					"Time": 160,
+					"Message": "There's the line!"
+				},
+				{
+					"ID": 12,
+					"Time": 180,
+					"Message": "Finished!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 1
+		},
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Well done!"
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "That was good!"
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "That was a big effort."
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "How was your pacing?"
+				},
+				{
+					"ID": 5,
+					"Time": 140,
+					"Message": "Were you able to lift in the 2nd half?"
+				},
+				{
+					"ID": 6,
+					"Time": 160,
+					"Message": "Or did you start too hard and the power dropped away?"
+				},
+				{
+					"ID": 7,
+					"Time": 180,
+					"Message": "Don't worry. You get another chance!"
+				},
+				{
+					"ID": 8,
+					"Time": 210,
+					"Message": "Easy pedaling for now."
+				},
+				{
+					"ID": 9,
+					"Time": 240,
+					"Message": "Up next is the 6min SEATED maximal effort."
+				},
+				{
+					"ID": 10,
+					"Time": 270,
+					"Message": "But first we have a long recovery period."
+				},
+				{
+					"ID": 11,
+					"Time": 300,
+					"Message": "Have a good drink here."
+				},
+				{
+					"ID": 12,
+					"Time": 330,
+					"Message": "Once you have completed testing, you will be provided with a wealth of information."
+				},
+				{
+					"ID": 13,
+					"Time": 360,
+					"Message": "Your VO2max, Anaerobic capacity, and FTP, will all be accurately assessed."
+				},
+				{
+					"ID": 14,
+					"Time": 390,
+					"Message": "We are saving the best for last."
+				},
+				{
+					"ID": 15,
+					"Time": 410,
+					"Message": "By producing your best effort today, you will receive valid and reliable test data."
+				},
+				{
+					"ID": 16,
+					"Time": 470,
+					"Message": "Continue hydrating here and recover the best you can."
+				},
+				{
+					"ID": 17,
+					"Time": 620,
+					"Message": "Let's start preparing for this 6 min SEATED maximal effort."
+				},
+				{
+					"ID": 18,
+					"Time": 640,
+					"Message": "Like before, you will be presented with a flat 6 min effort."
+				},
+				{
+					"ID": 19,
+					"Time": 660,
+					"Message": "Remember that the trainer will provide resistance."
+				},
+				{
+					"ID": 20,
+					"Time": 680,
+					"Message": "You will need to change gears to produce the desired power."
+				},
+				{
+					"ID": 21,
+					"Time": 720,
+					"Message": "Like all test intervals. You are required to remain SEATED at all times."
+				},
+				{
+					"ID": 22,
+					"Time": 740,
+					"Message": "From your 3 min effort, you should have a good idea of a target power for this effort."
+				},
+				{
+					"ID": 23,
+					"Time": 760,
+					"Message": "This should allow you to start hard, but comfortable."
+				},
+				{
+					"ID": 24,
+					"Time": 800,
+					"Message": "This is a long interval. Be prepared to produce a controlled effort."
+				},
+				{
+					"ID": 25,
+					"Time": 820,
+					"Message": "Then, aim to lift over the middle portion. This should be hard!"
+				},
+				{
+					"ID": 26,
+					"Time": 840,
+					"Message": "And finally, aim to maintain your avg power over the closing minutes, or lift again."
+				},
+				{
+					"ID": 27,
+					"Time": 860,
+					"Message": "Good luck! You've got this!"
+				},
+				{
+					"ID": 28,
+					"Time": 880,
+					"Message": "Ready... Here we go!"
+				},
+				{
+					"ID": 29,
+					"Time": 890,
+					"Message": "In 10 sec!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 900,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Go!"
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "Remember to stay SEATED!"
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "Looking for hard, but comfortable here."
+				},
+				{
+					"ID": 4,
+					"Time": 80,
+					"Message": "Great start!"
+				},
+				{
+					"ID": 5,
+					"Time": 100,
+					"Message": "Settle into a nice rhythm."
+				},
+				{
+					"ID": 6,
+					"Time": 120,
+					"Message": "That's 2 min down!"
+				},
+				{
+					"ID": 7,
+					"Time": 140,
+					"Message": "Focus on controlled breathing."
+				},
+				{
+					"ID": 8,
+					"Time": 160,
+					"Message": "Judge your effort here."
+				},
+				{
+					"ID": 9,
+					"Time": 180,
+					"Message": "That's halfway!"
+				},
+				{
+					"ID": 10,
+					"Time": 200,
+					"Message": "Have a look at your avg power."
+				},
+				{
+					"ID": 11,
+					"Time": 210,
+					"Message": "You can increase this!"
+				},
+				{
+					"ID": 12,
+					"Time": 220,
+					"Message": "This is where things start to get serious."
+				},
+				{
+					"ID": 13,
+					"Time": 240,
+					"Message": "Look at the avg power on the screen."
+				},
+				{
+					"ID": 14,
+					"Time": 250,
+					"Message": "You are not going below this!"
+				},
+				{
+					"ID": 15,
+					"Time": 270,
+					"Message": "Come on! Give me your best!"
+				},
+				{
+					"ID": 16,
+					"Time": 290,
+					"Message": "Remember to stay SEATED!"
+				},
+				{
+					"ID": 17,
+					"Time": 300,
+					"Message": "Into the final minute. Hold this power!"
+				},
+				{
+					"ID": 18,
+					"Time": 330,
+					"Message": "Last 30 sec. Give it everything!!!"
+				},
+				{
+					"ID": 19,
+					"Time": 340,
+					"Message": "There's the line!"
+				},
+				{
+					"ID": 20,
+					"Time": 360,
+					"Message": "Finished!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 360,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 1
+		},
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Great work!"
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "How did that feel?"
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "Were you able to produce a maximal effort?"
+				},
+				{
+					"ID": 4,
+					"Time": 100,
+					"Message": "After an effort like that, we need a long period of recovery now."
+				},
+				{
+					"ID": 5,
+					"Time": 120,
+					"Message": "Before commencing Part 4 of the test!"
+				},
+				{
+					"ID": 6,
+					"Time": 220,
+					"Message": "Enjoy a long period of recovery here."
+				},
+				{
+					"ID": 7,
+					"Time": 250,
+					"Message": "This is essential, to ensure we are not carrying any fatigue over to the next interval"
+				},
+				{
+					"ID": 8,
+					"Time": 350,
+					"Message": "Ensure you are remaining hydrated and fueled."
+				},
+				{
+					"ID": 9,
+					"Time": 470,
+					"Message": "Part 4 of the test requires you to complete a 10 min maximal effort."
+				},
+				{
+					"ID": 10,
+					"Time": 500,
+					"Message": "Like before, you will be presented with a flat road for the interval period."
+				},
+				{
+					"ID": 11,
+					"Time": 520,
+					"Message": "Resistance will be provided from your smart trainer."
+				},
+				{
+					"ID": 12,
+					"Time": 540,
+					"Message": "You will need to change gears to provide the resistance you desire to produce the power."
+				},
+				{
+					"ID": 13,
+					"Time": 600,
+					"Message": "You are aiming to produce 10 min of steady, maximal power."
+				},
+				{
+					"ID": 14,
+					"Time": 620,
+					"Message": "Any increase or decrease in power should be gradual. From the maximal effort."
+				},
+				{
+					"ID": 15,
+					"Time": 640,
+					"Message": "If you are sprinting at the end, you have more than likely not gone hard enough earlier."
+				},
+				{
+					"ID": 16,
+					"Time": 670,
+					"Message": "Try to pace your effort."
+				},
+				{
+					"ID": 17,
+					"Time": 700,
+					"Message": "It's ok to get out of the seat and stretch during these recovery intervals."
+				},
+				{
+					"ID": 18,
+					"Time": 730,
+					"Message": "But ALWAYS SEATED for the test intervals!"
+				},
+				{
+					"ID": 19,
+					"Time": 760,
+					"Message": "These recovery intervals are hugely important to your test data."
+				},
+				{
+					"ID": 20,
+					"Time": 790,
+					"Message": "Enjoy these recovery periods. You certainly deserve them"
+				},
+				{
+					"ID": 21,
+					"Time": 890,
+					"Message": "While this is a maximal effort. The opening 1min should feel hard, but in control."
+				},
+				{
+					"ID": 22,
+					"Time": 910,
+					"Message": "Then try to maintain or even lift this effort in the middle portion."
+				},
+				{
+					"ID": 23,
+					"Time": 930,
+					"Message": "And finally, give it everything you have in the closing minute!"
+				},
+				{
+					"ID": 24,
+					"Time": 1000,
+					"Message": "This effort is from a normal rolling speed start."
+				},
+				{
+					"ID": 25,
+					"Time": 1100,
+					"Message": "Start preparing yourself mentally for a maximal effort!"
+				},
+				{
+					"ID": 26,
+					"Time": 1140,
+					"Message": "This is going to be a BIG effort!"
+				},
+				{
+					"ID": 27,
+					"Time": 1160,
+					"Message": "You MUST remain SEATED for this effort."
+				},
+				{
+					"ID": 28,
+					"Time": 1180,
+					"Message": "Ready... Here we go!"
+				},
+				{
+					"ID": 29,
+					"Time": 1190,
+					"Message": "In 10 sec!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 1200,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		{
+			"ID": 15,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Go!"
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "Great start!"
+				},
+				{
+					"ID": 3,
+					"Time": 40,
+					"Message": "Looking for hard, but comfortable here."
+				},
+				{
+					"ID": 4,
+					"Time": 70,
+					"Message": "Settle into a nice rhythm."
+				},
+				{
+					"ID": 5,
+					"Time": 100,
+					"Message": "Judge your effort here."
+				},
+				{
+					"ID": 6,
+					"Time": 120,
+					"Message": "Have a look at your avg power."
+				},
+				{
+					"ID": 7,
+					"Time": 140,
+					"Message": "Don't go out too hard! Controlled effort here."
+				},
+				{
+					"ID": 8,
+					"Time": 180,
+					"Message": "That's 3 min down!"
+				},
+				{
+					"ID": 9,
+					"Time": 220,
+					"Message": "You are doing great!"
+				},
+				{
+					"ID": 10,
+					"Time": 260,
+					"Message": "This is where things start to get serious."
+				},
+				{
+					"ID": 11,
+					"Time": 280,
+					"Message": "Remember to stay SEATED!"
+				},
+				{
+					"ID": 12,
+					"Time": 300,
+					"Message": "Halfway! Look at the avg power on the screen."
+				},
+				{
+					"ID": 13,
+					"Time": 310,
+					"Message": "You are not going below this!"
+				},
+				{
+					"ID": 14,
+					"Time": 330,
+					"Message": "Keep your cadence up."
+				},
+				{
+					"ID": 15,
+					"Time": 350,
+					"Message": "Come on! Give me your best!"
+				},
+				{
+					"ID": 16,
+					"Time": 380,
+					"Message": "How is your avg power? Rising or falling?"
+				},
+				{
+					"ID": 17,
+					"Time": 400,
+					"Message": "Fight to hold this power."
+				},
+				{
+					"ID": 18,
+					"Time": 440,
+					"Message": "Focus on controlled breathing."
+				},
+				{
+					"ID": 19,
+					"Time": 460,
+					"Message": "Remember to stay SEATED!"
+				},
+				{
+					"ID": 20,
+					"Time": 480,
+					"Message": "Try to lift the power a little now!"
+				},
+				{
+					"ID": 21,
+					"Time": 500,
+					"Message": "Not far to go now. Dig in!"
+				},
+				{
+					"ID": 22,
+					"Time": 520,
+					"Message": "Let's go! Give me some good data here!"
+				},
+				{
+					"ID": 23,
+					"Time": 540,
+					"Message": "Into the final minute. Hold this power!"
+				},
+				{
+					"ID": 24,
+					"Time": 570,
+					"Message": "Last 30 sec. Give it everything!!!"
+				},
+				{
+					"ID": 25,
+					"Time": 590,
+					"Message": "There's the line!"
+				},
+				{
+					"ID": 26,
+					"Time": 600,
+					"Message": "Finished!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 1
+		},
+		{
+			"ID": 16,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "That was good!"
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "Testing is always hard and unpleasant!"
+				},
+				{
+					"ID": 3,
+					"Time": 30,
+					"Message": "That completes the MyWhoosh - Power Performance Decoder test protocol."
+				},
+				{
+					"ID": 4,
+					"Time": 50,
+					"Message": "You have produced some excellent results."
+				},
+				{
+					"ID": 5,
+					"Time": 60,
+					"Message": "This data will be used to assess your current metabolic profile"
+				},
+				{
+					"ID": 6,
+					"Time": 70,
+					"Message": "And to observe any changes from previous testing."
+				},
+				{
+					"ID": 7,
+					"Time": 90,
+					"Message": "Enjoy an easy spin after all the hard work you just completed."
+				},
+				{
+					"ID": 8,
+					"Time": 110,
+					"Message": "Use the information provided to you from your test report to direct your next training block."
+				},
+				{
+					"ID": 9,
+					"Time": 140,
+					"Message": "What are the demands of the event you are training for?"
+				},
+				{
+					"ID": 10,
+					"Time": 150,
+					"Message": "Do you need to increase your Anaerobic Threshold?"
+				},
+				{
+					"ID": 11,
+					"Time": 160,
+					"Message": "Do you need to increase or decrease your Anaerobic Capacity (VLamax)?"
+				},
+				{
+					"ID": 12,
+					"Time": 170,
+					"Message": "Do you need to increase your Maximum Aerobic Capacity (VO2max)?"
+				},
+				{
+					"ID": 13,
+					"Time": 200,
+					"Message": "What type of training do you need to perform to achieve these training effects?"
+				},
+				{
+					"ID": 14,
+					"Time": 240,
+					"Message": "It is crucial that your weight, height and Date of Birth are entered accurately in MyWhoosh."
+				},
+				{
+					"ID": 15,
+					"Time": 260,
+					"Message": "It is recommended that you record your weight first thing in the morning."
+				},
+				{
+					"ID": 16,
+					"Time": 280,
+					"Message": "Because we are measuring more than just FTP and w/kg, your body composition will affect the results."
+				},
+				{
+					"ID": 17,
+					"Time": 310,
+					"Message": "The more we measure... the less we guess in training."
+				},
+				{
+					"ID": 18,
+					"Time": 330,
+					"Message": "If you feel you need a longer cool down feel free to stay in MyWhoosh and ride a little longer."
+				},
+				{
+					"ID": 19,
+					"Time": 340,
+					"Message": "Good luck with your training and we hope to see you re-testing in 6-8 weeks."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.44999998807907104,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 355,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		}
+	],
+	"AuthorName": "Kevin Poulton",
+	"WorkoutSteps":
+	{
+		"1":
+		{
+			"ID": 1,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Welcome to the INSCYD - Power Performance Decoder test protocol. The most advanced physiological testing model available."
+				},
+				{
+					"ID": 2,
+					"Time": 40,
+					"Message": "Please ensure you have ERG mode ON."
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "INSCYD is more than just testing."
+				},
+				{
+					"ID": 4,
+					"Time": 80,
+					"Message": "INSCYD is about applying your results to your training and racing!"
+				},
+				{
+					"ID": 5,
+					"Time": 110,
+					"Message": "There is much more to your performance than just FTP."
+				},
+				{
+					"ID": 6,
+					"Time": 130,
+					"Message": "INSCYD takes into account the most important metrics for performance, including:"
+				},
+				{
+					"ID": 7,
+					"Time": 140,
+					"Message": "Your maximum aerobic capacity (VO2max)"
+				},
+				{
+					"ID": 8,
+					"Time": 150,
+					"Message": "and your maximum anaerobic capacity (VLamax)."
+				},
+				{
+					"ID": 9,
+					"Time": 170,
+					"Message": "Of course we also look at your anaerobic threshold (FTP)."
+				},
+				{
+					"ID": 10,
+					"Time": 200,
+					"Message": "The test protocol requires you to complete 4 maximal efforts. ALWAYS SEATED!"
+				},
+				{
+					"ID": 11,
+					"Time": 220,
+					"Message": "The intervals required are 20sec, 3min, 6min & 10min."
+				},
+				{
+					"ID": 12,
+					"Time": 240,
+					"Message": "These efforts will be completed as free-ride efforts on a flat road."
+				},
+				{
+					"ID": 13,
+					"Time": 250,
+					"Message": "Regardless of the terrain you see on MyWhoosh, you will be provided with the feeling of a flat road."
+				},
+				{
+					"ID": 14,
+					"Time": 260,
+					"Message": "Your smart trainer will provide resistance."
+				},
+				{
+					"ID": 15,
+					"Time": 290,
+					"Message": "You may feel that there is a lot of easy riding today."
+				},
+				{
+					"ID": 16,
+					"Time": 300,
+					"Message": "This is necessary to ensure you are in a recovered state and that lactate has returned to resting levels."
+				},
+				{
+					"ID": 17,
+					"Time": 320,
+					"Message": "The first test interval is a 20sec maximal SEATED sprint."
+				},
+				{
+					"ID": 18,
+					"Time": 340,
+					"Message": "The test sprint is performed in a free-ride section, with the resistance coming from the trainer."
+				},
+				{
+					"ID": 19,
+					"Time": 350,
+					"Message": "You MUST begin the sprint from a period of pedaling below 0.5 w/kg. Think, slow walking pace."
+				},
+				{
+					"ID": 20,
+					"Time": 360,
+					"Message": "You MUST stay SEATED for the entire sprint. Performing any test out of the seat will lead to incorrect results."
+				},
+				{
+					"ID": 21,
+					"Time": 370,
+					"Message": "Absolutely no gear changes in the sprint effort."
+				},
+				{
+					"ID": 22,
+					"Time": 380,
+					"Message": "It is important that you choose a gear that allows you to reach maximum power as quickly as possible."
+				},
+				{
+					"ID": 23,
+					"Time": 390,
+					"Message": "We are looking for peak power to occur in the opening 6sec. Then hang on for as long as you can!"
+				},
+				{
+					"ID": 24,
+					"Time": 400,
+					"Message": "The next phase of the warm up will allow you to experiment with the gear you will sprint in."
+				},
+				{
+					"ID": 25,
+					"Time": 410,
+					"Message": "These 6sec sprints are just practice to give you an idea of the gear required and the sprint test format coming up."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_WarmUp",
+			"Power": 0,
+			"StartPower": 0.44999998807907104,
+			"EndPower": 0.60000002384185791,
+			"Time": 420,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 0
+		},
+		"2":
+		{
+			"ID": 2,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 5,
+					"Message": "In this free-ride portion, you will be guided through 2 x 6sec SEATED sprints to get a feel for the resistance."
+				},
+				{
+					"ID": 2,
+					"Time": 15,
+					"Message": "You MUST start the test sprint from a period of easy pedaling under 0.5 w/kg."
+				},
+				{
+					"ID": 3,
+					"Time": 25,
+					"Message": "Bring your power down to under 0.5 w/kg now. This is imperative."
+				},
+				{
+					"ID": 4,
+					"Time": 40,
+					"Message": "Choose a gear that will allow you to reach maximum power as quickly as possible. Remember - NO gear changes."
+				},
+				{
+					"ID": 5,
+					"Time": 50,
+					"Message": "Ensure your power is under 0.5 w/kg."
+				},
+				{
+					"ID": 6,
+					"Time": 65,
+					"Message": "Ready... Here we go! In 10 sec!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 75,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 1
+		},
+		"3":
+		{
+			"ID": 3,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "GO!"
+				},
+				{
+					"ID": 2,
+					"Time": 6,
+					"Message": "Finish!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 7,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 1
+		},
+		"4":
+		{
+			"ID": 4,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 3,
+					"Message": "And easy!"
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "How did that gear feel? Too big? Too small?"
+				},
+				{
+					"ID": 3,
+					"Time": 30,
+					"Message": "Try a different gear in this next sprint just to be sure you have the best gear to perform the test sprint in."
+				},
+				{
+					"ID": 4,
+					"Time": 40,
+					"Message": "Bring your power down to under 0.5 w/kg now."
+				},
+				{
+					"ID": 5,
+					"Time": 50,
+					"Message": "Nice and slow here. Under 0.5 w/kg."
+				},
+				{
+					"ID": 6,
+					"Time": 65,
+					"Message": "Ready... Here we go! In 10 sec!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 75,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 1
+		},
+		"5":
+		{
+			"ID": 5,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "GO!"
+				},
+				{
+					"ID": 2,
+					"Time": 6,
+					"Message": "Finish!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 7,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 1
+		},
+		"6":
+		{
+			"ID": 6,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 3,
+					"Message": "And easy!"
+				},
+				{
+					"ID": 2,
+					"Time": 15,
+					"Message": "Select the gear you will sprint in now. ERG mode will take you through the next phase and you will be ready to sprint."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 20,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 1
+		},
+		"7":
+		{
+			"ID": 7,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Now we continue the warmup with a good period of easy pedaling."
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "Ensure you are drinking the appropriate amount of fluid to your conditions."
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "We don't want dehydration affecting the data collected."
+				},
+				{
+					"ID": 4,
+					"Time": 70,
+					"Message": "It is important that we allow for a long period of easy pedaling before the 1st test interval."
+				},
+				{
+					"ID": 5,
+					"Time": 100,
+					"Message": "Your test will provide you with a wealth of accurate and performance relevant metrics."
+				},
+				{
+					"ID": 6,
+					"Time": 120,
+					"Message": "One of the key metrics we test today is VLamax."
+				},
+				{
+					"ID": 7,
+					"Time": 130,
+					"Message": "VLamax stands for the maximum production rate of lactate in your muscles."
+				},
+				{
+					"ID": 8,
+					"Time": 140,
+					"Message": "The sprinter needs a lot of energy very quickly."
+				},
+				{
+					"ID": 9,
+					"Time": 150,
+					"Message": "The endurance athlete needs a good amount of energy for a long time."
+				},
+				{
+					"ID": 10,
+					"Time": 170,
+					"Message": "A higher VLamax value indicates that more carbohydrates are burnt during exercise, resulting in higher lactate production."
+				},
+				{
+					"ID": 11,
+					"Time": 190,
+					"Message": "This is a good thing for the sprinter!"
+				},
+				{
+					"ID": 12,
+					"Time": 210,
+					"Message": "On the other hand, if your VLamax is lower, it means that less carbohydrates are burnt during exercise."
+				},
+				{
+					"ID": 13,
+					"Time": 230,
+					"Message": "And carbohydrates are a precious fuel that you want to preserve during endurance events."
+				},
+				{
+					"ID": 14,
+					"Time": 240,
+					"Message": "A good thing for triathletes, climbers and endurance athletes."
+				},
+				{
+					"ID": 15,
+					"Time": 260,
+					"Message": "Monitoring the effect of training on your VLamax results in improved performance."
+				},
+				{
+					"ID": 16,
+					"Time": 270,
+					"Message": "The sprinter wants a higher VLamax. While the triathlete wants a lower VLamax."
+				},
+				{
+					"ID": 17,
+					"Time": 320,
+					"Message": "First up is the 20 sec SEATED MAXIMAL sprint."
+				},
+				{
+					"ID": 18,
+					"Time": 340,
+					"Message": "There are some key points to remember for this interval."
+				},
+				{
+					"ID": 19,
+					"Time": 350,
+					"Message": "1. You MUST complete 90sec of very easy pedaling below 0.5 w/kg prior to the sprint."
+				},
+				{
+					"ID": 20,
+					"Time": 360,
+					"Message": "3. You MUST stay SEATED for the entire sprint. Performing the test out of the seat will lead to incorrect results."
+				},
+				{
+					"ID": 21,
+					"Time": 370,
+					"Message": "4. Absolutely no gear changes."
+				},
+				{
+					"ID": 22,
+					"Time": 380,
+					"Message": "5. Push as hard as you can for the full 20sec."
+				},
+				{
+					"ID": 23,
+					"Time": 400,
+					"Message": "You should already be in the gear you will conduct the sprint test in."
+				},
+				{
+					"ID": 24,
+					"Time": 420,
+					"Message": "You will be provided with a 2.5 min free-ride block to perform the 20 sec effort within."
+				},
+				{
+					"ID": 25,
+					"Time": 440,
+					"Message": "This will allow you to complete 90sec below 0.5 w/kg prior to sprinting."
+				},
+				{
+					"ID": 26,
+					"Time": 460,
+					"Message": "You will be instructed when to start the 20 sec sprint."
+				},
+				{
+					"ID": 27,
+					"Time": 470,
+					"Message": "You should reach your peak power in the opening 5-6sec. Then hang on as best you can!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.55000001192092896,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 480,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"8":
+		{
+			"ID": 8,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 5,
+					"Message": "Bring your power down to under 0.5 w/kg. "
+				},
+				{
+					"ID": 2,
+					"Time": 15,
+					"Message": "It is imperative that power is under 0.5 w/kg here."
+				},
+				{
+					"ID": 3,
+					"Time": 30,
+					"Message": "To ensure we are measuring your maximum anaerobic capacity..."
+				},
+				{
+					"ID": 4,
+					"Time": 40,
+					"Message": "... you must complete 90sec of VERY low effort prior to the sprint."
+				},
+				{
+					"ID": 5,
+					"Time": 50,
+					"Message": "Otherwise we have an aerobic contribution to the sprint."
+				},
+				{
+					"ID": 6,
+					"Time": 60,
+					"Message": "The aim is to measure your anaerobic system with minimal aerobic contribution."
+				},
+				{
+					"ID": 7,
+					"Time": 70,
+					"Message": "Under 0.5 w/kg here!"
+				},
+				{
+					"ID": 8,
+					"Time": 90,
+					"Message": "You should already be in your sprint gear."
+				},
+				{
+					"ID": 9,
+					"Time": 100,
+					"Message": "You MUST stay SEATED."
+				},
+				{
+					"ID": 10,
+					"Time": 110,
+					"Message": "We start in 20sec."
+				},
+				{
+					"ID": 11,
+					"Time": 120,
+					"Message": "Ready... Here we go! In 10 sec!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 130,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 1
+		},
+		"9":
+		{
+			"ID": 9,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "GO GO GO!"
+				},
+				{
+					"ID": 2,
+					"Time": 5,
+					"Message": "Stay SEATED!"
+				},
+				{
+					"ID": 3,
+					"Time": 15,
+					"Message": "Maximal effort all the way to the line!"
+				},
+				{
+					"ID": 4,
+					"Time": 20,
+					"Message": "Finished!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 21,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 1
+		},
+		"10":
+		{
+			"ID": 10,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Great work!"
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "How did that feel?"
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "Were you able to produce a maximal effort?"
+				},
+				{
+					"ID": 4,
+					"Time": 80,
+					"Message": "After an effort like that, we need a long period of recovery now."
+				},
+				{
+					"ID": 5,
+					"Time": 100,
+					"Message": "Before commencing the next phase of the test!"
+				},
+				{
+					"ID": 6,
+					"Time": 120,
+					"Message": "Ensure you are remaining hydrated and fueled."
+				},
+				{
+					"ID": 7,
+					"Time": 140,
+					"Message": "As athletes, we sometimes become fixated on FTP and w/kg."
+				},
+				{
+					"ID": 8,
+					"Time": 160,
+					"Message": "However, both are highly dependent on your V02max."
+				},
+				{
+					"ID": 9,
+					"Time": 180,
+					"Message": "VO2max is often mentioned as the most important measurement for endurance sport."
+				},
+				{
+					"ID": 10,
+					"Time": 200,
+					"Message": "VO2max is the maximum volume of oxygen that you can utilize during exercise."
+				},
+				{
+					"ID": 11,
+					"Time": 220,
+					"Message": "A higher VO2max number corresponds to a better aerobic metabolism."
+				},
+				{
+					"ID": 12,
+					"Time": 240,
+					"Message": "That means a better capacity to use oxygen and fat as fuel for the workout."
+				},
+				{
+					"ID": 13,
+					"Time": 280,
+					"Message": "INSCYD will enable you to compare the effect of high-intensity interval training over endurance training on VO2max."
+				},
+				{
+					"ID": 14,
+					"Time": 300,
+					"Message": "We can now monitor the effect your training has had on your performance."
+				},
+				{
+					"ID": 15,
+					"Time": 320,
+					"Message": "Part 2 of the test requires you to complete a 3 min maximal effort."
+				},
+				{
+					"ID": 16,
+					"Time": 340,
+					"Message": "Like before, you will be presented with a flat road for the interval period."
+				},
+				{
+					"ID": 17,
+					"Time": 360,
+					"Message": "Resistance will be provided from your smart trainer."
+				},
+				{
+					"ID": 18,
+					"Time": 380,
+					"Message": "You will need to change gears to provide the resistance you desire to produce the power."
+				},
+				{
+					"ID": 19,
+					"Time": 400,
+					"Message": "Self select your cadence for these test intervals."
+				},
+				{
+					"ID": 20,
+					"Time": 420,
+					"Message": "Any increase or decrease in power should be gradual. From the maximal effort."
+				},
+				{
+					"ID": 21,
+					"Time": 440,
+					"Message": "Are you feeling fully recovered yet?"
+				},
+				{
+					"ID": 22,
+					"Time": 490,
+					"Message": "If you are sprinting at the end, you have more than likely not gone hard enough earlier."
+				},
+				{
+					"ID": 23,
+					"Time": 510,
+					"Message": "Try to pace your effort."
+				},
+				{
+					"ID": 24,
+					"Time": 530,
+					"Message": "While this is a maximal effort. The opening 30 sec should feel hard, but in control."
+				},
+				{
+					"ID": 25,
+					"Time": 550,
+					"Message": "Then try to maintain or even lift this effort in the middle portion."
+				},
+				{
+					"ID": 26,
+					"Time": 570,
+					"Message": "And finally, give it everything you have in the closing minute!"
+				},
+				{
+					"ID": 27,
+					"Time": 600,
+					"Message": "Unlike the previous 20 sec test, this effort is from a normal rolling speed start."
+				},
+				{
+					"ID": 28,
+					"Time": 630,
+					"Message": "Start preparing yourself mentally for a maximal effort!"
+				},
+				{
+					"ID": 29,
+					"Time": 670,
+					"Message": "You are aiming to produce 3 min of steady, maximal power."
+				},
+				{
+					"ID": 30,
+					"Time": 680,
+					"Message": "You MUST remain SEATED for this effort."
+				},
+				{
+					"ID": 31,
+					"Time": 700,
+					"Message": "Ready... Here we go!"
+				},
+				{
+					"ID": 32,
+					"Time": 710,
+					"Message": "In 10 sec!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 720,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"11":
+		{
+			"ID": 11,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Go!"
+				},
+				{
+					"ID": 2,
+					"Time": 10,
+					"Message": "Great start! Looking for hard, but comfortable here."
+				},
+				{
+					"ID": 3,
+					"Time": 20,
+					"Message": "Pace your effort here."
+				},
+				{
+					"ID": 4,
+					"Time": 30,
+					"Message": "Aim to maintain or lift a little here."
+				},
+				{
+					"ID": 5,
+					"Time": 40,
+					"Message": "This is very good!"
+				},
+				{
+					"ID": 6,
+					"Time": 60,
+					"Message": "Look at the avg power on the screen."
+				},
+				{
+					"ID": 7,
+					"Time": 70,
+					"Message": "You are not going below this!"
+				},
+				{
+					"ID": 8,
+					"Time": 90,
+					"Message": "Try to lift the power a little now!"
+				},
+				{
+					"ID": 9,
+					"Time": 120,
+					"Message": "Give it everything!!!"
+				},
+				{
+					"ID": 10,
+					"Time": 150,
+					"Message": "Final 30 sec. Hold this power!"
+				},
+				{
+					"ID": 11,
+					"Time": 160,
+					"Message": "There's the line!"
+				},
+				{
+					"ID": 12,
+					"Time": 180,
+					"Message": "Finished!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 180,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 1
+		},
+		"12":
+		{
+			"ID": 12,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Well done!"
+				},
+				{
+					"ID": 2,
+					"Time": 60,
+					"Message": "That was good!"
+				},
+				{
+					"ID": 3,
+					"Time": 90,
+					"Message": "That was a big effort."
+				},
+				{
+					"ID": 4,
+					"Time": 120,
+					"Message": "How was your pacing?"
+				},
+				{
+					"ID": 5,
+					"Time": 140,
+					"Message": "Were you able to lift in the 2nd half?"
+				},
+				{
+					"ID": 6,
+					"Time": 160,
+					"Message": "Or did you start too hard and the power dropped away?"
+				},
+				{
+					"ID": 7,
+					"Time": 180,
+					"Message": "Don't worry. You get another chance!"
+				},
+				{
+					"ID": 8,
+					"Time": 210,
+					"Message": "Easy pedaling for now."
+				},
+				{
+					"ID": 9,
+					"Time": 240,
+					"Message": "Up next is the 6min SEATED maximal effort."
+				},
+				{
+					"ID": 10,
+					"Time": 270,
+					"Message": "But first we have a long recovery period."
+				},
+				{
+					"ID": 11,
+					"Time": 300,
+					"Message": "Have a good drink here."
+				},
+				{
+					"ID": 12,
+					"Time": 330,
+					"Message": "Once you have completed testing, you will be provided with a wealth of information."
+				},
+				{
+					"ID": 13,
+					"Time": 360,
+					"Message": "Your VO2max, Anaerobic capacity, and FTP, will all be accurately assessed."
+				},
+				{
+					"ID": 14,
+					"Time": 390,
+					"Message": "We are saving the best for last."
+				},
+				{
+					"ID": 15,
+					"Time": 410,
+					"Message": "By producing your best effort today, you will receive valid and reliable test data."
+				},
+				{
+					"ID": 16,
+					"Time": 470,
+					"Message": "Continue hydrating here and recover the best you can."
+				},
+				{
+					"ID": 17,
+					"Time": 620,
+					"Message": "Let's start preparing for this 6 min SEATED maximal effort."
+				},
+				{
+					"ID": 18,
+					"Time": 640,
+					"Message": "Like before, you will be presented with a flat 6 min effort."
+				},
+				{
+					"ID": 19,
+					"Time": 660,
+					"Message": "Remember that the trainer will provide resistance."
+				},
+				{
+					"ID": 20,
+					"Time": 680,
+					"Message": "You will need to change gears to produce the desired power."
+				},
+				{
+					"ID": 21,
+					"Time": 720,
+					"Message": "Like all test intervals. You are required to remain SEATED at all times."
+				},
+				{
+					"ID": 22,
+					"Time": 740,
+					"Message": "From your 3 min effort, you should have a good idea of a target power for this effort."
+				},
+				{
+					"ID": 23,
+					"Time": 760,
+					"Message": "This should allow you to start hard, but comfortable."
+				},
+				{
+					"ID": 24,
+					"Time": 800,
+					"Message": "This is a long interval. Be prepared to produce a controlled effort."
+				},
+				{
+					"ID": 25,
+					"Time": 820,
+					"Message": "Then, aim to lift over the middle portion. This should be hard!"
+				},
+				{
+					"ID": 26,
+					"Time": 840,
+					"Message": "And finally, aim to maintain your avg power over the closing minutes, or lift again."
+				},
+				{
+					"ID": 27,
+					"Time": 860,
+					"Message": "Good luck! You've got this!"
+				},
+				{
+					"ID": 28,
+					"Time": 880,
+					"Message": "Ready... Here we go!"
+				},
+				{
+					"ID": 29,
+					"Time": 890,
+					"Message": "In 10 sec!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 900,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"13":
+		{
+			"ID": 13,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Go!"
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "Remember to stay SEATED!"
+				},
+				{
+					"ID": 3,
+					"Time": 50,
+					"Message": "Looking for hard, but comfortable here."
+				},
+				{
+					"ID": 4,
+					"Time": 80,
+					"Message": "Great start!"
+				},
+				{
+					"ID": 5,
+					"Time": 100,
+					"Message": "Settle into a nice rhythm."
+				},
+				{
+					"ID": 6,
+					"Time": 120,
+					"Message": "That's 2 min down!"
+				},
+				{
+					"ID": 7,
+					"Time": 140,
+					"Message": "Focus on controlled breathing."
+				},
+				{
+					"ID": 8,
+					"Time": 160,
+					"Message": "Judge your effort here."
+				},
+				{
+					"ID": 9,
+					"Time": 180,
+					"Message": "That's halfway!"
+				},
+				{
+					"ID": 10,
+					"Time": 200,
+					"Message": "Have a look at your avg power."
+				},
+				{
+					"ID": 11,
+					"Time": 210,
+					"Message": "You can increase this!"
+				},
+				{
+					"ID": 12,
+					"Time": 220,
+					"Message": "This is where things start to get serious."
+				},
+				{
+					"ID": 13,
+					"Time": 240,
+					"Message": "Look at the avg power on the screen."
+				},
+				{
+					"ID": 14,
+					"Time": 250,
+					"Message": "You are not going below this!"
+				},
+				{
+					"ID": 15,
+					"Time": 270,
+					"Message": "Come on! Give me your best!"
+				},
+				{
+					"ID": 16,
+					"Time": 290,
+					"Message": "Remember to stay SEATED!"
+				},
+				{
+					"ID": 17,
+					"Time": 300,
+					"Message": "Into the final minute. Hold this power!"
+				},
+				{
+					"ID": 18,
+					"Time": 330,
+					"Message": "Last 30 sec. Give it everything!!!"
+				},
+				{
+					"ID": 19,
+					"Time": 340,
+					"Message": "There's the line!"
+				},
+				{
+					"ID": 20,
+					"Time": 360,
+					"Message": "Finished!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 360,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 1
+		},
+		"14":
+		{
+			"ID": 14,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "Great work!"
+				},
+				{
+					"ID": 2,
+					"Time": 30,
+					"Message": "How did that feel?"
+				},
+				{
+					"ID": 3,
+					"Time": 60,
+					"Message": "Were you able to produce a maximal effort?"
+				},
+				{
+					"ID": 4,
+					"Time": 100,
+					"Message": "After an effort like that, we need a long period of recovery now."
+				},
+				{
+					"ID": 5,
+					"Time": 120,
+					"Message": "Before commencing Part 4 of the test!"
+				},
+				{
+					"ID": 6,
+					"Time": 220,
+					"Message": "Enjoy a long period of recovery here."
+				},
+				{
+					"ID": 7,
+					"Time": 250,
+					"Message": "This is essential, to ensure we are not carrying any fatigue over to the next interval"
+				},
+				{
+					"ID": 8,
+					"Time": 350,
+					"Message": "Ensure you are remaining hydrated and fueled."
+				},
+				{
+					"ID": 9,
+					"Time": 470,
+					"Message": "Part 4 of the test requires you to complete a 10 min maximal effort."
+				},
+				{
+					"ID": 10,
+					"Time": 500,
+					"Message": "Like before, you will be presented with a flat road for the interval period."
+				},
+				{
+					"ID": 11,
+					"Time": 520,
+					"Message": "Resistance will be provided from your smart trainer."
+				},
+				{
+					"ID": 12,
+					"Time": 540,
+					"Message": "You will need to change gears to provide the resistance you desire to produce the power."
+				},
+				{
+					"ID": 13,
+					"Time": 600,
+					"Message": "You are aiming to produce 10 min of steady, maximal power."
+				},
+				{
+					"ID": 14,
+					"Time": 620,
+					"Message": "Any increase or decrease in power should be gradual. From the maximal effort."
+				},
+				{
+					"ID": 15,
+					"Time": 640,
+					"Message": "If you are sprinting at the end, you have more than likely not gone hard enough earlier."
+				},
+				{
+					"ID": 16,
+					"Time": 670,
+					"Message": "Try to pace your effort."
+				},
+				{
+					"ID": 17,
+					"Time": 700,
+					"Message": "It's ok to get out of the seat and stretch during these recovery intervals."
+				},
+				{
+					"ID": 18,
+					"Time": 730,
+					"Message": "But ALWAYS SEATED for the test intervals!"
+				},
+				{
+					"ID": 19,
+					"Time": 760,
+					"Message": "These recovery intervals are hugely important to your test data."
+				},
+				{
+					"ID": 20,
+					"Time": 790,
+					"Message": "Enjoy these recovery periods. You certainly deserve them"
+				},
+				{
+					"ID": 21,
+					"Time": 890,
+					"Message": "While this is a maximal effort. The opening 1min should feel hard, but in control."
+				},
+				{
+					"ID": 22,
+					"Time": 910,
+					"Message": "Then try to maintain or even lift this effort in the middle portion."
+				},
+				{
+					"ID": 23,
+					"Time": 930,
+					"Message": "And finally, give it everything you have in the closing minute!"
+				},
+				{
+					"ID": 24,
+					"Time": 1000,
+					"Message": "This effort is from a normal rolling speed start."
+				},
+				{
+					"ID": 25,
+					"Time": 1100,
+					"Message": "Start preparing yourself mentally for a maximal effort!"
+				},
+				{
+					"ID": 26,
+					"Time": 1140,
+					"Message": "This is going to be a BIG effort!"
+				},
+				{
+					"ID": 27,
+					"Time": 1160,
+					"Message": "You MUST remain SEATED for this effort."
+				},
+				{
+					"ID": 28,
+					"Time": 1180,
+					"Message": "Ready... Here we go!"
+				},
+				{
+					"ID": 29,
+					"Time": 1190,
+					"Message": "In 10 sec!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.5,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 1200,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		},
+		"15":
+		{
+			"ID": 15,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 0,
+					"Message": "Go!"
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "Great start!"
+				},
+				{
+					"ID": 3,
+					"Time": 40,
+					"Message": "Looking for hard, but comfortable here."
+				},
+				{
+					"ID": 4,
+					"Time": 70,
+					"Message": "Settle into a nice rhythm."
+				},
+				{
+					"ID": 5,
+					"Time": 100,
+					"Message": "Judge your effort here."
+				},
+				{
+					"ID": 6,
+					"Time": 120,
+					"Message": "Have a look at your avg power."
+				},
+				{
+					"ID": 7,
+					"Time": 140,
+					"Message": "Don't go out too hard! Controlled effort here."
+				},
+				{
+					"ID": 8,
+					"Time": 180,
+					"Message": "That's 3 min down!"
+				},
+				{
+					"ID": 9,
+					"Time": 220,
+					"Message": "You are doing great!"
+				},
+				{
+					"ID": 10,
+					"Time": 260,
+					"Message": "This is where things start to get serious."
+				},
+				{
+					"ID": 11,
+					"Time": 280,
+					"Message": "Remember to stay SEATED!"
+				},
+				{
+					"ID": 12,
+					"Time": 300,
+					"Message": "Halfway! Look at the avg power on the screen."
+				},
+				{
+					"ID": 13,
+					"Time": 310,
+					"Message": "You are not going below this!"
+				},
+				{
+					"ID": 14,
+					"Time": 330,
+					"Message": "Keep your cadence up."
+				},
+				{
+					"ID": 15,
+					"Time": 350,
+					"Message": "Come on! Give me your best!"
+				},
+				{
+					"ID": 16,
+					"Time": 380,
+					"Message": "How is your avg power? Rising or falling?"
+				},
+				{
+					"ID": 17,
+					"Time": 400,
+					"Message": "Fight to hold this power."
+				},
+				{
+					"ID": 18,
+					"Time": 440,
+					"Message": "Focus on controlled breathing."
+				},
+				{
+					"ID": 19,
+					"Time": 460,
+					"Message": "Remember to stay SEATED!"
+				},
+				{
+					"ID": 20,
+					"Time": 480,
+					"Message": "Try to lift the power a little now!"
+				},
+				{
+					"ID": 21,
+					"Time": 500,
+					"Message": "Not far to go now. Dig in!"
+				},
+				{
+					"ID": 22,
+					"Time": 520,
+					"Message": "Let's go! Give me some good data here!"
+				},
+				{
+					"ID": 23,
+					"Time": 540,
+					"Message": "Into the final minute. Hold this power!"
+				},
+				{
+					"ID": 24,
+					"Time": 570,
+					"Message": "Last 30 sec. Give it everything!!!"
+				},
+				{
+					"ID": 25,
+					"Time": 590,
+					"Message": "There's the line!"
+				},
+				{
+					"ID": 26,
+					"Time": 600,
+					"Message": "Finished!"
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_FreeRide",
+			"Power": 0,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 600,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": true,
+			"FlatRoad": 1
+		},
+		"16":
+		{
+			"ID": 16,
+			"Pace": 0,
+			"IntervalId": 0,
+			"WorkoutMessage": [
+				{
+					"ID": 1,
+					"Time": 10,
+					"Message": "That was good!"
+				},
+				{
+					"ID": 2,
+					"Time": 20,
+					"Message": "Testing is always hard and unpleasant!"
+				},
+				{
+					"ID": 3,
+					"Time": 30,
+					"Message": "That completes the MyWhoosh - Power Performance Decoder test protocol."
+				},
+				{
+					"ID": 4,
+					"Time": 50,
+					"Message": "You have produced some excellent results."
+				},
+				{
+					"ID": 5,
+					"Time": 60,
+					"Message": "This data will be used to assess your current metabolic profile"
+				},
+				{
+					"ID": 6,
+					"Time": 70,
+					"Message": "And to observe any changes from previous testing."
+				},
+				{
+					"ID": 7,
+					"Time": 90,
+					"Message": "Enjoy an easy spin after all the hard work you just completed."
+				},
+				{
+					"ID": 8,
+					"Time": 110,
+					"Message": "Use the information provided to you from your test report to direct your next training block."
+				},
+				{
+					"ID": 9,
+					"Time": 140,
+					"Message": "What are the demands of the event you are training for?"
+				},
+				{
+					"ID": 10,
+					"Time": 150,
+					"Message": "Do you need to increase your Anaerobic Threshold?"
+				},
+				{
+					"ID": 11,
+					"Time": 160,
+					"Message": "Do you need to increase or decrease your Anaerobic Capacity (VLamax)?"
+				},
+				{
+					"ID": 12,
+					"Time": 170,
+					"Message": "Do you need to increase your Maximum Aerobic Capacity (VO2max)?"
+				},
+				{
+					"ID": 13,
+					"Time": 200,
+					"Message": "What type of training do you need to perform to achieve these training effects?"
+				},
+				{
+					"ID": 14,
+					"Time": 240,
+					"Message": "It is crucial that your weight, height and Date of Birth are entered accurately in MyWhoosh."
+				},
+				{
+					"ID": 15,
+					"Time": 260,
+					"Message": "It is recommended that you record your weight first thing in the morning."
+				},
+				{
+					"ID": 16,
+					"Time": 280,
+					"Message": "Because we are measuring more than just FTP and w/kg, your body composition will affect the results."
+				},
+				{
+					"ID": 17,
+					"Time": 310,
+					"Message": "The more we measure... the less we guess in training."
+				},
+				{
+					"ID": 18,
+					"Time": 330,
+					"Message": "If you feel you need a longer cool down feel free to stay in MyWhoosh and ride a little longer."
+				},
+				{
+					"ID": 19,
+					"Time": 340,
+					"Message": "Good luck with your training and we hope to see you re-testing in 6-8 weeks."
+				}
+			],
+			"Rpm": 0,
+			"StepType": "E_Normal",
+			"Power": 0.44999998807907104,
+			"StartPower": 0,
+			"EndPower": 0,
+			"Time": 355,
+			"IsManualGrade": false,
+			"ManualGradeValue": 0,
+			"ShowAveragePower": false,
+			"FlatRoad": 0
+		}
+	},
+	"WorkoutstepsTMap": [],
+	"WokoutAssociationId": 0,
+	"IF": 0.4682050347328186,
+	"TSS": 33,
+	"KJ": 328.66802978515625,
+	"IsVODAvailable": false,
+	"ScheduledDate": ""
+}
