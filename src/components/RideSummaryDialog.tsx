@@ -1,12 +1,14 @@
-import { Award, Bike, CalendarDays, Gauge, HeartPulse, Mountain, Timer, TrendingUp, Zap } from 'lucide-react';
+import { Award, Bike, CalendarDays, CheckCircle2, ExternalLink, Gauge, HeartPulse, Link2, Loader2, Mountain, Timer, TrendingUp, Upload, Zap } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle } from '@/components/ui/dialog';
 import { Separator } from '@/components/ui/separator';
 import { formatClock, formatDuration } from '@/lib/courses';
+import type { RideSample } from '@/lib/tcx';
 
 export interface RideSummaryData {
   workoutName: string;
+  startedAt: number;
   finishedAt: number;
   durationSec: number;
   distanceKm: number;
@@ -21,6 +23,7 @@ export interface RideSummaryData {
   intensityFactor: number;
   ftp: number;
   planned: { tss: number; intensityFactor: number; kj: number; durationSec: number };
+  samples: RideSample[];
 }
 
 function Tile({
@@ -50,15 +53,29 @@ function Tile({
   );
 }
 
+export type StravaUploadState = {
+  status: 'idle' | 'uploading' | 'done' | 'error';
+  message?: string;
+  activityId?: number | null;
+};
+
 export default function RideSummaryDialog({
   open,
   onOpenChange,
   summary,
+  stravaConnected,
+  stravaUpload,
+  onUploadStrava,
+  onBindStrava,
   onExit
 }: {
   open: boolean;
   onOpenChange: (open: boolean) => void;
   summary: RideSummaryData | null;
+  stravaConnected: boolean;
+  stravaUpload: StravaUploadState;
+  onUploadStrava: () => void;
+  onBindStrava: () => void;
   onExit: () => void;
 }) {
   if (!summary) return null;
@@ -105,6 +122,48 @@ export default function RideSummaryDialog({
           </div>
 
           <Separator />
+
+          <div className="rounded-lg border p-3">
+            <div className="flex items-start justify-between gap-2">
+              <div className="min-w-0">
+                <p className="text-[10px] uppercase tracking-wide text-muted-foreground">Strava</p>
+                <p className="mt-0.5 text-sm font-medium">
+                  {stravaUpload.status === 'done'
+                    ? '已上传到 Strava'
+                    : stravaConnected
+                      ? '绑定完成，可上传本次骑行'
+                      : '未绑定 Strava'}
+                </p>
+                {stravaUpload.status === 'error' && stravaUpload.message && (
+                  <p className="mt-1 break-words text-[11px] text-destructive">{stravaUpload.message}</p>
+                )}
+                {stravaUpload.status === 'done' && stravaUpload.activityId && (
+                  <a
+                    className="mt-1 inline-flex items-center gap-1 text-[11px] text-muted-foreground underline underline-offset-2"
+                    href={`https://www.strava.com/activities/${stravaUpload.activityId}`}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    在 Strava 查看活动 <ExternalLink className="size-3" />
+                  </a>
+                )}
+              </div>
+              {!stravaConnected && (
+                <Button size="sm" variant="outline" className="shrink-0" onClick={onBindStrava}>
+                  <Link2 />绑定 Strava
+                </Button>
+              )}
+              {stravaConnected && stravaUpload.status !== 'done' && (
+                <Button size="sm" className="shrink-0" onClick={onUploadStrava} disabled={stravaUpload.status === 'uploading'}>
+                  {stravaUpload.status === 'uploading' ? <Loader2 className="animate-spin" /> : <Upload />}
+                  {stravaUpload.status === 'uploading' ? '上传中…' : '上传到 Strava'}
+                </Button>
+              )}
+              {stravaConnected && stravaUpload.status === 'done' && (
+                <CheckCircle2 className="size-5 shrink-0 text-emerald-400" />
+              )}
+            </div>
+          </div>
 
           <div className="space-y-1.5 text-xs">
             <div className="flex items-center justify-between">

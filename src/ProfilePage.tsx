@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ArrowRight, Gauge, Scale, ShieldCheck } from 'lucide-react';
+import { ArrowRight, Gauge, Link2, Scale, ShieldCheck } from 'lucide-react';
 import { Alert, AlertDescription } from '@/components/ui/alert';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
@@ -12,17 +12,24 @@ import {
 } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
+import StravaBindDialog from '@/components/StravaBindDialog';
+import type { StravaConnection } from '@/lib/strava';
 
 export default function ProfilePage({
   onSave,
-  onBack
+  onBack,
+  stravaConnected,
+  onStravaConnected
 }: {
   onSave: (weightKg: number, ftp: number) => void;
   onBack: () => void;
+  stravaConnected: boolean;
+  onStravaConnected: (conn: StravaConnection) => void;
 }) {
   const [weight, setWeight] = useState('75');
   const [ftp, setFtp] = useState('200');
   const [error, setError] = useState<string | null>(null);
+  const [stravaOpen, setStravaOpen] = useState(false);
 
   const submit = (event: React.FormEvent) => {
     event.preventDefault();
@@ -108,6 +115,30 @@ export default function ProfilePage({
           </form>
         </CardContent>
       </Card>
+
+      {!stravaConnected && (
+        <Card className="mx-auto w-full max-w-md">
+          <CardHeader className="gap-1 p-4 pb-2 sm:p-6 sm:pb-3">
+            <CardTitle className="flex items-center gap-2 text-base">
+              <Link2 className="size-4 text-muted-foreground" />绑定 Strava
+            </CardTitle>
+            <CardDescription className="text-xs leading-relaxed">
+              绑定后可在训练结算页一键上传骑行记录；和 MyWhoosh 一样使用 Strava OAuth 授权。
+            </CardDescription>
+          </CardHeader>
+          <CardContent className="p-4 pt-0 sm:p-6 sm:pt-0">
+            <Button variant="outline" className="w-full sm:w-auto" onClick={() => setStravaOpen(true)}>
+              <Link2 />绑定 Strava
+            </Button>
+          </CardContent>
+        </Card>
+      )}
+
+      <StravaBindDialog
+        open={stravaOpen}
+        onOpenChange={setStravaOpen}
+        onConnected={onStravaConnected}
+      />
     </main>
   );
 }

@@ -11,6 +11,8 @@ import type { DeviceSnapshot, LogLevel } from './lib/types';
 import { loadRiderProfile, saveRiderProfile } from './lib/profile';
 import type { RiderProfile } from './lib/profile';
 import { stripBase } from './lib/paths';
+import { cleanStravaQuery, completeStravaCallback, isStravaCallback, loadStravaConnection } from './lib/strava';
+import type { StravaConnection } from './lib/strava';
 import './styles.css';
 
 export default function App() {
@@ -25,6 +27,7 @@ export default function App() {
     return p === 'profile' || p === 'courses' || p === 'training' ? p : 'connect';
   });
   const [riderProfile, setRiderProfile] = useState<RiderProfile | null>(() => loadRiderProfile());
+  const [strava, setStrava] = useState<StravaConnection | null>(() => loadStravaConnection());
   const [trainingWorkout, setTrainingWorkout] = useState<{ workout: WorkoutSummary; detail: WorkoutDetail } | null>(null);
   const [trainingAutoStart, setTrainingAutoStart] = useState(false);
   const [devices, setDevices] = useState<DeviceSnapshot[]>([]);
@@ -68,6 +71,27 @@ export default function App() {
     if (!mountedRef.current) return;
     console.debug(`[Mileage:${level}]`, message);
   }, []);
+
+  // Strava redirects back here with ?code=...&state=... (inside the auth popup).
+  useEffect(() => {
+    if (!isStravaCallback()) return;
+    let cancelled = false;
+    void (async () => {
+      try {
+        const conn = await completeStravaCallback();
+        if (conn && !cancelled) setStrava(conn);
+      } catch (e) {
+        pushLog('error', e instanceof Error ? e.message : String(e));
+      } finally {
+        if (!cancelled) {
+          cleanStravaQuery();
+          if (window.opener) window.setTimeout(() => window.close(), 400);
+        }
+      }
+    })();
+    return () => { cancelled = true; };
+  }, [pushLog]);
+
 
   const upsertDevice = (snapshot: DeviceSnapshot) => {
     if (!mountedRef.current) return;
@@ -178,6 +202,8 @@ export default function App() {
           ftp={riderProfile?.ftp ?? 200}
           weightKg={riderProfile?.weightKg ?? 75}
           autoStart={trainingAutoStart}
+          stravaConnected={!!strava}
+          onStravaConnected={setStrava}
           onFtpChange={(ftp) => {
             if (riderProfile) setRiderProfile(saveRiderProfile(riderProfile.weightKg, ftp));
           }}
@@ -200,6 +226,8 @@ export default function App() {
             setPage('courses');
           }}
           onBack={() => setPage('connect')}
+          stravaConnected={!!strava}
+          onStravaConnected={setStrava}
         />
       ) : page === 'courses' ? (
         <CoursesPage

@@ -8,6 +8,8 @@
    - 骑行台为必选项：识别 FTMS、Cycling Power、Tacx FEC、Wahoo 等设备，未连接时“下一步”不可用。
    - 心率带为可选项，可单独扫描连接。
    - 页面只保留“智能骑行台 / 心率带”两个入口，以及连接状态与“下一步”按钮，不再展示设备详情、实时指标和 GATT 列表。
+   - 可选绑定 Strava（OAuth，参照 MyWhoosh）：填写自己的 Strava API Client ID / Secret 后授权，
+     凭证与 token 仅保存在本机；已绑定时该入口不再显示。
 2. **课程页面（第 2 步）**
    - 从 MyWhoosh 本地缓存提取的 **776 节课程 / 15 个分类**，分类顺序与名称沿用 MyWhoosh 的 `WorkoutCategory.json`。
    - 清单包含简介、作者、TSS / IF / kJ、训练时长、TTS 语音提示和功率变化曲线，卡片直接绘制曲线缩略图。
@@ -21,6 +23,7 @@
    - 使用 shadcn/ui 重构：移动端优先布局、底部固定操作条；统计平均/最大功率、累计 kJ、实际 IF、累计/预计里程；支持 FTP 设置、目标功率微调、暂停/继续/结束。
    - ERG 指令按 MyWhoosh 逆向实现：FTMS `05 Lo Hi`、Wahoo `42 Lo Hi`、Tacx FEC 13 字节帧（功率 ×4 + XOR 校验）。
    - 课程结束（或手动结束）后自动弹出训练结算：TSS / IF / 距离 / 时间，平均、标准化（NP）与最大功率，平均/最大心率，平均踏频，kJ 与 kcal，以及计划 vs 实际的时长/TSS/IF/消耗对比。
+   - 结算页可一键把本次骑行上传到 Strava（上传 TCX，含功率/心率/踏频/距离）；未绑定时显示"绑定 Strava"。
    - 不包含排行榜、多人连线等社交功能。
 
 ## 课程数据来源与提取
@@ -113,3 +116,13 @@ GITHUB_REPOSITORY=owner/Mileage npm run build
 
 > 说明：iOS Safari 不支持 Web Bluetooth，只有桌面 Chrome / Edge 或 Android Chrome 能连接设备；
 > 部署到 Pages 后打开页面即可看到相同的连接流程，其余界面可离线浏览。
+
+## Strava 绑定与上传（参照 MyWhoosh）
+
+- 授权：Strava OAuth（authorization code），scope `read,activity:write`，回调地址为当前页面 URL；
+  授权完成后用 `https://www.strava.com/oauth/token` 换取 token，并保存 access/refresh/expires。
+- 刷新：与 MyWhoosh 相同，使用 `oauth/token?client_id=..&grant_type=refresh_token&refresh_token=..&client_secret=..`。
+- 上传：`POST https://www.strava.com/api/v3/uploads/`，multipart 含 `file`（TCX，文件名 `myActivityfile.tcx`）、
+  `data_type=tcx`、`name`、`description`、`trainer=1`、`commute=0`、`activity_type=ride`、`external_id`，
+  随后轮询 `/uploads/{id}` 直到拿到 `activity_id`。
+- 静态站点没有后端，无法隐藏 Client Secret，所以凭证由用户在本机填写（localStorage），仓库中不保存任何密钥。

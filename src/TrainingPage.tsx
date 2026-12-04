@@ -15,7 +15,12 @@ import {
 } from 'lucide-react';
 import PowerChart from '@/components/PowerChart';
 import RideSummaryDialog from '@/components/RideSummaryDialog';
+import StravaBindDialog from '@/components/StravaBindDialog';
 import type { RideSummaryData } from '@/components/RideSummaryDialog';
+import { buildTcx } from './lib/tcx';
+import type { RideSample } from './lib/tcx';
+import { loadStravaConnection, uploadRideToStrava } from './lib/strava';
+import type { StravaConnection } from './lib/strava';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
@@ -60,6 +65,8 @@ export default function TrainingPage({
   ftp,
   weightKg,
   autoStart = false,
+  stravaConnected,
+  onStravaConnected,
   onFtpChange,
   onEnableErg,
   onSetErgPower,
@@ -76,6 +83,8 @@ export default function TrainingPage({
   ftp: number;
   weightKg: number;
   autoStart?: boolean;
+  stravaConnected: boolean;
+  onStravaConnected: (conn: StravaConnection) => void;
   onFtpChange: (ftp: number) => void;
   onEnableErg: () => Promise<void>;
   onSetErgPower: (watts: number) => Promise<void>;
@@ -93,8 +102,11 @@ export default function TrainingPage({
   const [error, setError] = useState<string | null>(null);
   const [summary, setSummary] = useState<RideSummaryData | null>(null);
   const [summaryOpen, setSummaryOpen] = useState(false);
+  const [stravaDialogOpen, setStravaDialogOpen] = useState(false);
+  const [stravaUpload, setStravaUpload] = useState<{ status: 'idle' | 'uploading' | 'done' | 'error'; message?: string; activityId?: number | null }>({ status: 'idle' });
 
   const elapsedRef = useRef(0);
+  const startedAtRef = useRef(Date.now());
   const lastTargetRef = useRef(-1);
   const statsRef = useRef({
     seconds: 0,
@@ -110,7 +122,8 @@ export default function TrainingPage({
     powerSamples: [] as number[],
     sampleSecond: -1,
     samplePowerSum: 0,
-    sampleCount: 0
+    sampleCount: 0,
+    samples: [] as RideSample[]
   });
   const targetPowerRef = useRef(0);
   const setPowerRef = useRef(onSetErgPower);
@@ -186,7 +199,15 @@ export default function TrainingPage({
       const second = Math.floor(stats.seconds);
       if (second !== stats.sampleSecond) {
         if (stats.sampleSecond >= 0) {
-          stats.powerSamples.push(stats.samplePowerSum / Math.max(1, stats.sampleCount));
+          const sampleAvg = stats.samplePowerSum / Math.max(1, stats.sampleCount);
+          stats.powerSamples.push(sampleAvg);
+          stats.samples.push({
+            t: stats.sampleSecond,
+            power: sampleAvg,
+            heartRate: hr,
+            cadence,
+            distanceKm: stats.distanceKm
+          });
         }
         stats.sampleSecond = second;
         stats.samplePowerSum = 0;
@@ -253,7 +274,8 @@ export default function TrainingPage({
       powerSamples: [],
       sampleSecond: -1,
       samplePowerSum: 0,
-      sampleCount: 0
+      sampleCount: 0,
+      samples: []
     };
   };
 
@@ -266,6 +288,7 @@ export default function TrainingPage({
     const durationSec = stats.seconds;
     return {
       workoutName: workout.name,
+      startedAt: startedAtRef.current,
       finishedAt: Date.now(),
       durationSec,
       distanceKm: stats.distanceKm,
@@ -284,7 +307,8 @@ export default function TrainingPage({
         intensityFactor: workout.intensityFactor,
         kj: workout.kj,
         durationSec: totalSec
-      }
+      },
+      samples: stats.samples
     };
   };
 
@@ -294,7 +318,9 @@ export default function TrainingPage({
       await onEnableErg();
       setErgReady(true);
       elapsedRef.current = 0;
+      startedAtRef.current = Date.now();
       resetStats();
+      setStravaUpload({ status: 'idle' });
       lastTargetRef.current = -1;
       setElapsed(0);
       setPhase('running');
@@ -348,6 +374,39 @@ export default function TrainingPage({
       await onDisableErg();
     } catch (e) { onLog('error', String(e)); }
     onExit();
+  };
+
+  const uploadToStrava = async () => {
+    if (!summary) return;
+    const conn = loadStravaConnection();
+    if (!conn) {
+      setStravaUpload({ status: 'error', message: '尚未绑定 Strava。' });
+      return;
+    }
+    setStravaUpload({ status: 'uploading' });
+    try {
+      const tcx = buildTcx({
+        startTime: new Date(summary.startedAt),
+        samples: summary.samples,
+        totalSec: summary.durationSec,
+        distanceKm: summary.distanceKm,
+        calories: Math.round(summary.kj * 0.239),
+        avgHeartRate: summary.avgHeartRate,
+        maxHeartRate: summary.maxHeartRate,
+        name: workout.name
+      });
+      const result = await uploadRideToStrava(conn, tcx, {
+        name: `${workout.name} · Mileage`,
+        description: `Mileage ERG 训练 · TSS ${Math.round(summary.tss)} · IF ${summary.intensityFactor.toFixed(2)}`,
+        externalId: `mileage-${summary.startedAt}`
+      });
+      setStravaUpload({ status: 'done', activityId: result.activityId });
+      onLog('success', `已上传到 Strava：活动 #${result.activityId ?? result.uploadId}`);
+    } catch (e) {
+      const message = e instanceof Error ? e.message : String(e);
+      setStravaUpload({ status: 'error', message });
+      onLog('error', `Strava 上传失败：${message}`);
+    }
   };
 
   const avgPower = statsRef.current.seconds > 0
@@ -564,7 +623,20 @@ export default function TrainingPage({
         open={summaryOpen}
         onOpenChange={setSummaryOpen}
         summary={summary}
+        stravaConnected={stravaConnected}
+        stravaUpload={stravaUpload}
+        onUploadStrava={() => void uploadToStrava()}
+        onBindStrava={() => setStravaDialogOpen(true)}
         onExit={() => { setSummaryOpen(false); void exit(); }}
+      />
+
+      <StravaBindDialog
+        open={stravaDialogOpen}
+        onOpenChange={setStravaDialogOpen}
+        onConnected={(conn) => {
+          onStravaConnected(conn);
+          setStravaUpload({ status: 'idle' });
+        }}
       />
     </main>
   );
