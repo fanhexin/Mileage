@@ -226,8 +226,12 @@ export default function App() {
             setPage('courses');
           }}
           onBack={() => setPage('connect')}
+          initialWeightKg={riderProfile?.weightKg ?? 75}
+          initialFtp={riderProfile?.ftp ?? 200}
+          hasProfile={!!riderProfile}
           stravaConnected={!!strava}
           onStravaConnected={setStrava}
+          onSkipStrava={() => setPage('courses')}
         />
       ) : page === 'courses' ? (
         <CoursesPage
@@ -249,7 +253,7 @@ export default function App() {
           error={error}
           onConnect={(mode) => void connect(mode)}
           onDisconnect={(id) => void disconnectDevice(id)}
-          onNext={() => setPage(riderProfile ? 'courses' : 'profile')}
+          onNext={() => setPage(riderProfile && strava ? 'courses' : 'profile')}
         />
       )}
     </div>

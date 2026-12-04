@@ -18,16 +18,24 @@ import type { StravaConnection } from '@/lib/strava';
 export default function ProfilePage({
   onSave,
   onBack,
+  initialWeightKg,
+  initialFtp,
+  hasProfile,
   stravaConnected,
-  onStravaConnected
+  onStravaConnected,
+  onSkipStrava
 }: {
   onSave: (weightKg: number, ftp: number) => void;
   onBack: () => void;
+  initialWeightKg: number;
+  initialFtp: number;
+  hasProfile: boolean;
   stravaConnected: boolean;
   onStravaConnected: (conn: StravaConnection) => void;
+  onSkipStrava: () => void;
 }) {
-  const [weight, setWeight] = useState('75');
-  const [ftp, setFtp] = useState('200');
+  const [weight, setWeight] = useState(String(initialWeightKg));
+  const [ftp, setFtp] = useState(String(initialFtp));
   const [error, setError] = useState<string | null>(null);
   const [stravaOpen, setStravaOpen] = useState(false);
 
@@ -57,7 +65,9 @@ export default function ProfilePage({
           </div>
           <CardTitle className="text-2xl leading-tight tracking-tight sm:text-3xl">骑行者资料</CardTitle>
           <CardDescription className="text-sm leading-relaxed">
-            首次使用需要设置体重和 FTP。资料会保存在本机，之后进入训练时会自动读取。
+            {hasProfile
+              ? '可以在这里绑定 Strava；体重与 FTP 沿用上次保存的数值，按需调整后继续。'
+              : '首次使用需要设置体重和 FTP。资料会保存在本机，之后进入训练时会自动读取。'}
           </CardDescription>
         </CardHeader>
         <CardContent className="p-4 pt-0 sm:p-6 sm:pt-0">
@@ -111,6 +121,11 @@ export default function ProfilePage({
               <Button type="button" variant="ghost" className="w-full sm:w-auto" onClick={onBack}>
                 返回连接
               </Button>
+              {hasProfile && !stravaConnected && (
+                <Button type="button" variant="link" className="w-full text-xs sm:w-auto" onClick={onSkipStrava}>
+                  暂不绑定 Strava，直接进入课程
+                </Button>
+              )}
             </div>
           </form>
         </CardContent>
