@@ -1,69 +1,53 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import {
-  buildTimeline,
-  formatClock,
-  formatDuration,
-  stepTypeLabel
-} from './lib/courses';
-import type { DeviceSnapshot, LogLevel } from './lib/types';
+  ArrowLeft,
+  Award,
+  CheckCircle2,
+  Gauge,
+  Minus,
+  Pause,
+  Play,
+  Plus,
+  Square,
+  Timer,
+  TrendingUp,
+  Zap
+} from 'lucide-react';
+import PowerChart from '@/components/PowerChart';
+import RideSummaryDialog from '@/components/RideSummaryDialog';
+import type { RideSummaryData } from '@/components/RideSummaryDialog';
+import { Badge } from '@/components/ui/badge';
+import { Button } from '@/components/ui/button';
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
+import { Input } from '@/components/ui/input';
+import { Label } from '@/components/ui/label';
+import { Progress } from '@/components/ui/progress';
+import { Separator } from '@/components/ui/separator';
+import { buildTimeline, formatClock, formatDuration, stepTypeLabel } from './lib/courses';
+import { estimateSpeedKmh, estimateWorkoutDistanceKm, normalizedPower, trainingStressScore } from './lib/physics';
 import type { WorkoutDetail, WorkoutSummary } from './lib/courses';
-import './styles.css';
+import type { DeviceSnapshot, LogLevel } from './lib/types';
 
 type Phase = 'idle' | 'running' | 'paused' | 'finished';
 
-const FTP_STORAGE_KEY = 'mileage:ftp:v1';
-
-function readFtp(): number {
-  const value = Number(localStorage.getItem(FTP_STORAGE_KEY));
-  return Number.isFinite(value) && value >= 50 && value <= 600 ? Math.round(value) : 250;
-}
-
-function WorkoutGraph({
-  curve,
-  elapsed,
-  totalSec,
-  targetPct
-}: {
-  curve: [number, number][];
-  elapsed: number;
-  totalSec: number;
-  targetPct: number;
-}) {
-  if (curve.length < 2) return <div className="card muted">暂无功率曲线</div>;
-  const width = 640;
-  const height = 150;
-  const maxTime = Math.max(1, curve[curve.length - 1][0], totalSec);
-  const maxPower = Math.max(150, ...curve.map((p) => p[1]));
-  const x = (t: number) => (Math.min(t, maxTime) / maxTime) * width;
-  const y = (p: number) => height - (Math.min(p, maxPower) / maxPower) * (height - 10) - 5;
-  const line = curve.map(([t, p], i) => `${i ? 'L' : 'M'}${x(t).toFixed(1)},${y(p).toFixed(1)}`).join(' ');
-  const area = `${line} L${width},${height} L0,${height} Z`;
-  const cx = x(elapsed);
-  const cy = y(targetPct);
-  return (
-    <svg className="training-graph" viewBox={`0 0 ${width} ${height}`} preserveAspectRatio="none" aria-label="课程功率曲线">
-      <defs>
-        <linearGradient id="graphFill" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0%" stopColor="#22d3ee" stopOpacity="0.35" />
-          <stop offset="100%" stopColor="#22d3ee" stopOpacity="0.02" />
-        </linearGradient>
-      </defs>
-      <path d={area} fill="url(#graphFill)" />
-      <path d={line} fill="none" stroke="#22d3ee" strokeWidth="2" strokeLinejoin="round" />
-      <rect x="0" y="0" width={cx} height={height} fill="#22d3ee" opacity="0.07" />
-      <line x1={cx} y1="0" x2={cx} y2={height} stroke="#fbbf24" strokeWidth="1.5" strokeDasharray="4 3" />
-      <circle cx={cx} cy={cy} r="5" fill="#fbbf24" stroke="#0b1220" strokeWidth="2" />
-    </svg>
-  );
-}
-
 function Stat({ label, value, unit }: { label: string; value: string | number; unit?: string }) {
   return (
-    <div className="training-stat">
-      <span>{label}</span>
-      <strong>{value}<small>{unit}</small></strong>
+    <div className="rounded-lg border bg-card p-2.5">
+      <p className="text-[10px] uppercase tracking-wide text-muted-foreground">{label}</p>
+      <p className="mt-0.5 text-lg leading-tight font-semibold tabular-nums">
+        {value}
+        {unit && <span className="ml-1 text-[10px] font-normal text-muted-foreground">{unit}</span>}
+      </p>
     </div>
   );
+}
+
+/** Route into a shadcn `Badge` variant based on the zone colour. */
+function zoneBadgeClass(pct: number) {
+  if (pct >= 106) return 'border-red-500/40 bg-red-500/15 text-red-300';
+  if (pct >= 91) return 'border-orange-500/40 bg-orange-500/15 text-orange-300';
+  if (pct >= 76) return 'border-yellow-500/40 bg-yellow-500/15 text-yellow-300';
+  return 'border-emerald-500/40 bg-emerald-500/15 text-emerald-300';
 }
 
 export default function TrainingPage({
@@ -73,6 +57,10 @@ export default function TrainingPage({
   heartRateDevice,
   cadenceDevice,
   speedDevice,
+  ftp,
+  weightKg,
+  autoStart = false,
+  onFtpChange,
   onEnableErg,
   onSetErgPower,
   onDisableErg,
@@ -85,6 +73,10 @@ export default function TrainingPage({
   heartRateDevice?: DeviceSnapshot | null;
   cadenceDevice?: DeviceSnapshot | null;
   speedDevice?: DeviceSnapshot | null;
+  ftp: number;
+  weightKg: number;
+  autoStart?: boolean;
+  onFtpChange: (ftp: number) => void;
   onEnableErg: () => Promise<void>;
   onSetErgPower: (watts: number) => Promise<void>;
   onDisableErg: () => Promise<void>;
@@ -96,27 +88,44 @@ export default function TrainingPage({
 
   const [phase, setPhase] = useState<Phase>('idle');
   const [elapsed, setElapsed] = useState(0);
-  const [ftp, setFtp] = useState(readFtp);
   const [powerOffset, setPowerOffset] = useState(0);
   const [ergReady, setErgReady] = useState(false);
-  const [voiceEnabled, setVoiceEnabled] = useState(true);
-  const [announcement, setAnnouncement] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
+  const [summary, setSummary] = useState<RideSummaryData | null>(null);
+  const [summaryOpen, setSummaryOpen] = useState(false);
 
   const elapsedRef = useRef(0);
   const lastTargetRef = useRef(-1);
-  const spokenRef = useRef(new Set<string>());
-  const announcementTimerRef = useRef<number | null>(null);
-  const statsRef = useRef({ seconds: 0, powerSum: 0, kj: 0, max: 0 });
+  const statsRef = useRef({
+    seconds: 0,
+    powerSum: 0,
+    kj: 0,
+    max: 0,
+    distanceKm: 0,
+    heartRateSum: 0,
+    heartRateSeconds: 0,
+    heartRateMax: 0,
+    cadenceSum: 0,
+    cadenceSeconds: 0,
+    powerSamples: [] as number[],
+    sampleSecond: -1,
+    samplePowerSum: 0,
+    sampleCount: 0
+  });
+  const targetPowerRef = useRef(0);
   const setPowerRef = useRef(onSetErgPower);
   setPowerRef.current = onSetErgPower;
 
   const actualPower = trainer?.metrics.power ?? null;
   const heartRate = heartRateDevice?.metrics.heartRate ?? trainer?.metrics.heartRate ?? null;
   const cadence = trainer?.metrics.cadence ?? cadenceDevice?.metrics.cadence ?? null;
-  const speed = trainer?.metrics.speed ?? speedDevice?.metrics.speed ?? null;
+  const measuredSpeed = trainer?.metrics.speed ?? speedDevice?.metrics.speed ?? null;
   const actualPowerRef = useRef(actualPower);
   actualPowerRef.current = actualPower;
+  const heartRateRef = useRef(heartRate);
+  heartRateRef.current = heartRate;
+  const cadenceRef = useRef(cadence);
+  cadenceRef.current = cadence;
 
   const currentStep = useMemo(
     () => timeline.find((s) => elapsed < s.endSec) ?? timeline[timeline.length - 1] ?? null,
@@ -132,7 +141,15 @@ export default function TrainingPage({
     const fraction = currentStep.startPower + (currentStep.endPower - currentStep.startPower) * ratio;
     targetWatts = Math.max(0, Math.round(fraction * ftp) + powerOffset);
   }
+  targetPowerRef.current = targetWatts;
+
+  const estimatedSpeed = phase === 'running' ? estimateSpeedKmh(actualPower ?? targetWatts, weightKg) : 0;
+  const speed = measuredSpeed ?? estimatedSpeed;
   const targetPct = ftp > 0 ? (targetWatts / ftp) * 100 : 0;
+  const plannedDistanceKm = useMemo(
+    () => estimateWorkoutDistanceKm(workout.powerCurve, ftp, weightKg),
+    [workout.powerCurve, ftp, weightKg]
+  );
   const stepRemaining = currentStep ? Math.max(0, currentStep.endSec - elapsed) : 0;
   const overallProgress = totalSec > 0 ? Math.min(100, (elapsed / totalSec) * 100) : 0;
 
@@ -147,22 +164,52 @@ export default function TrainingPage({
       elapsedRef.current += dt;
       setElapsed(elapsedRef.current);
 
-      const p = actualPowerRef.current ?? 0;
+      const power = actualPowerRef.current ?? 0;
       const stats = statsRef.current;
       stats.seconds += dt;
-      stats.powerSum += p * dt;
-      stats.kj += (p * dt) / 1000;
-      stats.max = Math.max(stats.max, p);
+      stats.powerSum += power * dt;
+      stats.kj += (power * dt) / 1000;
+      stats.max = Math.max(stats.max, power);
+
+      const hr = heartRateRef.current;
+      if (hr !== null) {
+        stats.heartRateSum += hr * dt;
+        stats.heartRateSeconds += dt;
+        stats.heartRateMax = Math.max(stats.heartRateMax, hr);
+      }
+      const cadence = cadenceRef.current;
+      if (cadence !== null) {
+        stats.cadenceSum += cadence * dt;
+        stats.cadenceSeconds += dt;
+      }
+
+      const second = Math.floor(stats.seconds);
+      if (second !== stats.sampleSecond) {
+        if (stats.sampleSecond >= 0) {
+          stats.powerSamples.push(stats.samplePowerSum / Math.max(1, stats.sampleCount));
+        }
+        stats.sampleSecond = second;
+        stats.samplePowerSum = 0;
+        stats.sampleCount = 0;
+      }
+      stats.samplePowerSum += power;
+      stats.sampleCount += 1;
+
+      const instantSpeed = measuredSpeed ?? estimateSpeedKmh(power || targetPowerRef.current, weightKg);
+      stats.distanceKm += (instantSpeed / 3.6) * dt / 1000;
     }, 100);
     return () => window.clearInterval(timer);
-  }, [phase]);
+  }, [phase, measuredSpeed, weightKg]);
 
   // Finish when the workout timeline is completed.
   useEffect(() => {
     if (phase !== 'running' || !totalSec || elapsed < totalSec) return;
     setPhase('finished');
     void setPowerRef.current(0).catch((e) => onLog('error', String(e)));
+    setSummary(buildSummary());
+    setSummaryOpen(true);
     onLog('success', `课程完成：${workout.name}`);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [elapsed, totalSec, phase, workout.name, onLog]);
 
   // ERG target writes whenever the target changes.
@@ -173,7 +220,12 @@ export default function TrainingPage({
     let cancelled = false;
     void setPowerRef.current(watts)
       .then(() => { if (!cancelled) lastTargetRef.current = watts; })
-      .catch((e) => { if (!cancelled) { setError(String(e)); onLog('error', String(e)); } });
+      .catch((e) => {
+        if (!cancelled) {
+          setError(String(e));
+          onLog('error', String(e));
+        }
+      });
     return () => { cancelled = true; };
   }, [phase, ergReady, targetWatts, onLog]);
 
@@ -186,35 +238,55 @@ export default function TrainingPage({
     return () => window.clearInterval(timer);
   }, [phase, ergReady, targetWatts]);
 
-  // TTS / on-screen coaching prompts.
-  useEffect(() => {
-    if (phase !== 'running') return;
-    for (const step of timeline) {
-      step.messages.forEach((msg, i) => {
-        const key = `${step.index}-${i}`;
-        if (msg.atSec > elapsed || spokenRef.current.has(key)) return;
-        spokenRef.current.add(key);
-        setAnnouncement(msg.text);
-        if (voiceEnabled && 'speechSynthesis' in window) {
-          const utterance = new SpeechSynthesisUtterance(msg.text);
-          utterance.lang = 'en-US';
-          utterance.rate = 1.05;
-          window.speechSynthesis.speak(utterance);
-        }
-        if (announcementTimerRef.current) window.clearTimeout(announcementTimerRef.current);
-        announcementTimerRef.current = window.setTimeout(() => setAnnouncement(null), 7000);
-      });
-    }
-  }, [elapsed, phase, timeline, voiceEnabled]);
+  const resetStats = () => {
+    statsRef.current = {
+      seconds: 0,
+      powerSum: 0,
+      kj: 0,
+      max: 0,
+      distanceKm: 0,
+      heartRateSum: 0,
+      heartRateSeconds: 0,
+      heartRateMax: 0,
+      cadenceSum: 0,
+      cadenceSeconds: 0,
+      powerSamples: [],
+      sampleSecond: -1,
+      samplePowerSum: 0,
+      sampleCount: 0
+    };
+  };
 
-  useEffect(() => {
-    localStorage.setItem(FTP_STORAGE_KEY, String(ftp));
-  }, [ftp]);
-
-  useEffect(() => () => {
-    if (announcementTimerRef.current) window.clearTimeout(announcementTimerRef.current);
-    if ('speechSynthesis' in window) window.speechSynthesis.cancel();
-  }, []);
+  const buildSummary = (): RideSummaryData => {
+    const stats = statsRef.current;
+    // Flush the partially sampled second before computing normalized power.
+    const samples = [...stats.powerSamples];
+    if (stats.sampleCount > 0) samples.push(stats.samplePowerSum / stats.sampleCount);
+    const np = normalizedPower(samples);
+    const durationSec = stats.seconds;
+    return {
+      workoutName: workout.name,
+      finishedAt: Date.now(),
+      durationSec,
+      distanceKm: stats.distanceKm,
+      avgPower: durationSec > 0 ? Math.round(stats.powerSum / durationSec) : 0,
+      normalizedPower: np,
+      maxPower: Math.round(stats.max),
+      avgHeartRate: stats.heartRateSeconds > 2 ? Math.round(stats.heartRateSum / stats.heartRateSeconds) : null,
+      maxHeartRate: stats.heartRateMax > 0 ? Math.round(stats.heartRateMax) : null,
+      avgCadence: stats.cadenceSeconds > 2 ? Math.round(stats.cadenceSum / stats.cadenceSeconds) : null,
+      kj: stats.kj,
+      tss: trainingStressScore(np, durationSec, ftp),
+      intensityFactor: ftp > 0 ? np / ftp : 0,
+      ftp,
+      planned: {
+        tss: workout.tss,
+        intensityFactor: workout.intensityFactor,
+        kj: workout.kj,
+        durationSec: totalSec
+      }
+    };
+  };
 
   const start = async () => {
     setError(null);
@@ -222,8 +294,7 @@ export default function TrainingPage({
       await onEnableErg();
       setErgReady(true);
       elapsedRef.current = 0;
-      statsRef.current = { seconds: 0, powerSum: 0, kj: 0, max: 0 };
-      spokenRef.current.clear();
+      resetStats();
       lastTargetRef.current = -1;
       setElapsed(0);
       setPhase('running');
@@ -234,6 +305,16 @@ export default function TrainingPage({
       onLog('error', message);
     }
   };
+  const startRef = useRef(start);
+  startRef.current = start;
+
+  // Deep-link / “开始训练” entry starts the session automatically.
+  const autoStartedRef = useRef(false);
+  useEffect(() => {
+    if (!autoStart || autoStartedRef.current) return;
+    autoStartedRef.current = true;
+    void startRef.current();
+  }, [autoStart]);
 
   const pause = async () => {
     setPhase('paused');
@@ -248,129 +329,243 @@ export default function TrainingPage({
     setPhase('running');
   };
 
-  const finish = async () => {
+  const finish = async (showSummary = true) => {
     setPhase('finished');
     try {
       await setPowerRef.current(0);
       await onDisableErg();
     } catch (e) { onLog('error', String(e)); }
+    if (showSummary && elapsedRef.current >= 10) {
+      setSummary(buildSummary());
+      setSummaryOpen(true);
+    }
   };
 
   const exit = async () => {
-    await finish();
+    setPhase('finished');
+    try {
+      await setPowerRef.current(0);
+      await onDisableErg();
+    } catch (e) { onLog('error', String(e)); }
     onExit();
   };
 
   const avgPower = statsRef.current.seconds > 0
     ? Math.round(statsRef.current.powerSum / statsRef.current.seconds)
     : 0;
+  const phaseLabel = { idle: '准备开始', running: '训练中', paused: '已暂停', finished: '已完成' }[phase];
+  const phaseVariant = phase === 'running' ? 'default' : phase === 'paused' ? 'secondary' : 'outline';
 
   return (
-    <div className="training-page">
-      <div className="training-head">
-        <div>
-          <button className="link-button" onClick={() => void exit()} type="button">← 退出训练</button>
-          <h1>{workout.name}</h1>
-          <p className="muted">
-            {trainer?.name ?? '未连接骑行台'} · ERG {ergReady ? '已启用' : '待启用'} · {formatDuration(totalSec)}
-          </p>
+    <main className="mx-auto flex w-full max-w-4xl flex-col gap-3 px-3 py-4 pb-28 sm:gap-4 sm:px-6 sm:py-6">
+      <div className="flex items-start justify-between gap-3">
+        <div className="min-w-0">
+          <Button size="sm" variant="ghost" className="-ml-2 h-7" onClick={() => void exit()}>
+            <ArrowLeft />退出训练
+          </Button>
+          <h1 className="mt-1 truncate text-xl font-semibold tracking-tight sm:text-2xl">{workout.name}</h1>
+          <div className="mt-1 flex flex-wrap items-center gap-1.5 text-xs text-muted-foreground">
+            <Badge variant={phaseVariant as 'default'}>{phaseLabel}</Badge>
+            <span>{formatDuration(totalSec)}</span>
+            <span>· TSS {workout.tss}</span>
+            <span>· IF {workout.intensityFactor.toFixed(2)}</span>
+          </div>
         </div>
-        <div className={`training-phase phase-${phase}`}>
-          {phase === 'idle' && '准备开始'}
-          {phase === 'running' && '训练中'}
-          {phase === 'paused' && '已暂停'}
-          {phase === 'finished' && '已完成'}
+        <Badge variant="outline" className="shrink-0 gap-1">
+          <Zap className="size-3" />
+          {ergReady ? 'ERG 已启用' : 'ERG 待启用'}
+        </Badge>
+      </div>
+
+      {(error || !trainer) && (
+        <div className="rounded-lg border border-destructive/40 bg-destructive/10 px-3 py-2 text-xs text-destructive">
+          {error ?? '未检测到已连接的骑行台，ERG 控制不可用。'}
+        </div>
+      )}
+
+      <Card>
+        <CardContent className="grid grid-cols-2 gap-3 pt-4">
+          <div>
+            <p className="text-[10px] uppercase tracking-wide text-muted-foreground">实际功率</p>
+            <p className="text-4xl leading-none font-semibold tabular-nums sm:text-5xl">
+              {actualPower ?? '—'}
+              <span className="ml-1 text-xs font-normal text-muted-foreground">W</span>
+            </p>
+            <p className="mt-1 text-[11px] text-muted-foreground">
+              踏频 {cadence ?? '—'} rpm · 心率 {heartRate ?? '—'} bpm
+            </p>
+          </div>
+          <div className="text-right">
+            <p className="text-[10px] uppercase tracking-wide text-muted-foreground">目标功率</p>
+            <p className="text-4xl leading-none font-semibold tabular-nums text-primary sm:text-5xl">
+              {targetWatts}
+              <span className="ml-1 text-xs font-normal text-muted-foreground">W</span>
+            </p>
+            <div className="mt-1 flex items-center justify-end gap-1.5">
+              <Badge variant="outline" className={zoneBadgeClass(targetPct)}>{targetPct.toFixed(0)}% FTP</Badge>
+              <span className="text-[11px] text-muted-foreground">{currentStep ? stepTypeLabel(currentStep.stepType) : '—'}</span>
+            </div>
+          </div>
+        </CardContent>
+        <CardContent className="space-y-2 pb-4">
+          <div className="flex items-center justify-center gap-2">
+            <Button size="sm" variant="outline" onClick={() => setPowerOffset((v) => v - 5)}>
+              <Minus />5 W
+            </Button>
+            <span className="min-w-16 text-center text-xs tabular-nums text-muted-foreground">
+              {powerOffset >= 0 ? '+' : ''}{powerOffset} W
+            </span>
+            <Button size="sm" variant="outline" onClick={() => setPowerOffset((v) => v + 5)}>
+              <Plus />5 W
+            </Button>
+          </div>
+          <div className="flex flex-wrap justify-center gap-x-4 gap-y-1 text-[11px] text-muted-foreground">
+            <span>速度 {speed === null ? '—' : speed.toFixed(1)} km/h</span>
+            <span>已用 {formatClock(elapsed)}</span>
+            <span>剩余 {formatClock(totalSec - elapsed)}</span>
+            <span>本阶段 {formatClock(stepRemaining)}</span>
+          </div>
+        </CardContent>
+      </Card>
+
+      <Card>
+        <CardHeader className="pb-2">
+          <div className="flex items-center justify-between">
+            <CardTitle className="text-sm">课程进度</CardTitle>
+            <span className="text-xs tabular-nums text-muted-foreground">
+              {formatClock(elapsed)} / {formatClock(totalSec)} · {overallProgress.toFixed(0)}%
+            </span>
+          </div>
+        </CardHeader>
+        <CardContent className="space-y-3">
+          <Progress value={overallProgress} className="h-1.5" />
+          <PowerChart
+            points={workout.powerCurve}
+            height={150}
+            elapsed={elapsed}
+            totalSec={totalSec}
+            targetPct={targetPct}
+          />
+          <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] text-muted-foreground">
+            <span>
+              当前 #{currentStep ? currentStep.index + 1 : 0} {currentStep ? stepTypeLabel(currentStep.stepType) : '—'}
+            </span>
+            <span>
+              下一阶段 {nextStep ? `${stepTypeLabel(nextStep.stepType)} · ${Math.round(nextStep.durationSec / 60)} 分钟` : '完成'}
+            </span>
+          </div>
+        </CardContent>
+      </Card>
+
+      <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
+        <Stat label="平均功率" value={avgPower} unit="W" />
+        <Stat label="最大功率" value={statsRef.current.max} unit="W" />
+        <Stat label="累计能量" value={statsRef.current.kj.toFixed(0)} unit="kJ" />
+        <Stat label="实际 IF" value={ftp ? (avgPower / ftp).toFixed(2) : '—'} />
+        <Stat label="累计里程" value={statsRef.current.distanceKm.toFixed(2)} unit="km" />
+        <Stat label="预计里程" value={plannedDistanceKm.toFixed(1)} unit="km" />
+        <Stat label="计划 TSS" value={workout.tss} />
+        <Stat label="计划消耗" value={workout.kj.toFixed(0)} unit="kJ" />
+      </div>
+
+      <Card>
+        <CardHeader className="pb-3">
+          <CardTitle className="flex items-center gap-2 text-sm">
+            <Gauge className="size-4 text-muted-foreground" />训练设置
+          </CardTitle>
+          <CardDescription className="text-xs">
+            速度按体重 {weightKg} kg 估算（无速度传感器时）；目标功率 = FTP × 课程强度。
+          </CardDescription>
+        </CardHeader>
+        <CardContent className="flex items-end justify-between gap-3">
+          <div className="space-y-1.5">
+            <Label htmlFor="ftp-input" className="text-xs text-muted-foreground">FTP</Label>
+            <div className="flex items-center gap-1.5">
+              <Button
+                size="icon-sm"
+                variant="outline"
+                onClick={() => onFtpChange(Math.max(50, ftp - 10))}
+                disabled={phase === 'running'}
+                aria-label="FTP 减少 10 W"
+              >
+                <Minus />
+              </Button>
+              <Input
+                id="ftp-input"
+                type="number"
+                inputMode="numeric"
+                min={50}
+                max={600}
+                step={5}
+                value={ftp}
+                onChange={(e) => onFtpChange(Math.max(50, Math.min(600, Number(e.target.value) || ftp)))}
+                disabled={phase === 'running'}
+                className="h-8 w-20 text-center tabular-nums"
+              />
+              <Button
+                size="icon-sm"
+                variant="outline"
+                onClick={() => onFtpChange(Math.min(600, ftp + 10))}
+                disabled={phase === 'running'}
+                aria-label="FTP 增加 10 W"
+              >
+                <Plus />
+              </Button>
+              <span className="text-xs text-muted-foreground">W</span>
+            </div>
+          </div>
+          <div className="text-right text-[11px] text-muted-foreground">
+            <p className="flex items-center justify-end gap-1"><TrendingUp className="size-3" />{workout.stepCount} 阶段</p>
+            <p className="mt-0.5 flex items-center justify-end gap-1"><Timer className="size-3" />{formatDuration(totalSec)}</p>
+          </div>
+        </CardContent>
+      </Card>
+
+      <Separator className="sm:hidden" />
+
+      {/* Sticky primary actions, mobile-first */}
+      <div className="fixed inset-x-0 bottom-0 z-30 border-t bg-background/95 px-3 py-2.5 backdrop-blur sm:static sm:border-0 sm:bg-transparent sm:p-0 sm:backdrop-blur-none">
+        <div className="mx-auto flex w-full max-w-4xl gap-2 sm:justify-end">
+          {phase === 'idle' && (
+            <Button className="h-10 flex-1 sm:min-w-32 sm:flex-none" onClick={() => void start()}>
+              <Play />开始训练
+            </Button>
+          )}
+          {phase === 'running' && (
+            <Button className="h-10 flex-1 sm:min-w-32 sm:flex-none" variant="secondary" onClick={() => void pause()}>
+              <Pause />暂停
+            </Button>
+          )}
+          {phase === 'paused' && (
+            <Button className="h-10 flex-1 sm:min-w-32 sm:flex-none" onClick={resume}>
+              <Play />继续
+            </Button>
+          )}
+          {phase === 'finished' ? (
+            <>
+              {summary && (
+                <Button className="h-10 flex-1 sm:min-w-32 sm:flex-none" variant="outline" onClick={() => setSummaryOpen(true)}>
+                  <Award />训练结算
+                </Button>
+              )}
+              <Button className="h-10 flex-1 sm:min-w-32 sm:flex-none" onClick={() => void exit()}>
+                <CheckCircle2 />返回课程列表
+              </Button>
+            </>
+          ) : (
+            <Button className="h-10 sm:min-w-28" variant="outline" onClick={() => void finish()}>
+              <Square />结束
+            </Button>
+          )}
         </div>
       </div>
 
-      {error && <div className="alert" role="alert">{error}</div>}
-      {!trainer && <div className="alert" role="alert">未检测到已连接的骑行台，ERG 控制不可用。</div>}
-
-      <section className="card training-hero">
-        <div className="power-gauge" style={{ '--gauge': `${Math.min(120, actualPower && targetWatts ? (actualPower / targetWatts) * 100 : 0)}%` } as React.CSSProperties}>
-          <div>
-            <strong>{actualPower ?? '—'}</strong>
-            <span>实际功率 W</span>
-          </div>
-        </div>
-        <div className="power-target">
-          <span className="eyebrow">当前目标</span>
-          <strong>{phase === 'running' ? targetWatts : 0}<small> W</small></strong>
-          <p>{targetPct.toFixed(0)}% FTP · {currentStep ? stepTypeLabel(currentStep.stepType) : '—'}</p>
-          <div className="target-adjust">
-            <button className="btn tiny" onClick={() => setPowerOffset((v) => v - 5)} type="button">−5 W</button>
-            <span>{powerOffset >= 0 ? '+' : ''}{powerOffset} W</span>
-            <button className="btn tiny" onClick={() => setPowerOffset((v) => v + 5)} type="button">+5 W</button>
-          </div>
-        </div>
-        <div className="training-metrics">
-          <Stat label="心率" value={heartRate ?? '—'} unit="bpm" />
-          <Stat label="踏频" value={cadence ?? '—'} unit="rpm" />
-          <Stat label="速度" value={speed === null ? '—' : speed.toFixed(1)} unit="km/h" />
-          <Stat label="已用时间" value={formatClock(elapsed)} />
-          <Stat label="剩余时间" value={formatClock(totalSec - elapsed)} />
-          <Stat label="本阶段剩余" value={formatClock(stepRemaining)} />
-        </div>
-      </section>
-
-      <section className="card">
-        <div className="training-progress-head">
-          <span>课程进度：{formatClock(elapsed)} / {formatClock(totalSec)}</span>
-          <strong>{overallProgress.toFixed(1)}%</strong>
-        </div>
-        <div className="progress-track"><div style={{ width: `${overallProgress}%` }} /></div>
-        <WorkoutGraph curve={workout.powerCurve} elapsed={elapsed} totalSec={totalSec} targetPct={targetPct} />
-        <div className="graph-legend">
-          <span>当前阶段 {currentStep ? `#${currentStep.index + 1} ${stepTypeLabel(currentStep.stepType)}` : '—'}</span>
-          <span>下一阶段 {nextStep ? `#${nextStep.index + 1} ${stepTypeLabel(nextStep.stepType)} · ${Math.round(nextStep.durationSec / 60)} 分钟` : '完成'}</span>
-        </div>
-      </section>
-
-      {announcement && <div className="tts-banner">🔊 {announcement}</div>}
-
-      <section className="card training-controls">
-        <div className="ftp-setting">
-          <label htmlFor="ftp-input">FTP（用于计算课程目标功率）</label>
-          <div>
-            <input
-              id="ftp-input"
-              type="number"
-              min={50}
-              max={600}
-              step={5}
-              value={ftp}
-              onChange={(e) => setFtp(Math.max(50, Math.min(600, Number(e.target.value) || 250)))}
-              disabled={phase === 'running'}
-            />
-            <span>W</span>
-          </div>
-        </div>
-        <label className="voice-toggle">
-          <input type="checkbox" checked={voiceEnabled} onChange={(e) => setVoiceEnabled(e.target.checked)} />
-          语音提示
-        </label>
-        <div className="training-buttons">
-          {phase === 'idle' && <button className="btn primary" onClick={() => void start()} type="button">开始训练</button>}
-          {phase === 'running' && <button className="btn" onClick={() => void pause()} type="button">暂停</button>}
-          {phase === 'paused' && <button className="btn primary" onClick={resume} type="button">继续</button>}
-          {phase !== 'finished' && <button className="btn ghost" onClick={() => void finish()} type="button">结束训练</button>}
-          {phase === 'finished' && <button className="btn primary" onClick={() => void exit()} type="button">返回课程列表</button>}
-        </div>
-      </section>
-
-      <section className="card">
-        <div className="card-heading compact">
-          <div><span className="eyebrow">本次训练</span><h2>训练统计</h2></div>
-        </div>
-        <div className="training-stats-grid">
-          <Stat label="平均功率" value={avgPower} unit="W" />
-          <Stat label="最大功率" value={statsRef.current.max} unit="W" />
-          <Stat label="累计能量" value={statsRef.current.kj.toFixed(0)} unit="kJ" />
-          <Stat label="实际 IF" value={ftp ? (avgPower / ftp).toFixed(2) : '—'} />
-          <Stat label="计划 TSS" value={workout.tss} />
-          <Stat label="计划消耗" value={workout.kj.toFixed(0)} unit="kJ" />
-        </div>
-      </section>
-    </div>
+      <RideSummaryDialog
+        open={summaryOpen}
+        onOpenChange={setSummaryOpen}
+        summary={summary}
+        onExit={() => { setSummaryOpen(false); void exit(); }}
+      />
+    </main>
   );
 }

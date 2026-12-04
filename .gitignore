@@ -3,6 +3,7 @@ dist/
 *.tsbuildinfo
 .DS_Store
 .vite/
+.playwright-cli/
 
 # Third-party reverse-engineering tools / downloaded captures
 re/tools/*.exe

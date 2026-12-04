@@ -10,6 +10,8 @@
     "module": "ESNext",
     "skipLibCheck": true,
     "moduleResolution": "bundler",
+    "baseUrl": ".",
+    "paths": { "@/*": ["./src/*"] },
     "allowImportingTsExtensions": true,
     "resolveJsonModule": true,
     "isolatedModules": true,
@@ -23,7 +25,8 @@
     "types": [
       "vite/client",
       "vite-plugin-pwa/client",
-      "web-bluetooth"
+      "web-bluetooth",
+      "node"
     ]
   },
   "include": [

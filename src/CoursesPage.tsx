@@ -1,5 +1,52 @@
 import { useEffect, useMemo, useState } from 'react';
 import {
+  ArrowDown,
+  ArrowLeft,
+  ArrowUp,
+  ChevronDown,
+  LayoutGrid,
+  Loader2,
+  Menu,
+  Minus,
+  Plus,
+  Search,
+  Star,
+  X
+} from 'lucide-react';
+import PowerChart from '@/components/PowerChart';
+import { Badge } from '@/components/ui/badge';
+import { Button } from '@/components/ui/button';
+import {
+  Card,
+  CardContent,
+  CardHeader,
+  CardTitle
+} from '@/components/ui/card';
+import {
+  Dialog,
+  DialogContent,
+  DialogDescription,
+  DialogFooter,
+  DialogHeader,
+  DialogTitle
+} from '@/components/ui/dialog';
+import { Input } from '@/components/ui/input';
+import {
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue
+} from '@/components/ui/select';
+import {
+  Sheet,
+  SheetContent,
+  SheetDescription,
+  SheetHeader,
+  SheetTitle,
+  SheetTrigger
+} from '@/components/ui/sheet';
+import {
   formatDuration,
   loadCourseManifest,
   loadFavorites,
@@ -24,40 +71,21 @@ const SORT_OPTIONS: { value: SortKey; label: string }[] = [
   { value: 'author', label: '教练' }
 ];
 
-function Sparkline({ points, color }: { points: [number, number][]; color: string }) {
-  if (points.length < 2) return <div className="sparkline-empty">无曲线数据</div>;
-  const width = 240;
-  const height = 56;
-  const maxTime = Math.max(1, points[points.length - 1][0]);
-  const maxPower = Math.max(120, ...points.map((p) => p[1]));
-  const x = (t: number) => (t / maxTime) * width;
-  const y = (p: number) => height - (Math.min(p, maxPower) / maxPower) * (height - 6) - 3;
-  const line = points.map(([t, p], i) => `${i ? 'L' : 'M'}${x(t).toFixed(1)},${y(p).toFixed(1)}`).join(' ');
-  const area = `${line} L${width},${height} L0,${height} Z`;
-  return (
-    <svg className="sparkline" viewBox={`0 0 ${width} ${height}`} preserveAspectRatio="none" aria-hidden="true">
-      <path d={area} fill={color} opacity="0.16" />
-      <path d={line} fill="none" stroke={color} strokeWidth="2" strokeLinejoin="round" />
-    </svg>
-  );
-}
-
 function WorkoutCard({
   workout,
-  color,
   isFavorite,
   onOpen,
   onToggleFavorite
 }: {
   workout: WorkoutSummary;
-  color: string;
   isFavorite: boolean;
   onOpen: (w: WorkoutSummary) => void;
   onToggleFavorite: (w: WorkoutSummary) => void;
 }) {
   return (
-    <div
-      className="workout-card"
+    <Card
+      size="sm"
+      className="cursor-pointer gap-2 p-3 transition-colors hover:bg-accent/60"
       role="button"
       tabIndex={0}
       onClick={() => onOpen(workout)}
@@ -68,44 +96,53 @@ function WorkoutCard({
         }
       }}
     >
-      <div className="workout-card-head">
-        <h3>{workout.name}</h3>
-        <button
-          className={`fav-button ${isFavorite ? 'active' : ''}`}
-          type="button"
-          title={isFavorite ? '取消收藏' : '设为收藏'}
+      <CardHeader className="flex flex-row items-start justify-between gap-2 p-0">
+        <div className="min-w-0">
+          <CardTitle className="line-clamp-2 text-sm leading-snug">{workout.name}</CardTitle>
+          <p className="mt-1 line-clamp-2 text-xs text-muted-foreground">
+            {workout.description || '暂无课程描述'}
+          </p>
+        </div>
+        <Button
+          size="icon-sm"
+          variant="ghost"
+          className="-mt-1 -mr-1 shrink-0"
           aria-label={isFavorite ? `取消收藏 ${workout.name}` : `收藏 ${workout.name}`}
           onClick={(e) => {
             e.stopPropagation();
             onToggleFavorite(workout);
           }}
         >
-          {isFavorite ? '★' : '☆'}
-        </button>
-      </div>
-      <p className="workout-desc">{workout.description || '暂无课程描述'}</p>
-      <Sparkline points={workout.powerCurve} color={color} />
-      <div className="workout-meta">
-        <span title="训练时长">⏱ {formatDuration(workout.durationSec)}</span>
-        <span title="Training Stress Score">TSS {workout.tss}</span>
-        <span title="Intensity Factor">IF {workout.intensityFactor.toFixed(2)}</span>
-        {workout.tts.length > 0 && <span title="语音提示条数">🔊 {workout.tts.length}</span>}
-      </div>
-      <div className="workout-card-foot">
-        <span>{workout.author || 'MyWhoosh'}</span>
-        <span>{workout.stepCount} 个阶段 →</span>
-      </div>
-    </div>
+          <Star className={isFavorite ? 'fill-current text-yellow-400' : ''} />
+        </Button>
+      </CardHeader>
+      <CardContent className="space-y-2 p-0">
+        <PowerChart points={workout.powerCurve} height={56} />
+        <div className="flex flex-wrap gap-1.5 text-[11px]">
+          <Badge variant="secondary">{formatDuration(workout.durationSec)}</Badge>
+          <Badge variant="outline">TSS {workout.tss}</Badge>
+          <Badge variant="outline">IF {workout.intensityFactor.toFixed(2)}</Badge>
+        </div>
+        <div className="flex items-center justify-between gap-2 text-[11px] text-muted-foreground">
+          <span className="truncate">{workout.author || 'MyWhoosh'}</span>
+          <span className="shrink-0">{workout.stepCount} 阶段</span>
+        </div>
+      </CardContent>
+    </Card>
   );
 }
 
 export default function CoursesPage({
   onBack,
   connectedCount,
+  ftp,
+  onFtpChange,
   onStartTraining
 }: {
   onBack: () => void;
   connectedCount: number;
+  ftp: number;
+  onFtpChange: (ftp: number) => void;
   onStartTraining: (workout: WorkoutSummary, detail: WorkoutDetail) => void;
 }) {
   const [manifest, setManifest] = useState<CourseManifest | null>(null);
@@ -116,6 +153,7 @@ export default function CoursesPage({
   const [sortKey, setSortKey] = useState<SortKey>('name');
   const [sortDirection, setSortDirection] = useState<SortDirection>('asc');
   const [favorites, setFavorites] = useState<Set<string>>(() => loadFavorites());
+  const [sidebarOpen, setSidebarOpen] = useState(false);
   const [selected, setSelected] = useState<WorkoutSummary | null>(null);
   const [detail, setDetail] = useState<WorkoutDetail | null>(null);
   const [detailLoading, setDetailLoading] = useState(false);
@@ -123,23 +161,13 @@ export default function CoursesPage({
   useEffect(() => {
     let cancelled = false;
     loadCourseManifest()
-      .then((data) => {
-        if (!cancelled) setManifest(data);
-      })
-      .catch((e) => {
-        if (!cancelled) setError(e instanceof Error ? e.message : String(e));
-      })
-      .finally(() => {
-        if (!cancelled) setLoading(false);
-      });
-    return () => {
-      cancelled = true;
-    };
+      .then((data) => { if (!cancelled) setManifest(data); })
+      .catch((e) => { if (!cancelled) setError(e instanceof Error ? e.message : String(e)); })
+      .finally(() => { if (!cancelled) setLoading(false); });
+    return () => { cancelled = true; };
   }, []);
 
-  useEffect(() => {
-    saveFavorites(favorites);
-  }, [favorites]);
+  useEffect(() => { saveFavorites(favorites); }, [favorites]);
 
   const totalWorkouts = useMemo(
     () => manifest?.categories.reduce((n, c) => n + c.workouts.length, 0) ?? 0,
@@ -147,12 +175,41 @@ export default function CoursesPage({
   );
 
   const favoriteWorkouts = useMemo(
-    () =>
-      manifest?.categories
-        .flatMap((c) => c.workouts)
-        .filter((w) => favorites.has(workoutKey(w))) ?? [],
+    () => manifest?.categories.flatMap((c) => c.workouts).filter((w) => favorites.has(workoutKey(w))) ?? [],
     [manifest, favorites]
   );
+
+  const visibleCategories = useMemo(() => {
+    if (!manifest) return [];
+    const q = query.trim().toLowerCase();
+    const factor = sortDirection === 'asc' ? 1 : -1;
+    const nameCompare = (a: WorkoutSummary, b: WorkoutSummary) =>
+      a.name.localeCompare(b.name, 'en', { numeric: true, sensitivity: 'base' });
+
+    return manifest.categories
+      .filter((c) => activeCategory === 'all' || activeCategory === 'favorites' || c.id === activeCategory)
+      .map((category) => ({
+        ...category,
+        workouts: category.workouts
+          .filter((w) => activeCategory !== 'favorites' || favorites.has(workoutKey(w)))
+          .filter((w) => !q || [w.name, w.description, w.author, w.categoryName]
+            .join(' ').toLowerCase().includes(q))
+          .sort((a, b) => {
+            let cmp = 0;
+            if (sortKey === 'name' || sortKey === 'author') {
+              const av = sortKey === 'name' ? a.name : a.author ?? '';
+              const bv = sortKey === 'name' ? b.name : b.author ?? '';
+              cmp = av.localeCompare(bv, 'en', { numeric: true, sensitivity: 'base' });
+            } else {
+              cmp = a[sortKey] - b[sortKey];
+            }
+            return (cmp || nameCompare(a, b)) * factor;
+          })
+      }))
+      .filter((c) => c.workouts.length > 0);
+  }, [manifest, query, activeCategory, favorites, sortKey, sortDirection]);
+
+  const visibleCount = visibleCategories.reduce((n, c) => n + c.workouts.length, 0);
 
   const toggleFavorite = (workout: WorkoutSummary) => {
     setFavorites((prev) => {
@@ -163,48 +220,6 @@ export default function CoursesPage({
       return next;
     });
   };
-
-  const sortWorkouts = (workouts: WorkoutSummary[]): WorkoutSummary[] => {
-    const factor = sortDirection === 'asc' ? 1 : -1;
-    const nameCompare = (a: WorkoutSummary, b: WorkoutSummary) =>
-      a.name.localeCompare(b.name, 'en', { numeric: true, sensitivity: 'base' });
-    return [...workouts].sort((a, b) => {
-      let cmp = 0;
-      if (sortKey === 'name' || sortKey === 'author') {
-        const av = sortKey === 'name' ? a.name : a.author ?? '';
-        const bv = sortKey === 'name' ? b.name : b.author ?? '';
-        cmp = av.localeCompare(bv, 'en', { numeric: true, sensitivity: 'base' });
-      } else {
-        cmp = a[sortKey] - b[sortKey];
-      }
-      return (cmp || nameCompare(a, b)) * factor;
-    });
-  };
-
-  const visibleCategories = useMemo(() => {
-    if (!manifest) return [];
-    const q = query.trim().toLowerCase();
-    return manifest.categories
-      .filter((c) => {
-        if (activeCategory === 'all' || activeCategory === 'favorites') return true;
-        return c.id === activeCategory;
-      })
-      .map((category) => ({
-        ...category,
-        workouts: category.workouts
-          .filter((w) => activeCategory !== 'favorites' || favorites.has(workoutKey(w)))
-          .filter((w) =>
-            !q ||
-            [w.name, w.description, w.author, w.categoryName, ...w.tts.map((m) => m.text)]
-              .join(' ')
-              .toLowerCase()
-              .includes(q)
-          )
-      }))
-      .map((category) => ({ ...category, workouts: sortWorkouts(category.workouts) }))
-      .filter((c) => c.workouts.length > 0);
-    // sortWorkouts depends on sortKey/sortDirection, included via closure deps.
-  }, [manifest, query, activeCategory, favorites, sortKey, sortDirection]);
 
   const openWorkout = async (workout: WorkoutSummary) => {
     setSelected(workout);
@@ -219,127 +234,179 @@ export default function CoursesPage({
     }
   };
 
+  const adjustFtp = (delta: number) => onFtpChange(Math.max(50, Math.min(600, ftp + delta)));
+  const setFtp = (value: number) => onFtpChange(Math.max(50, Math.min(600, Math.round(value) || 50)));
+
+  const selectCategory = (category: ActiveCategory) => {
+    setActiveCategory(category);
+    setSidebarOpen(false);
+  };
+
+  const currentCategoryLabel =
+    activeCategory === 'all' ? '全部课程'
+      : activeCategory === 'favorites' ? `收藏夹 · ${favoriteWorkouts.length}`
+        : manifest?.categories.find((c) => c.id === activeCategory)?.name ?? '分类';
+
   const sortLabel = SORT_OPTIONS.find((o) => o.value === sortKey)?.label ?? '名称';
 
   return (
-    <div className="courses-page">
-      <div className="courses-head">
-        <div>
-          <button className="link-button" onClick={onBack} type="button">← 返回设备连接</button>
-          <h1>选择课程</h1>
-          <p className="muted">
-            课程清单来自 MyWhoosh 本地缓存 · {manifest?.categories.length ?? '—'} 个分类 / {totalWorkouts} 节课程 ·
-            已连接 {connectedCount} 台设备
-          </p>
-        </div>
-        <div className="courses-tools">
-          <label className="search-box">
-            <span aria-hidden="true">⌕</span>
-            <input
-              type="search"
+    <main className="mx-auto flex w-full max-w-5xl flex-col gap-4 px-3 py-4 sm:px-6 sm:py-6">
+      <header className="space-y-1">
+        <Button size="sm" variant="ghost" className="-ml-2" onClick={onBack}>
+          <ArrowLeft />返回设备连接
+        </Button>
+        <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">选择课程</h1>
+        <p className="text-xs text-muted-foreground sm:text-sm">
+          MyWhoosh 本地缓存 · {manifest?.categories.length ?? '—'} 个分类 / {totalWorkouts} 节课程 · 已连接 {connectedCount} 台设备
+        </p>
+      </header>
+
+      <div className="sticky top-0 z-20 -mx-3 space-y-2 bg-background/95 px-3 py-2 backdrop-blur sm:-mx-6 sm:px-6">
+        <div className="flex gap-2">
+          <Sheet open={sidebarOpen} onOpenChange={setSidebarOpen}>
+            <SheetTrigger asChild>
+              <Button variant="outline" className="shrink-0 gap-1.5 px-2.5 sm:px-3" aria-label="打开分类侧边栏">
+                <Menu />
+                <span className="hidden max-28 truncate sm:inline">{currentCategoryLabel}</span>
+                <ChevronDown className="hidden sm:inline" />
+              </Button>
+            </SheetTrigger>
+            <SheetContent side="left" className="w-[86%] p-0 sm:max-w-xs">
+              <SheetHeader className="border-b p-4 pr-12">
+                <SheetTitle>课程分类</SheetTitle>
+                <SheetDescription>选择课程类别、收藏夹或全部课程。</SheetDescription>
+              </SheetHeader>
+              <div className="flex-1 space-y-1 overflow-y-auto p-3">
+                <Button
+                  variant={activeCategory === 'all' ? 'secondary' : 'ghost'}
+                  className="w-full justify-start"
+                  onClick={() => selectCategory('all')}
+                >
+                  <LayoutGrid />全部课程
+                  <Badge variant="outline" className="ml-auto">{totalWorkouts}</Badge>
+                </Button>
+                <Button
+                  variant={activeCategory === 'favorites' ? 'secondary' : 'ghost'}
+                  className="w-full justify-start"
+                  onClick={() => selectCategory('favorites')}
+                >
+                  <Star />收藏夹
+                  <Badge variant="outline" className="ml-auto">{favoriteWorkouts.length}</Badge>
+                </Button>
+                <div className="px-2 pt-3 text-[11px] font-medium uppercase tracking-wider text-muted-foreground">
+                  分类
+                </div>
+                {manifest?.categories.map((category) => (
+                  <Button
+                    key={category.id}
+                    variant={activeCategory === category.id ? 'secondary' : 'ghost'}
+                    className="w-full justify-start"
+                    onClick={() => selectCategory(category.id)}
+                  >
+                    <span className="truncate">{category.name}</span>
+                    <Badge variant="outline" className="ml-auto shrink-0">{category.workouts.length}</Badge>
+                  </Button>
+                ))}
+              </div>
+            </SheetContent>
+          </Sheet>
+
+          <div className="relative min-w-0 flex-1">
+            <Search className="pointer-events-none absolute left-3 top-1/2 size-4 -translate-y-1/2 text-muted-foreground" />
+            <Input
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="搜索课程名称、教练或语音提示…"
+              placeholder="搜索课程…"
+              className="pl-9 pr-8"
               aria-label="搜索课程"
             />
-            {query && <button onClick={() => setQuery('')} type="button" aria-label="清除搜索">×</button>}
-          </label>
-          <div className="sort-control">
-            <label htmlFor="sort-key">排序</label>
-            <select
-              id="sort-key"
-              value={sortKey}
-              onChange={(e) => setSortKey(e.target.value as SortKey)}
-            >
-              {SORT_OPTIONS.map((option) => (
-                <option key={option.value} value={option.value}>{option.label}</option>
-              ))}
-            </select>
-            <div className="sort-direction" role="group" aria-label="排序方向">
-              <button
-                className={sortDirection === 'asc' ? 'active' : ''}
-                onClick={() => setSortDirection('asc')}
-                type="button"
-                title="正序：从小到大 / A → Z"
-              >↑</button>
-              <button
-                className={sortDirection === 'desc' ? 'active' : ''}
-                onClick={() => setSortDirection('desc')}
-                type="button"
-                title="倒序：从大到小 / Z → A"
-              >↓</button>
-            </div>
+            {query && (
+              <Button
+                size="icon-xs"
+                variant="ghost"
+                className="absolute right-1 top-1/2 -translate-y-1/2"
+                onClick={() => setQuery('')}
+                aria-label="清除搜索"
+              >
+                <X />
+              </Button>
+            )}
           </div>
+        </div>
+
+        <div className="flex items-center gap-2">
+          <Select value={sortKey} onValueChange={(value) => setSortKey(value as SortKey)}>
+            <SelectTrigger className="h-8 min-w-0 flex-1 text-xs sm:w-40 sm:flex-none">
+              <SelectValue placeholder="排序" />
+            </SelectTrigger>
+            <SelectContent>
+              {SORT_OPTIONS.map((option) => (
+                <SelectItem key={option.value} value={option.value}>{option.label}</SelectItem>
+              ))}
+            </SelectContent>
+          </Select>
+          <div className="flex gap-1 rounded-md border p-0.5">
+            <Button
+              size="icon-xs"
+              variant={sortDirection === 'asc' ? 'secondary' : 'ghost'}
+              onClick={() => setSortDirection('asc')}
+              aria-label="升序"
+            >
+              <ArrowUp />
+            </Button>
+            <Button
+              size="icon-xs"
+              variant={sortDirection === 'desc' ? 'secondary' : 'ghost'}
+              onClick={() => setSortDirection('desc')}
+              aria-label="倒序"
+            >
+              <ArrowDown />
+            </Button>
+          </div>
+          <span className="ml-auto whitespace-nowrap text-[11px] text-muted-foreground">
+            {visibleCount} 节 · {sortLabel}
+          </span>
         </div>
       </div>
 
-      {loading && <div className="card loading-state">正在加载课程清单…</div>}
-      {error && <div className="alert" role="alert">{error}</div>}
-      {!loading && !error && activeCategory === 'favorites' && favoriteWorkouts.length === 0 && (
-        <div className="card empty-state">
-          <div className="empty-icon">☆</div>
-          <h2>收藏夹还是空的</h2>
-          <p>点击课程卡片右上角的星标，即可把课程加入收藏夹（保存在当前浏览器中）。</p>
+      {loading && (
+        <div className="flex items-center justify-center gap-2 py-16 text-sm text-muted-foreground">
+          <Loader2 className="animate-spin" />正在加载课程清单…
         </div>
       )}
-      {!loading && !error && visibleCategories.length === 0 && activeCategory !== 'favorites' && (
-        <div className="card empty-state"><h2>没有匹配的课程</h2><p>换个关键词试试。</p></div>
-      )}
+      {error && <p className="text-sm text-destructive">{error}</p>}
 
-      {manifest && (
-        <div className="courses-layout">
-          <aside className="category-nav">
-            <button
-              className={activeCategory === 'all' ? 'category-item active' : 'category-item'}
-              onClick={() => setActiveCategory('all')}
-              type="button"
-            >
-              <span>全部课程</span><small>{totalWorkouts}</small>
-            </button>
-            <button
-              className={activeCategory === 'favorites' ? 'category-item active favorite-nav' : 'category-item favorite-nav'}
-              onClick={() => setActiveCategory('favorites')}
-              type="button"
-              style={{ '--cat-color': '#fbbf24' } as React.CSSProperties}
-            >
-              <span>★ 收藏夹</span><small>{favoriteWorkouts.length}</small>
-            </button>
-            {manifest.categories.map((category) => (
-              <button
-                key={category.id}
-                className={activeCategory === category.id ? 'category-item active' : 'category-item'}
-                onClick={() => setActiveCategory(category.id)}
-                type="button"
-                style={{ '--cat-color': category.color } as React.CSSProperties}
-              >
-                <span>{category.name}</span><small>{category.workouts.length}</small>
-              </button>
-            ))}
-          </aside>
+      {!loading && !error && (
+        <>
+          {activeCategory === 'favorites' && favoriteWorkouts.length === 0 && (
+            <Card className="p-8 text-center">
+              <Star className="mx-auto size-8 text-muted-foreground" />
+              <h2 className="mt-3 text-base font-medium">收藏夹还是空的</h2>
+              <p className="mt-1 text-xs text-muted-foreground">点击课程卡片右上角的星标即可收藏。</p>
+            </Card>
+          )}
+          {activeCategory !== 'favorites' && visibleCategories.length === 0 && (
+            <Card className="p-8 text-center text-sm text-muted-foreground">没有匹配的课程，换个关键词试试。</Card>
+          )}
 
-          <div className="category-sections">
-            {activeCategory === 'favorites' && (
-              <div className="sort-summary">收藏夹 · 按{sortLabel}{sortDirection === 'asc' ? '升序' : '倒序'}</div>
-            )}
-            {activeCategory !== 'favorites' && (
-              <div className="sort-summary">当前排序：{sortLabel} · {sortDirection === 'asc' ? '升序 ↑' : '倒序 ↓'}</div>
-            )}
+          <div className="space-y-6">
             {visibleCategories.map((category) => (
-              <section className="course-section" key={category.id}>
-                <div className="course-section-head" style={{ borderColor: category.color }}>
-                  <div>
-                    <span className="eyebrow">CATEGORY {category.id}</span>
-                    <h2>{category.name}</h2>
-                    <p>{category.tagline}</p>
+              <section key={category.id} className="space-y-3">
+                <div className="flex items-end justify-between gap-3 border-l-2 pl-3">
+                  <div className="min-w-0">
+                    <p className="text-[10px] font-medium uppercase tracking-widest text-muted-foreground">
+                      Category {category.id}
+                    </p>
+                    <h2 className="truncate text-lg font-semibold">{category.name}</h2>
+                    {category.tagline && <p className="truncate text-xs text-muted-foreground">{category.tagline}</p>}
                   </div>
-                  <span className="chip strong" style={{ color: category.color }}>{category.workouts.length} 节</span>
+                  <Badge variant="secondary" className="shrink-0">{category.workouts.length} 节</Badge>
                 </div>
-                <div className="workout-grid">
+                <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
                   {category.workouts.map((workout) => (
                     <WorkoutCard
                       key={`${category.id}-${workout.id}`}
                       workout={workout}
-                      color={category.color}
                       isFavorite={favorites.has(workoutKey(workout))}
                       onOpen={openWorkout}
                       onToggleFavorite={toggleFavorite}
@@ -349,75 +416,114 @@ export default function CoursesPage({
               </section>
             ))}
           </div>
-        </div>
+        </>
       )}
 
-      {selected && (
-        <div className="modal-backdrop" onClick={() => setSelected(null)} role="presentation">
-          <div className="modal" onClick={(e) => e.stopPropagation()} role="dialog" aria-modal="true" aria-label={selected.name}>
-            <div className="modal-head">
-              <div>
-                <span className="eyebrow">课程 JSON</span>
-                <h2>{selected.name}</h2>
-              </div>
-              <div className="modal-head-actions">
-                <button
-                  className={`btn tiny ${favorites.has(workoutKey(selected)) ? 'outline fav-active' : 'ghost'}`}
-                  onClick={() => toggleFavorite(selected)}
-                  type="button"
-                >
-                  {favorites.has(workoutKey(selected)) ? '★ 已收藏' : '☆ 收藏'}
-                </button>
-                <button className="icon-button" onClick={() => setSelected(null)} type="button" aria-label="关闭">×</button>
-              </div>
+      <Dialog open={!!selected} onOpenChange={(open) => { if (!open) setSelected(null); }}>
+        <DialogContent className="flex max-h-[88vh] flex-col gap-3 overflow-hidden sm:max-w-2xl">
+          <DialogHeader>
+            <DialogTitle>{selected?.name}</DialogTitle>
+            <DialogDescription className="break-all text-xs">{selected?.detailUrl}</DialogDescription>
+          </DialogHeader>
+
+          {detailLoading && (
+            <div className="flex items-center gap-2 py-8 text-sm text-muted-foreground">
+              <Loader2 className="animate-spin" />正在加载完整训练文件…
             </div>
-            <p className="muted">{selected.detailUrl}</p>
-            {detailLoading && <p>正在加载完整训练文件…</p>}
-            {detail && (
-              <>
-                <div className="detail-stats">
-                  <div><span>时长</span><strong>{formatDuration(detail.Time)}</strong></div>
-                  <div><span>TSS</span><strong>{detail.TSS}</strong></div>
-                  <div><span>IF</span><strong>{detail.IF.toFixed(2)}</strong></div>
-                  <div><span>阶段</span><strong>{detail.WorkoutStepsArray?.length ?? 0}</strong></div>
+          )}
+          {detail && (
+            <div className="min-h-0 flex-1 space-y-4 overflow-y-auto pr-1">
+              <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
+                {([
+                  ['时长', formatDuration(detail.Time)],
+                  ['TSS', detail.TSS],
+                  ['IF', detail.IF.toFixed(2)],
+                  ['阶段', detail.WorkoutStepsArray?.length ?? 0]
+                ] as const).map(([label, value]) => (
+                  <div key={label} className="rounded-lg border bg-muted/30 p-2.5">
+                    <p className="text-[10px] text-muted-foreground">{label}</p>
+                    <p className="mt-0.5 text-sm font-medium">{value}</p>
+                  </div>
+                ))}
+              </div>
+              <div className="rounded-lg border p-3">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <div>
+                    <p className="text-[10px] uppercase tracking-wide text-muted-foreground">本次训练 FTP</p>
+                    <p className="text-sm font-medium">
+                      {ftp} W
+                      <span className="ml-2 text-[11px] font-normal text-muted-foreground">按此功率计算每阶段目标</span>
+                    </p>
+                  </div>
+                  <div className="flex items-center gap-1">
+                    <Button size="icon-sm" variant="outline" onClick={() => adjustFtp(-10)} aria-label="FTP 减少 10 W">
+                      <Minus />
+                    </Button>
+                    <Input
+                      type="number"
+                      inputMode="numeric"
+                      min={50}
+                      max={600}
+                      step={5}
+                      value={ftp}
+                      onChange={(e) => setFtp(Number(e.target.value))}
+                      className="h-7 w-16 text-center text-xs"
+                      aria-label="训练 FTP"
+                    />
+                    <Button size="icon-sm" variant="outline" onClick={() => adjustFtp(10)} aria-label="FTP 增加 10 W">
+                      <Plus />
+                    </Button>
+                  </div>
                 </div>
-                <p className="detail-description">{detail.Description}</p>
-                <div className="detail-steps">
-                  {(detail.WorkoutStepsArray ?? []).slice(0, 8).map((step) => (
-                    <div className="detail-step" key={step.ID}>
+              </div>
+
+              <p className="whitespace-pre-line text-sm text-muted-foreground">{detail.Description}</p>
+
+              <div className="overflow-hidden rounded-lg border text-xs">
+                <div className="grid grid-cols-3 gap-2 bg-muted/40 px-3 py-1.5 text-[10px] uppercase tracking-wide text-muted-foreground">
+                  <span>阶段</span>
+                  <span>目标功率</span>
+                  <span className="text-right">时长</span>
+                </div>
+                {(detail.WorkoutStepsArray ?? []).slice(0, 10).map((step) => {
+                  const startWatts = Math.round((step.StartPower || step.Power || 0) * ftp);
+                  const endWatts = Math.round((step.EndPower || 0) * ftp);
+                  const isRamp = endWatts > 0 && endWatts !== startWatts;
+                  return (
+                    <div key={step.ID} className="grid grid-cols-3 gap-2 border-t px-3 py-2">
                       <span>{stepTypeLabel(step.StepType)}</span>
-                      <span>{Math.round((step.Power || step.EndPower || 0) * 100)}% FTP</span>
-                      <span>{Math.round(step.Time / 60)} 分钟</span>
+                      <span className="font-medium">
+                        {isRamp ? `${startWatts}–${endWatts} W` : `${startWatts} W`}
+                      </span>
+                      <span className="text-right text-muted-foreground">{Math.round(step.Time / 60)} 分钟</span>
                     </div>
-                  ))}
-                  {(detail.WorkoutStepsArray?.length ?? 0) > 8 && (
-                    <div className="muted">…共 {detail.WorkoutStepsArray.length} 个阶段</div>
-                  )}
-                </div>
-                {selected.tts.length > 0 && (
-                  <details className="tts-list">
-                    <summary>语音提示（{selected.tts.length}）</summary>
-                    {selected.tts.slice(0, 6).map((msg, i) => (
-                      <p key={i}><code>{Math.round(msg.atSec / 60)}:{String(msg.atSec % 60).padStart(2, '0')}</code> {msg.text}</p>
-                    ))}
-                  </details>
+                  );
+                })}
+                {(detail.WorkoutStepsArray?.length ?? 0) > 10 && (
+                  <p className="border-t px-3 py-2 text-muted-foreground">…共 {detail.WorkoutStepsArray.length} 个阶段</p>
                 )}
-              </>
-            )}
-            <div className="modal-actions">
-              <button
-                className="btn primary"
-                type="button"
-                disabled={!detail}
-                onClick={() => { if (detail && selected) onStartTraining(selected, detail); }}
-              >
-                进入训练 →
-              </button>
-              <button className="btn ghost" onClick={() => setSelected(null)} type="button">关闭</button>
+              </div>
             </div>
-          </div>
-        </div>
-      )}
-    </div>
+          )}
+
+          <DialogFooter className="flex-col gap-2 sm:flex-row sm:justify-end">
+            <Button
+              variant="ghost"
+              onClick={() => selected && toggleFavorite(selected)}
+              disabled={!selected}
+            >
+              <Star className={selected && favorites.has(workoutKey(selected)) ? 'fill-current text-yellow-400' : ''} />
+              {selected && favorites.has(workoutKey(selected)) ? '已收藏' : '收藏'}
+            </Button>
+            <Button
+              disabled={!detail}
+              onClick={() => { if (detail && selected) onStartTraining(selected, detail); }}
+            >
+              开始训练
+            </Button>
+          </DialogFooter>
+        </DialogContent>
+      </Dialog>
+    </main>
   );
 }

@@ -1,0 +1,141 @@
+import { Award, Bike, CalendarDays, Gauge, HeartPulse, Mountain, Timer, TrendingUp, Zap } from 'lucide-react';
+import { Badge } from '@/components/ui/badge';
+import { Button } from '@/components/ui/button';
+import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle } from '@/components/ui/dialog';
+import { Separator } from '@/components/ui/separator';
+import { formatClock, formatDuration } from '@/lib/courses';
+
+export interface RideSummaryData {
+  workoutName: string;
+  finishedAt: number;
+  durationSec: number;
+  distanceKm: number;
+  avgPower: number;
+  normalizedPower: number;
+  maxPower: number;
+  avgHeartRate: number | null;
+  maxHeartRate: number | null;
+  avgCadence: number | null;
+  kj: number;
+  tss: number;
+  intensityFactor: number;
+  ftp: number;
+  planned: { tss: number; intensityFactor: number; kj: number; durationSec: number };
+}
+
+function Tile({
+  icon: Icon,
+  label,
+  value,
+  unit,
+  highlight
+}: {
+  icon: React.ComponentType<{ className?: string }>;
+  label: string;
+  value: string | number;
+  unit?: string;
+  highlight?: boolean;
+}) {
+  return (
+    <div className={`rounded-lg border p-2.5 ${highlight ? 'border-primary/40 bg-primary/10' : 'bg-card'}`}>
+      <div className="flex items-center gap-1.5 text-[10px] uppercase tracking-wide text-muted-foreground">
+        <Icon className="size-3.5" />
+        {label}
+      </div>
+      <p className="mt-0.5 text-lg leading-tight font-semibold tabular-nums">
+        {value}
+        {unit && <span className="ml-1 text-[10px] font-normal text-muted-foreground">{unit}</span>}
+      </p>
+    </div>
+  );
+}
+
+export default function RideSummaryDialog({
+  open,
+  onOpenChange,
+  summary,
+  onExit
+}: {
+  open: boolean;
+  onOpenChange: (open: boolean) => void;
+  summary: RideSummaryData | null;
+  onExit: () => void;
+}) {
+  if (!summary) return null;
+
+  const finished = new Date(summary.finishedAt);
+  const dateLabel = `${finished.getFullYear()}-${String(finished.getMonth() + 1).padStart(2, '0')}-${String(finished.getDate()).padStart(2, '0')} ${String(finished.getHours()).padStart(2, '0')}:${String(finished.getMinutes()).padStart(2, '0')}`;
+  const calories = Math.round(summary.kj * 0.239);
+  const tssDelta = summary.tss - summary.planned.tss;
+
+  return (
+    <Dialog open={open} onOpenChange={onOpenChange}>
+      <DialogContent className="flex max-h-[90vh] flex-col gap-3 overflow-hidden sm:max-w-xl">
+        <DialogHeader>
+          <div className="flex items-center gap-2">
+            <Badge variant="secondary" className="gap-1">
+              <Award className="size-3" />训练完成
+            </Badge>
+          </div>
+          <DialogTitle className="text-xl leading-tight">{summary.workoutName}</DialogTitle>
+          <DialogDescription className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs">
+            <span className="inline-flex items-center gap-1"><CalendarDays className="size-3" />{dateLabel}</span>
+            <span className="inline-flex items-center gap-1"><Bike className="size-3" />ERG 训练</span>
+          </DialogDescription>
+        </DialogHeader>
+
+        <div className="min-h-0 flex-1 space-y-3 overflow-y-auto pr-1">
+          <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
+            <Tile icon={TrendingUp} label="TSS" value={Math.round(summary.tss)} highlight />
+            <Tile icon={Gauge} label="IF" value={summary.intensityFactor.toFixed(2)} highlight />
+            <Tile icon={Mountain} label="距离" value={summary.distanceKm.toFixed(2)} unit="km" highlight />
+            <Tile icon={Timer} label="训练时间" value={formatClock(summary.durationSec)} highlight />
+          </div>
+
+          <div className="grid grid-cols-3 gap-2">
+            <Tile icon={Zap} label="平均功率" value={summary.avgPower} unit="W" />
+            <Tile icon={Zap} label="标准化功率" value={summary.normalizedPower} unit="W" />
+            <Tile icon={Zap} label="最大功率" value={summary.maxPower} unit="W" />
+            <Tile icon={HeartPulse} label="平均心率" value={summary.avgHeartRate ?? '—'} unit={summary.avgHeartRate ? 'bpm' : undefined} />
+            <Tile icon={HeartPulse} label="最大心率" value={summary.maxHeartRate ?? '—'} unit={summary.maxHeartRate ? 'bpm' : undefined} />
+            <Tile icon={Gauge} label="平均踏频" value={summary.avgCadence ?? '—'} unit={summary.avgCadence ? 'rpm' : undefined} />
+            <Tile icon={Zap} label="消耗" value={summary.kj.toFixed(0)} unit="kJ" />
+            <Tile icon={Zap} label="热量" value={calories} unit="kcal" />
+            <Tile icon={Gauge} label="FTP" value={summary.ftp} unit="W" />
+          </div>
+
+          <Separator />
+
+          <div className="space-y-1.5 text-xs">
+            <div className="flex items-center justify-between">
+              <span className="text-muted-foreground">计划时长 / 实际</span>
+              <span className="tabular-nums">{formatDuration(summary.planned.durationSec)} / {formatClock(summary.durationSec)}</span>
+            </div>
+            <div className="flex items-center justify-between">
+              <span className="text-muted-foreground">计划 TSS / 实际</span>
+              <span className="tabular-nums">
+                {summary.planned.tss} / {Math.round(summary.tss)}
+                <span className={`ml-1 ${tssDelta >= 0 ? 'text-emerald-400' : 'text-muted-foreground'}`}>
+                  ({tssDelta >= 0 ? '+' : ''}{Math.round(tssDelta)})
+                </span>
+              </span>
+            </div>
+            <div className="flex items-center justify-between">
+              <span className="text-muted-foreground">计划 IF / 实际</span>
+              <span className="tabular-nums">{summary.planned.intensityFactor.toFixed(2)} / {summary.intensityFactor.toFixed(2)}</span>
+            </div>
+            <div className="flex items-center justify-between">
+              <span className="text-muted-foreground">计划消耗 / 实际</span>
+              <span className="tabular-nums">{summary.planned.kj.toFixed(0)} / {summary.kj.toFixed(0)} kJ</span>
+            </div>
+          </div>
+        </div>
+
+        <DialogFooter className="flex-col gap-2 sm:flex-row sm:justify-end">
+          <Button variant="ghost" onClick={() => onOpenChange(false)}>关闭</Button>
+          <Button onClick={onExit}>完成并返回课程</Button>
+        </DialogFooter>
+      </DialogContent>
+    </Dialog>
+  );
+}
