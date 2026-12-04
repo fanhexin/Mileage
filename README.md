@@ -80,3 +80,36 @@ re/                        逆向提取的 DLL 与反编译 C# 源码
 - 源缓存中有 5 个损坏/无内容的课程 JSON 被跳过，因此为 776 节而非目录中的 781 个文件。
 - 训练页面在无实体骑行台时仍可预览流程，但 ERG 控制需要真实可控制的 BLE 骑行台；Wahoo DirCon / ANT+ 训练台无法在浏览器里控制。
 - 已移除语音提示（TTS）功能；课程 JSON 中的 `WorkoutMessage` 文案保留但不再播放。
+
+## 部署到 GitHub Pages
+
+应用是纯静态 PWA，可直接托管在 GitHub Pages（自带 HTTPS，满足 Web Bluetooth 要求）。
+
+### 一次性配置
+
+1. 把代码推到 GitHub 仓库的 `main` 分支（仓库名决定访问路径，例如 `Mileage` → `https://<user>.github.io/Mileage/`）。
+2. 仓库 **Settings → Pages → Build and deployment → Source** 选择 **GitHub Actions**。
+
+### 自动部署
+
+`.github/workflows/deploy.yml` 会在每次 push 到 `main`（或手动触发）时执行：
+
+```
+npm ci → npm run build → 上传 dist → actions/deploy-pages
+```
+
+`vite.config.ts` 会读取 Actions 提供的 `GITHUB_REPOSITORY`，自动把 base 设为 `/<仓库名>/`；
+课程 JSON 等运行时请求通过 `src/lib/paths.ts` 的 `withBase()` 拼接，因此子路径部署也能正常加载。
+
+### 本地验证子路径构建
+
+```bash
+# 模拟 GitHub Pages 的 /Mileage/ 前缀
+GITHUB_REPOSITORY=owner/Mileage npm run build
+# 把 dist 目录放到任意静态服务器的 /Mileage/ 路径下访问
+```
+
+也可以显式指定前缀：`BASE_PATH=/repo-name/ npm run build`。
+
+> 说明：iOS Safari 不支持 Web Bluetooth，只有桌面 Chrome / Edge 或 Android Chrome 能连接设备；
+> 部署到 Pages 后打开页面即可看到相同的连接流程，其余界面可离线浏览。

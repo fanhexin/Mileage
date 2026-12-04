@@ -10,6 +10,7 @@ import type { ScanMode } from './lib/bluetooth';
 import type { DeviceSnapshot, LogLevel } from './lib/types';
 import { loadRiderProfile, saveRiderProfile } from './lib/profile';
 import type { RiderProfile } from './lib/profile';
+import { stripBase } from './lib/paths';
 import './styles.css';
 
 export default function App() {
@@ -49,7 +50,7 @@ export default function App() {
     void (async () => {
       try {
         const manifest = await loadCourseManifest();
-        const summary = manifest.categories.flatMap((c) => c.workouts).find((w) => w.detailUrl === url);
+        const summary = manifest.categories.flatMap((c) => c.workouts).find((w) => stripBase(w.detailUrl) === stripBase(url));
         if (!summary || cancelled) return;
         const detail = await loadWorkoutDetail(url);
         if (!cancelled) {

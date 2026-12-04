@@ -1,3 +1,4 @@
+import { withBase } from './paths';
 export interface TtsMessage {
   atSec: number;
   text: string;
@@ -100,13 +101,13 @@ export function saveFavorites(favorites: Set<string>): void {
 }
 
 export async function loadCourseManifest(): Promise<CourseManifest> {
-  const response = await fetch('/workouts/manifest.json');
+  const response = await fetch(withBase('/workouts/manifest.json'));
   if (!response.ok) throw new Error(`课程清单加载失败：HTTP ${response.status}`);
   return (await response.json()) as CourseManifest;
 }
 
 export async function loadWorkoutDetail(url: string): Promise<WorkoutDetail> {
-  const response = await fetch(url);
+  const response = await fetch(withBase(url));
   if (!response.ok) throw new Error(`课程 JSON 加载失败：HTTP ${response.status}`);
   return (await response.json()) as WorkoutDetail;
 }
