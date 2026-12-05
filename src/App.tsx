@@ -240,7 +240,6 @@ export default function App() {
         />
       ) : page === 'courses' ? (
         <CoursesPage
-          onBack={() => setPage('connect')}
           connectedCount={devices.length}
           ftp={riderProfile?.ftp ?? 200}
           onFtpChange={(ftp) => {

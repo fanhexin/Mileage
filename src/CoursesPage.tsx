@@ -1,8 +1,9 @@
 import { useEffect, useMemo, useState } from 'react';
 import {
   ArrowDown,
-  ArrowLeft,
   ArrowUp,
+  ArrowUpDown,
+  Check,
   ChevronDown,
   LayoutGrid,
   Loader2,
@@ -32,13 +33,6 @@ import {
   DialogTitle
 } from '@/components/ui/dialog';
 import { Input } from '@/components/ui/input';
-import {
-  Select,
-  SelectContent,
-  SelectItem,
-  SelectTrigger,
-  SelectValue
-} from '@/components/ui/select';
 import {
   Sheet,
   SheetContent,
@@ -135,7 +129,6 @@ function WorkoutCard({
 }
 
 export default function CoursesPage({
-  onBack,
   connectedCount,
   ftp,
   onFtpChange,
@@ -148,7 +141,6 @@ export default function CoursesPage({
   onConnectHeartRate,
   onStartTraining
 }: {
-  onBack: () => void;
   connectedCount: number;
   ftp: number;
   onFtpChange: (ftp: number) => void;
@@ -170,6 +162,7 @@ export default function CoursesPage({
   const [sortDirection, setSortDirection] = useState<SortDirection>('asc');
   const [favorites, setFavorites] = useState<Set<string>>(() => loadFavorites());
   const [sidebarOpen, setSidebarOpen] = useState(false);
+  const [sortSheetOpen, setSortSheetOpen] = useState(false);
   const [trainerDialogOpen, setTrainerDialogOpen] = useState(false);
   const [selected, setSelected] = useState<WorkoutSummary | null>(null);
   const [detail, setDetail] = useState<WorkoutDetail | null>(null);
@@ -269,9 +262,6 @@ export default function CoursesPage({
   return (
     <main className="mx-auto flex w-full max-w-5xl flex-col gap-4 px-3 py-4 sm:px-6 sm:py-6">
       <header className="space-y-1">
-        <Button size="sm" variant="ghost" className="-ml-2" onClick={onBack}>
-          <ArrowLeft />返回设备连接
-        </Button>
         <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">选择课程</h1>
         <p className="text-xs text-muted-foreground sm:text-sm">
           MyWhoosh 本地缓存 · {manifest?.categories.length ?? '—'} 个分类 / {totalWorkouts} 节课程 · 已连接 {connectedCount} 台设备
@@ -352,16 +342,33 @@ export default function CoursesPage({
         </div>
 
         <div className="flex items-center gap-2">
-          <Select value={sortKey} onValueChange={(value) => setSortKey(value as SortKey)}>
-            <SelectTrigger className="h-8 min-w-0 flex-1 text-xs sm:w-40 sm:flex-none">
-              <SelectValue placeholder="排序" />
-            </SelectTrigger>
-            <SelectContent>
-              {SORT_OPTIONS.map((option) => (
-                <SelectItem key={option.value} value={option.value}>{option.label}</SelectItem>
-              ))}
-            </SelectContent>
-          </Select>
+          <Sheet open={sortSheetOpen} onOpenChange={setSortSheetOpen}>
+            <SheetTrigger asChild>
+              <Button variant="outline" size="sm" className="min-w-0 flex-1 justify-between sm:w-40 sm:flex-none">
+                <span className="truncate">{sortLabel}</span>
+                <ArrowUpDown className="size-3.5 text-muted-foreground" />
+              </Button>
+            </SheetTrigger>
+            <SheetContent side="bottom" className="gap-0 rounded-t-xl p-0">
+              <SheetHeader className="border-b p-4 pr-12">
+                <SheetTitle>排序字段</SheetTitle>
+                <SheetDescription>选择用于课程排序的字段。</SheetDescription>
+              </SheetHeader>
+              <div className="max-h-[60vh] space-y-1 overflow-y-auto p-3">
+                {SORT_OPTIONS.map((option) => (
+                  <Button
+                    key={option.value}
+                    variant={sortKey === option.value ? 'secondary' : 'ghost'}
+                    className="w-full justify-start"
+                    onClick={() => { setSortKey(option.value); setSortSheetOpen(false); }}
+                  >
+                    {option.label}
+                    {sortKey === option.value && <Check className="ml-auto size-4" />}
+                  </Button>
+                ))}
+              </div>
+            </SheetContent>
+          </Sheet>
           <div className="flex gap-1 rounded-md border p-0.5">
             <Button
               size="icon-xs"
