@@ -36,6 +36,13 @@ function wrappedDelta(current: number, previous: number, modulus: number): numbe
   return delta < 0 ? delta + modulus : delta;
 }
 
+/**
+ * Cadence from crank revolution counters.
+ *
+ * Notifications arrive faster than the crank turns, so most frames carry a zero
+ * revolution delta. Those frames must keep showing the last cadence instead of
+ * dropping to 0, otherwise the UI flickers between 0 and the measured value.
+ */
 function crankRpm(
   state: ParserState,
   revolutions: number,
@@ -43,26 +50,22 @@ function crankRpm(
   timeScale: number,
   timeModulus: number
 ): number {
-  if (
-    state.lastCrankRevs !== null &&
-    state.lastCrankEventTime !== null &&
-    eventTime > 0
-  ) {
+  const now = Date.now();
+  if (state.lastCrankRevs !== null && state.lastCrankEventTime !== null) {
     const revs = wrappedDelta(revolutions, state.lastCrankRevs, 65536);
     const seconds = wrappedDelta(eventTime, state.lastCrankEventTime, timeModulus) / timeScale;
     if (revs > 0 && seconds > 0) {
-      const rpm = Math.min(500, (revs / seconds) * 60);
-      state.lastCadence = rpm;
-      state.lastCadenceAt = Date.now();
-      return rpm;
-    }
-    if (revs === 0 && seconds === 0 && Date.now() - state.lastCadenceAt < CADENCE_STALENESS_MS) {
-      return state.lastCadence;
+      const rpm = (revs / seconds) * 60;
+      // Ignore physically impossible values (bad frames / clock glitches).
+      if (rpm > 0 && rpm <= 250) {
+        state.lastCadence = Math.round(rpm);
+        state.lastCadenceAt = now;
+      }
     }
   }
   state.lastCrankRevs = revolutions;
   state.lastCrankEventTime = eventTime;
-  return 0;
+  return now - state.lastCadenceAt < CADENCE_STALENESS_MS ? state.lastCadence : 0;
 }
 
 /** 0x2AD2 Indoor Bike Data (FTMS). */
@@ -86,7 +89,7 @@ function parseIndoorBikeData(view: DataView): Partial<Metrics> {
   if (flags & 0x02) take(2); // average speed
   if (flags & 0x04) {
     const v = take(2);
-    if (v) out.cadence = v.getUint16(0, true) / 2; // rpm
+    if (v) out.cadence = Math.round(v.getUint16(0, true) / 2); // rpm
   }
   if (flags & 0x08) take(2); // average cadence
   if (flags & 0x10) {

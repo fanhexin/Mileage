@@ -13,6 +13,7 @@ import {
 } from 'lucide-react';
 import PowerChart from '@/components/PowerChart';
 import RideSummaryDialog from '@/components/RideSummaryDialog';
+import TrainerConnectDialog from '@/components/TrainerConnectDialog';
 import StravaBindDialog from '@/components/StravaBindDialog';
 import type { RideSummaryData } from '@/components/RideSummaryDialog';
 import { buildTcx } from './lib/tcx';
@@ -43,6 +44,9 @@ export default function TrainingPage({
   workout,
   detail,
   trainer,
+  trainerBusy,
+  heartRateStrap,
+  heartRateBusy,
   heartRateDevice,
   cadenceDevice,
   speedDevice,
@@ -51,6 +55,10 @@ export default function TrainingPage({
   autoStart = false,
   stravaConnected,
   onStravaConnected,
+  onConnectTrainer,
+  onDisconnectTrainer,
+  onConnectHeartRate,
+  isTrainerAlive,
   onEnableErg,
   onSetErgPower,
   onDisableErg,
@@ -60,6 +68,9 @@ export default function TrainingPage({
   workout: WorkoutSummary;
   detail: WorkoutDetail;
   trainer: DeviceSnapshot | null;
+  trainerBusy: boolean;
+  heartRateStrap: DeviceSnapshot | null;
+  heartRateBusy: boolean;
   heartRateDevice?: DeviceSnapshot | null;
   cadenceDevice?: DeviceSnapshot | null;
   speedDevice?: DeviceSnapshot | null;
@@ -68,6 +79,10 @@ export default function TrainingPage({
   autoStart?: boolean;
   stravaConnected: boolean;
   onStravaConnected: (conn: StravaConnection) => void;
+  onConnectTrainer: () => void;
+  onDisconnectTrainer: () => void;
+  onConnectHeartRate: () => void;
+  isTrainerAlive: () => boolean;
   onEnableErg: () => Promise<void>;
   onSetErgPower: (watts: number) => Promise<void>;
   onDisableErg: () => Promise<void>;
@@ -84,6 +99,8 @@ export default function TrainingPage({
   const [error, setError] = useState<string | null>(null);
   const [wakeLockActive, setWakeLockActive] = useState(false);
   const [ergNonce, setErgNonce] = useState(0);
+  const [linkLost, setLinkLost] = useState(false);
+  const [reconnectOpen, setReconnectOpen] = useState(false);
   const [summary, setSummary] = useState<RideSummaryData | null>(null);
   const [summaryOpen, setSummaryOpen] = useState(false);
   const [stravaDialogOpen, setStravaDialogOpen] = useState(false);
@@ -111,6 +128,10 @@ export default function TrainingPage({
   });
   const targetPowerRef = useRef(0);
   const ergReadyRef = useRef(false);
+  const linkLostRef = useRef(false);
+  const phaseRef = useRef<Phase>('idle');
+  const aliveRef = useRef(isTrainerAlive);
+  aliveRef.current = isTrainerAlive;
   const lastResendRef = useRef(0);
   const setPowerRef = useRef(onSetErgPower);
   setPowerRef.current = onSetErgPower;
@@ -142,6 +163,7 @@ export default function TrainingPage({
   }
   targetPowerRef.current = targetWatts;
   ergReadyRef.current = ergReady;
+  phaseRef.current = phase;
 
   const estimatedSpeed = phase === 'running' ? estimateSpeedKmh(actualPower ?? targetWatts, weightKg) : 0;
   const speed = measuredSpeed ?? estimatedSpeed;
@@ -202,11 +224,17 @@ export default function TrainingPage({
       const instantSpeed = measuredSpeed ?? estimateSpeedKmh(power || targetPowerRef.current, weightKg);
       stats.distanceKm += (instantSpeed / 3.6) * dt / 1000;
 
+      // The BLE link can drop after a phone lock / long background stay.
+      if (!aliveRef.current()) {
+        markTrainerLost();
+        return;
+      }
+
       // Re-send the ERG target every 3 s from the worker tick so a hidden tab keeps
       // driving the trainer even when main-thread timers are throttled.
       if (ergReadyRef.current && now - lastResendRef.current >= 3000) {
         lastResendRef.current = now;
-        void setPowerRef.current(Math.max(0, Math.round(targetPowerRef.current))).catch(() => undefined);
+        void setPowerRef.current(Math.max(0, Math.round(targetPowerRef.current))).catch(() => markTrainerLost());
       }
     }, 250);
     return stop;
@@ -326,6 +354,16 @@ export default function TrainingPage({
     };
   };
 
+  const markTrainerLost = () => {
+    if (linkLostRef.current) return;
+    linkLostRef.current = true;
+    setLinkLost(true);
+    setPhase('paused');
+    setError('骑行台连接已断开，ERG 已停止。请重新连接骑行台后继续。');
+    setReconnectOpen(true);
+    onLog('warn', '检测到骑行台连接丢失，训练已暂停。');
+  };
+
   const start = async () => {
     setError(null);
     try {
@@ -335,6 +373,8 @@ export default function TrainingPage({
       startedAtRef.current = Date.now();
       resetStats();
       setStravaUpload({ status: 'idle' });
+      linkLostRef.current = false;
+      setLinkLost(false);
       lastTargetRef.current = -1;
       setElapsed(0);
       setPhase('running');
@@ -388,6 +428,26 @@ export default function TrainingPage({
       await onDisableErg();
     } catch (e) { onLog('error', String(e)); }
     onExit();
+  };
+
+  const resumeAfterReconnect = async () => {
+    setReconnectOpen(false);
+    setError(null);
+    try {
+      await onEnableErg();
+      setErgReady(true);
+      ergReadyRef.current = true;
+      lastTargetRef.current = -1;
+      linkLostRef.current = false;
+      setLinkLost(false);
+      setPhase('running');
+      onLog('success', '骑行台已重新连接，训练继续。');
+    } catch (e) {
+      const message = e instanceof Error ? e.message : String(e);
+      setError(message);
+      setReconnectOpen(true);
+      onLog('error', message);
+    }
   };
 
   const uploadToStrava = async () => {
@@ -455,7 +515,12 @@ export default function TrainingPage({
         </div>
       </div>
 
-      {(error || !trainer) && (
+      {linkLost ? (
+        <div className="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-destructive/40 bg-destructive/10 px-3 py-2 text-xs text-destructive">
+          <span>骑行台连接已断开，ERG 已停止。</span>
+          <Button size="sm" variant="outline" onClick={() => setReconnectOpen(true)}>重新连接骑行台</Button>
+        </div>
+      ) : (error || !trainer) && (
         <div className="rounded-lg border border-destructive/40 bg-destructive/10 px-3 py-2 text-xs text-destructive">
           {error ?? '未检测到已连接的骑行台，ERG 控制不可用。'}
         </div>
@@ -571,6 +636,23 @@ export default function TrainingPage({
           )}
         </div>
       </div>
+
+      <TrainerConnectDialog
+        open={reconnectOpen}
+        onOpenChange={setReconnectOpen}
+        trainer={trainer}
+        trainerBusy={trainerBusy}
+        heartRate={heartRateStrap}
+        heartRateBusy={heartRateBusy}
+        canStart={!!trainer?.connected}
+        onConnectTrainer={onConnectTrainer}
+        onDisconnectTrainer={onDisconnectTrainer}
+        onConnectHeartRate={onConnectHeartRate}
+        onStart={() => void resumeAfterReconnect()}
+        title="重新连接骑行台"
+        description="锁屏或长时间切到后台会导致蓝牙断开。重新连接骑行台后即可继续本次训练。"
+        startLabel="继续训练"
+      />
 
       <RideSummaryDialog
         open={summaryOpen}

@@ -80,7 +80,10 @@ export default function TrainerConnectDialog({
   onConnectTrainer,
   onDisconnectTrainer,
   onConnectHeartRate,
-  onStart
+  onStart,
+  title = '连接骑行台',
+  description = '训练需要用 ERG 模式控制骑行台功率。连接成功后即可直接开始本次课程。',
+  startLabel = '开始训练'
 }: {
   open: boolean;
   onOpenChange: (open: boolean) => void;
@@ -93,14 +96,17 @@ export default function TrainerConnectDialog({
   onDisconnectTrainer: () => void;
   onConnectHeartRate: () => void;
   onStart: () => void;
+  title?: string;
+  description?: string;
+  startLabel?: string;
 }) {
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
       <DialogContent className="flex max-h-[90vh] flex-col gap-3 overflow-hidden sm:max-w-md">
         <DialogHeader>
-          <DialogTitle className="text-lg">连接骑行台</DialogTitle>
+          <DialogTitle className="text-lg">{title}</DialogTitle>
           <DialogDescription className="text-xs leading-relaxed">
-            训练需要用 ERG 模式控制骑行台功率。连接成功后即可直接开始本次课程。
+            {description}
           </DialogDescription>
         </DialogHeader>
 
@@ -136,7 +142,7 @@ export default function TrainerConnectDialog({
         <DialogFooter className="flex-col gap-2 sm:flex-row sm:justify-end">
           <Button variant="ghost" onClick={() => onOpenChange(false)}>关闭</Button>
           <Button onClick={onStart} disabled={!canStart}>
-            <Play />开始训练
+            <Play />{startLabel}
           </Button>
         </DialogFooter>
       </DialogContent>

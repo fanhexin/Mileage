@@ -203,6 +203,13 @@ export default function App() {
           ftp={riderProfile?.ftp ?? 200}
           weightKg={riderProfile?.weightKg ?? 75}
           autoStart={trainingAutoStart}
+          trainerBusy={busyMode === 'trainers'}
+          heartRateStrap={heartRateDevice}
+          heartRateBusy={busyMode === 'heartRate'}
+          onConnectTrainer={() => void connect('trainers')}
+          onDisconnectTrainer={() => { if (trainerDevice) void disconnectDevice(trainerDevice.id); }}
+          onConnectHeartRate={() => void connect('heartRate')}
+          isTrainerAlive={() => !!trainerConnection?.connected}
           stravaConnected={!!strava}
           onStravaConnected={setStrava}
           onEnableErg={async () => {
