@@ -1,13 +1,14 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import {
-  ArrowLeft,
-  Smartphone,
   Award,
   CheckCircle2,
+  Gauge,
+  HeartPulse,
   Minus,
   Pause,
   Play,
   Plus,
+  Smartphone,
   Square,
   Zap
 } from 'lucide-react';
@@ -25,7 +26,7 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Progress } from '@/components/ui/progress';
 import { buildTimeline, formatClock, formatDuration, stepTypeLabel } from './lib/courses';
-import { estimateSpeedKmh, normalizedPower, trainingStressScore } from './lib/physics';
+import { estimateSpeedKmh, isPedaling as computePedaling, normalizedPower, trainingStressScore } from './lib/physics';
 import { enableScreenWakeLock, startTicker } from './lib/keepalive';
 import type { WorkoutDetail, WorkoutSummary } from './lib/courses';
 import type { DeviceSnapshot, LogLevel } from './lib/types';
@@ -100,6 +101,7 @@ export default function TrainingPage({
   const [wakeLockActive, setWakeLockActive] = useState(false);
   const [ergNonce, setErgNonce] = useState(0);
   const [linkLost, setLinkLost] = useState(false);
+  const [pedaling, setPedaling] = useState(false);
   const [reconnectOpen, setReconnectOpen] = useState(false);
   const [summary, setSummary] = useState<RideSummaryData | null>(null);
   const [summaryOpen, setSummaryOpen] = useState(false);
@@ -130,6 +132,7 @@ export default function TrainingPage({
   const ergReadyRef = useRef(false);
   const linkLostRef = useRef(false);
   const phaseRef = useRef<Phase>('idle');
+  const pedalingRef = useRef(false);
   const aliveRef = useRef(isTrainerAlive);
   aliveRef.current = isTrainerAlive;
   const lastResendRef = useRef(0);
@@ -179,50 +182,60 @@ export default function TrainingPage({
     const stop = startTicker((now) => {
       const dt = Math.max(0, (now - last) / 1000);
       last = now;
-      elapsedRef.current += dt;
-      setElapsed(elapsedRef.current);
 
       const power = actualPowerRef.current ?? 0;
-      const stats = statsRef.current;
-      stats.seconds += dt;
-      stats.powerSum += power * dt;
-      stats.kj += (power * dt) / 1000;
-      stats.max = Math.max(stats.max, power);
-
       const hr = heartRateRef.current;
-      if (hr !== null) {
-        stats.heartRateSum += hr * dt;
-        stats.heartRateSeconds += dt;
-        stats.heartRateMax = Math.max(stats.heartRateMax, hr);
-      }
       const cadence = cadenceRef.current;
-      if (cadence !== null) {
-        stats.cadenceSum += cadence * dt;
-        stats.cadenceSeconds += dt;
+      // The workout clock only advances while the rider is turning the pedals.
+      const isPedaling = computePedaling(cadence, power);
+      if (isPedaling !== pedalingRef.current) {
+        pedalingRef.current = isPedaling;
+        setPedaling(isPedaling);
       }
 
-      const second = Math.floor(stats.seconds);
-      if (second !== stats.sampleSecond) {
-        if (stats.sampleSecond >= 0) {
-          const sampleAvg = stats.samplePowerSum / Math.max(1, stats.sampleCount);
-          stats.powerSamples.push(sampleAvg);
-          stats.samples.push({
-            t: stats.sampleSecond,
-            power: sampleAvg,
-            heartRate: hr,
-            cadence,
-            distanceKm: stats.distanceKm
-          });
+      if (isPedaling) {
+        elapsedRef.current += dt;
+        setElapsed(elapsedRef.current);
+
+        const stats = statsRef.current;
+        stats.seconds += dt;
+        stats.powerSum += power * dt;
+        stats.kj += (power * dt) / 1000;
+        stats.max = Math.max(stats.max, power);
+
+        if (hr !== null) {
+          stats.heartRateSum += hr * dt;
+          stats.heartRateSeconds += dt;
+          stats.heartRateMax = Math.max(stats.heartRateMax, hr);
         }
-        stats.sampleSecond = second;
-        stats.samplePowerSum = 0;
-        stats.sampleCount = 0;
-      }
-      stats.samplePowerSum += power;
-      stats.sampleCount += 1;
+        if (cadence !== null) {
+          stats.cadenceSum += cadence * dt;
+          stats.cadenceSeconds += dt;
+        }
 
-      const instantSpeed = measuredSpeed ?? estimateSpeedKmh(power || targetPowerRef.current, weightKg);
-      stats.distanceKm += (instantSpeed / 3.6) * dt / 1000;
+        const second = Math.floor(stats.seconds);
+        if (second !== stats.sampleSecond) {
+          if (stats.sampleSecond >= 0) {
+            const sampleAvg = stats.samplePowerSum / Math.max(1, stats.sampleCount);
+            stats.powerSamples.push(sampleAvg);
+            stats.samples.push({
+              t: stats.sampleSecond,
+              power: sampleAvg,
+              heartRate: hr,
+              cadence,
+              distanceKm: stats.distanceKm
+            });
+          }
+          stats.sampleSecond = second;
+          stats.samplePowerSum = 0;
+          stats.sampleCount = 0;
+        }
+        stats.samplePowerSum += power;
+        stats.sampleCount += 1;
+
+        const instantSpeed = measuredSpeed ?? estimateSpeedKmh(power || targetPowerRef.current, weightKg);
+        stats.distanceKm += (instantSpeed / 3.6) * dt / 1000;
+      }
 
       // The BLE link can drop after a phone lock / long background stay.
       if (!aliveRef.current()) {
@@ -375,6 +388,8 @@ export default function TrainingPage({
       setStravaUpload({ status: 'idle' });
       linkLostRef.current = false;
       setLinkLost(false);
+      pedalingRef.current = false;
+      setPedaling(false);
       lastTargetRef.current = -1;
       setElapsed(0);
       setPhase('running');
@@ -483,17 +498,14 @@ export default function TrainingPage({
     }
   };
 
-  const phaseLabel = { idle: '准备开始', running: '训练中', paused: '已暂停', finished: '已完成' }[phase];
+  const phaseLabel = phase === 'running' && !pedaling ? '等待踩踏' : { idle: '准备开始', running: '训练中', paused: '已暂停', finished: '已完成' }[phase];
   const phaseVariant = phase === 'running' ? 'default' : phase === 'paused' ? 'secondary' : 'outline';
 
   return (
     <main className="mx-auto flex w-full max-w-4xl flex-col gap-3 px-3 py-4 pb-28 sm:gap-4 sm:px-6 sm:py-6">
       <div className="flex items-start justify-between gap-3">
         <div className="min-w-0">
-          <Button size="sm" variant="ghost" className="-ml-2 h-7" onClick={() => void exit()}>
-            <ArrowLeft />退出训练
-          </Button>
-          <h1 className="mt-1 truncate text-xl font-semibold tracking-tight sm:text-2xl">{workout.name}</h1>
+          <h1 className="truncate text-xl font-semibold tracking-tight sm:text-2xl">{workout.name}</h1>
           <div className="mt-1 flex flex-wrap items-center gap-1.5 text-xs text-muted-foreground">
             <Badge variant={phaseVariant as 'default'}>{phaseLabel}</Badge>
             <span>{formatDuration(totalSec)}</span>
@@ -534,9 +546,6 @@ export default function TrainingPage({
               {actualPower ?? '—'}
               <span className="ml-1 text-xs font-normal text-muted-foreground">W</span>
             </p>
-            <p className="mt-1 text-[11px] text-muted-foreground">
-              踏频 {cadence ?? '—'} rpm · 心率 {heartRate ?? '—'} bpm
-            </p>
           </div>
           <div className="text-right">
             <p className="text-[10px] uppercase tracking-wide text-muted-foreground">目标功率</p>
@@ -548,6 +557,26 @@ export default function TrainingPage({
               <Badge variant="outline" className={zoneBadgeClass(targetPct)}>{targetPct.toFixed(0)}% FTP</Badge>
               <span className="text-[11px] text-muted-foreground">{currentStep ? stepTypeLabel(currentStep.stepType) : '—'}</span>
             </div>
+          </div>
+        </CardContent>
+        <CardContent className="grid grid-cols-2 gap-2">
+          <div className="rounded-lg border bg-muted/30 p-2.5">
+            <p className="flex items-center gap-1 text-[10px] uppercase tracking-wide text-muted-foreground">
+              <Gauge className="size-3.5" />踏频
+            </p>
+            <p className="mt-0.5 text-3xl leading-none font-semibold tabular-nums sm:text-4xl">
+              {cadence ?? '—'}
+              <span className="ml-1 text-[11px] font-normal text-muted-foreground">rpm</span>
+            </p>
+          </div>
+          <div className="rounded-lg border bg-muted/30 p-2.5">
+            <p className="flex items-center gap-1 text-[10px] uppercase tracking-wide text-muted-foreground">
+              <HeartPulse className="size-3.5" />心率
+            </p>
+            <p className="mt-0.5 text-3xl leading-none font-semibold tabular-nums sm:text-4xl">
+              {heartRate ?? '—'}
+              <span className="ml-1 text-[11px] font-normal text-muted-foreground">bpm</span>
+            </p>
           </div>
         </CardContent>
         <CardContent className="space-y-2 pb-4">

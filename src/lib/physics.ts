@@ -72,3 +72,11 @@ export function trainingStressScore(normalizedPowerWatts: number, durationSec: n
   const intensity = normalizedPowerWatts / ftp;
   return (durationSec * normalizedPowerWatts * intensity) / (ftp * 3600) * 100;
 }
+
+/**
+ * A rider is "pedalling" when the crank is turning or the trainer reports power.
+ * Used to decide whether workout time should keep advancing.
+ */
+export function isPedaling(cadence: number | null, power: number | null): boolean {
+  return (cadence ?? 0) > 0 || (power ?? 0) > 5;
+}
