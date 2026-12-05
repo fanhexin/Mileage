@@ -14,6 +14,7 @@ import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import StravaBindDialog from '@/components/StravaBindDialog';
 import type { StravaConnection } from '@/lib/strava';
+import { STRAVA_ENABLED } from '@/lib/features';
 
 export default function ProfilePage({
   onSave,
@@ -66,7 +67,9 @@ export default function ProfilePage({
           <CardTitle className="text-2xl leading-tight tracking-tight sm:text-3xl">骑行者资料</CardTitle>
           <CardDescription className="text-sm leading-relaxed">
             {hasProfile
-              ? '可以在这里绑定 Strava；体重与 FTP 沿用上次保存的数值，按需调整后继续。'
+              ? (STRAVA_ENABLED
+                ? '可以在这里绑定 Strava；体重与 FTP 沿用上次保存的数值，按需调整后继续。'
+                : '体重与 FTP 沿用上次保存的数值，按需调整后继续。')
               : '首次使用需要设置体重和 FTP。资料会保存在本机，之后进入训练时会自动读取。'}
           </CardDescription>
         </CardHeader>
@@ -121,7 +124,7 @@ export default function ProfilePage({
               <Button type="button" variant="ghost" className="w-full sm:w-auto" onClick={onBack}>
                 返回连接
               </Button>
-              {hasProfile && !stravaConnected && (
+              {STRAVA_ENABLED && hasProfile && !stravaConnected && (
                 <Button type="button" variant="link" className="w-full text-xs sm:w-auto" onClick={onSkipStrava}>
                   暂不绑定 Strava，直接进入课程
                 </Button>
@@ -131,7 +134,7 @@ export default function ProfilePage({
         </CardContent>
       </Card>
 
-      {!stravaConnected && (
+      {STRAVA_ENABLED && !stravaConnected && (
         <Card className="mx-auto w-full max-w-md">
           <CardHeader className="gap-1 p-4 pb-2 sm:p-6 sm:pb-3">
             <CardTitle className="flex items-center gap-2 text-base">

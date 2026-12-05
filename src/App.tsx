@@ -13,6 +13,7 @@ import type { RiderProfile } from './lib/profile';
 import { stripBase } from './lib/paths';
 import { cleanStravaQuery, completeStravaCallback, isStravaCallback, loadStravaConnection } from './lib/strava';
 import type { StravaConnection } from './lib/strava';
+import { STRAVA_ENABLED } from './lib/features';
 import './styles.css';
 
 export default function App() {
@@ -74,7 +75,7 @@ export default function App() {
 
   // Strava redirects back here with ?code=...&state=... (inside the auth popup).
   useEffect(() => {
-    if (!isStravaCallback()) return;
+    if (!STRAVA_ENABLED || !isStravaCallback()) return;
     let cancelled = false;
     void (async () => {
       try {
@@ -253,7 +254,7 @@ export default function App() {
           error={error}
           onConnect={(mode) => void connect(mode)}
           onDisconnect={(id) => void disconnectDevice(id)}
-          onNext={() => setPage(riderProfile && strava ? 'courses' : 'profile')}
+          onNext={() => setPage(riderProfile && (!STRAVA_ENABLED || strava) ? 'courses' : 'profile')}
         />
       )}
     </div>

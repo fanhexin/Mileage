@@ -5,6 +5,7 @@ import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, D
 import { Separator } from '@/components/ui/separator';
 import { formatClock, formatDuration } from '@/lib/courses';
 import type { RideSample } from '@/lib/tcx';
+import { STRAVA_ENABLED } from '@/lib/features';
 
 export interface RideSummaryData {
   workoutName: string;
@@ -123,6 +124,8 @@ export default function RideSummaryDialog({
 
           <Separator />
 
+          {STRAVA_ENABLED && (
+            <>
           <div className="rounded-lg border p-3">
             <div className="flex items-start justify-between gap-2">
               <div className="min-w-0">
@@ -164,6 +167,9 @@ export default function RideSummaryDialog({
               )}
             </div>
           </div>
+
+            </>
+          )}
 
           <div className="space-y-1.5 text-xs">
             <div className="flex items-center justify-between">
