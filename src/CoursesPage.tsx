@@ -405,7 +405,7 @@ export default function CoursesPage({
                     className="w-full justify-start"
                     onClick={() => { setSortKey(option.value); setSortSheetOpen(false); }}
                   >
-                    {option.label}
+                    {tr(option.label)}
                     {sortKey === option.value && <Check className="ml-auto size-4" />}
                   </Button>
                 ))}
