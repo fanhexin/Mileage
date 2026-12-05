@@ -4,19 +4,9 @@ import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { tr } from '@/lib/i18n';
+import { isAndroid, isIOS } from '@/lib/platform';
 
 const BEACIO_APP_STORE = 'https://apps.apple.com/app/id6761301368';
-
-function isIOS(): boolean {
-  const ua = navigator.userAgent;
-  if (/iPad|iPhone|iPod/.test(ua)) return true;
-  // iPadOS 13+ reports itself as a Mac; touch points give it away.
-  return navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1;
-}
-
-function isAndroid(): boolean {
-  return /Android/i.test(navigator.userAgent);
-}
 
 function Step({ index, text }: { index: number; text: string }) {
   return (
@@ -86,7 +76,7 @@ export default function UnsupportedBrowserPage({ onContinue }: { onContinue: () 
             {ios
               ? tr('Safari 本身还不支持 Web Bluetooth。安装免费的 beacio Safari 扩展后，按下面步骤允许它在本站运行，即可正常连接骑行台。')
               : android
-                ? tr('当前浏览器没有提供 Web Bluetooth。请改用 Chrome 打开本页，即可连接骑行台。')
+                ? tr('当前浏览器无法可靠地连接蓝牙设备，请改用 Chrome 打开本页再连接骑行台。')
                 : tr('请改用桌面版 Chrome / Edge，或 Android 版 Chrome 打开本页后重试。')}
           </CardDescription>
         </CardHeader>

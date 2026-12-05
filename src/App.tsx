@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import ConnectPage from './ConnectPage';
 import UnsupportedBrowserPage from './UnsupportedBrowserPage';
+import { isWebBluetoothUsable } from './lib/platform';
 import CoursesPage from './CoursesPage';
 import ProfilePage from './ProfilePage';
 import TrainingPage from './TrainingPage';
@@ -19,7 +20,7 @@ import { tr } from './lib/i18n';
 import './styles.css';
 
 export default function App() {
-  const supported = typeof navigator !== 'undefined' && typeof navigator.bluetooth !== 'undefined';
+  const supported = typeof navigator !== 'undefined' && isWebBluetoothUsable();
   const secure = typeof window === 'undefined' || window.isSecureContext;
 
   const connectionsRef = useRef<Map<string, TrainerConnection>>(new Map());

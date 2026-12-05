@@ -222,8 +222,8 @@ const en: Record<string, string> = {
   '当前浏览器不支持 Web Bluetooth': 'This browser does not support Web Bluetooth',
   'Safari 本身还不支持 Web Bluetooth。安装免费的 beacio Safari 扩展后，按下面步骤允许它在本站运行，即可正常连接骑行台。':
     'Safari does not provide Web Bluetooth by itself. Install the free beacio Safari extension, allow it on this site, and the trainer will connect normally.',
-  '当前浏览器没有提供 Web Bluetooth。请改用 Chrome 打开本页，即可连接骑行台。':
-    'This browser does not expose Web Bluetooth. Open this page in Chrome to connect your trainer.',
+  '当前浏览器无法可靠地连接蓝牙设备，请改用 Chrome 打开本页再连接骑行台。':
+    'This browser cannot reliably reach Bluetooth devices. Open this page in Chrome to connect your trainer.',
   '请改用桌面版 Chrome / Edge，或 Android 版 Chrome 打开本页后重试。':
     'Open this page in desktop Chrome / Edge, or Chrome on Android, and try again.',
   '用 Safari 打开本页。如果是从微信等 App 里点开的，请点右上角菜单，选择“在 Safari 中打开”。':
