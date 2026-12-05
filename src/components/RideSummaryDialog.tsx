@@ -125,6 +125,7 @@ export default function RideSummaryDialog({
             <Tile icon={Gauge} label="FTP" value={summary.ftp} unit="W" />
           </div>
 
+
           <Separator />
 
           {STRAVA_ENABLED && (

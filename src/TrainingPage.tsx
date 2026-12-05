@@ -368,7 +368,13 @@ export default function TrainingPage({
       maxPower: Math.round(stats.max),
       avgHeartRate: stats.heartRateSeconds > 2 ? Math.round(stats.heartRateSum / stats.heartRateSeconds) : null,
       maxHeartRate: stats.heartRateMax > 0 ? Math.round(stats.heartRateMax) : null,
-      avgCadence: stats.cadenceSeconds > 2 ? Math.round(stats.cadenceSum / stats.cadenceSeconds) : null,
+      avgCadence: (() => {
+        if (stats.cadenceSeconds > 2) return Math.round(stats.cadenceSum / stats.cadenceSeconds);
+        // Fallback: average the per-second cadence samples if the accumulator missed frames.
+        const values = stats.samples.map((s) => s.cadence).filter((c): c is number => typeof c === 'number');
+        if (!values.length) return null;
+        return Math.round(values.reduce((sum, c) => sum + c, 0) / values.length);
+      })(),
       kj: stats.kj,
       tss: trainingStressScore(np, durationSec, ftp),
       intensityFactor: ftp > 0 ? np / ftp : 0,

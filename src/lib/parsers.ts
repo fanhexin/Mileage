@@ -120,8 +120,8 @@ function parseCyclingPower(view: DataView, state: ParserState): Partial<Metrics>
   const skip = (bytes: number) => {
     offset += bytes;
   };
-  if (flags & 0x0001) skip(2); // pedal power balance
-  if (flags & 0x0004) skip(4); // accumulated torque
+  if (flags & 0x0001) skip(1); // pedal power balance (uint8)
+  if (flags & 0x0004) skip(2); // accumulated torque (uint16)
   if (flags & 0x0010) skip(6); // wheel revolution data
   if (flags & 0x0020 && offset + 4 <= view.byteLength) {
     const revs = view.getUint16(offset, true);
