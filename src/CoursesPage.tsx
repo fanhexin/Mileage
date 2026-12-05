@@ -52,6 +52,7 @@ import {
 } from './lib/courses';
 import type { CourseManifest, WorkoutDetail, WorkoutSummary } from './lib/courses';
 import type { DeviceSnapshot } from './lib/types';
+import { tr } from './lib/i18n';
 
 type SortKey = 'name' | 'durationSec' | 'tss' | 'intensityFactor' | 'kj' | 'stepCount' | 'author';
 type SortDirection = 'asc' | 'desc';
@@ -99,14 +100,14 @@ const WorkoutCard = memo(function WorkoutCard({
         <div className="min-w-0">
           <CardTitle className="line-clamp-2 text-sm leading-snug">{workout.name}</CardTitle>
           <p className="mt-1 line-clamp-2 text-xs text-muted-foreground">
-            {workout.description || '暂无课程描述'}
+            {workout.description || tr('暂无课程描述')}
           </p>
         </div>
         <Button
           size="icon-sm"
           variant="ghost"
           className="-mt-1 -mr-1 shrink-0"
-          aria-label={isFavorite ? `取消收藏 ${workout.name}` : `收藏 ${workout.name}`}
+          aria-label={isFavorite ? tr('取消收藏 {name}', { name: workout.name }) : tr('收藏 {name}', { name: workout.name })}
           onClick={(e) => {
             e.stopPropagation();
             onToggleFavorite(workout);
@@ -124,7 +125,7 @@ const WorkoutCard = memo(function WorkoutCard({
         </div>
         <div className="flex items-center justify-between gap-2 text-[11px] text-muted-foreground">
           <span className="truncate">{workout.author || 'MyWhoosh'}</span>
-          <span className="shrink-0">{workout.stepCount} 阶段</span>
+          <span className="shrink-0">{tr('{count} 阶段', { count: workout.stepCount })}</span>
         </div>
       </CardContent>
     </Card>
@@ -301,18 +302,22 @@ export default function CoursesPage({
   };
 
   const currentCategoryLabel =
-    activeCategory === 'all' ? '全部课程'
-      : activeCategory === 'favorites' ? `收藏夹 · ${favoriteWorkouts.length}`
-        : manifest?.categories.find((c) => c.id === activeCategory)?.name ?? '分类';
+    activeCategory === 'all' ? tr('全部课程')
+      : activeCategory === 'favorites' ? tr('收藏夹 · {count}', { count: favoriteWorkouts.length })
+        : manifest?.categories.find((c) => c.id === activeCategory)?.name ?? tr('分类');
 
-  const sortLabel = SORT_OPTIONS.find((o) => o.value === sortKey)?.label ?? '名称';
+  const sortLabel = tr(SORT_OPTIONS.find((o) => o.value === sortKey)?.label ?? '名称');
 
   return (
     <main className="mx-auto flex w-full max-w-5xl flex-col gap-4 px-3 py-4 sm:px-6 sm:py-6">
       <header className="space-y-1">
-        <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">选择课程</h1>
+        <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">{tr('选择课程')}</h1>
         <p className="text-xs text-muted-foreground sm:text-sm">
-          MyWhoosh 本地缓存 · {manifest?.categories.length ?? '—'} 个分类 / {totalWorkouts} 节课程 · 已连接 {connectedCount} 台设备
+          {tr('MyWhoosh 本地缓存 · {categories} 个分类 / {workouts} 节课程 · 已连接 {devices} 台设备', {
+            categories: manifest?.categories.length ?? '—',
+            workouts: totalWorkouts,
+            devices: connectedCount
+          })}
         </p>
       </header>
 
@@ -320,7 +325,7 @@ export default function CoursesPage({
         <div className="flex gap-2">
           <Sheet open={sidebarOpen} onOpenChange={setSidebarOpen}>
             <SheetTrigger asChild>
-              <Button variant="outline" className="shrink-0 gap-1.5 px-2.5 sm:px-3" aria-label="打开分类侧边栏">
+              <Button variant="outline" className="shrink-0 gap-1.5 px-2.5 sm:px-3" aria-label={tr('打开分类侧边栏')}>
                 <Menu />
                 <span className="hidden max-28 truncate sm:inline">{currentCategoryLabel}</span>
                 <ChevronDown className="hidden sm:inline" />
@@ -328,8 +333,8 @@ export default function CoursesPage({
             </SheetTrigger>
             <SheetContent side="left" className="w-[86%] p-0 sm:max-w-xs">
               <SheetHeader className="border-b p-4 pr-12">
-                <SheetTitle>课程分类</SheetTitle>
-                <SheetDescription>选择课程类别、收藏夹或全部课程。</SheetDescription>
+                <SheetTitle>{tr('课程分类')}</SheetTitle>
+                <SheetDescription>{tr('选择课程类别、收藏夹或全部课程。')}</SheetDescription>
               </SheetHeader>
               <div className="flex-1 space-y-1 overflow-y-auto p-3">
                 <Button
@@ -337,7 +342,7 @@ export default function CoursesPage({
                   className="w-full justify-start"
                   onClick={() => selectCategory('all')}
                 >
-                  <LayoutGrid />全部课程
+                  <LayoutGrid />{tr('全部课程')}
                   <Badge variant="outline" className="ml-auto">{totalWorkouts}</Badge>
                 </Button>
                 <Button
@@ -345,11 +350,11 @@ export default function CoursesPage({
                   className="w-full justify-start"
                   onClick={() => selectCategory('favorites')}
                 >
-                  <Star />收藏夹
+                  <Star />{tr('收藏夹')}
                   <Badge variant="outline" className="ml-auto">{favoriteWorkouts.length}</Badge>
                 </Button>
                 <div className="px-2 pt-3 text-[11px] font-medium uppercase tracking-wider text-muted-foreground">
-                  分类
+                  {tr('分类')}
                 </div>
                 {manifest?.categories.map((category) => (
                   <Button
@@ -371,9 +376,9 @@ export default function CoursesPage({
             <Input
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="搜索课程…"
+              placeholder={tr('搜索课程…')}
               className="pl-9 pr-8"
-              aria-label="搜索课程"
+              aria-label={tr('搜索课程')}
             />
             {query && (
               <Button
@@ -381,7 +386,7 @@ export default function CoursesPage({
                 variant="ghost"
                 className="absolute right-1 top-1/2 -translate-y-1/2"
                 onClick={() => setQuery('')}
-                aria-label="清除搜索"
+                aria-label={tr('清除搜索')}
               >
                 <X />
               </Button>
@@ -399,8 +404,8 @@ export default function CoursesPage({
             </SheetTrigger>
             <SheetContent side="bottom" className="gap-0 rounded-t-xl p-0">
               <SheetHeader className="border-b p-4 pr-12">
-                <SheetTitle>排序字段</SheetTitle>
-                <SheetDescription>选择用于课程排序的字段。</SheetDescription>
+                <SheetTitle>{tr('排序字段')}</SheetTitle>
+                <SheetDescription>{tr('选择用于课程排序的字段。')}</SheetDescription>
               </SheetHeader>
               <div className="max-h-[60vh] space-y-1 overflow-y-auto p-3">
                 {SORT_OPTIONS.map((option) => (
@@ -422,7 +427,7 @@ export default function CoursesPage({
               size="icon-xs"
               variant={sortDirection === 'asc' ? 'secondary' : 'ghost'}
               onClick={() => setSortDirection('asc')}
-              aria-label="升序"
+              aria-label={tr('升序')}
             >
               <ArrowUp />
             </Button>
@@ -430,20 +435,20 @@ export default function CoursesPage({
               size="icon-xs"
               variant={sortDirection === 'desc' ? 'secondary' : 'ghost'}
               onClick={() => setSortDirection('desc')}
-              aria-label="倒序"
+              aria-label={tr('倒序')}
             >
               <ArrowDown />
             </Button>
           </div>
           <span className="ml-auto whitespace-nowrap text-[11px] text-muted-foreground">
-            {filteredCount} 节 · {sortLabel}
+            {tr('{count} 节 · {sort}', { count: filteredCount, sort: sortLabel })}
           </span>
         </div>
       </div>
 
       {loading && (
         <div className="flex items-center justify-center gap-2 py-16 text-sm text-muted-foreground">
-          <Loader2 className="animate-spin" />正在加载课程清单…
+          <Loader2 className="animate-spin" />{tr('正在加载课程清单…')}
         </div>
       )}
       {error && <p className="text-sm text-destructive">{error}</p>}
@@ -453,12 +458,12 @@ export default function CoursesPage({
           {activeCategory === 'favorites' && favoriteWorkouts.length === 0 && (
             <Card className="p-8 text-center">
               <Star className="mx-auto size-8 text-muted-foreground" />
-              <h2 className="mt-3 text-base font-medium">收藏夹还是空的</h2>
-              <p className="mt-1 text-xs text-muted-foreground">点击课程卡片右上角的星标即可收藏。</p>
+              <h2 className="mt-3 text-base font-medium">{tr('收藏夹还是空的')}</h2>
+              <p className="mt-1 text-xs text-muted-foreground">{tr('点击课程卡片右上角的星标即可收藏。')}</p>
             </Card>
           )}
           {activeCategory !== 'favorites' && filteredCount === 0 && (
-            <Card className="p-8 text-center text-sm text-muted-foreground">没有匹配的课程，换个关键词试试。</Card>
+            <Card className="p-8 text-center text-sm text-muted-foreground">{tr('没有匹配的课程，换个关键词试试。')}</Card>
           )}
 
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
@@ -480,7 +485,7 @@ export default function CoursesPage({
                 size="sm"
                 onClick={() => setPageSize((size) => Math.min(size + PAGE_SIZE, filteredCount))}
               >
-                显示更多（{visibleWorkouts.length} / {filteredCount}）
+                {tr('显示更多（{shown} / {total}）', { shown: visibleWorkouts.length, total: filteredCount })}
               </Button>
             </div>
           )}
@@ -499,17 +504,17 @@ export default function CoursesPage({
 
           {detailLoading && (
             <div className="flex items-center gap-2 py-8 text-sm text-muted-foreground">
-              <Loader2 className="animate-spin" />正在加载完整训练文件…
+              <Loader2 className="animate-spin" />{tr('正在加载完整训练文件…')}
             </div>
           )}
           {detail && (
             <div className="min-h-0 flex-1 space-y-4 overflow-y-auto pr-1">
               <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
                 {([
-                  ['时长', formatDuration(detail.Time)],
+                  [tr('时长'), formatDuration(detail.Time)],
                   ['TSS', detail.TSS],
                   ['IF', detail.IF.toFixed(2)],
-                  ['阶段', detail.WorkoutStepsArray?.length ?? 0]
+                  [tr('阶段'), detail.WorkoutStepsArray?.length ?? 0]
                 ] as const).map(([label, value]) => (
                   <div key={label} className="rounded-lg border bg-muted/30 p-2.5">
                     <p className="text-[10px] text-muted-foreground">{label}</p>
@@ -520,14 +525,14 @@ export default function CoursesPage({
               <div className="rounded-lg border p-3">
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <div>
-                    <p className="text-[10px] uppercase tracking-wide text-muted-foreground">本次训练 FTP</p>
+                    <p className="text-[10px] uppercase tracking-wide text-muted-foreground">{tr('本次训练 FTP')}</p>
                     <p className="text-sm font-medium">
                       {ftp} W
-                      <span className="ml-2 text-[11px] font-normal text-muted-foreground">按此功率计算每阶段目标</span>
+                      <span className="ml-2 text-[11px] font-normal text-muted-foreground">{tr('按此功率计算每阶段目标')}</span>
                     </p>
                   </div>
                   <div className="flex items-center gap-1">
-                    <Button size="icon-sm" variant="outline" onClick={() => adjustFtp(-10)} aria-label="FTP 减少 10 W">
+                    <Button size="icon-sm" variant="outline" onClick={() => adjustFtp(-10)} aria-label={tr('FTP 减少 10 W')}>
                       <Minus />
                     </Button>
                     <Input
@@ -539,22 +544,22 @@ export default function CoursesPage({
                       value={ftp}
                       onChange={(e) => setFtp(Number(e.target.value))}
                       className="h-7 w-16 text-center text-xs"
-                      aria-label="训练 FTP"
+                      aria-label={tr('训练 FTP')}
                     />
-                    <Button size="icon-sm" variant="outline" onClick={() => adjustFtp(10)} aria-label="FTP 增加 10 W">
+                    <Button size="icon-sm" variant="outline" onClick={() => adjustFtp(10)} aria-label={tr('FTP 增加 10 W')}>
                       <Plus />
                     </Button>
                   </div>
                 </div>
               </div>
 
-              <p className="whitespace-pre-line text-sm text-muted-foreground">{detail.Description}</p>
+              <p className="whitespace-pre-line text-sm text-muted-foreground">{selected?.description || detail.Description}</p>
 
               <div className="overflow-hidden rounded-lg border text-xs">
                 <div className="grid grid-cols-3 gap-2 bg-muted/40 px-3 py-1.5 text-[10px] uppercase tracking-wide text-muted-foreground">
-                  <span>阶段</span>
-                  <span>目标功率</span>
-                  <span className="text-right">时长</span>
+                  <span>{tr('阶段')}</span>
+                  <span>{tr('目标功率')}</span>
+                  <span className="text-right">{tr('时长')}</span>
                 </div>
                 {(detail.WorkoutStepsArray ?? []).slice(0, 10).map((step) => {
                   const startWatts = Math.round((step.StartPower || step.Power || 0) * ftp);
@@ -566,12 +571,12 @@ export default function CoursesPage({
                       <span className="font-medium">
                         {isRamp ? `${startWatts}–${endWatts} W` : `${startWatts} W`}
                       </span>
-                      <span className="text-right text-muted-foreground">{Math.round(step.Time / 60)} 分钟</span>
+                      <span className="text-right text-muted-foreground">{Math.round(step.Time / 60)} {tr('分钟')}</span>
                     </div>
                   );
                 })}
                 {(detail.WorkoutStepsArray?.length ?? 0) > 10 && (
-                  <p className="border-t px-3 py-2 text-muted-foreground">…共 {detail.WorkoutStepsArray.length} 个阶段</p>
+                  <p className="border-t px-3 py-2 text-muted-foreground">{tr('…共 {count} 个阶段', { count: detail.WorkoutStepsArray.length })}</p>
                 )}
               </div>
             </div>
@@ -584,15 +589,15 @@ export default function CoursesPage({
               disabled={!selected}
             >
               <Star className={selected && favorites.has(workoutKey(selected)) ? 'fill-current text-yellow-400' : ''} />
-              {selected && favorites.has(workoutKey(selected)) ? '已收藏' : '收藏'}
+              {selected && favorites.has(workoutKey(selected)) ? tr('已收藏') : tr('收藏')}
             </Button>
             {trainer ? (
               <Button disabled={!detail} onClick={() => { if (detail && selected) onStartTraining(selected, detail); }}>
-                开始训练
+                {tr('开始训练')}
               </Button>
             ) : (
               <Button disabled={!detail} onClick={() => setTrainerDialogOpen(true)}>
-                连接骑行台
+                {tr('连接骑行台')}
               </Button>
             )}
           </DialogFooter>

@@ -14,6 +14,7 @@ import { stripBase } from './lib/paths';
 import { cleanStravaQuery, completeStravaCallback, isStravaCallback, loadStravaConnection } from './lib/strava';
 import type { StravaConnection } from './lib/strava';
 import { STRAVA_ENABLED } from './lib/features';
+import { tr } from './lib/i18n';
 import './styles.css';
 
 export default function App() {
@@ -151,7 +152,7 @@ export default function App() {
 
   const startTraining = (workout: WorkoutSummary, detail: WorkoutDetail) => {
     if (!trainerConnection) {
-      setError('尚未连接骑行台，无法开始 ERG 训练。请返回连接页连接骑行台。');
+      setError(tr('尚未连接骑行台，无法开始 ERG 训练。请返回连接页连接骑行台。'));
       pushLog('error', '无法开始训练：骑行台未连接。');
       return;
     }
@@ -169,26 +170,26 @@ export default function App() {
             <h1>Mileage</h1>
             <p>
               {page === 'connect'
-                ? '第 1 步 · 连接骑行台与外设'
+                ? tr('第 1 步 · 连接骑行台与外设')
                 : page === 'profile'
-                  ? '第 2 步 · 骑行者资料'
+                  ? tr('第 2 步 · 骑行者资料')
                   : page === 'courses'
-                    ? '第 3 步 · 选择课程'
-                    : '第 4 步 · 训练中'}
+                    ? tr('第 3 步 · 选择课程')
+                    : tr('第 4 步 · 训练中')}
             </p>
           </div>
         </div>
         <div className={`status-pill ${trainerConnected ? 'online' : ''}`}>
           <span className="dot" />
-          {trainerConnected ? '骑行台已就绪' : '等待骑行台'}
+          {trainerConnected ? tr('骑行台已就绪') : tr('等待骑行台')}
         </div>
       </header>
 
       {(!supported || !secure) && (
         <div className="alert" role="alert">
-          <strong>环境提示：</strong>
-          {!secure && 'Web Bluetooth 需要 HTTPS 或 localhost；'}
-          {!supported && '当前浏览器不支持 Web Bluetooth，建议使用桌面版 Chrome / Edge 或 Android Chrome。'}
+          <strong>{tr('环境提示：')}</strong>
+          {!secure && tr('Web Bluetooth 需要 HTTPS 或 localhost；')}
+          {!supported && tr('当前浏览器不支持 Web Bluetooth，建议使用桌面版 Chrome / Edge 或 Android Chrome。')}
         </div>
       )}
 
@@ -213,11 +214,11 @@ export default function App() {
           stravaConnected={!!strava}
           onStravaConnected={setStrava}
           onEnableErg={async () => {
-            if (!trainerConnection) throw new Error('骑行台未连接，无法启用 ERG 模式。');
+            if (!trainerConnection) throw new Error(tr('骑行台未连接，无法启用 ERG 模式。'));
             await trainerConnection.enableErgMode();
           }}
           onSetErgPower={async (watts) => {
-            if (!trainerConnection) throw new Error('骑行台未连接，无法设置目标功率。');
+            if (!trainerConnection) throw new Error(tr('骑行台未连接，无法设置目标功率。'));
             await trainerConnection.setErgTargetPower(watts);
           }}
           onDisableErg={async () => { await trainerConnection?.disableErgMode(); }}

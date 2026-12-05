@@ -9,3 +9,4 @@ dist/
 re/tools/*.exe
 re/tools/*.zip
 re/tools/*.js
+scripts/.workout-zh-cache.json

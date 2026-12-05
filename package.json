@@ -9,7 +9,8 @@
     "build": "tsc -b && vite build",
     "preview": "vite preview",
     "typecheck": "tsc -b --pretty false",
-    "gen:icons": "node scripts/gen-icons.mjs"
+    "gen:icons": "node scripts/gen-icons.mjs",
+    "translate:courses": "node scripts/translate-workouts.mjs"
   },
   "dependencies": {
     "@fontsource-variable/geist": "^5.3.0",

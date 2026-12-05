@@ -145,3 +145,18 @@ GITHUB_REPOSITORY=owner/Mileage npm run build
   `data_type=tcx`、`name`、`description`、`trainer=1`、`commute=0`、`activity_type=ride`、`external_id`，
   随后轮询 `/uploads/{id}` 直到拿到 `activity_id`。
 - 静态站点没有后端，无法隐藏 Client Secret，所以凭证由用户在本机填写（localStorage），仓库中不保存任何密钥。
+
+## 多语言（简体中文 / English）
+
+- 语言由浏览器/系统语言自动决定：`navigator.languages` 首选为 `zh*` 时使用简体中文，否则使用英文；
+  不提供手动切换。调试/分享可用 `?lang=zh` 或 `?lang=en` 强制指定。
+- 界面文案：`src/lib/i18n.ts` 以中文为源文案，内置英文词典；组件通过 `tr('中文', {参数})` 取值。
+- 课程内容：`scripts/translate-workouts.mjs` 会为 776 节课程生成中文名称与描述，
+  输出 `public/workouts/i18n/zh.json`（英文环境仍使用原始 manifest，不额外加载）。
+- 重新生成课程翻译（需要联网，走系统代理时可加 `NODE_USE_ENV_PROXY=1`）：
+
+```bash
+NODE_USE_ENV_PROXY=1 npm run translate:courses
+```
+
+  脚本使用 `scripts/.workout-zh-cache.json` 做断点缓存（已加入 .gitignore），可重复运行。

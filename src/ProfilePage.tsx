@@ -15,6 +15,7 @@ import { Label } from '@/components/ui/label';
 import StravaBindDialog from '@/components/StravaBindDialog';
 import type { StravaConnection } from '@/lib/strava';
 import { STRAVA_ENABLED } from '@/lib/features';
+import { tr } from '@/lib/i18n';
 
 export default function ProfilePage({
   onSave,
@@ -45,11 +46,11 @@ export default function ProfilePage({
     const weightKg = Number(weight);
     const ftpWatts = Number(ftp);
     if (!Number.isFinite(weightKg) || weightKg < 30 || weightKg > 250) {
-      setError('请输入 30–250 kg 之间的体重。');
+      setError(tr('请输入 30–250 kg 之间的体重。'));
       return;
     }
     if (!Number.isFinite(ftpWatts) || ftpWatts < 50 || ftpWatts > 600) {
-      setError('请输入 50–600 W 之间的 FTP。');
+      setError(tr('请输入 50–600 W 之间的 FTP。'));
       return;
     }
     setError(null);
@@ -61,23 +62,23 @@ export default function ProfilePage({
       <Card className="mx-auto w-full max-w-md">
         <CardHeader className="gap-2 p-4 pb-3 sm:p-6 sm:pb-4">
           <div className="flex items-center justify-between">
-            <Badge variant="secondary">步骤 2 / 3</Badge>
+            <Badge variant="secondary">{tr('步骤 2 / 3')}</Badge>
             <ShieldCheck className="size-4 text-muted-foreground" />
           </div>
-          <CardTitle className="text-2xl leading-tight tracking-tight sm:text-3xl">骑行者资料</CardTitle>
+          <CardTitle className="text-2xl leading-tight tracking-tight sm:text-3xl">{tr('骑行者资料')}</CardTitle>
           <CardDescription className="text-sm leading-relaxed">
             {hasProfile
               ? (STRAVA_ENABLED
-                ? '可以在这里绑定 Strava；体重与 FTP 沿用上次保存的数值，按需调整后继续。'
-                : '体重与 FTP 沿用上次保存的数值，按需调整后继续。')
-              : '首次使用需要设置体重和 FTP。资料会保存在本机，之后进入训练时会自动读取。'}
+                ? tr('可以在这里绑定 Strava；体重与 FTP 沿用上次保存的数值，按需调整后继续。')
+                : tr('体重与 FTP 沿用上次保存的数值，按需调整后继续。'))
+              : tr('首次使用需要设置体重和 FTP。资料会保存在本机，之后进入训练时会自动读取。')}
           </CardDescription>
         </CardHeader>
         <CardContent className="p-4 pt-0 sm:p-6 sm:pt-0">
           <form onSubmit={submit} className="space-y-4">
             <div className="space-y-2">
               <Label htmlFor="rider-weight" className="flex items-center gap-2">
-                <Scale className="size-3.5 text-muted-foreground" />体重（kg）
+                <Scale className="size-3.5 text-muted-foreground" />{tr('体重（kg）')}
               </Label>
               <Input
                 id="rider-weight"
@@ -90,12 +91,12 @@ export default function ProfilePage({
                 onChange={(e) => setWeight(e.target.value)}
                 required
               />
-              <p className="text-xs text-muted-foreground">用于估算训练速度与累计里程。</p>
+              <p className="text-xs text-muted-foreground">{tr('用于估算训练速度与累计里程。')}</p>
             </div>
 
             <div className="space-y-2">
               <Label htmlFor="rider-ftp" className="flex items-center gap-2">
-                <Gauge className="size-3.5 text-muted-foreground" />FTP（W）
+                <Gauge className="size-3.5 text-muted-foreground" />{tr('FTP（W）')}
               </Label>
               <Input
                 id="rider-ftp"
@@ -108,7 +109,7 @@ export default function ProfilePage({
                 onChange={(e) => setFtp(e.target.value)}
                 required
               />
-              <p className="text-xs text-muted-foreground">用于把课程强度百分比换算为目标功率。</p>
+              <p className="text-xs text-muted-foreground">{tr('用于把课程强度百分比换算为目标功率。')}</p>
             </div>
 
             {error && (
@@ -119,14 +120,14 @@ export default function ProfilePage({
 
             <div className="flex flex-col gap-2 pt-2 sm:flex-row-reverse">
               <Button type="submit" className="w-full sm:w-auto">
-                保存并继续 <ArrowRight />
+                {tr('保存并继续')} <ArrowRight />
               </Button>
               <Button type="button" variant="ghost" className="w-full sm:w-auto" onClick={onBack}>
-                返回连接
+                {tr('返回连接')}
               </Button>
               {STRAVA_ENABLED && hasProfile && !stravaConnected && (
                 <Button type="button" variant="link" className="w-full text-xs sm:w-auto" onClick={onSkipStrava}>
-                  暂不绑定 Strava，直接进入课程
+                  {tr('暂不绑定 Strava，直接进入课程')}
                 </Button>
               )}
             </div>
@@ -138,15 +139,15 @@ export default function ProfilePage({
         <Card className="mx-auto w-full max-w-md">
           <CardHeader className="gap-1 p-4 pb-2 sm:p-6 sm:pb-3">
             <CardTitle className="flex items-center gap-2 text-base">
-              <Link2 className="size-4 text-muted-foreground" />绑定 Strava
+              <Link2 className="size-4 text-muted-foreground" />{tr('绑定 Strava')}
             </CardTitle>
             <CardDescription className="text-xs leading-relaxed">
-              绑定后可在训练结算页一键上传骑行记录；和 MyWhoosh 一样使用 Strava OAuth 授权。
+              {tr('绑定后可在训练结算页一键上传骑行记录；和 MyWhoosh 一样使用 Strava OAuth 授权。')}
             </CardDescription>
           </CardHeader>
           <CardContent className="p-4 pt-0 sm:p-6 sm:pt-0">
             <Button variant="outline" className="w-full sm:w-auto" onClick={() => setStravaOpen(true)}>
-              <Link2 />绑定 Strava
+              <Link2 />{tr('绑定 Strava')}
             </Button>
           </CardContent>
         </Card>

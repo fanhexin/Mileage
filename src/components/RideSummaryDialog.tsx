@@ -6,6 +6,7 @@ import { Separator } from '@/components/ui/separator';
 import { formatClock, formatDuration } from '@/lib/courses';
 import type { RideSample } from '@/lib/tcx';
 import { STRAVA_ENABLED } from '@/lib/features';
+import { tr } from '@/lib/i18n';
 
 export interface RideSummaryData {
   workoutName: string;
@@ -92,13 +93,13 @@ export default function RideSummaryDialog({
         <DialogHeader>
           <div className="flex items-center gap-2">
             <Badge variant="secondary" className="gap-1">
-              <Award className="size-3" />训练完成
+              <Award className="size-3" />{tr('训练完成')}
             </Badge>
           </div>
           <DialogTitle className="text-xl leading-tight">{summary.workoutName}</DialogTitle>
           <DialogDescription className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs">
             <span className="inline-flex items-center gap-1"><CalendarDays className="size-3" />{dateLabel}</span>
-            <span className="inline-flex items-center gap-1"><Bike className="size-3" />ERG 训练</span>
+            <span className="inline-flex items-center gap-1"><Bike className="size-3" />{tr('ERG 训练')}</span>
           </DialogDescription>
         </DialogHeader>
 
@@ -106,19 +107,19 @@ export default function RideSummaryDialog({
           <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
             <Tile icon={TrendingUp} label="TSS" value={Math.round(summary.tss)} highlight />
             <Tile icon={Gauge} label="IF" value={summary.intensityFactor.toFixed(2)} highlight />
-            <Tile icon={Mountain} label="距离" value={summary.distanceKm.toFixed(2)} unit="km" highlight />
-            <Tile icon={Timer} label="训练时间" value={formatClock(summary.durationSec)} highlight />
+            <Tile icon={Mountain} label={tr('距离')} value={summary.distanceKm.toFixed(2)} unit="km" highlight />
+            <Tile icon={Timer} label={tr('训练时间')} value={formatClock(summary.durationSec)} highlight />
           </div>
 
           <div className="grid grid-cols-3 gap-2">
-            <Tile icon={Zap} label="平均功率" value={summary.avgPower} unit="W" />
-            <Tile icon={Zap} label="标准化功率" value={summary.normalizedPower} unit="W" />
-            <Tile icon={Zap} label="最大功率" value={summary.maxPower} unit="W" />
-            <Tile icon={HeartPulse} label="平均心率" value={summary.avgHeartRate ?? '—'} unit={summary.avgHeartRate ? 'bpm' : undefined} />
-            <Tile icon={HeartPulse} label="最大心率" value={summary.maxHeartRate ?? '—'} unit={summary.maxHeartRate ? 'bpm' : undefined} />
-            <Tile icon={Gauge} label="平均踏频" value={summary.avgCadence ?? '—'} unit={summary.avgCadence ? 'rpm' : undefined} />
-            <Tile icon={Zap} label="消耗" value={summary.kj.toFixed(0)} unit="kJ" />
-            <Tile icon={Zap} label="热量" value={calories} unit="kcal" />
+            <Tile icon={Zap} label={tr('平均功率')} value={summary.avgPower} unit="W" />
+            <Tile icon={Zap} label={tr('标准化功率')} value={summary.normalizedPower} unit="W" />
+            <Tile icon={Zap} label={tr('最大功率')} value={summary.maxPower} unit="W" />
+            <Tile icon={HeartPulse} label={tr('平均心率')} value={summary.avgHeartRate ?? '—'} unit={summary.avgHeartRate ? 'bpm' : undefined} />
+            <Tile icon={HeartPulse} label={tr('最大心率')} value={summary.maxHeartRate ?? '—'} unit={summary.maxHeartRate ? 'bpm' : undefined} />
+            <Tile icon={Gauge} label={tr('平均踏频')} value={summary.avgCadence ?? '—'} unit={summary.avgCadence ? 'rpm' : undefined} />
+            <Tile icon={Zap} label={tr('消耗')} value={summary.kj.toFixed(0)} unit="kJ" />
+            <Tile icon={Zap} label={tr('热量')} value={calories} unit="kcal" />
             <Tile icon={Gauge} label="FTP" value={summary.ftp} unit="W" />
           </div>
 
@@ -132,10 +133,10 @@ export default function RideSummaryDialog({
                 <p className="text-[10px] uppercase tracking-wide text-muted-foreground">Strava</p>
                 <p className="mt-0.5 text-sm font-medium">
                   {stravaUpload.status === 'done'
-                    ? '已上传到 Strava'
+                    ? tr('已上传到 Strava')
                     : stravaConnected
-                      ? '绑定完成，可上传本次骑行'
-                      : '未绑定 Strava'}
+                      ? tr('绑定完成，可上传本次骑行')
+                      : tr('未绑定 Strava')}
                 </p>
                 {stravaUpload.status === 'error' && stravaUpload.message && (
                   <p className="mt-1 break-words text-[11px] text-destructive">{stravaUpload.message}</p>
@@ -147,19 +148,19 @@ export default function RideSummaryDialog({
                     target="_blank"
                     rel="noreferrer"
                   >
-                    在 Strava 查看活动 <ExternalLink className="size-3" />
+                    {tr('在 Strava 查看活动')} <ExternalLink className="size-3" />
                   </a>
                 )}
               </div>
               {!stravaConnected && (
                 <Button size="sm" variant="outline" className="shrink-0" onClick={onBindStrava}>
-                  <Link2 />绑定 Strava
+                  <Link2 />{tr('绑定 Strava')}
                 </Button>
               )}
               {stravaConnected && stravaUpload.status !== 'done' && (
                 <Button size="sm" className="shrink-0" onClick={onUploadStrava} disabled={stravaUpload.status === 'uploading'}>
                   {stravaUpload.status === 'uploading' ? <Loader2 className="animate-spin" /> : <Upload />}
-                  {stravaUpload.status === 'uploading' ? '上传中…' : '上传到 Strava'}
+                  {stravaUpload.status === 'uploading' ? tr('上传中…') : tr('上传到 Strava')}
                 </Button>
               )}
               {stravaConnected && stravaUpload.status === 'done' && (
@@ -173,11 +174,11 @@ export default function RideSummaryDialog({
 
           <div className="space-y-1.5 text-xs">
             <div className="flex items-center justify-between">
-              <span className="text-muted-foreground">计划时长 / 实际</span>
+              <span className="text-muted-foreground">{tr('计划时长 / 实际')}</span>
               <span className="tabular-nums">{formatDuration(summary.planned.durationSec)} / {formatClock(summary.durationSec)}</span>
             </div>
             <div className="flex items-center justify-between">
-              <span className="text-muted-foreground">计划 TSS / 实际</span>
+              <span className="text-muted-foreground">{tr('计划 TSS / 实际')}</span>
               <span className="tabular-nums">
                 {summary.planned.tss} / {Math.round(summary.tss)}
                 <span className={`ml-1 ${tssDelta >= 0 ? 'text-emerald-400' : 'text-muted-foreground'}`}>
@@ -186,19 +187,19 @@ export default function RideSummaryDialog({
               </span>
             </div>
             <div className="flex items-center justify-between">
-              <span className="text-muted-foreground">计划 IF / 实际</span>
+              <span className="text-muted-foreground">{tr('计划 IF / 实际')}</span>
               <span className="tabular-nums">{summary.planned.intensityFactor.toFixed(2)} / {summary.intensityFactor.toFixed(2)}</span>
             </div>
             <div className="flex items-center justify-between">
-              <span className="text-muted-foreground">计划消耗 / 实际</span>
+              <span className="text-muted-foreground">{tr('计划消耗 / 实际')}</span>
               <span className="tabular-nums">{summary.planned.kj.toFixed(0)} / {summary.kj.toFixed(0)} kJ</span>
             </div>
           </div>
         </div>
 
         <DialogFooter className="flex-col gap-2 sm:flex-row sm:justify-end">
-          <Button variant="ghost" onClick={() => onOpenChange(false)}>关闭</Button>
-          <Button onClick={onExit}>完成并返回课程</Button>
+          <Button variant="ghost" onClick={() => onOpenChange(false)}>{tr('关闭')}</Button>
+          <Button onClick={onExit}>{tr('完成并返回课程')}</Button>
         </DialogFooter>
       </DialogContent>
     </Dialog>

@@ -30,6 +30,7 @@ import { estimateSpeedKmh, isPedaling as computePedaling, normalizedPower, train
 import { enableScreenWakeLock, startTicker } from './lib/keepalive';
 import type { WorkoutDetail, WorkoutSummary } from './lib/courses';
 import type { DeviceSnapshot, LogLevel } from './lib/types';
+import { tr } from './lib/i18n';
 
 type Phase = 'idle' | 'running' | 'paused' | 'finished';
 
@@ -293,7 +294,7 @@ export default function TrainingPage({
     void setPowerRef.current(0).catch((e) => onLog('error', String(e)));
     setSummary(buildSummary());
     setSummaryOpen(true);
-    onLog('success', `课程完成：${workout.name}`);
+    onLog('success', `Workout complete: ${workout.name}`);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [elapsed, totalSec, phase, workout.name, onLog]);
 
@@ -372,7 +373,7 @@ export default function TrainingPage({
     linkLostRef.current = true;
     setLinkLost(true);
     setPhase('paused');
-    setError('骑行台连接已断开，ERG 已停止。请重新连接骑行台后继续。');
+    setError(tr('骑行台连接已断开，ERG 已停止。'));
     setReconnectOpen(true);
     onLog('warn', '检测到骑行台连接丢失，训练已暂停。');
   };
@@ -393,7 +394,7 @@ export default function TrainingPage({
       lastTargetRef.current = -1;
       setElapsed(0);
       setPhase('running');
-      onLog('success', 'ERG 模式已启用，开始按课程功率曲线训练。');
+      onLog('success', 'ERG enabled, following the workout power curve.');
     } catch (e) {
       const message = e instanceof Error ? e.message : String(e);
       setError(message);
@@ -456,7 +457,7 @@ export default function TrainingPage({
       linkLostRef.current = false;
       setLinkLost(false);
       setPhase('running');
-      onLog('success', '骑行台已重新连接，训练继续。');
+      onLog('success', 'Trainer reconnected, training resumed.');
     } catch (e) {
       const message = e instanceof Error ? e.message : String(e);
       setError(message);
@@ -469,7 +470,7 @@ export default function TrainingPage({
     if (!summary) return;
     const conn = loadStravaConnection();
     if (!conn) {
-      setStravaUpload({ status: 'error', message: '尚未绑定 Strava。' });
+      setStravaUpload({ status: 'error', message: 'Strava is not linked.' });
       return;
     }
     setStravaUpload({ status: 'uploading' });
@@ -498,7 +499,9 @@ export default function TrainingPage({
     }
   };
 
-  const phaseLabel = phase === 'running' && !pedaling ? '等待踩踏' : { idle: '准备开始', running: '训练中', paused: '已暂停', finished: '已完成' }[phase];
+  const phaseLabel = phase === 'running' && !pedaling
+    ? tr('等待踩踏')
+    : tr({ idle: '准备开始', running: '训练中', paused: '已暂停', finished: '已完成' }[phase]);
   const phaseVariant = phase === 'running' ? 'default' : phase === 'paused' ? 'secondary' : 'outline';
 
   return (
@@ -516,12 +519,12 @@ export default function TrainingPage({
         <div className="flex shrink-0 flex-col items-end gap-1">
           <Badge variant="outline" className="gap-1">
             <Zap className="size-3" />
-            {ergReady ? 'ERG 已启用' : 'ERG 待启用'}
+            {ergReady ? tr('ERG 已启用') : tr('ERG 待启用')}
           </Badge>
           {wakeLockActive && (
             <Badge variant="secondary" className="gap-1">
               <Smartphone className="size-3" />
-              屏幕常亮
+              {tr('屏幕常亮')}
             </Badge>
           )}
         </div>
@@ -529,26 +532,26 @@ export default function TrainingPage({
 
       {linkLost ? (
         <div className="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-destructive/40 bg-destructive/10 px-3 py-2 text-xs text-destructive">
-          <span>骑行台连接已断开，ERG 已停止。</span>
-          <Button size="sm" variant="outline" onClick={() => setReconnectOpen(true)}>重新连接骑行台</Button>
+          <span>{tr('骑行台连接已断开，ERG 已停止。')}</span>
+          <Button size="sm" variant="outline" onClick={() => setReconnectOpen(true)}>{tr('重新连接骑行台')}</Button>
         </div>
       ) : (error || !trainer) && (
         <div className="rounded-lg border border-destructive/40 bg-destructive/10 px-3 py-2 text-xs text-destructive">
-          {error ?? '未检测到已连接的骑行台，ERG 控制不可用。'}
+          {error ?? tr('未检测到已连接的骑行台，ERG 控制不可用。')}
         </div>
       )}
 
       <Card>
         <CardContent className="grid grid-cols-2 gap-3 pt-4">
           <div>
-            <p className="text-[10px] uppercase tracking-wide text-muted-foreground">实际功率</p>
+            <p className="text-[10px] uppercase tracking-wide text-muted-foreground">{tr('实际功率')}</p>
             <p className="text-4xl leading-none font-semibold tabular-nums sm:text-5xl">
               {actualPower ?? '—'}
               <span className="ml-1 text-xs font-normal text-muted-foreground">W</span>
             </p>
           </div>
           <div className="text-right">
-            <p className="text-[10px] uppercase tracking-wide text-muted-foreground">目标功率</p>
+            <p className="text-[10px] uppercase tracking-wide text-muted-foreground">{tr('目标功率')}</p>
             <p className="text-4xl leading-none font-semibold tabular-nums text-primary sm:text-5xl">
               {targetWatts}
               <span className="ml-1 text-xs font-normal text-muted-foreground">W</span>
@@ -562,7 +565,7 @@ export default function TrainingPage({
         <CardContent className="grid grid-cols-2 gap-2">
           <div className="rounded-lg border bg-muted/30 p-2.5">
             <p className="flex items-center gap-1 text-[10px] uppercase tracking-wide text-muted-foreground">
-              <Gauge className="size-3.5" />踏频
+              <Gauge className="size-3.5" />{tr('踏频')}
             </p>
             <p className="mt-0.5 text-3xl leading-none font-semibold tabular-nums sm:text-4xl">
               {cadence ?? '—'}
@@ -571,7 +574,7 @@ export default function TrainingPage({
           </div>
           <div className="rounded-lg border bg-muted/30 p-2.5">
             <p className="flex items-center gap-1 text-[10px] uppercase tracking-wide text-muted-foreground">
-              <HeartPulse className="size-3.5" />心率
+              <HeartPulse className="size-3.5" />{tr('心率')}
             </p>
             <p className="mt-0.5 text-3xl leading-none font-semibold tabular-nums sm:text-4xl">
               {heartRate ?? '—'}
@@ -592,10 +595,10 @@ export default function TrainingPage({
             </Button>
           </div>
           <div className="flex flex-wrap justify-center gap-x-4 gap-y-1 text-[11px] text-muted-foreground">
-            <span>速度 {speed === null ? '—' : speed.toFixed(1)} km/h</span>
-            <span>已用 {formatClock(elapsed)}</span>
-            <span>剩余 {formatClock(totalSec - elapsed)}</span>
-            <span>本阶段 {formatClock(stepRemaining)}</span>
+            <span>{tr('速度 {value} km/h', { value: speed === null ? '—' : speed.toFixed(1) })}</span>
+            <span>{tr('已用 {value}', { value: formatClock(elapsed) })}</span>
+            <span>{tr('剩余 {value}', { value: formatClock(totalSec - elapsed) })}</span>
+            <span>{tr('本阶段 {value}', { value: formatClock(stepRemaining) })}</span>
           </div>
         </CardContent>
       </Card>
@@ -603,7 +606,7 @@ export default function TrainingPage({
       <Card>
         <CardHeader className="pb-2">
           <div className="flex items-center justify-between">
-            <CardTitle className="text-sm">课程进度</CardTitle>
+            <CardTitle className="text-sm">{tr('课程进度')}</CardTitle>
             <span className="text-xs tabular-nums text-muted-foreground">
               {formatClock(elapsed)} / {formatClock(totalSec)} · {overallProgress.toFixed(0)}%
             </span>
@@ -620,10 +623,17 @@ export default function TrainingPage({
           />
           <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] text-muted-foreground">
             <span>
-              当前 #{currentStep ? currentStep.index + 1 : 0} {currentStep ? stepTypeLabel(currentStep.stepType) : '—'}
+              {tr('当前 #{index} {type}', {
+                index: currentStep ? currentStep.index + 1 : 0,
+                type: currentStep ? stepTypeLabel(currentStep.stepType) : '—'
+              })}
             </span>
             <span>
-              下一阶段 {nextStep ? `${stepTypeLabel(nextStep.stepType)} · ${Math.round(nextStep.durationSec / 60)} 分钟` : '完成'}
+              {tr('下一阶段 {label}', {
+                label: nextStep
+                  ? `${stepTypeLabel(nextStep.stepType)} · ${Math.round(nextStep.durationSec / 60)} ${tr('分钟')}`
+                  : tr('完成')
+              })}
             </span>
           </div>
         </CardContent>
@@ -634,33 +644,33 @@ export default function TrainingPage({
         <div className="mx-auto flex w-full max-w-4xl gap-2 sm:justify-end">
           {phase === 'idle' && (
             <Button className="h-10 flex-1 sm:min-w-32 sm:flex-none" onClick={() => void start()}>
-              <Play />开始训练
+              <Play />{tr('开始训练')}
             </Button>
           )}
           {phase === 'running' && (
             <Button className="h-10 flex-1 sm:min-w-32 sm:flex-none" variant="secondary" onClick={() => void pause()}>
-              <Pause />暂停
+              <Pause />{tr('暂停')}
             </Button>
           )}
           {phase === 'paused' && (
             <Button className="h-10 flex-1 sm:min-w-32 sm:flex-none" onClick={resume}>
-              <Play />继续
+              <Play />{tr('继续')}
             </Button>
           )}
           {phase === 'finished' ? (
             <>
               {summary && (
                 <Button className="h-10 flex-1 sm:min-w-32 sm:flex-none" variant="outline" onClick={() => setSummaryOpen(true)}>
-                  <Award />训练结算
+                  <Award />{tr('训练结算')}
                 </Button>
               )}
               <Button className="h-10 flex-1 sm:min-w-32 sm:flex-none" onClick={() => void exit()}>
-                <CheckCircle2 />返回课程列表
+                <CheckCircle2 />{tr('返回课程列表')}
               </Button>
             </>
           ) : (
             <Button className="h-10 sm:min-w-28" variant="outline" onClick={() => void finish()}>
-              <Square />结束
+              <Square />{tr('结束')}
             </Button>
           )}
         </div>
@@ -678,9 +688,9 @@ export default function TrainingPage({
         onDisconnectTrainer={onDisconnectTrainer}
         onConnectHeartRate={onConnectHeartRate}
         onStart={() => void resumeAfterReconnect()}
-        title="重新连接骑行台"
-        description="锁屏或长时间切到后台会导致蓝牙断开。重新连接骑行台后即可继续本次训练。"
-        startLabel="继续训练"
+        title={tr('重新连接骑行台')}
+        description={tr('锁屏或长时间切到后台会导致蓝牙断开。重新连接骑行台后即可继续本次训练。')}
+        startLabel={tr('继续训练')}
       />
 
       <RideSummaryDialog

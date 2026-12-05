@@ -23,6 +23,7 @@ import {
 import { Progress } from '@/components/ui/progress';
 import type { ScanMode } from '@/lib/bluetooth';
 import type { DeviceSnapshot } from '@/lib/types';
+import { tr } from '@/lib/i18n';
 
 function DeviceEntry({
   icon: Icon,
@@ -52,11 +53,11 @@ function DeviceEntry({
         <div className="min-w-0 flex-1">
           <div className="flex flex-wrap items-center gap-1.5">
             <p className="text-sm font-medium">{title}</p>
-            <Badge variant={badge === '可选' ? 'outline' : 'default'} className="h-4 px-1.5 text-[10px]">
-              {badge ?? '可选'}
+            <Badge variant={badge === tr('可选') ? 'outline' : 'default'} className="h-4 px-1.5 text-[10px]">
+              {tr(badge ?? '可选')}
             </Badge>
             {device && (
-              <Badge variant="secondary" className="h-4 px-1.5 text-[10px]">已连接</Badge>
+              <Badge variant="secondary" className="h-4 px-1.5 text-[10px]">{tr('已连接')}</Badge>
             )}
           </div>
           <p className="mt-0.5 truncate text-xs text-muted-foreground">
@@ -67,11 +68,11 @@ function DeviceEntry({
       <div className="mt-3 flex flex-col gap-2 sm:flex-row">
         <Button size="sm" className="w-full sm:w-auto" disabled={disabled} onClick={onConnect}>
           {busy ? <Loader2 className="animate-spin" /> : device ? <RefreshCw /> : <Bluetooth />}
-          {busy ? '扫描中…' : device ? '重新扫描' : '扫描并连接'}
+          {busy ? tr('扫描中…') : device ? tr('重新扫描') : tr('扫描并连接')}
         </Button>
         {device && (
           <Button size="sm" variant="ghost" className="w-full sm:w-auto" onClick={() => onDisconnect(device.id)}>
-            <Unplug />断开
+            <Unplug />{tr('断开')}
           </Button>
         )}
       </div>
@@ -110,10 +111,10 @@ export default function ConnectPage({
       {(!supported || !secure) && (
         <Alert variant="destructive">
           <AlertTriangle />
-          <AlertTitle>浏览器环境不支持 Web Bluetooth</AlertTitle>
+          <AlertTitle>{tr('浏览器环境不支持 Web Bluetooth')}</AlertTitle>
           <AlertDescription>
-            {!secure && 'Web Bluetooth 需要 HTTPS 或 localhost。'}
-            {!supported && '建议使用桌面版 Chrome / Edge 或 Android Chrome。'}
+            {!secure && tr('Web Bluetooth 需要 HTTPS 或 localhost。')}
+            {!supported && tr('建议使用桌面版 Chrome / Edge 或 Android Chrome。')}
           </AlertDescription>
         </Alert>
       )}
@@ -121,12 +122,12 @@ export default function ConnectPage({
       <Card className="connect-hero">
         <CardHeader className="gap-2 p-4 pb-3 sm:p-6 sm:pb-4">
           <div className="flex items-center justify-between">
-            <Badge variant="secondary">步骤 1 / 3</Badge>
-            <span className="text-xs tabular-nums text-muted-foreground">准备度 {readiness}%</span>
+            <Badge variant="secondary">{tr('步骤 1 / 3')}</Badge>
+            <span className="text-xs tabular-nums text-muted-foreground">{tr('准备度 {value}%', { value: readiness })}</span>
           </div>
-          <CardTitle className="text-2xl leading-tight tracking-tight sm:text-3xl">连接骑行设备</CardTitle>
+          <CardTitle className="text-2xl leading-tight tracking-tight sm:text-3xl">{tr('连接骑行设备')}</CardTitle>
           <CardDescription className="text-sm leading-relaxed">
-            连接骑行台即可开始 ERG 训练，心率带可选；也可以先跳过，进入课程后再回来连接。
+            {tr('连接骑行台即可开始 ERG 训练，心率带可选；也可以先跳过，进入课程后再回来连接。')}
           </CardDescription>
         </CardHeader>
         <CardContent className="space-y-4 p-4 pt-0 sm:p-6 sm:pt-0">
@@ -142,9 +143,9 @@ export default function ConnectPage({
           <div className="grid gap-3 sm:grid-cols-2">
             <DeviceEntry
               icon={ShieldCheck}
-              title="智能骑行台"
+              title={tr('智能骑行台')}
               description="FTMS / Cycling Power / Tacx FEC / Wahoo"
-              badge="推荐"
+              badge={tr('推荐')}
               device={trainerDevice}
               busy={busyMode === 'trainers'}
               disabled={!!busyMode || !canConnect}
@@ -153,9 +154,9 @@ export default function ConnectPage({
             />
             <DeviceEntry
               icon={HeartPulse}
-              title="心率带"
+              title={tr('心率带')}
               description="Heart Rate · 0x180D"
-              badge="可选"
+              badge={tr('可选')}
               device={heartRateDevice}
               busy={busyMode === 'heartRate'}
               disabled={!!busyMode || !canConnect}
@@ -170,19 +171,21 @@ export default function ConnectPage({
         <div className="flex items-center gap-2.5">
           <div className="connect-next-icon"><ShieldCheck className="size-4" /></div>
           <div>
-            <p className="text-sm font-medium">设备连接状态</p>
+            <p className="text-sm font-medium">{tr('设备连接状态')}</p>
             <p className="text-xs text-muted-foreground">
-              当前已连接 {devices.length} 台设备{trainerConnected ? '' : '，也可以跳过稍后再连'}
+              {trainerConnected
+                ? tr('当前已连接 {count} 台设备', { count: devices.length })
+                : tr('当前已连接 {count} 台设备，也可以跳过稍后再连', { count: devices.length })}
             </p>
           </div>
         </div>
         {trainerConnected ? (
           <Button className="w-full sm:w-auto" onClick={onNext}>
-            下一步：选择课程 <ArrowRight />
+            {tr('下一步：选择课程')} <ArrowRight />
           </Button>
         ) : (
           <Button variant="outline" className="w-full sm:w-auto" onClick={onNext}>
-            跳过连接，直接选课程 <ArrowRight />
+            {tr('跳过连接，直接选课程')} <ArrowRight />
           </Button>
         )}
       </div>
