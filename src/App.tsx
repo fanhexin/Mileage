@@ -63,6 +63,7 @@ export default function App() {
         const detail = await loadWorkoutDetail(url);
         if (!cancelled) {
           setTrainingWorkout({ workout: summary, detail });
+          setPage('training');
           if (params.get('autostart') === '1') setTrainingAutoStart(true);
         }
       } catch (e) {

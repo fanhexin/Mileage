@@ -85,6 +85,7 @@ export default function RideSummaryDialog({
   const finished = new Date(summary.finishedAt);
   const dateLabel = `${finished.getFullYear()}-${String(finished.getMonth() + 1).padStart(2, '0')}-${String(finished.getDate()).padStart(2, '0')} ${String(finished.getHours()).padStart(2, '0')}:${String(finished.getMinutes()).padStart(2, '0')}`;
   const calories = Math.round(summary.kj * 0.239);
+  const avgSpeed = summary.durationSec > 0 ? (summary.distanceKm / (summary.durationSec / 3600)).toFixed(1) : '0.0';
   const tssDelta = summary.tss - summary.planned.tss;
 
   return (
@@ -118,6 +119,7 @@ export default function RideSummaryDialog({
             <Tile icon={HeartPulse} label={tr('平均心率')} value={summary.avgHeartRate ?? '—'} unit={summary.avgHeartRate ? 'bpm' : undefined} />
             <Tile icon={HeartPulse} label={tr('最大心率')} value={summary.maxHeartRate ?? '—'} unit={summary.maxHeartRate ? 'bpm' : undefined} />
             <Tile icon={Gauge} label={tr('平均踏频')} value={summary.avgCadence ?? '—'} unit={summary.avgCadence ? 'rpm' : undefined} />
+            <Tile icon={Gauge} label={tr('平均速度')} value={avgSpeed} unit="km/h" />
             <Tile icon={Zap} label={tr('消耗')} value={summary.kj.toFixed(0)} unit="kJ" />
             <Tile icon={Zap} label={tr('热量')} value={calories} unit="kcal" />
             <Tile icon={Gauge} label="FTP" value={summary.ftp} unit="W" />

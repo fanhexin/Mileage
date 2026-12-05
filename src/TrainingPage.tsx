@@ -24,7 +24,6 @@ import type { StravaConnection } from './lib/strava';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { Progress } from '@/components/ui/progress';
 import { buildTimeline, formatClock, formatDuration, stepTypeLabel } from './lib/courses';
 import { estimateSpeedKmh, isPedaling as computePedaling, normalizedPower, trainingStressScore } from './lib/physics';
 import { enableScreenWakeLock, startTicker } from './lib/keepalive';
@@ -169,8 +168,6 @@ export default function TrainingPage({
   ergReadyRef.current = ergReady;
   phaseRef.current = phase;
 
-  const estimatedSpeed = phase === 'running' ? estimateSpeedKmh(actualPower ?? targetWatts, weightKg) : 0;
-  const speed = measuredSpeed ?? estimatedSpeed;
   const targetPct = ftp > 0 ? (targetWatts / ftp) * 100 : 0;
   const stepRemaining = currentStep ? Math.max(0, currentStep.endSec - elapsed) : 0;
   const overallProgress = totalSec > 0 ? Math.min(100, (elapsed / totalSec) * 100) : 0;
@@ -552,13 +549,12 @@ export default function TrainingPage({
           </div>
           <div className="text-right">
             <p className="text-[10px] uppercase tracking-wide text-muted-foreground">{tr('目标功率')}</p>
-            <p className="text-4xl leading-none font-semibold tabular-nums text-primary sm:text-5xl">
-              {targetWatts}
-              <span className="ml-1 text-xs font-normal text-muted-foreground">W</span>
-            </p>
-            <div className="mt-1 flex items-center justify-end gap-1.5">
+            <div className="flex items-baseline justify-end gap-2">
               <Badge variant="outline" className={zoneBadgeClass(targetPct)}>{targetPct.toFixed(0)}% FTP</Badge>
-              <span className="text-[11px] text-muted-foreground">{currentStep ? stepTypeLabel(currentStep.stepType) : '—'}</span>
+              <p className="text-4xl leading-none font-semibold tabular-nums text-primary sm:text-5xl">
+                {targetWatts}
+                <span className="ml-1 text-xs font-normal text-muted-foreground">W</span>
+              </p>
             </div>
           </div>
         </CardContent>
@@ -594,26 +590,24 @@ export default function TrainingPage({
               <Plus />5 W
             </Button>
           </div>
-          <div className="flex flex-wrap justify-center gap-x-4 gap-y-1 text-[11px] text-muted-foreground">
-            <span>{tr('速度 {value} km/h', { value: speed === null ? '—' : speed.toFixed(1) })}</span>
-            <span>{tr('已用 {value}', { value: formatClock(elapsed) })}</span>
-            <span>{tr('剩余 {value}', { value: formatClock(totalSec - elapsed) })}</span>
-            <span>{tr('本阶段 {value}', { value: formatClock(stepRemaining) })}</span>
-          </div>
         </CardContent>
       </Card>
 
       <Card>
         <CardHeader className="pb-2">
-          <div className="flex items-center justify-between">
-            <CardTitle className="text-sm">{tr('课程进度')}</CardTitle>
-            <span className="text-xs tabular-nums text-muted-foreground">
+          <div className="flex items-center justify-between gap-2">
+            <div className="flex items-baseline gap-2">
+              <CardTitle className="text-sm">{tr('课程进度')}</CardTitle>
+              <span className="text-xs tabular-nums text-muted-foreground">
+                {tr('剩余 {value}', { value: formatClock(totalSec - elapsed) })}
+              </span>
+            </div>
+            <span className="shrink-0 text-xs tabular-nums text-muted-foreground">
               {formatClock(elapsed)} / {formatClock(totalSec)} · {overallProgress.toFixed(0)}%
             </span>
           </div>
         </CardHeader>
         <CardContent className="space-y-3">
-          <Progress value={overallProgress} className="h-1.5" />
           <PowerChart
             points={workout.powerCurve}
             height={150}
@@ -622,11 +616,12 @@ export default function TrainingPage({
             targetPct={targetPct}
           />
           <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] text-muted-foreground">
-            <span>
+            <span className="tabular-nums">
               {tr('当前 #{index} {type}', {
                 index: currentStep ? currentStep.index + 1 : 0,
                 type: currentStep ? stepTypeLabel(currentStep.stepType) : '—'
               })}
+              {currentStep ? ` · ${tr('剩余 {value}', { value: formatClock(stepRemaining) })}` : ''}
             </span>
             <span>
               {tr('下一阶段 {label}', {

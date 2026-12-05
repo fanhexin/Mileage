@@ -173,6 +173,7 @@ export default function CoursesPage({
   const [detailLoading, setDetailLoading] = useState(false);
   const [showAllSteps, setShowAllSteps] = useState(false);
   const [ftpDraft, setFtpDraft] = useState<string | null>(null);
+  const isFavorite = !!selected && favorites.has(workoutKey(selected));
 
   useEffect(() => {
     let cancelled = false;
@@ -606,21 +607,24 @@ export default function CoursesPage({
             </div>
           )}
 
-          <DialogFooter className="flex-col gap-2 sm:flex-row sm:justify-end">
+          <DialogFooter className="flex-row items-center gap-2 sm:justify-end">
             <Button
-              variant="ghost"
+              size="icon"
+              variant={isFavorite ? 'secondary' : 'outline'}
+              aria-pressed={isFavorite}
+              aria-label={isFavorite ? tr('取消收藏') : tr('收藏')}
+              title={isFavorite ? tr('取消收藏') : tr('收藏')}
               onClick={() => selected && toggleFavorite(selected)}
               disabled={!selected}
             >
-              <Star className={selected && favorites.has(workoutKey(selected)) ? 'fill-current text-yellow-400' : ''} />
-              {selected && favorites.has(workoutKey(selected)) ? tr('已收藏') : tr('收藏')}
+              <Star className={isFavorite ? 'fill-current' : ''} />
             </Button>
             {trainer ? (
-              <Button disabled={!detail} onClick={() => { if (detail && selected) onStartTraining(selected, detail); }}>
+              <Button className="flex-1 sm:flex-none sm:min-w-32" disabled={!detail} onClick={() => { if (detail && selected) onStartTraining(selected, detail); }}>
                 {tr('开始训练')}
               </Button>
             ) : (
-              <Button disabled={!detail} onClick={() => setTrainerDialogOpen(true)}>
+              <Button className="flex-1 sm:flex-none sm:min-w-32" disabled={!detail} onClick={() => setTrainerDialogOpen(true)}>
                 {tr('连接骑行台')}
               </Button>
             )}
