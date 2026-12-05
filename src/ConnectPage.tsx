@@ -28,7 +28,7 @@ function DeviceEntry({
   icon: Icon,
   title,
   description,
-  required,
+  badge,
   device,
   busy,
   disabled,
@@ -38,7 +38,7 @@ function DeviceEntry({
   icon: LucideIcon;
   title: string;
   description: string;
-  required?: boolean;
+  badge?: string;
   device: DeviceSnapshot | null;
   busy: boolean;
   disabled: boolean;
@@ -52,8 +52,8 @@ function DeviceEntry({
         <div className="min-w-0 flex-1">
           <div className="flex flex-wrap items-center gap-1.5">
             <p className="text-sm font-medium">{title}</p>
-            <Badge variant={required ? 'default' : 'outline'} className="h-4 px-1.5 text-[10px]">
-              {required ? '必选' : '可选'}
+            <Badge variant={badge === '可选' ? 'outline' : 'default'} className="h-4 px-1.5 text-[10px]">
+              {badge ?? '可选'}
             </Badge>
             {device && (
               <Badge variant="secondary" className="h-4 px-1.5 text-[10px]">已连接</Badge>
@@ -126,7 +126,7 @@ export default function ConnectPage({
           </div>
           <CardTitle className="text-2xl leading-tight tracking-tight sm:text-3xl">连接骑行设备</CardTitle>
           <CardDescription className="text-sm leading-relaxed">
-            先连接骑行台，心率带可选。完成后即可进入课程列表。
+            连接骑行台即可开始 ERG 训练，心率带可选；也可以先跳过，进入课程后再回来连接。
           </CardDescription>
         </CardHeader>
         <CardContent className="space-y-4 p-4 pt-0 sm:p-6 sm:pt-0">
@@ -144,7 +144,7 @@ export default function ConnectPage({
               icon={ShieldCheck}
               title="智能骑行台"
               description="FTMS / Cycling Power / Tacx FEC / Wahoo"
-              required
+              badge="推荐"
               device={trainerDevice}
               busy={busyMode === 'trainers'}
               disabled={!!busyMode || !canConnect}
@@ -155,6 +155,7 @@ export default function ConnectPage({
               icon={HeartPulse}
               title="心率带"
               description="Heart Rate · 0x180D"
+              badge="可选"
               device={heartRateDevice}
               busy={busyMode === 'heartRate'}
               disabled={!!busyMode || !canConnect}
@@ -170,12 +171,20 @@ export default function ConnectPage({
           <div className="connect-next-icon"><ShieldCheck className="size-4" /></div>
           <div>
             <p className="text-sm font-medium">设备连接状态</p>
-            <p className="text-xs text-muted-foreground">当前已连接 {devices.length} 台设备</p>
+            <p className="text-xs text-muted-foreground">
+              当前已连接 {devices.length} 台设备{trainerConnected ? '' : '，也可以跳过稍后再连'}
+            </p>
           </div>
         </div>
-        <Button className="w-full sm:w-auto" disabled={!trainerConnected} onClick={onNext}>
-          下一步：选择课程 <ArrowRight />
-        </Button>
+        {trainerConnected ? (
+          <Button className="w-full sm:w-auto" onClick={onNext}>
+            下一步：选择课程 <ArrowRight />
+          </Button>
+        ) : (
+          <Button variant="outline" className="w-full sm:w-auto" onClick={onNext}>
+            跳过连接，直接选课程 <ArrowRight />
+          </Button>
+        )}
       </div>
     </main>
   );

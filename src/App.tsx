@@ -151,7 +151,7 @@ export default function App() {
 
   const startTraining = (workout: WorkoutSummary, detail: WorkoutDetail) => {
     if (!trainerConnection) {
-      setError('骑行台连接已断开，请返回连接页重新连接。');
+      setError('尚未连接骑行台，无法开始 ERG 训练。请返回连接页连接骑行台。');
       pushLog('error', '无法开始训练：骑行台未连接。');
       return;
     }
@@ -242,6 +242,13 @@ export default function App() {
           onFtpChange={(ftp) => {
             if (riderProfile) setRiderProfile(saveRiderProfile(riderProfile.weightKg, ftp));
           }}
+          trainer={trainerDevice}
+          trainerBusy={busyMode === 'trainers'}
+          heartRate={heartRateDevice}
+          heartRateBusy={busyMode === 'heartRate'}
+          onConnectTrainer={() => void connect('trainers')}
+          onDisconnectTrainer={() => { if (trainerDevice) void disconnectDevice(trainerDevice.id); }}
+          onConnectHeartRate={() => void connect('heartRate')}
           onStartTraining={startTraining}
         />
       ) : (

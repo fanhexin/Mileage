@@ -14,6 +14,7 @@ import {
   X
 } from 'lucide-react';
 import PowerChart from '@/components/PowerChart';
+import TrainerConnectDialog from '@/components/TrainerConnectDialog';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import {
@@ -56,6 +57,7 @@ import {
   workoutKey
 } from './lib/courses';
 import type { CourseManifest, WorkoutDetail, WorkoutSummary } from './lib/courses';
+import type { DeviceSnapshot } from './lib/types';
 
 type SortKey = 'name' | 'durationSec' | 'tss' | 'intensityFactor' | 'kj' | 'stepCount' | 'author';
 type SortDirection = 'asc' | 'desc';
@@ -137,12 +139,26 @@ export default function CoursesPage({
   connectedCount,
   ftp,
   onFtpChange,
+  trainer,
+  trainerBusy,
+  heartRate,
+  heartRateBusy,
+  onConnectTrainer,
+  onDisconnectTrainer,
+  onConnectHeartRate,
   onStartTraining
 }: {
   onBack: () => void;
   connectedCount: number;
   ftp: number;
   onFtpChange: (ftp: number) => void;
+  trainer: DeviceSnapshot | null;
+  trainerBusy: boolean;
+  heartRate: DeviceSnapshot | null;
+  heartRateBusy: boolean;
+  onConnectTrainer: () => void;
+  onDisconnectTrainer: () => void;
+  onConnectHeartRate: () => void;
   onStartTraining: (workout: WorkoutSummary, detail: WorkoutDetail) => void;
 }) {
   const [manifest, setManifest] = useState<CourseManifest | null>(null);
@@ -154,6 +170,7 @@ export default function CoursesPage({
   const [sortDirection, setSortDirection] = useState<SortDirection>('asc');
   const [favorites, setFavorites] = useState<Set<string>>(() => loadFavorites());
   const [sidebarOpen, setSidebarOpen] = useState(false);
+  const [trainerDialogOpen, setTrainerDialogOpen] = useState(false);
   const [selected, setSelected] = useState<WorkoutSummary | null>(null);
   const [detail, setDetail] = useState<WorkoutDetail | null>(null);
   const [detailLoading, setDetailLoading] = useState(false);
@@ -419,7 +436,10 @@ export default function CoursesPage({
         </>
       )}
 
-      <Dialog open={!!selected} onOpenChange={(open) => { if (!open) setSelected(null); }}>
+      <Dialog
+        open={!!selected && !trainerDialogOpen}
+        onOpenChange={(open) => { if (!open && !trainerDialogOpen) setSelected(null); }}
+      >
         <DialogContent className="flex max-h-[88vh] flex-col gap-3 overflow-hidden sm:max-w-2xl">
           <DialogHeader>
             <DialogTitle>{selected?.name}</DialogTitle>
@@ -515,15 +535,41 @@ export default function CoursesPage({
               <Star className={selected && favorites.has(workoutKey(selected)) ? 'fill-current text-yellow-400' : ''} />
               {selected && favorites.has(workoutKey(selected)) ? '已收藏' : '收藏'}
             </Button>
-            <Button
-              disabled={!detail}
-              onClick={() => { if (detail && selected) onStartTraining(selected, detail); }}
-            >
-              开始训练
-            </Button>
+            {trainer ? (
+              <Button disabled={!detail} onClick={() => { if (detail && selected) onStartTraining(selected, detail); }}>
+                开始训练
+              </Button>
+            ) : (
+              <Button disabled={!detail} onClick={() => setTrainerDialogOpen(true)}>
+                连接骑行台
+              </Button>
+            )}
           </DialogFooter>
         </DialogContent>
       </Dialog>
+
+      <TrainerConnectDialog
+        open={trainerDialogOpen}
+        onOpenChange={(open) => {
+          setTrainerDialogOpen(open);
+          // The trainer dialog replaces the course detail dialog; closing it returns to the list.
+          if (!open) setSelected(null);
+        }}
+        trainer={trainer}
+        trainerBusy={trainerBusy}
+        heartRate={heartRate}
+        heartRateBusy={heartRateBusy}
+        canStart={!!trainer && !!detail}
+        onConnectTrainer={onConnectTrainer}
+        onDisconnectTrainer={onDisconnectTrainer}
+        onConnectHeartRate={onConnectHeartRate}
+        onStart={() => {
+          if (detail && selected) {
+            setTrainerDialogOpen(false);
+            onStartTraining(selected, detail);
+          }
+        }}
+      />
     </main>
   );
 }
