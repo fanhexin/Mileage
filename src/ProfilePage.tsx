@@ -58,7 +58,7 @@ export default function ProfilePage({
   };
 
   return (
-    <main className="connect-page">
+    <main className="connect-page mx-auto w-full max-w-4xl px-3 py-4 sm:px-6 sm:py-6">
       <Card className="mx-auto w-full max-w-md">
         <CardHeader className="gap-2 p-4 pb-3 sm:p-6 sm:pb-4">
           <div className="flex items-center justify-between">

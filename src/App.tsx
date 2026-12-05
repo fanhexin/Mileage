@@ -165,9 +165,13 @@ export default function App() {
     setPage('training');
   };
 
+  // Header and alert share the same container width as the active page.
+  const contentWidth = page === 'courses' ? 'max-w-5xl' : page === 'connect' && !supported ? 'max-w-xl' : 'max-w-4xl';
+
   return (
     <div className="app-shell">
-      <header className="topbar">
+      <div className={`mx-auto w-full px-3 sm:px-6 ${contentWidth}`}>
+      <header className="flex items-center justify-between gap-3 py-3 pb-6 sm:pb-7">
         <div className="brand">
           <div className="brand-mark" aria-hidden="true"><span className="wheel" /><span className="wheel" /><span className="frame" /></div>
           <div>
@@ -188,12 +192,15 @@ export default function App() {
           {trainerConnected ? tr('骑行台已就绪') : tr('等待骑行台')}
         </div>
       </header>
+      </div>
 
       {(!supported || !secure) && !(page === 'connect' && !supported) && (
-        <div className="alert" role="alert">
-          <strong>{tr('环境提示：')}</strong>
-          {!secure && tr('Web Bluetooth 需要 HTTPS 或 localhost；')}
-          {!supported && tr('当前浏览器不支持 Web Bluetooth，建议使用桌面版 Chrome / Edge 或 Android Chrome。')}
+        <div className={`mx-auto w-full px-3 sm:px-6 ${contentWidth}`}>
+          <div className="alert" role="alert">
+            <strong>{tr('环境提示：')}</strong>
+            {!secure && tr('Web Bluetooth 需要 HTTPS 或 localhost；')}
+            {!supported && tr('当前浏览器不支持 Web Bluetooth，建议使用桌面版 Chrome / Edge 或 Android Chrome。')}
+          </div>
         </div>
       )}
 

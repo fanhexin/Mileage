@@ -107,7 +107,7 @@ export default function ConnectPage({
   const canConnect = supported && secure;
 
   return (
-    <main className="connect-page">
+    <main className="connect-page mx-auto w-full max-w-4xl px-3 py-4 sm:px-6 sm:py-6">
       {(!supported || !secure) && (
         <Alert variant="destructive">
           <AlertTriangle />

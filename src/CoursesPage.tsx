@@ -610,14 +610,14 @@ export default function CoursesPage({
           <DialogFooter className="flex-row items-center gap-2 sm:justify-end">
             <Button
               size="icon"
-              variant={isFavorite ? 'secondary' : 'outline'}
+              variant="outline"
               aria-pressed={isFavorite}
               aria-label={isFavorite ? tr('取消收藏') : tr('收藏')}
               title={isFavorite ? tr('取消收藏') : tr('收藏')}
               onClick={() => selected && toggleFavorite(selected)}
               disabled={!selected}
             >
-              <Star className={isFavorite ? 'fill-current' : ''} />
+              <Star className={isFavorite ? 'fill-current text-yellow-400' : ''} />
             </Button>
             {trainer ? (
               <Button className="flex-1 sm:flex-none sm:min-w-32" disabled={!detail} onClick={() => { if (detail && selected) onStartTraining(selected, detail); }}>

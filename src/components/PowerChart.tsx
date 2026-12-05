@@ -56,9 +56,9 @@ function PowerChartBase({
   const marker = elapsed === undefined || targetPct === undefined ? null : { x: x(elapsed), y: y(targetPct) };
 
   return (
+    <div className={`relative w-full ${className}`} style={{ height }}>
     <svg
-      className={`w-full rounded-md bg-muted/20 ${className}`}
-      style={{ height }}
+      className="h-full w-full rounded-md bg-muted/20"
       viewBox={`0 0 ${width} ${height}`}
       preserveAspectRatio="none"
       aria-hidden="true"
@@ -100,10 +100,17 @@ function PowerChartBase({
           />
         </>
       )}
-      {marker && (
-        <circle cx={marker.x} cy={marker.y} r="4" fill="#facc15" stroke="#09090b" strokeWidth="2" vectorEffect="non-scaling-stroke" />
-      )}
     </svg>
+    {marker && (
+      <span
+        className="pointer-events-none absolute size-2.5 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-background bg-yellow-400"
+        style={{
+          left: `${(marker.x / width) * 100}%`,
+          top: `${(marker.y / height) * 100}%`
+        }}
+      />
+    )}
+    </div>
   );
 }
 
