@@ -27,7 +27,6 @@ import {
 import {
   Dialog,
   DialogContent,
-  DialogDescription,
   DialogFooter,
   DialogHeader,
   DialogTitle
@@ -133,7 +132,6 @@ const WorkoutCard = memo(function WorkoutCard({
 });
 
 export default function CoursesPage({
-  connectedCount,
   ftp,
   onFtpChange,
   trainer,
@@ -145,7 +143,6 @@ export default function CoursesPage({
   onConnectHeartRate,
   onStartTraining
 }: {
-  connectedCount: number;
   ftp: number;
   onFtpChange: (ftp: number) => void;
   trainer: DeviceSnapshot | null;
@@ -312,13 +309,6 @@ export default function CoursesPage({
     <main className="mx-auto flex w-full max-w-5xl flex-col gap-4 px-3 py-4 sm:px-6 sm:py-6">
       <header className="space-y-1">
         <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">{tr('选择课程')}</h1>
-        <p className="text-xs text-muted-foreground sm:text-sm">
-          {tr('MyWhoosh 本地缓存 · {categories} 个分类 / {workouts} 节课程 · 已连接 {devices} 台设备', {
-            categories: manifest?.categories.length ?? '—',
-            workouts: totalWorkouts,
-            devices: connectedCount
-          })}
-        </p>
       </header>
 
       <div className="sticky top-0 z-20 -mx-3 space-y-2 bg-background px-3 py-2 sm:-mx-6 sm:px-6">
@@ -327,8 +317,8 @@ export default function CoursesPage({
             <SheetTrigger asChild>
               <Button variant="outline" className="shrink-0 gap-1.5 px-2.5 sm:px-3" aria-label={tr('打开分类侧边栏')}>
                 <Menu />
-                <span className="hidden max-28 truncate sm:inline">{currentCategoryLabel}</span>
-                <ChevronDown className="hidden sm:inline" />
+                <span className="max-w-24 truncate text-xs sm:max-w-40 sm:text-sm">{currentCategoryLabel}</span>
+                <ChevronDown className="size-3.5 shrink-0 text-muted-foreground" />
               </Button>
             </SheetTrigger>
             <SheetContent side="left" className="w-[86%] p-0 sm:max-w-xs">
@@ -499,7 +489,6 @@ export default function CoursesPage({
         <DialogContent className="flex max-h-[88vh] flex-col gap-3 overflow-hidden sm:max-w-2xl">
           <DialogHeader>
             <DialogTitle>{selected?.name}</DialogTitle>
-            <DialogDescription className="break-all text-xs">{selected?.detailUrl}</DialogDescription>
           </DialogHeader>
 
           {detailLoading && (

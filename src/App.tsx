@@ -241,7 +241,6 @@ export default function App() {
         />
       ) : page === 'courses' ? (
         <CoursesPage
-          connectedCount={devices.length}
           ftp={riderProfile?.ftp ?? 200}
           onFtpChange={(ftp) => {
             if (riderProfile) setRiderProfile(saveRiderProfile(riderProfile.weightKg, ftp));
