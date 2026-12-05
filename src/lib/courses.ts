@@ -6,6 +6,8 @@ export interface TtsMessage {
 }
 
 export interface WorkoutSummary {
+  /** Which app the workout came from: "mywhoosh" or "onelap". */
+  source?: string;
   id: number;
   categoryId: number;
   categoryName: string;
@@ -79,15 +81,22 @@ export interface WorkoutDetail {
 
 const FAVORITES_STORAGE_KEY = 'mileage:favorites:v1';
 
-export function workoutKey(workout: Pick<WorkoutSummary, 'categoryId' | 'id'>): string {
-  return `${workout.categoryId}:${workout.id}`;
+export function workoutKey(workout: Pick<WorkoutSummary, 'source' | 'categoryId' | 'id'>): string {
+  return `${workout.source ?? 'mywhoosh'}:${workout.categoryId}:${workout.id}`;
 }
 
 export function loadFavorites(): Set<string> {
   try {
     const raw = localStorage.getItem(FAVORITES_STORAGE_KEY);
     const values = raw ? JSON.parse(raw) : [];
-    return new Set(Array.isArray(values) ? values.filter((v): v is string => typeof v === 'string') : []);
+    // v1 stored "categoryId:workoutId"; those all belong to MyWhoosh.
+    return new Set(
+      Array.isArray(values)
+        ? values
+            .filter((v): v is string => typeof v === 'string')
+            .map((v) => (v.split(':').length === 2 ? `mywhoosh:${v}` : v))
+        : []
+    );
   } catch {
     return new Set();
   }
@@ -99,6 +108,41 @@ export function saveFavorites(favorites: Set<string>): void {
   } catch {
     // Storage may be disabled; favorites still work for this session.
   }
+}
+
+export interface CourseSourceInfo {
+  id: string;
+  name: string;
+  manifestUrl: string;
+}
+
+/** Workout libraries bundled with the app, in sidebar order. */
+export const COURSE_SOURCES: CourseSourceInfo[] = [
+  { id: 'mywhoosh', name: 'MyWhoosh', manifestUrl: '/workouts/manifest.json' },
+  { id: 'onelap', name: '顽鹿竞技', manifestUrl: '/workouts/onelap/manifest.json' }
+];
+
+/** Loads one source and tags every workout with its source id. */
+export async function loadSourceManifest(sourceId: string): Promise<CourseManifest> {
+  const source = COURSE_SOURCES.find((item) => item.id === sourceId);
+  if (!source) throw new Error(`Unknown workout source: ${sourceId}`);
+  if (sourceId !== 'mywhoosh') {
+    const response = await fetch(withBase(source.manifestUrl));
+    if (!response.ok) throw new Error(`Failed to load workout manifest: HTTP ${response.status}`);
+    const manifest = (await response.json()) as CourseManifest;
+    return tagSource(manifest, sourceId);
+  }
+  return tagSource(await loadCourseManifest(), sourceId);
+}
+
+function tagSource(manifest: CourseManifest, sourceId: string): CourseManifest {
+  return {
+    ...manifest,
+    categories: manifest.categories.map((category) => ({
+      ...category,
+      workouts: category.workouts.map((workout) => ({ ...workout, source: sourceId }))
+    }))
+  };
 }
 
 export async function loadCourseManifest(): Promise<CourseManifest> {

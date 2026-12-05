@@ -215,6 +215,18 @@ const en: Record<string, string> = {
   '{hours} 小时 {mins} 分': '{hours} h {mins} min',
 
 
+  '顽鹿竞技': 'OneLap',
+  '新手入门': 'Beginner',
+  '高效燃脂': 'Fat Burn',
+  '改善体质': 'Fitness Builder',
+  '专项训练': 'Specific Training',
+  '长距离骑游': 'Long Distance',
+  '音乐踏频课程': 'Music Cadence',
+  '燃脂塑形': 'Burn & Shape',
+  '心肺耐力': 'Cardio Endurance',
+  '运动休闲': 'Recreational',
+  '公共课程': 'Public Classes',
+
   // ---- Unsupported browser / iOS tutorial ----
   '需要 Web Bluetooth': 'Web Bluetooth required',
   '在 iPhone / iPad 上连接骑行台': 'Connect a trainer on iPhone / iPad',

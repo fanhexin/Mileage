@@ -10,3 +10,9 @@ re/tools/*.exe
 re/tools/*.zip
 re/tools/*.js
 scripts/.workout-zh-cache.json
+
+# OneLap (顽鹿竞技) extraction cache and session token (never commit credentials)
+scripts/.onelap/
+
+# OneLap launcher decompilation (regenerated with ilspycmd)
+re/onelap/

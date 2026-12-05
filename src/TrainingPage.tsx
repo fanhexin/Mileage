@@ -533,7 +533,7 @@ export default function TrainingPage({
           <div className="mt-1 flex flex-wrap items-center gap-1.5 text-xs text-muted-foreground">
             <Badge variant={phaseVariant as 'default'}>{phaseLabel}</Badge>
             <span>{formatDuration(totalSec)}</span>
-            <span>· TSS {workout.tss}</span>
+            <span>· TSS {Math.round(workout.tss)}</span>
             <span>· IF {workout.intensityFactor.toFixed(2)}</span>
           </div>
         </div>

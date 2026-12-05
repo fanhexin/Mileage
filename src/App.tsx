@@ -6,7 +6,7 @@ import CoursesPage from './CoursesPage';
 import ProfilePage from './ProfilePage';
 import TrainingPage from './TrainingPage';
 import { TrainerConnection } from './lib/bluetooth';
-import { loadCourseManifest, loadWorkoutDetail } from './lib/courses';
+import { COURSE_SOURCES, loadSourceManifest, loadWorkoutDetail } from './lib/courses';
 import type { WorkoutDetail, WorkoutSummary } from './lib/courses';
 import type { ScanMode } from './lib/bluetooth';
 import type { DeviceSnapshot, LogLevel } from './lib/types';
@@ -58,8 +58,11 @@ export default function App() {
     let cancelled = false;
     void (async () => {
       try {
-        const manifest = await loadCourseManifest();
-        const summary = manifest.categories.flatMap((c) => c.workouts).find((w) => stripBase(w.detailUrl) === stripBase(url));
+        const manifests = await Promise.all(COURSE_SOURCES.map((source) => loadSourceManifest(source.id)));
+        const summary = manifests
+          .flatMap((manifest) => manifest.categories)
+          .flatMap((c) => c.workouts)
+          .find((w) => stripBase(w.detailUrl) === stripBase(url));
         if (!summary || cancelled) return;
         const detail = await loadWorkoutDetail(url);
         if (!cancelled) {

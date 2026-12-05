@@ -10,6 +10,7 @@ import {
   Menu,
   Minus,
   Plus,
+  ChevronRight,
   Search,
   Star,
   X
@@ -41,9 +42,10 @@ import {
   SheetTrigger
 } from '@/components/ui/sheet';
 import {
+  COURSE_SOURCES,
   formatDuration,
-  loadCourseManifest,
   loadFavorites,
+  loadSourceManifest,
   loadWorkoutDetail,
   saveFavorites,
   stepTypeLabel,
@@ -56,6 +58,12 @@ import { tr } from './lib/i18n';
 type SortKey = 'name' | 'durationSec' | 'tss' | 'intensityFactor' | 'kj' | 'stepCount' | 'author';
 type SortDirection = 'asc' | 'desc';
 type ActiveCategory = number | 'all' | 'favorites';
+
+/** Sidebar selection: a source plus one of its categories (or all / global favourites). */
+interface ActiveSelection {
+  sourceId: string;
+  category: ActiveCategory;
+}
 
 /** Cards rendered per batch; the rest load as the rider scrolls. */
 const PAGE_SIZE = 24;
@@ -119,7 +127,7 @@ const WorkoutCard = memo(function WorkoutCard({
         <PowerChart points={workout.powerCurve} height={56} />
         <div className="flex flex-wrap gap-1.5 text-[11px]">
           <Badge variant="secondary">{formatDuration(workout.durationSec)}</Badge>
-          <Badge variant="outline">TSS {workout.tss}</Badge>
+          <Badge variant="outline">TSS {Math.round(workout.tss)}</Badge>
           <Badge variant="outline">IF {workout.intensityFactor.toFixed(2)}</Badge>
         </div>
         <div className="flex items-center justify-between gap-2 text-[11px] text-muted-foreground">
@@ -154,16 +162,18 @@ export default function CoursesPage({
   onConnectHeartRate: () => void;
   onStartTraining: (workout: WorkoutSummary, detail: WorkoutDetail) => void;
 }) {
-  const [manifest, setManifest] = useState<CourseManifest | null>(null);
-  const [loading, setLoading] = useState(true);
+  const [manifests, setManifests] = useState<Record<string, CourseManifest | null>>({});
+  const [loadingSources, setLoadingSources] = useState<Record<string, boolean>>({ mywhoosh: true });
   const [error, setError] = useState<string | null>(null);
   const [query, setQuery] = useState('');
   const deferredQuery = useDeferredValue(query);
-  const [activeCategory, setActiveCategory] = useState<ActiveCategory>('all');
+  const [active, setActive] = useState<ActiveSelection>({ sourceId: 'mywhoosh', category: 'all' });
   const [sortKey, setSortKey] = useState<SortKey>('name');
   const [sortDirection, setSortDirection] = useState<SortDirection>('asc');
   const [favorites, setFavorites] = useState<Set<string>>(() => loadFavorites());
   const [sidebarOpen, setSidebarOpen] = useState(false);
+  // Source groups start collapsed except MyWhoosh, which is the default library.
+  const [expandedSources, setExpandedSources] = useState<Record<string, boolean>>({ mywhoosh: true });
   const [sortSheetOpen, setSortSheetOpen] = useState(false);
   const [pageSize, setPageSize] = useState(PAGE_SIZE);
   const sentinelRef = useRef<HTMLDivElement | null>(null);
@@ -175,59 +185,90 @@ export default function CoursesPage({
   const [ftpDraft, setFtpDraft] = useState<string | null>(null);
   const isFavorite = !!selected && favorites.has(workoutKey(selected));
 
-  useEffect(() => {
-    let cancelled = false;
-    loadCourseManifest()
-      .then((data) => { if (!cancelled) setManifest(data); })
-      .catch((e) => { if (!cancelled) setError(e instanceof Error ? e.message : String(e)); })
-      .finally(() => { if (!cancelled) setLoading(false); });
-    return () => { cancelled = true; };
+  const loadSource = useCallback(async (sourceId: string) => {
+    setLoadingSources((prev) => ({ ...prev, [sourceId]: true }));
+    try {
+      const data = await loadSourceManifest(sourceId);
+      setManifests((prev) => ({ ...prev, [sourceId]: data }));
+    } catch (e) {
+      setError(e instanceof Error ? e.message : String(e));
+    } finally {
+      setLoadingSources((prev) => ({ ...prev, [sourceId]: false }));
+    }
   }, []);
+
+  useEffect(() => {
+    void loadSource('mywhoosh');
+  }, [loadSource]);
+
+  // Libraries other than MyWhoosh load the first time they are opened.
+  useEffect(() => {
+    if (active.category === 'favorites') return;
+    if (manifests[active.sourceId] || loadingSources[active.sourceId]) return;
+    void loadSource(active.sourceId);
+  }, [active, manifests, loadingSources, loadSource]);
 
   useEffect(() => { saveFavorites(favorites); }, [favorites]);
 
-  const totalWorkouts = useMemo(
-    () => manifest?.categories.reduce((n, c) => n + c.workouts.length, 0) ?? 0,
-    [manifest]
+  const activeManifest = manifests[active.sourceId] ?? null;
+  const loadedManifests = useMemo(
+    () => COURSE_SOURCES.map((source) => manifests[source.id]).filter((m): m is CourseManifest => !!m),
+    [manifests]
+  );
+
+  const sourceName = COURSE_SOURCES.find((source) => source.id === active.sourceId)?.name ?? active.sourceId;
+
+  const sourceWorkoutCount = useCallback(
+    (sourceId: string) => (manifests[sourceId]?.categories.reduce((n, c) => n + c.workouts.length, 0) ?? 0),
+    [manifests]
   );
 
   const favoriteWorkouts = useMemo(
-    () => manifest?.categories.flatMap((c) => c.workouts).filter((w) => favorites.has(workoutKey(w))) ?? [],
-    [manifest, favorites]
+    () => loadedManifests.flatMap((m) => m.categories.flatMap((c) => c.workouts)).filter((w) => favorites.has(workoutKey(w))),
+    [loadedManifests, favorites]
   );
 
   // Lowercased search text per workout, computed once per manifest load.
   const searchIndex = useMemo(() => {
     const index = new Map<string, string>();
-    for (const category of manifest?.categories ?? []) {
-      for (const workout of category.workouts) {
-        index.set(
-          workoutKey(workout),
-          [workout.name, workout.description, workout.author, workout.categoryName].join(' ').toLowerCase()
-        );
+    for (const manifest of loadedManifests) {
+      for (const category of manifest.categories) {
+        for (const workout of category.workouts) {
+          index.set(
+            workoutKey(workout),
+            [workout.name, workout.description, workout.author, workout.categoryName].join(' ').toLowerCase()
+          );
+        }
       }
     }
     return index;
-  }, [manifest]);
+  }, [loadedManifests]);
 
   const filteredWorkouts = useMemo(() => {
-    if (!manifest) return [];
     const q = deferredQuery.trim().toLowerCase();
     const factor = sortDirection === 'asc' ? 1 : -1;
     const nameCompare = (a: WorkoutSummary, b: WorkoutSummary) =>
       a.name.localeCompare(b.name, 'en', { numeric: true, sensitivity: 'base' });
 
     const matches = (workout: WorkoutSummary) => {
-      if (activeCategory === 'favorites' && !favorites.has(workoutKey(workout))) return false;
+      if (active.category === 'favorites' && !favorites.has(workoutKey(workout))) return false;
       if (!q) return true;
       return (searchIndex.get(workoutKey(workout)) ?? '').includes(q);
     };
 
     const list: WorkoutSummary[] = [];
-    for (const category of manifest.categories) {
-      if (activeCategory !== 'all' && activeCategory !== 'favorites' && category.id !== activeCategory) continue;
-      for (const workout of category.workouts) {
-        if (matches(workout)) list.push(workout);
+    if (active.category === 'favorites') {
+      for (const manifest of loadedManifests) {
+        for (const category of manifest.categories) {
+          for (const workout of category.workouts) if (matches(workout)) list.push(workout);
+        }
+      }
+    } else if (activeManifest) {
+      for (const category of activeManifest.categories) {
+        if (active.category !== 'all' && category.id !== active.category) continue;
+        for (const workout of category.workouts) {
+          if (matches(workout)) list.push(workout);
+        }
       }
     }
 
@@ -242,8 +283,9 @@ export default function CoursesPage({
       }
       return (cmp || nameCompare(a, b)) * factor;
     });
-  }, [manifest, deferredQuery, activeCategory, favorites, sortKey, sortDirection, searchIndex]);
+  }, [activeManifest, loadedManifests, active, deferredQuery, favorites, sortKey, sortDirection, searchIndex]);
 
+  const activeLoading = !!loadingSources[active.sourceId] && !activeManifest;
   const filteredCount = filteredWorkouts.length;
   const visibleWorkouts = filteredWorkouts.slice(0, pageSize);
   const hasMore = pageSize < filteredCount;
@@ -251,7 +293,7 @@ export default function CoursesPage({
   // Reset paging whenever the result set changes.
   useEffect(() => {
     setPageSize(PAGE_SIZE);
-  }, [activeCategory, deferredQuery, sortKey, sortDirection]);
+  }, [active, deferredQuery, sortKey, sortDirection]);
 
   // Load the next batch when the sentinel approaches the viewport.
   useEffect(() => {
@@ -306,15 +348,25 @@ export default function CoursesPage({
     setFtpDraft(null);
   };
 
-  const selectCategory = (category: ActiveCategory) => {
-    setActiveCategory(category);
+  const selectCategory = (sourceId: string, category: ActiveCategory) => {
+    setActive({ sourceId, category });
+    setExpandedSources((prev) => ({ ...prev, [sourceId]: true }));
     setSidebarOpen(false);
   };
 
+  const toggleSource = (sourceId: string) => {
+    setExpandedSources((prev) => {
+      const next = !prev[sourceId];
+      // Expanding a library fetches its manifest on demand.
+      if (next && !manifests[sourceId] && !loadingSources[sourceId]) void loadSource(sourceId);
+      return { ...prev, [sourceId]: next };
+    });
+  };
+
   const currentCategoryLabel =
-    activeCategory === 'all' ? tr('全部课程')
-      : activeCategory === 'favorites' ? tr('收藏夹 · {count}', { count: favoriteWorkouts.length })
-        : manifest?.categories.find((c) => c.id === activeCategory)?.name ?? tr('分类');
+    active.category === 'favorites' ? tr('收藏夹 · {count}', { count: favoriteWorkouts.length })
+      : active.category === 'all' ? `${tr(sourceName)} · ${tr('全部课程')}`
+        : `${tr(sourceName)} · ${tr(activeManifest?.categories.find((c) => c.id === active.category)?.name ?? '分类')}`;
 
   const sortLabel = tr(SORT_OPTIONS.find((o) => o.value === sortKey)?.label ?? '名称');
 
@@ -341,35 +393,62 @@ export default function CoursesPage({
               </SheetHeader>
               <div className="flex-1 space-y-1 overflow-y-auto p-3">
                 <Button
-                  variant={activeCategory === 'all' ? 'secondary' : 'ghost'}
+                  variant={active.category === 'favorites' ? 'secondary' : 'ghost'}
                   className="w-full justify-start"
-                  onClick={() => selectCategory('all')}
-                >
-                  <LayoutGrid />{tr('全部课程')}
-                  <Badge variant="outline" className="ml-auto">{totalWorkouts}</Badge>
-                </Button>
-                <Button
-                  variant={activeCategory === 'favorites' ? 'secondary' : 'ghost'}
-                  className="w-full justify-start"
-                  onClick={() => selectCategory('favorites')}
+                  onClick={() => selectCategory(active.sourceId, 'favorites')}
                 >
                   <Star />{tr('收藏夹')}
                   <Badge variant="outline" className="ml-auto">{favoriteWorkouts.length}</Badge>
                 </Button>
-                <div className="px-2 pt-3 text-[11px] font-medium uppercase tracking-wider text-muted-foreground">
-                  {tr('分类')}
-                </div>
-                {manifest?.categories.map((category) => (
-                  <Button
-                    key={category.id}
-                    variant={activeCategory === category.id ? 'secondary' : 'ghost'}
-                    className="w-full justify-start"
-                    onClick={() => selectCategory(category.id)}
-                  >
-                    <span className="truncate">{category.name}</span>
-                    <Badge variant="outline" className="ml-auto shrink-0">{category.workouts.length}</Badge>
-                  </Button>
-                ))}
+
+                {COURSE_SOURCES.map((source) => {
+                  const sourceManifest = manifests[source.id];
+                  const isActiveSource = active.sourceId === source.id && active.category !== 'favorites';
+                  return (
+                    <div key={source.id} className="space-y-1 pt-3">
+                      <button
+                        type="button"
+                        onClick={() => toggleSource(source.id)}
+                        aria-expanded={!!expandedSources[source.id]}
+                        className="flex w-full items-center justify-between gap-2 rounded-md px-2 py-1.5 text-[11px] font-medium uppercase tracking-wider text-muted-foreground transition-colors hover:bg-muted/50 hover:text-foreground"
+                      >
+                        <span className="flex min-w-0 items-center gap-1.5">
+                          <ChevronRight
+                            className={`size-3.5 shrink-0 transition-transform ${expandedSources[source.id] ? 'rotate-90' : ''}`}
+                          />
+                          <span className="truncate">{tr(source.name)}</span>
+                          {loadingSources[source.id] && <Loader2 className="size-3 animate-spin" />}
+                        </span>
+                        <span className="shrink-0 tabular-nums">
+                          {sourceManifest ? sourceWorkoutCount(source.id) : '—'}
+                        </span>
+                      </button>
+                      {expandedSources[source.id] && (
+                        <>
+                      <Button
+                        variant={isActiveSource && active.category === 'all' ? 'secondary' : 'ghost'}
+                        className="w-full justify-start"
+                        onClick={() => selectCategory(source.id, 'all')}
+                      >
+                        <LayoutGrid />{tr('全部课程')}
+                        <Badge variant="outline" className="ml-auto">{sourceWorkoutCount(source.id)}</Badge>
+                      </Button>
+                      {sourceManifest?.categories.map((category) => (
+                        <Button
+                          key={category.id}
+                          variant={isActiveSource && active.category === category.id ? 'secondary' : 'ghost'}
+                          className="w-full justify-start pl-6"
+                          onClick={() => selectCategory(source.id, category.id)}
+                        >
+                          <span className="truncate">{tr(category.name)}</span>
+                          <Badge variant="outline" className="ml-auto shrink-0">{category.workouts.length}</Badge>
+                        </Button>
+                      ))}
+                        </>
+                      )}
+                    </div>
+                  );
+                })}
               </div>
             </SheetContent>
           </Sheet>
@@ -449,23 +528,23 @@ export default function CoursesPage({
         </div>
       </div>
 
-      {loading && (
+      {activeLoading && (
         <div className="flex items-center justify-center gap-2 py-16 text-sm text-muted-foreground">
           <Loader2 className="animate-spin" />{tr('正在加载课程清单…')}
         </div>
       )}
       {error && <p className="text-sm text-destructive">{error}</p>}
 
-      {!loading && !error && (
+      {!activeLoading && !error && (
         <>
-          {activeCategory === 'favorites' && favoriteWorkouts.length === 0 && (
+          {active.category === 'favorites' && favoriteWorkouts.length === 0 && (
             <Card className="p-8 text-center">
               <Star className="mx-auto size-8 text-muted-foreground" />
               <h2 className="mt-3 text-base font-medium">{tr('收藏夹还是空的')}</h2>
               <p className="mt-1 text-xs text-muted-foreground">{tr('点击课程卡片右上角的星标即可收藏。')}</p>
             </Card>
           )}
-          {activeCategory !== 'favorites' && filteredCount === 0 && (
+          {active.category !== 'favorites' && filteredCount === 0 && (
             <Card className="p-8 text-center text-sm text-muted-foreground">{tr('没有匹配的课程，换个关键词试试。')}</Card>
           )}
 
@@ -514,7 +593,7 @@ export default function CoursesPage({
               <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
                 {([
                   [tr('时长'), formatDuration(detail.Time)],
-                  ['TSS', detail.TSS],
+                  ['TSS', Math.round(detail.TSS)],
                   ['IF', detail.IF.toFixed(2)],
                   [tr('阶段'), detail.WorkoutStepsArray?.length ?? 0]
                 ] as const).map(([label, value]) => (

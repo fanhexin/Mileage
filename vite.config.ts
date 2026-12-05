@@ -34,7 +34,7 @@ export default defineConfig(() => {
           id: './',
           name: 'Mileage · 骑行台训练',
           short_name: 'Mileage',
-          description: '通过 Web Bluetooth 连接骑行台与心率带，按 MyWhoosh 课程用 ERG 模式训练',
+          description: '通过 Web Bluetooth 连接骑行台与心率带，按 MyWhoosh / 顽鹿竞技课程用 ERG 模式训练',
           lang: 'zh-CN',
           start_url: './',
           scope: './',
@@ -56,8 +56,8 @@ export default defineConfig(() => {
               urlPattern: /\/workouts\/.*\.json$/,
               handler: 'CacheFirst',
               options: {
-                cacheName: 'mywhoosh-workouts',
-                expiration: { maxEntries: 1000, maxAgeSeconds: 60 * 60 * 24 * 30 },
+                cacheName: 'workouts',
+                expiration: { maxEntries: 3000, maxAgeSeconds: 60 * 60 * 24 * 30 },
                 cacheableResponse: { statuses: [0, 200] }
               }
             }

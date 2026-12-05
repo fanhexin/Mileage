@@ -183,7 +183,7 @@ export default function RideSummaryDialog({
             <div className="flex items-center justify-between">
               <span className="text-muted-foreground">{tr('计划 TSS / 实际')}</span>
               <span className="tabular-nums">
-                {summary.planned.tss} / {Math.round(summary.tss)}
+                {Math.round(summary.planned.tss)} / {Math.round(summary.tss)}
                 <span className={`ml-1 ${tssDelta >= 0 ? 'text-emerald-400' : 'text-muted-foreground'}`}>
                   ({tssDelta >= 0 ? '+' : ''}{Math.round(tssDelta)})
                 </span>
