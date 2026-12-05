@@ -172,6 +172,7 @@ export default function CoursesPage({
   const [detail, setDetail] = useState<WorkoutDetail | null>(null);
   const [detailLoading, setDetailLoading] = useState(false);
   const [showAllSteps, setShowAllSteps] = useState(false);
+  const [ftpDraft, setFtpDraft] = useState<string | null>(null);
 
   useEffect(() => {
     let cancelled = false;
@@ -292,8 +293,17 @@ export default function CoursesPage({
     }
   }, []);
 
-  const adjustFtp = (delta: number) => onFtpChange(Math.max(50, Math.min(600, ftp + delta)));
-  const setFtp = (value: number) => onFtpChange(Math.max(50, Math.min(600, Math.round(value) || 50)));
+  const clampFtp = (value: number) => Math.max(50, Math.min(600, Math.round(value)));
+  const adjustFtp = (delta: number) => {
+    setFtpDraft(null);
+    onFtpChange(clampFtp(ftp + delta));
+  };
+  const commitFtpDraft = () => {
+    if (ftpDraft === null) return;
+    const parsed = Number(ftpDraft);
+    if (ftpDraft.trim() !== '' && Number.isFinite(parsed)) onFtpChange(clampFtp(parsed));
+    setFtpDraft(null);
+  };
 
   const selectCategory = (category: ActiveCategory) => {
     setActiveCategory(category);
@@ -523,21 +533,33 @@ export default function CoursesPage({
                     </p>
                   </div>
                   <div className="flex items-center gap-1">
-                    <Button size="icon-sm" variant="outline" onClick={() => adjustFtp(-10)} aria-label={tr('FTP 减少 10 W')}>
+                    <Button size="icon-sm" variant="outline" onClick={() => adjustFtp(-5)} aria-label={tr('FTP 减少 5 W')}>
                       <Minus />
                     </Button>
                     <Input
-                      type="number"
+                      type="text"
                       inputMode="numeric"
-                      min={50}
-                      max={600}
-                      step={5}
-                      value={ftp}
-                      onChange={(e) => setFtp(Number(e.target.value))}
-                      className="h-7 w-16 text-center text-xs"
+                      pattern="[0-9]*"
+                      enterKeyHint="done"
+                      maxLength={4}
+                      value={ftpDraft ?? String(ftp)}
+                      onChange={(e) => setFtpDraft(e.target.value.replace(/[^0-9]/g, '').slice(0, 4))}
+                      onFocus={(e) => {
+                        setFtpDraft(String(ftp));
+                        e.currentTarget.select();
+                      }}
+                      onBlur={commitFtpDraft}
+                      onKeyDown={(e) => {
+                        if (e.key === 'Enter') {
+                          e.preventDefault();
+                          commitFtpDraft();
+                          e.currentTarget.blur();
+                        }
+                      }}
+                      className="h-9 w-20 text-center text-base tabular-nums sm:h-8 sm:w-16 sm:text-xs"
                       aria-label={tr('训练 FTP')}
                     />
-                    <Button size="icon-sm" variant="outline" onClick={() => adjustFtp(10)} aria-label={tr('FTP 增加 10 W')}>
+                    <Button size="icon-sm" variant="outline" onClick={() => adjustFtp(5)} aria-label={tr('FTP 增加 5 W')}>
                       <Plus />
                     </Button>
                   </div>

@@ -30,6 +30,8 @@ export default function App() {
     return p === 'profile' || p === 'courses' || p === 'training' ? p : 'connect';
   });
   const [riderProfile, setRiderProfile] = useState<RiderProfile | null>(() => loadRiderProfile());
+  // Session-level FTP override: the course dialog can adjust FTP before a profile exists.
+  const [sessionFtp, setSessionFtp] = useState<number | null>(null);
   const [strava, setStrava] = useState<StravaConnection | null>(() => loadStravaConnection());
   const [trainingWorkout, setTrainingWorkout] = useState<{ workout: WorkoutSummary; detail: WorkoutDetail } | null>(null);
   const [trainingAutoStart, setTrainingAutoStart] = useState(false);
@@ -244,8 +246,9 @@ export default function App() {
         <UnsupportedBrowserPage onContinue={() => setPage(riderProfile && (!STRAVA_ENABLED || strava) ? 'courses' : 'profile')} />
       ) : page === 'courses' ? (
         <CoursesPage
-          ftp={riderProfile?.ftp ?? 200}
+          ftp={sessionFtp ?? riderProfile?.ftp ?? 200}
           onFtpChange={(ftp) => {
+            setSessionFtp(ftp);
             if (riderProfile) setRiderProfile(saveRiderProfile(riderProfile.weightKg, ftp));
           }}
           trainer={trainerDevice}
