@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   ArrowLeft,
+  Smartphone,
   Award,
   CheckCircle2,
   Gauge,
@@ -30,6 +31,7 @@ import { Progress } from '@/components/ui/progress';
 import { Separator } from '@/components/ui/separator';
 import { buildTimeline, formatClock, formatDuration, stepTypeLabel } from './lib/courses';
 import { estimateSpeedKmh, estimateWorkoutDistanceKm, normalizedPower, trainingStressScore } from './lib/physics';
+import { enableScreenWakeLock, startTicker } from './lib/keepalive';
 import type { WorkoutDetail, WorkoutSummary } from './lib/courses';
 import type { DeviceSnapshot, LogLevel } from './lib/types';
 
@@ -100,6 +102,8 @@ export default function TrainingPage({
   const [powerOffset, setPowerOffset] = useState(0);
   const [ergReady, setErgReady] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const [wakeLockActive, setWakeLockActive] = useState(false);
+  const [ergNonce, setErgNonce] = useState(0);
   const [summary, setSummary] = useState<RideSummaryData | null>(null);
   const [summaryOpen, setSummaryOpen] = useState(false);
   const [stravaDialogOpen, setStravaDialogOpen] = useState(false);
@@ -126,6 +130,8 @@ export default function TrainingPage({
     samples: [] as RideSample[]
   });
   const targetPowerRef = useRef(0);
+  const ergReadyRef = useRef(false);
+  const lastResendRef = useRef(0);
   const setPowerRef = useRef(onSetErgPower);
   setPowerRef.current = onSetErgPower;
 
@@ -155,6 +161,7 @@ export default function TrainingPage({
     targetWatts = Math.max(0, Math.round(fraction * ftp) + powerOffset);
   }
   targetPowerRef.current = targetWatts;
+  ergReadyRef.current = ergReady;
 
   const estimatedSpeed = phase === 'running' ? estimateSpeedKmh(actualPower ?? targetWatts, weightKg) : 0;
   const speed = measuredSpeed ?? estimatedSpeed;
@@ -166,13 +173,13 @@ export default function TrainingPage({
   const stepRemaining = currentStep ? Math.max(0, currentStep.endSec - elapsed) : 0;
   const overallProgress = totalSec > 0 ? Math.min(100, (elapsed / totalSec) * 100) : 0;
 
-  // 100 ms training clock with accumulated (pause-safe) elapsed time.
+  // Training clock driven by a Web Worker so background tabs keep advancing
+  // (main-thread timers are throttled when the tab is hidden).
   useEffect(() => {
     if (phase !== 'running') return;
-    let last = performance.now();
-    const timer = window.setInterval(() => {
-      const now = performance.now();
-      const dt = (now - last) / 1000;
+    let last = Date.now();
+    const stop = startTicker((now) => {
+      const dt = Math.max(0, (now - last) / 1000);
       last = now;
       elapsedRef.current += dt;
       setElapsed(elapsedRef.current);
@@ -218,9 +225,49 @@ export default function TrainingPage({
 
       const instantSpeed = measuredSpeed ?? estimateSpeedKmh(power || targetPowerRef.current, weightKg);
       stats.distanceKm += (instantSpeed / 3.6) * dt / 1000;
-    }, 100);
-    return () => window.clearInterval(timer);
+
+      // Re-send the ERG target every 3 s from the worker tick so a hidden tab keeps
+      // driving the trainer even when main-thread timers are throttled.
+      if (ergReadyRef.current && now - lastResendRef.current >= 3000) {
+        lastResendRef.current = now;
+        void setPowerRef.current(Math.max(0, Math.round(targetPowerRef.current))).catch(() => undefined);
+      }
+    }, 250);
+    return stop;
   }, [phase, measuredSpeed, weightKg]);
+
+  // Keep the phone screen on while the session is running.
+  useEffect(() => {
+    if (phase !== 'running') {
+      setWakeLockActive(false);
+      return;
+    }
+    let dispose: (() => void) | null = null;
+    let cancelled = false;
+    void enableScreenWakeLock((active) => {
+      if (!cancelled) setWakeLockActive(active);
+    }).then((release) => {
+      if (cancelled) release();
+      else dispose = release;
+    });
+    return () => {
+      cancelled = true;
+      dispose?.();
+      setWakeLockActive(false);
+    };
+  }, [phase]);
+
+  // Coming back to the tab: resync the clock and force one ERG write.
+  useEffect(() => {
+    const onVisibility = () => {
+      if (document.visibilityState !== 'visible') return;
+      setElapsed(elapsedRef.current);
+      lastTargetRef.current = -1;
+      setErgNonce((value) => value + 1);
+    };
+    document.addEventListener('visibilitychange', onVisibility);
+    return () => document.removeEventListener('visibilitychange', onVisibility);
+  }, []);
 
   // Finish when the workout timeline is completed.
   useEffect(() => {
@@ -248,16 +295,7 @@ export default function TrainingPage({
         }
       });
     return () => { cancelled = true; };
-  }, [phase, ergReady, targetWatts, onLog]);
-
-  // Periodic refresh keeps the trainer at target after transient write failures.
-  useEffect(() => {
-    if (phase !== 'running' || !ergReady) return;
-    const timer = window.setInterval(() => {
-      void setPowerRef.current(Math.max(0, Math.round(targetWatts))).catch(() => undefined);
-    }, 3000);
-    return () => window.clearInterval(timer);
-  }, [phase, ergReady, targetWatts]);
+  }, [phase, ergReady, targetWatts, ergNonce, onLog]);
 
   const resetStats = () => {
     statsRef.current = {
@@ -430,10 +468,18 @@ export default function TrainingPage({
             <span>· IF {workout.intensityFactor.toFixed(2)}</span>
           </div>
         </div>
-        <Badge variant="outline" className="shrink-0 gap-1">
-          <Zap className="size-3" />
-          {ergReady ? 'ERG 已启用' : 'ERG 待启用'}
-        </Badge>
+        <div className="flex shrink-0 flex-col items-end gap-1">
+          <Badge variant="outline" className="gap-1">
+            <Zap className="size-3" />
+            {ergReady ? 'ERG 已启用' : 'ERG 待启用'}
+          </Badge>
+          {wakeLockActive && (
+            <Badge variant="secondary" className="gap-1">
+              <Smartphone className="size-3" />
+              屏幕常亮
+            </Badge>
+          )}
+        </div>
       </div>
 
       {(error || !trainer) && (
@@ -534,6 +580,7 @@ export default function TrainingPage({
           </CardTitle>
           <CardDescription className="text-xs">
             速度按体重 {weightKg} kg 估算（无速度传感器时）；目标功率 = FTP × 课程强度。
+            训练中会保持屏幕常亮，切换到其他标签页时仍继续驱动骑行台。
           </CardDescription>
         </CardHeader>
         <CardContent className="flex items-end justify-between gap-3">
