@@ -47,6 +47,16 @@ function propsOf(characteristic: BluetoothRemoteGATTCharacteristic) {
   };
 }
 
+/** Android Chrome throws this when two GATT operations overlap on one device. */
+export function isGattBusyError(error: unknown): boolean {
+  if (error instanceof Error) {
+    const message = error.message.toLowerCase();
+    return message.includes('already in progress') || message.includes('operation already') || message.includes('gatt operation');
+  }
+  if (typeof error === 'string') return /already in progress/i.test(error);
+  return false;
+}
+
 function decodeText(value: DataView): string {
   return new TextDecoder('utf-8').decode(value).replace(/\0+$/g, '').trim();
 }
@@ -61,6 +71,8 @@ export class TrainerConnection {
   private snapshot: DeviceSnapshot | null = null;
   private frameCount = 0;
   private disposed = false;
+  // Web Bluetooth rejects overlapping GATT operations on Android; every write goes through this chain.
+  private writeChain: Promise<void> = Promise.resolve();
 
   get connected() {
     return !!this.device?.gatt?.connected;
@@ -185,6 +197,35 @@ export class TrainerConnection {
     return this.snapshot;
   }
 
+  /**
+   * Serialises GATT writes and retries transient "GATT operation already in progress"
+   * failures. Android rejects concurrent writeValue calls on the same device, and the
+   * 3 s ERG keep-alive can otherwise overlap with a target change.
+   */
+  private async writeCharacteristic(
+    characteristic: BluetoothRemoteGATTCharacteristic,
+    bytes: Uint8Array,
+    label: string
+  ): Promise<void> {
+    const run = async () => {
+      const attempts = 3;
+      for (let attempt = 0; attempt < attempts; attempt += 1) {
+        try {
+          await characteristic.writeValue(bytes);
+          this.callbacks?.onLog('tx', label);
+          return;
+        } catch (error) {
+          if (!isGattBusyError(error) || attempt === attempts - 1) throw error;
+          this.callbacks?.onLog('warn', `GATT 忙，${90 + attempt * 150} ms 后重试：${label}`);
+          await sleep(90 + attempt * 150);
+        }
+      }
+    };
+    const next = this.writeChain.then(run, run);
+    this.writeChain = next.catch(() => undefined);
+    await next;
+  }
+
   /** Mirrors MyWhoosh BluetoothSensor.DidDiscoverServicesAsync's FTMS init sequence. */
   async initializeControlPoint(): Promise<void> {
     if (!this.callbacks || !this.snapshot) throw new Error('尚未连接设备。');
@@ -192,14 +233,11 @@ export class TrainerConnection {
     if (!controlPoint) {
       throw new Error('设备未暴露可写的 FTMS 控制点 (0x2AD9)。');
     }
-    this.callbacks.onLog('tx', 'FTMS: 00 (Reset)');
-    await controlPoint.writeValue(new Uint8Array([0x00]));
+    await this.writeCharacteristic(controlPoint, new Uint8Array([0x00]), 'FTMS: 00 (Reset)');
     await sleep(120);
-    this.callbacks.onLog('tx', 'FTMS: 11 00 00 00 00 00 00 (Indoor Bike Simulation)');
-    await controlPoint.writeValue(new Uint8Array([0x11, 0, 0, 0, 0, 0, 0]));
+    await this.writeCharacteristic(controlPoint, new Uint8Array([0x11, 0, 0, 0, 0, 0, 0]), 'FTMS: 11 00 00 00 00 00 00 (Indoor Bike Simulation)');
     await sleep(120);
-    this.callbacks.onLog('tx', 'FTMS: 07 (Request Control)');
-    await controlPoint.writeValue(new Uint8Array([0x07]));
+    await this.writeCharacteristic(controlPoint, new Uint8Array([0x07]), 'FTMS: 07 (Request Control)');
     this.callbacks.onLog('success', 'MyWhoosh 握手序列已发送，等待控制点应答。');
   }
 
@@ -226,11 +264,9 @@ export class TrainerConnection {
     const control = await this.resolveErgControl();
     if (!control) throw new Error('当前骑行台未暴露可控的 ERG 特征（0x2AD9 / a026e005 / 6e40fec3）。');
     if (control.protocol === 'wahoo') {
-      await control.characteristic.writeValue(new Uint8Array([0x41, 0x01]));
-      this.callbacks?.onLog('tx', 'WAHOO: 41 01 (Request ERGometer)');
+      await this.writeCharacteristic(control.characteristic, new Uint8Array([0x41, 0x01]), 'WAHOO: 41 01 (Request ERGometer)');
     } else if (control.protocol === 'ftms') {
-      await control.characteristic.writeValue(new Uint8Array([0x07]));
-      this.callbacks?.onLog('tx', 'FTMS: 07 (Request Control)');
+      await this.writeCharacteristic(control.characteristic, new Uint8Array([0x07]), 'FTMS: 07 (Request Control)');
     }
     return control.protocol;
   }
@@ -258,8 +294,8 @@ export class TrainerConnection {
       bytes.set([0xa4, 0x09, 0x4f, 0x05, 0x31, 0xff, 0xff, 0xff, 0xff, 0xff, scaled & 0xff, (scaled >> 8) & 0xff], 0);
       bytes[12] = bytes.slice(0, 12).reduce((sum, b) => sum ^ b, 0);
     }
-    await control.characteristic.writeValue(bytes);
-    this.callbacks?.onLog('tx', `${control.protocol.toUpperCase()}: ${[...bytes].map((b) => b.toString(16).padStart(2, '0').toUpperCase()).join(' ')} → ${power} W`);
+    const label = `${control.protocol.toUpperCase()}: ${[...bytes].map((b) => b.toString(16).padStart(2, '0').toUpperCase()).join(' ')} → ${power} W`;
+    await this.writeCharacteristic(control.characteristic, bytes, label);
     return true;
   }
 
@@ -269,9 +305,9 @@ export class TrainerConnection {
     if (!control) return;
     try {
       if (control.protocol === 'wahoo') {
-        await control.characteristic.writeValue(new Uint8Array([0x41, 0x00]));
+        await this.writeCharacteristic(control.characteristic, new Uint8Array([0x41, 0x00]), 'WAHOO: 41 00 (Leave ERG)');
       } else if (control.protocol === 'ftms') {
-        await control.characteristic.writeValue(new Uint8Array([0x11, 0, 0, 0, 0, 0, 0]));
+        await this.writeCharacteristic(control.characteristic, new Uint8Array([0x11, 0, 0, 0, 0, 0, 0]), 'FTMS: 11 … (Release control)');
       }
     } catch {
       // Leaving ERG is best-effort; a disconnect will clear it as well.

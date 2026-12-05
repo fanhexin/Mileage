@@ -27,6 +27,7 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { buildTimeline, formatClock, formatDuration, stepTypeLabel } from './lib/courses';
 import { estimateSpeedKmh, isPedaling as computePedaling, normalizedPower, trainingStressScore } from './lib/physics';
 import { enableScreenWakeLock, startTicker } from './lib/keepalive';
+import { isGattBusyError } from './lib/bluetooth';
 import type { WorkoutDetail, WorkoutSummary } from './lib/courses';
 import type { DeviceSnapshot, LogLevel } from './lib/types';
 import { tr } from './lib/i18n';
@@ -245,7 +246,10 @@ export default function TrainingPage({
       // driving the trainer even when main-thread timers are throttled.
       if (ergReadyRef.current && now - lastResendRef.current >= 3000) {
         lastResendRef.current = now;
-        void setPowerRef.current(Math.max(0, Math.round(targetPowerRef.current))).catch(() => markTrainerLost());
+        void setPowerRef.current(Math.max(0, Math.round(targetPowerRef.current))).catch((error) => {
+          // A busy GATT link is transient on Android; only a real write failure means the trainer is gone.
+          if (!isGattBusyError(error)) markTrainerLost();
+        });
       }
     }, 250);
     return stop;
@@ -304,10 +308,14 @@ export default function TrainingPage({
     void setPowerRef.current(watts)
       .then(() => { if (!cancelled) lastTargetRef.current = watts; })
       .catch((e) => {
-        if (!cancelled) {
-          setError(String(e));
-          onLog('error', String(e));
+        if (cancelled) return;
+        if (isGattBusyError(e)) {
+          // Retried by the BLE layer and again by the 3 s keep-alive; never surface it as an error.
+          onLog('warn', `ERG 写入繁忙，稍后重发：${String(e)}`);
+          return;
         }
+        setError(String(e));
+        onLog('error', String(e));
       });
     return () => { cancelled = true; };
   }, [phase, ergReady, targetWatts, ergNonce, onLog]);
