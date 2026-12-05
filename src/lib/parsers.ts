@@ -122,8 +122,9 @@ function parseCyclingPower(view: DataView, state: ParserState): Partial<Metrics>
   if (flags & 0x0010) skip(6); // wheel revolution data
   if (flags & 0x0020 && offset + 4 <= view.byteLength) {
     const revs = view.getUint16(offset, true);
-    const eventTime = view.getUint16(offset + 2, true) / 1024;
-    out.cadence = crankRpm(state, revs, eventTime, 1024, 64);
+    // Crank event time is in 1/1024 s ticks and wraps at 65536 ticks (64 s).
+    const eventTime = view.getUint16(offset + 2, true);
+    out.cadence = crankRpm(state, revs, eventTime, 1024, 65536);
   }
   return out;
 }
@@ -156,8 +157,9 @@ function parseCSC(view: DataView, state: ParserState): Partial<Metrics> {
   }
   if (flags & 0x02 && offset + 4 <= view.byteLength) {
     const revs = view.getUint16(offset, true);
-    const eventTime = view.getUint16(offset + 2, true) / 1024;
-    out.cadence = crankRpm(state, revs, eventTime, 1024, 64);
+    // Crank event time is in 1/1024 s ticks and wraps at 65536 ticks (64 s).
+    const eventTime = view.getUint16(offset + 2, true);
+    out.cadence = crankRpm(state, revs, eventTime, 1024, 65536);
   }
   return out;
 }

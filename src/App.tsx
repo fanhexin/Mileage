@@ -205,9 +205,6 @@ export default function App() {
           autoStart={trainingAutoStart}
           stravaConnected={!!strava}
           onStravaConnected={setStrava}
-          onFtpChange={(ftp) => {
-            if (riderProfile) setRiderProfile(saveRiderProfile(riderProfile.weightKg, ftp));
-          }}
           onEnableErg={async () => {
             if (!trainerConnection) throw new Error('骑行台未连接，无法启用 ERG 模式。');
             await trainerConnection.enableErgMode();

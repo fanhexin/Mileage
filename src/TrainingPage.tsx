@@ -4,14 +4,11 @@ import {
   Smartphone,
   Award,
   CheckCircle2,
-  Gauge,
   Minus,
   Pause,
   Play,
   Plus,
   Square,
-  Timer,
-  TrendingUp,
   Zap
 } from 'lucide-react';
 import PowerChart from '@/components/PowerChart';
@@ -24,30 +21,15 @@ import { loadStravaConnection, uploadRideToStrava } from './lib/strava';
 import type { StravaConnection } from './lib/strava';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
-import { Input } from '@/components/ui/input';
-import { Label } from '@/components/ui/label';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Progress } from '@/components/ui/progress';
-import { Separator } from '@/components/ui/separator';
 import { buildTimeline, formatClock, formatDuration, stepTypeLabel } from './lib/courses';
-import { estimateSpeedKmh, estimateWorkoutDistanceKm, normalizedPower, trainingStressScore } from './lib/physics';
+import { estimateSpeedKmh, normalizedPower, trainingStressScore } from './lib/physics';
 import { enableScreenWakeLock, startTicker } from './lib/keepalive';
 import type { WorkoutDetail, WorkoutSummary } from './lib/courses';
 import type { DeviceSnapshot, LogLevel } from './lib/types';
 
 type Phase = 'idle' | 'running' | 'paused' | 'finished';
-
-function Stat({ label, value, unit }: { label: string; value: string | number; unit?: string }) {
-  return (
-    <div className="rounded-lg border bg-card p-2.5">
-      <p className="text-[10px] uppercase tracking-wide text-muted-foreground">{label}</p>
-      <p className="mt-0.5 text-lg leading-tight font-semibold tabular-nums">
-        {value}
-        {unit && <span className="ml-1 text-[10px] font-normal text-muted-foreground">{unit}</span>}
-      </p>
-    </div>
-  );
-}
 
 /** Route into a shadcn `Badge` variant based on the zone colour. */
 function zoneBadgeClass(pct: number) {
@@ -69,7 +51,6 @@ export default function TrainingPage({
   autoStart = false,
   stravaConnected,
   onStravaConnected,
-  onFtpChange,
   onEnableErg,
   onSetErgPower,
   onDisableErg,
@@ -87,7 +68,6 @@ export default function TrainingPage({
   autoStart?: boolean;
   stravaConnected: boolean;
   onStravaConnected: (conn: StravaConnection) => void;
-  onFtpChange: (ftp: number) => void;
   onEnableErg: () => Promise<void>;
   onSetErgPower: (watts: number) => Promise<void>;
   onDisableErg: () => Promise<void>;
@@ -166,10 +146,6 @@ export default function TrainingPage({
   const estimatedSpeed = phase === 'running' ? estimateSpeedKmh(actualPower ?? targetWatts, weightKg) : 0;
   const speed = measuredSpeed ?? estimatedSpeed;
   const targetPct = ftp > 0 ? (targetWatts / ftp) * 100 : 0;
-  const plannedDistanceKm = useMemo(
-    () => estimateWorkoutDistanceKm(workout.powerCurve, ftp, weightKg),
-    [workout.powerCurve, ftp, weightKg]
-  );
   const stepRemaining = currentStep ? Math.max(0, currentStep.endSec - elapsed) : 0;
   const overallProgress = totalSec > 0 ? Math.min(100, (elapsed / totalSec) * 100) : 0;
 
@@ -447,9 +423,6 @@ export default function TrainingPage({
     }
   };
 
-  const avgPower = statsRef.current.seconds > 0
-    ? Math.round(statsRef.current.powerSum / statsRef.current.seconds)
-    : 0;
   const phaseLabel = { idle: '准备开始', running: '训练中', paused: '已暂停', finished: '已完成' }[phase];
   const phaseVariant = phase === 'running' ? 'default' : phase === 'paused' ? 'secondary' : 'outline';
 
@@ -561,73 +534,6 @@ export default function TrainingPage({
           </div>
         </CardContent>
       </Card>
-
-      <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
-        <Stat label="平均功率" value={avgPower} unit="W" />
-        <Stat label="最大功率" value={statsRef.current.max} unit="W" />
-        <Stat label="累计能量" value={statsRef.current.kj.toFixed(0)} unit="kJ" />
-        <Stat label="实际 IF" value={ftp ? (avgPower / ftp).toFixed(2) : '—'} />
-        <Stat label="累计里程" value={statsRef.current.distanceKm.toFixed(2)} unit="km" />
-        <Stat label="预计里程" value={plannedDistanceKm.toFixed(1)} unit="km" />
-        <Stat label="计划 TSS" value={workout.tss} />
-        <Stat label="计划消耗" value={workout.kj.toFixed(0)} unit="kJ" />
-      </div>
-
-      <Card>
-        <CardHeader className="pb-3">
-          <CardTitle className="flex items-center gap-2 text-sm">
-            <Gauge className="size-4 text-muted-foreground" />训练设置
-          </CardTitle>
-          <CardDescription className="text-xs">
-            速度按体重 {weightKg} kg 估算（无速度传感器时）；目标功率 = FTP × 课程强度。
-            训练中会保持屏幕常亮，切换到其他标签页时仍继续驱动骑行台。
-          </CardDescription>
-        </CardHeader>
-        <CardContent className="flex items-end justify-between gap-3">
-          <div className="space-y-1.5">
-            <Label htmlFor="ftp-input" className="text-xs text-muted-foreground">FTP</Label>
-            <div className="flex items-center gap-1.5">
-              <Button
-                size="icon-sm"
-                variant="outline"
-                onClick={() => onFtpChange(Math.max(50, ftp - 10))}
-                disabled={phase === 'running'}
-                aria-label="FTP 减少 10 W"
-              >
-                <Minus />
-              </Button>
-              <Input
-                id="ftp-input"
-                type="number"
-                inputMode="numeric"
-                min={50}
-                max={600}
-                step={5}
-                value={ftp}
-                onChange={(e) => onFtpChange(Math.max(50, Math.min(600, Number(e.target.value) || ftp)))}
-                disabled={phase === 'running'}
-                className="h-8 w-20 text-center tabular-nums"
-              />
-              <Button
-                size="icon-sm"
-                variant="outline"
-                onClick={() => onFtpChange(Math.min(600, ftp + 10))}
-                disabled={phase === 'running'}
-                aria-label="FTP 增加 10 W"
-              >
-                <Plus />
-              </Button>
-              <span className="text-xs text-muted-foreground">W</span>
-            </div>
-          </div>
-          <div className="text-right text-[11px] text-muted-foreground">
-            <p className="flex items-center justify-end gap-1"><TrendingUp className="size-3" />{workout.stepCount} 阶段</p>
-            <p className="mt-0.5 flex items-center justify-end gap-1"><Timer className="size-3" />{formatDuration(totalSec)}</p>
-          </div>
-        </CardContent>
-      </Card>
-
-      <Separator className="sm:hidden" />
 
       {/* Sticky primary actions, mobile-first */}
       <div className="fixed inset-x-0 bottom-0 z-30 border-t bg-background/95 px-3 py-2.5 backdrop-blur sm:static sm:border-0 sm:bg-transparent sm:p-0 sm:backdrop-blur-none">
