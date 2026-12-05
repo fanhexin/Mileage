@@ -112,6 +112,7 @@ export default function TrainingPage({
   const elapsedRef = useRef(0);
   const startedAtRef = useRef(Date.now());
   const lastTargetRef = useRef(-1);
+  const ergBusyRetryRef = useRef(0);
   const statsRef = useRef({
     seconds: 0,
     powerSum: 0,
@@ -306,12 +307,21 @@ export default function TrainingPage({
     if (watts === lastTargetRef.current) return;
     let cancelled = false;
     void setPowerRef.current(watts)
-      .then(() => { if (!cancelled) lastTargetRef.current = watts; })
+      .then(() => { if (!cancelled) { lastTargetRef.current = watts; ergBusyRetryRef.current = 0; } })
       .catch((e) => {
         if (cancelled) return;
         if (isGattBusyError(e)) {
-          // Retried by the BLE layer and again by the 3 s keep-alive; never surface it as an error.
+          // Transient on every Chrome build: keep the current target and retry shortly.
           onLog('warn', `ERG 写入繁忙，稍后重发：${String(e)}`);
+          if (ergBusyRetryRef.current < 3) {
+            ergBusyRetryRef.current += 1;
+            window.setTimeout(() => {
+              if (cancelled) return;
+              void setPowerRef.current(watts)
+                .then(() => { lastTargetRef.current = watts; ergBusyRetryRef.current = 0; })
+                .catch(() => { onLog('warn', 'ERG 重发仍未成功，等待下一次保活重发。'); });
+            }, 350);
+          }
           return;
         }
         setError(String(e));
