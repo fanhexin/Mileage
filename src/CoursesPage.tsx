@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { memo, useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
 import {
   ArrowDown,
   ArrowUp,
@@ -57,6 +57,9 @@ type SortKey = 'name' | 'durationSec' | 'tss' | 'intensityFactor' | 'kj' | 'step
 type SortDirection = 'asc' | 'desc';
 type ActiveCategory = number | 'all' | 'favorites';
 
+/** Cards rendered per batch; the rest load as the rider scrolls. */
+const PAGE_SIZE = 24;
+
 const SORT_OPTIONS: { value: SortKey; label: string }[] = [
   { value: 'name', label: '名称' },
   { value: 'tss', label: 'TSS' },
@@ -67,7 +70,7 @@ const SORT_OPTIONS: { value: SortKey; label: string }[] = [
   { value: 'author', label: '教练' }
 ];
 
-function WorkoutCard({
+const WorkoutCard = memo(function WorkoutCard({
   workout,
   isFavorite,
   onOpen,
@@ -126,7 +129,7 @@ function WorkoutCard({
       </CardContent>
     </Card>
   );
-}
+});
 
 export default function CoursesPage({
   connectedCount,
@@ -157,12 +160,15 @@ export default function CoursesPage({
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [query, setQuery] = useState('');
+  const deferredQuery = useDeferredValue(query);
   const [activeCategory, setActiveCategory] = useState<ActiveCategory>('all');
   const [sortKey, setSortKey] = useState<SortKey>('name');
   const [sortDirection, setSortDirection] = useState<SortDirection>('asc');
   const [favorites, setFavorites] = useState<Set<string>>(() => loadFavorites());
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const [sortSheetOpen, setSortSheetOpen] = useState(false);
+  const [pageSize, setPageSize] = useState(PAGE_SIZE);
+  const sentinelRef = useRef<HTMLDivElement | null>(null);
   const [trainerDialogOpen, setTrainerDialogOpen] = useState(false);
   const [selected, setSelected] = useState<WorkoutSummary | null>(null);
   const [detail, setDetail] = useState<WorkoutDetail | null>(null);
@@ -189,39 +195,81 @@ export default function CoursesPage({
     [manifest, favorites]
   );
 
-  const visibleCategories = useMemo(() => {
+  // Lowercased search text per workout, computed once per manifest load.
+  const searchIndex = useMemo(() => {
+    const index = new Map<string, string>();
+    for (const category of manifest?.categories ?? []) {
+      for (const workout of category.workouts) {
+        index.set(
+          workoutKey(workout),
+          [workout.name, workout.description, workout.author, workout.categoryName].join(' ').toLowerCase()
+        );
+      }
+    }
+    return index;
+  }, [manifest]);
+
+  const filteredWorkouts = useMemo(() => {
     if (!manifest) return [];
-    const q = query.trim().toLowerCase();
+    const q = deferredQuery.trim().toLowerCase();
     const factor = sortDirection === 'asc' ? 1 : -1;
     const nameCompare = (a: WorkoutSummary, b: WorkoutSummary) =>
       a.name.localeCompare(b.name, 'en', { numeric: true, sensitivity: 'base' });
 
-    return manifest.categories
-      .filter((c) => activeCategory === 'all' || activeCategory === 'favorites' || c.id === activeCategory)
-      .map((category) => ({
-        ...category,
-        workouts: category.workouts
-          .filter((w) => activeCategory !== 'favorites' || favorites.has(workoutKey(w)))
-          .filter((w) => !q || [w.name, w.description, w.author, w.categoryName]
-            .join(' ').toLowerCase().includes(q))
-          .sort((a, b) => {
-            let cmp = 0;
-            if (sortKey === 'name' || sortKey === 'author') {
-              const av = sortKey === 'name' ? a.name : a.author ?? '';
-              const bv = sortKey === 'name' ? b.name : b.author ?? '';
-              cmp = av.localeCompare(bv, 'en', { numeric: true, sensitivity: 'base' });
-            } else {
-              cmp = a[sortKey] - b[sortKey];
-            }
-            return (cmp || nameCompare(a, b)) * factor;
-          })
-      }))
-      .filter((c) => c.workouts.length > 0);
-  }, [manifest, query, activeCategory, favorites, sortKey, sortDirection]);
+    const matches = (workout: WorkoutSummary) => {
+      if (activeCategory === 'favorites' && !favorites.has(workoutKey(workout))) return false;
+      if (!q) return true;
+      return (searchIndex.get(workoutKey(workout)) ?? '').includes(q);
+    };
 
-  const visibleCount = visibleCategories.reduce((n, c) => n + c.workouts.length, 0);
+    const list: WorkoutSummary[] = [];
+    for (const category of manifest.categories) {
+      if (activeCategory !== 'all' && activeCategory !== 'favorites' && category.id !== activeCategory) continue;
+      for (const workout of category.workouts) {
+        if (matches(workout)) list.push(workout);
+      }
+    }
 
-  const toggleFavorite = (workout: WorkoutSummary) => {
+    return list.sort((a, b) => {
+      let cmp = 0;
+      if (sortKey === 'name' || sortKey === 'author') {
+        const av = sortKey === 'name' ? a.name : a.author ?? '';
+        const bv = sortKey === 'name' ? b.name : b.author ?? '';
+        cmp = av.localeCompare(bv, 'en', { numeric: true, sensitivity: 'base' });
+      } else {
+        cmp = a[sortKey] - b[sortKey];
+      }
+      return (cmp || nameCompare(a, b)) * factor;
+    });
+  }, [manifest, deferredQuery, activeCategory, favorites, sortKey, sortDirection, searchIndex]);
+
+  const filteredCount = filteredWorkouts.length;
+  const visibleWorkouts = filteredWorkouts.slice(0, pageSize);
+  const hasMore = pageSize < filteredCount;
+
+  // Reset paging whenever the result set changes.
+  useEffect(() => {
+    setPageSize(PAGE_SIZE);
+  }, [activeCategory, deferredQuery, sortKey, sortDirection]);
+
+  // Load the next batch when the sentinel approaches the viewport.
+  useEffect(() => {
+    const el = sentinelRef.current;
+    if (!el || !hasMore) return;
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          setPageSize((size) => Math.min(size + PAGE_SIZE, filteredCount));
+        }
+      },
+      { rootMargin: '600px 0px' }
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [hasMore, filteredCount]);
+
+
+  const toggleFavorite = useCallback((workout: WorkoutSummary) => {
     setFavorites((prev) => {
       const next = new Set(prev);
       const key = workoutKey(workout);
@@ -229,9 +277,9 @@ export default function CoursesPage({
       else next.add(key);
       return next;
     });
-  };
+  }, []);
 
-  const openWorkout = async (workout: WorkoutSummary) => {
+  const openWorkout = useCallback(async (workout: WorkoutSummary) => {
     setSelected(workout);
     setDetail(null);
     setDetailLoading(true);
@@ -242,7 +290,7 @@ export default function CoursesPage({
     } finally {
       setDetailLoading(false);
     }
-  };
+  }, []);
 
   const adjustFtp = (delta: number) => onFtpChange(Math.max(50, Math.min(600, ftp + delta)));
   const setFtp = (value: number) => onFtpChange(Math.max(50, Math.min(600, Math.round(value) || 50)));
@@ -268,7 +316,7 @@ export default function CoursesPage({
         </p>
       </header>
 
-      <div className="sticky top-0 z-20 -mx-3 space-y-2 bg-background/95 px-3 py-2 backdrop-blur sm:-mx-6 sm:px-6">
+      <div className="sticky top-0 z-20 -mx-3 space-y-2 bg-background px-3 py-2 sm:-mx-6 sm:px-6">
         <div className="flex gap-2">
           <Sheet open={sidebarOpen} onOpenChange={setSidebarOpen}>
             <SheetTrigger asChild>
@@ -388,7 +436,7 @@ export default function CoursesPage({
             </Button>
           </div>
           <span className="ml-auto whitespace-nowrap text-[11px] text-muted-foreground">
-            {visibleCount} 节 · {sortLabel}
+            {filteredCount} 节 · {sortLabel}
           </span>
         </div>
       </div>
@@ -409,27 +457,33 @@ export default function CoursesPage({
               <p className="mt-1 text-xs text-muted-foreground">点击课程卡片右上角的星标即可收藏。</p>
             </Card>
           )}
-          {activeCategory !== 'favorites' && visibleCategories.length === 0 && (
+          {activeCategory !== 'favorites' && filteredCount === 0 && (
             <Card className="p-8 text-center text-sm text-muted-foreground">没有匹配的课程，换个关键词试试。</Card>
           )}
 
-          <div className="space-y-6">
-            {visibleCategories.map((category) => (
-              <section key={category.id}>
-                <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-                  {category.workouts.map((workout) => (
-                    <WorkoutCard
-                      key={`${category.id}-${workout.id}`}
-                      workout={workout}
-                      isFavorite={favorites.has(workoutKey(workout))}
-                      onOpen={openWorkout}
-                      onToggleFavorite={toggleFavorite}
-                    />
-                  ))}
-                </div>
-              </section>
+          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {visibleWorkouts.map((workout) => (
+              <WorkoutCard
+                key={workoutKey(workout)}
+                workout={workout}
+                isFavorite={favorites.has(workoutKey(workout))}
+                onOpen={openWorkout}
+                onToggleFavorite={toggleFavorite}
+              />
             ))}
           </div>
+
+          {hasMore && (
+            <div ref={sentinelRef} className="flex justify-center py-4">
+              <Button
+                variant="outline"
+                size="sm"
+                onClick={() => setPageSize((size) => Math.min(size + PAGE_SIZE, filteredCount))}
+              >
+                显示更多（{visibleWorkouts.length} / {filteredCount}）
+              </Button>
+            </div>
+          )}
         </>
       )}
 

@@ -1,11 +1,14 @@
-import { useId } from 'react';
-import { ZONE_BOUNDS, ZONE_COLORS, zoneColor } from '@/lib/zones';
+import { memo, useId } from 'react';
+import { ZONE_BOUNDS, ZONE_COLORS } from '@/lib/zones';
 
 /**
  * Zone-coloured workout power curve. Pass `elapsed`/`totalSec` to render a playhead
  * and a marker at the current target power.
+ *
+ * Segments are grouped into one `<path>` per zone colour instead of one element per
+ * point, which keeps long course lists cheap to render.
  */
-export default function PowerChart({
+function PowerChartBase({
   points,
   height = 56,
   elapsed,
@@ -21,6 +24,8 @@ export default function PowerChart({
   className?: string;
 }) {
   const gradientId = useId().replace(/:/g, '');
+  const fillGradientId = `fill-${gradientId}`;
+  const strokeGradientId = `stroke-${gradientId}`;
 
   if (points.length < 2) {
     return <div className={`rounded-md bg-muted/40 ${className}`} style={{ height }} aria-hidden="true" />;
@@ -45,6 +50,8 @@ export default function PowerChart({
     stops.push({ offset: 1 - y(hi) / height, color: ZONE_COLORS[i] });
   }
 
+  const line = points.map(([t, p], i) => `${i ? 'L' : 'M'}${x(t).toFixed(1)},${y(p).toFixed(1)}`).join(' ');
+
   const playhead = elapsed === undefined ? null : x(elapsed);
   const marker = elapsed === undefined || targetPct === undefined ? null : { x: x(elapsed), y: y(targetPct) };
 
@@ -57,29 +64,27 @@ export default function PowerChart({
       aria-hidden="true"
     >
       <defs>
-        <linearGradient id={gradientId} gradientUnits="userSpaceOnUse" x1="0" y1={height} x2="0" y2="0">
+        <linearGradient id={fillGradientId} gradientUnits="userSpaceOnUse" x1="0" y1={height} x2="0" y2="0">
           {stops.map((stop, i) => (
             <stop key={i} offset={Math.max(0, Math.min(1, stop.offset))} stopColor={stop.color} stopOpacity="0.28" />
           ))}
         </linearGradient>
+        <linearGradient id={strokeGradientId} gradientUnits="userSpaceOnUse" x1="0" y1={height} x2="0" y2="0">
+          {stops.map((stop, i) => (
+            <stop key={i} offset={Math.max(0, Math.min(1, stop.offset))} stopColor={stop.color} />
+          ))}
+        </linearGradient>
       </defs>
-      <path d={area} fill={`url(#${gradientId})`} />
-      {points.slice(1).map(([t, p], i) => {
-        const [prevT, prevP] = points[i];
-        return (
-          <line
-            key={i}
-            x1={x(prevT)}
-            y1={y(prevP)}
-            x2={x(t)}
-            y2={y(p)}
-            stroke={zoneColor((prevP + p) / 2)}
-            strokeWidth="2.5"
-            strokeLinecap="round"
-            vectorEffect="non-scaling-stroke"
-          />
-        );
-      })}
+      <path d={area} fill={`url(#${fillGradientId})`} />
+      <path
+        d={line}
+        fill="none"
+        stroke={`url(#${strokeGradientId})`}
+        strokeWidth="2.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        vectorEffect="non-scaling-stroke"
+      />
       {playhead !== null && (
         <>
           <rect x="0" y="0" width={playhead} height={height} fill="#ffffff" opacity="0.05" />
@@ -101,3 +106,6 @@ export default function PowerChart({
     </svg>
   );
 }
+
+const PowerChart = memo(PowerChartBase);
+export default PowerChart;
