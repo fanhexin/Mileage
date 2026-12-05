@@ -415,17 +415,7 @@ export default function CoursesPage({
 
           <div className="space-y-6">
             {visibleCategories.map((category) => (
-              <section key={category.id} className="space-y-3">
-                <div className="flex items-end justify-between gap-3 border-l-2 pl-3">
-                  <div className="min-w-0">
-                    <p className="text-[10px] font-medium uppercase tracking-widest text-muted-foreground">
-                      Category {category.id}
-                    </p>
-                    <h2 className="truncate text-lg font-semibold">{category.name}</h2>
-                    {category.tagline && <p className="truncate text-xs text-muted-foreground">{category.tagline}</p>}
-                  </div>
-                  <Badge variant="secondary" className="shrink-0">{category.workouts.length} 节</Badge>
-                </div>
+              <section key={category.id}>
                 <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
                   {category.workouts.map((workout) => (
                     <WorkoutCard
