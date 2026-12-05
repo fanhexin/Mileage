@@ -135,6 +135,8 @@ const en: Record<string, string> = {
   '目标功率': 'Target power',
   '分钟': 'min',
   '…共 {count} 个阶段': '…{count} steps in total',
+  '显示全部 {count} 个阶段': 'Show all {count} steps',
+  '收起阶段': 'Collapse steps',
   '已收藏': 'Favourited',
   '收藏': 'Favourite',
   '开始训练': 'Start training',

@@ -171,6 +171,7 @@ export default function CoursesPage({
   const [selected, setSelected] = useState<WorkoutSummary | null>(null);
   const [detail, setDetail] = useState<WorkoutDetail | null>(null);
   const [detailLoading, setDetailLoading] = useState(false);
+  const [showAllSteps, setShowAllSteps] = useState(false);
 
   useEffect(() => {
     let cancelled = false;
@@ -279,6 +280,7 @@ export default function CoursesPage({
 
   const openWorkout = useCallback(async (workout: WorkoutSummary) => {
     setSelected(workout);
+    setShowAllSteps(false);
     setDetail(null);
     setDetailLoading(true);
     try {
@@ -550,7 +552,9 @@ export default function CoursesPage({
                   <span>{tr('目标功率')}</span>
                   <span className="text-right">{tr('时长')}</span>
                 </div>
-                {(detail.WorkoutStepsArray ?? []).slice(0, 10).map((step) => {
+                {(detail.WorkoutStepsArray ?? [])
+                  .slice(0, showAllSteps ? undefined : 10)
+                  .map((step) => {
                   const startWatts = Math.round((step.StartPower || step.Power || 0) * ftp);
                   const endWatts = Math.round((step.EndPower || 0) * ftp);
                   const isRamp = endWatts > 0 && endWatts !== startWatts;
@@ -565,7 +569,16 @@ export default function CoursesPage({
                   );
                 })}
                 {(detail.WorkoutStepsArray?.length ?? 0) > 10 && (
-                  <p className="border-t px-3 py-2 text-muted-foreground">{tr('…共 {count} 个阶段', { count: detail.WorkoutStepsArray.length })}</p>
+                  <button
+                    type="button"
+                    className="flex w-full items-center justify-center gap-1 border-t px-3 py-2 text-muted-foreground transition-colors hover:bg-muted/40 hover:text-foreground"
+                    onClick={() => setShowAllSteps((value) => !value)}
+                  >
+                    {showAllSteps
+                      ? tr('收起阶段')
+                      : tr('显示全部 {count} 个阶段', { count: detail.WorkoutStepsArray.length })}
+                    <ChevronDown className={"size-3.5 transition-transform " + (showAllSteps ? "rotate-180" : "")} />
+                  </button>
                 )}
               </div>
             </div>
