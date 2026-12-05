@@ -208,6 +208,45 @@ const en: Record<string, string> = {
   '{mins} 分钟': '{mins} min',
   '{hours} 小时 {mins} 分': '{hours} h {mins} min',
 
+
+  // ---- Unsupported browser / iOS tutorial ----
+  '需要 Web Bluetooth': 'Web Bluetooth required',
+  '在 iPhone / iPad 上连接骑行台': 'Connect a trainer on iPhone / iPad',
+  '在 Android 上连接骑行台': 'Connect a trainer on Android',
+  '当前浏览器不支持 Web Bluetooth': 'This browser does not support Web Bluetooth',
+  'Safari 本身还不支持 Web Bluetooth。安装免费的 beacio Safari 扩展后，按下面步骤允许它在本站运行，即可正常连接骑行台。':
+    'Safari does not provide Web Bluetooth by itself. Install the free beacio Safari extension, allow it on this site, and the trainer will connect normally.',
+  '当前浏览器没有提供 Web Bluetooth。请改用 Chrome 打开本页，即可连接骑行台。':
+    'This browser does not expose Web Bluetooth. Open this page in Chrome to connect your trainer.',
+  '请改用桌面版 Chrome / Edge，或 Android 版 Chrome 打开本页后重试。':
+    'Open this page in desktop Chrome / Edge, or Chrome on Android, and try again.',
+  '用 Safari 打开本页。如果是从微信等 App 里点开的，请点右上角菜单，选择“在 Safari 中打开”。':
+    'Open this page in Safari. If it was opened inside WeChat or another app, use its menu and choose "Open in Safari".',
+  '在 App Store 安装免费的 beacio 扩展（需要 iOS / iPadOS 18 或更高版本）。':
+    'Install the free beacio extension from the App Store (requires iOS / iPadOS 18 or later).',
+  '打开“设置 → App → Safari → 扩展”，启用 beacio，并允许它访问网页。':
+    'Go to Settings → Apps → Safari → Extensions, turn on beacio and allow it to access web pages.',
+  '在 Safari 地址栏左侧点“页面菜单”按钮（aA / 扩展图标）→ beacio → 选择“在所有网站上允许”。不要选“允许一天”，它第二天会自动失效。':
+    'In Safari, tap the Page Menu button at the left of the address bar (aA / extension icon) → beacio → choose "Allow on Every Website". Avoid "Allow for One Day", which silently expires.',
+  '回到本页刷新，允许蓝牙权限，然后点“扫描骑行台”即可连接。':
+    'Return here and reload, allow the Bluetooth permission, then tap "Scan & connect".',
+  '用 Chrome 浏览器打开本页。微信、QQ 等 App 的内置浏览器不支持 Web Bluetooth。':
+    'Open this page in Chrome. In-app browsers (WeChat, QQ, …) do not support Web Bluetooth.',
+  '把 Chrome 更新到最新版本，并在系统设置中允许 Chrome 使用“附近的设备 / 蓝牙”权限。':
+    'Update Chrome to the latest version and allow "Nearby devices / Bluetooth" permission for Chrome in system settings.',
+  '刷新本页，点“扫描骑行台”，在浏览器弹窗中选择你的骑行台。':
+    'Reload this page, tap "Scan & connect" and pick your trainer in the browser dialog.',
+  '请使用桌面版 Chrome / Edge，或 Android 版 Chrome 打开本页。':
+    'Open this page in desktop Chrome / Edge, or Chrome on Android.',
+  '注意：无痕浏览会禁用扩展；本页必须通过 HTTPS 打开。安装扩展后如果仍提示不支持，请确认选择的是“在所有网站上允许”。':
+    'Note: Private Browsing disables extensions and this page must be served over HTTPS. If it still says unsupported, make sure “Allow on Every Website” is selected.',
+  '当前页面地址': 'Current page URL',
+  '复制链接': 'Copy link',
+  '已复制': 'Copied',
+  'App Store 安装 beacio': 'Get beacio on the App Store',
+  '已安装，重新检测': 'Installed — check again',
+  '先浏览课程': 'Browse workouts first',
+
   // ---- Strava dialog ----
   '绑定 Strava': 'Link Strava',
   '和 MyWhoosh 一样通过 Strava OAuth 授权：完成训练后可将骑行记录直接上传到 Strava。':

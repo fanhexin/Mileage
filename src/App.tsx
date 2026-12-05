@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import ConnectPage from './ConnectPage';
+import UnsupportedBrowserPage from './UnsupportedBrowserPage';
 import CoursesPage from './CoursesPage';
 import ProfilePage from './ProfilePage';
 import TrainingPage from './TrainingPage';
@@ -18,7 +19,7 @@ import { tr } from './lib/i18n';
 import './styles.css';
 
 export default function App() {
-  const supported = typeof navigator !== 'undefined' && 'bluetooth' in navigator;
+  const supported = typeof navigator !== 'undefined' && typeof navigator.bluetooth !== 'undefined';
   const secure = typeof window === 'undefined' || window.isSecureContext;
 
   const connectionsRef = useRef<Map<string, TrainerConnection>>(new Map());
@@ -185,7 +186,7 @@ export default function App() {
         </div>
       </header>
 
-      {(!supported || !secure) && (
+      {(!supported || !secure) && !(page === 'connect' && !supported) && (
         <div className="alert" role="alert">
           <strong>{tr('环境提示：')}</strong>
           {!secure && tr('Web Bluetooth 需要 HTTPS 或 localhost；')}
@@ -239,6 +240,8 @@ export default function App() {
           onStravaConnected={setStrava}
           onSkipStrava={() => setPage('courses')}
         />
+      ) : page === 'connect' && !supported ? (
+        <UnsupportedBrowserPage onContinue={() => setPage(riderProfile && (!STRAVA_ENABLED || strava) ? 'courses' : 'profile')} />
       ) : page === 'courses' ? (
         <CoursesPage
           ftp={riderProfile?.ftp ?? 200}

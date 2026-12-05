@@ -160,3 +160,19 @@ NODE_USE_ENV_PROXY=1 npm run translate:courses
 ```
 
   脚本使用 `scripts/.workout-zh-cache.json` 做断点缓存（已加入 .gitignore），可重复运行。
+
+## 浏览器兼容与连接教程
+
+Web Bluetooth 只在部分浏览器可用；检测不到 `navigator.bluetooth` 时，连接页会替换为对应平台的教程：
+
+- **iOS / iPadOS（Safari）**：Safari 本身不提供 Web Bluetooth，需要安装免费的 **beacio** Safari 扩展
+  （App Store: https://apps.apple.com/app/id6761301368，需 iOS/iPadOS 18+）。步骤：
+  1. 用 Safari 打开本页（从微信等 App 打开时先“在 Safari 中打开”）；
+  2. 安装 beacio，并在「设置 → App → Safari → 扩展」中启用；
+  3. 在 Safari 地址栏左侧的「页面菜单」中打开 beacio，选择 **“在所有网站上允许”**（“允许一天”会过期）；
+  4. 回到页面刷新并允许蓝牙权限，然后点“扫描骑行台”。
+  注意：无痕浏览会禁用扩展，页面必须是 HTTPS。
+- **Android**：提示改用 **Chrome** 打开本页（微信/QQ 等内置浏览器不支持 Web Bluetooth），并允许“附近的设备 / 蓝牙”权限。
+- 教程页提供：复制当前链接、打开 App Store、重新检测，以及“先浏览课程”。
+
+教程页会根据系统语言显示中文或英文，文案在 `src/lib/i18n.ts` 中维护。
