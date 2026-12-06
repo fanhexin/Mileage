@@ -17,6 +17,7 @@ import { cleanStravaQuery, completeStravaCallback, isStravaCallback, loadStravaC
 import type { StravaConnection } from './lib/strava';
 import { STRAVA_ENABLED } from './lib/features';
 import { tr } from './lib/i18n';
+import { UpdatePrompt } from './components/UpdatePrompt';
 import './styles.css';
 
 export default function App() {
@@ -285,6 +286,7 @@ export default function App() {
           onNext={() => setPage(riderProfile && (!STRAVA_ENABLED || strava) ? 'courses' : 'profile')}
         />
       )}
+      <UpdatePrompt />
     </div>
   );
 }

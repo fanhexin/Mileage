@@ -136,6 +136,18 @@ GITHUB_REPOSITORY=owner/Mileage npm run build
 > 说明：iOS Safari 不支持 Web Bluetooth，只有桌面 Chrome / Edge 或 Android Chrome 能连接设备；
 > 部署到 Pages 后打开页面即可看到相同的连接流程，其余界面可离线浏览。
 
+### 版本更新机制
+
+Service Worker 默认只在导航时检查 sw.js，浏览器还会把检查限制在约 24 小时一次，已安装的 PWA 因此可能几天都停留在旧版本。当前实现：
+
+- 页面重新可见、获得焦点以及每 30 分钟都会主动调用 registration.update()（最小间隔 60 秒）；
+- 导航请求走 NetworkFirst，在线时直接取回新的 index.html，离线才回退缓存；
+- 课程 / 计划 JSON 同样 NetworkFirst（4 秒超时后回退），新课程和翻译不必等 30 天缓存过期；
+- 发现新版本后不自动刷新，而是在右下角显示「新版本已就绪 / 刷新」，避免训练中途丢数据；
+- 连接页底部显示构建版本号（CI 中为提交短 SHA），便于确认手机当前运行的是哪一版。
+
+仍卡在旧版本时，可手动清除站点数据：Chrome 设置 → 网站设置 → 存储；iOS 主屏幕 PWA 需删除图标后重新添加。
+
 ## Strava 绑定与上传（暂缓发布，代码保留）
 
 - 授权：Strava OAuth（authorization code），scope `read,activity:write`，回调地址为当前页面 URL；

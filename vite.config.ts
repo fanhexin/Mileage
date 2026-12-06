@@ -28,7 +28,8 @@ export default defineConfig(() => {
       tailwindcss(),
       VitePWA({
         base,
-        registerType: 'autoUpdate',
+        // Prompt before reloading: auto-reloading mid-workout would lose the ride.
+        registerType: 'prompt',
         includeAssets: ['icons/icon.svg', 'icons/apple-touch-icon.png'],
         manifest: {
           id: './',
@@ -50,14 +51,28 @@ export default defineConfig(() => {
         },
         workbox: {
           globPatterns: ['**/*.{js,css,html,svg,png,woff2}'],
-          navigateFallback: 'index.html',
+          cleanupOutdatedCaches: true,
+          // Navigations go to the network first so a new deploy is picked up
+          // immediately; the cached shell is only used when offline.
+          navigateFallback: null,
           runtimeCaching: [
             {
+              urlPattern: ({ request }) => request.mode === 'navigate',
+              handler: 'NetworkFirst',
+              options: {
+                cacheName: 'pages',
+                networkTimeoutSeconds: 4,
+                expiration: { maxEntries: 10 },
+                cacheableResponse: { statuses: [200] }
+              }
+            },
+            {
               urlPattern: /\/workouts\/.*\.json$/,
-              handler: 'CacheFirst',
+              handler: 'NetworkFirst',
               options: {
                 cacheName: 'workouts',
-                expiration: { maxEntries: 3000, maxAgeSeconds: 60 * 60 * 24 * 30 },
+                networkTimeoutSeconds: 4,
+                expiration: { maxEntries: 3000, maxAgeSeconds: 60 * 60 * 24 * 14 },
                 cacheableResponse: { statuses: [0, 200] }
               }
             }
@@ -65,6 +80,12 @@ export default defineConfig(() => {
         }
       })
     ],
+    define: {
+      // Short build stamp so users can tell which deploy they are running.
+      __BUILD_ID__: JSON.stringify(
+        process.env.GITHUB_SHA?.slice(0, 7) ?? new Date().toISOString().slice(0, 16).replace('T', ' ')
+      )
+    },
     resolve: {
       alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) }
     },

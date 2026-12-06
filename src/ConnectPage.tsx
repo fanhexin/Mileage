@@ -189,6 +189,7 @@ export default function ConnectPage({
           </Button>
         )}
       </div>
+      <p className="text-center text-[10px] text-muted-foreground">{tr('当前版本')} {__BUILD_ID__}</p>
     </main>
   );
 }

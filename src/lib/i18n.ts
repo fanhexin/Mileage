@@ -229,6 +229,11 @@ const en: Record<string, string> = {
   '公共课程': 'Public Classes',
 
   '计划说明': 'Plan details',
+  '新版本已就绪': 'A new version is ready',
+  '刷新后即可使用最新的课程与修复。': 'Refresh to load the latest workouts and fixes.',
+  '刷新': 'Refresh',
+  '稍后': 'Later',
+  '当前版本': 'Version',
   '收藏的训练计划': 'Favourite plans',
   '展开': 'Show more',
   '收起': 'Show less',
