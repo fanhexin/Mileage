@@ -11,6 +11,7 @@ import {
   Minus,
   Plus,
   ChevronRight,
+  ListTree,
   Search,
   Star,
   X
@@ -45,14 +46,19 @@ import {
   COURSE_SOURCES,
   formatDuration,
   loadCourseIndex,
+  loadCoursePlans,
   loadFavorites,
+  loadPlanFavorites,
   loadSourceManifest,
+  planFavoriteKey,
+  planLabel,
+  savePlanFavorites,
   loadWorkoutDetail,
   saveFavorites,
   stepTypeLabel,
   workoutKey
 } from './lib/courses';
-import type { CourseIndex, CourseManifest, WorkoutDetail, WorkoutSummary } from './lib/courses';
+import type { CourseIndex, CourseManifest, CoursePlans, WorkoutDetail, WorkoutSummary } from './lib/courses';
 import type { DeviceSnapshot } from './lib/types';
 import { isZh, tr } from './lib/i18n';
 
@@ -64,6 +70,8 @@ type ActiveCategory = number | 'all' | 'favorites';
 interface ActiveSelection {
   sourceId: string;
   category: ActiveCategory;
+  /** When set, list the workouts of this training plan instead of a category. */
+  planId?: number;
 }
 
 /** Cards rendered per batch; the rest load as the rider scrolls. */
@@ -165,6 +173,9 @@ export default function CoursesPage({
 }) {
   const [courseIndex, setCourseIndex] = useState<CourseIndex | null>(null);
   const [manifests, setManifests] = useState<Record<string, CourseManifest | null>>({});
+  const [plans, setPlans] = useState<CoursePlans | null>(null);
+  const [plansLoading, setPlansLoading] = useState(false);
+  const [expandedPlans, setExpandedPlans] = useState<Record<string, boolean>>({});
   const [loadingSources, setLoadingSources] = useState<Record<string, boolean>>({ mywhoosh: true });
   const [error, setError] = useState<string | null>(null);
   const [query, setQuery] = useState('');
@@ -173,6 +184,8 @@ export default function CoursesPage({
   const [sortKey, setSortKey] = useState<SortKey>('name');
   const [sortDirection, setSortDirection] = useState<SortDirection>('asc');
   const [favorites, setFavorites] = useState<Set<string>>(() => loadFavorites());
+  const [planFavorites, setPlanFavorites] = useState<Set<string>>(() => loadPlanFavorites());
+  const [planDescriptionOpen, setPlanDescriptionOpen] = useState(false);
   const [sidebarOpen, setSidebarOpen] = useState(false);
   // Source groups start collapsed except MyWhoosh, which is the default library.
   const [expandedSources, setExpandedSources] = useState<Record<string, boolean>>({ mywhoosh: true });
@@ -199,6 +212,22 @@ export default function CoursesPage({
     }
   }, []);
 
+  const ensurePlans = useCallback(async () => {
+    if (plans || plansLoading) return;
+    setPlansLoading(true);
+    try {
+      setPlans(await loadCoursePlans());
+    } catch (e) {
+      setError(e instanceof Error ? e.message : String(e));
+    } finally {
+      setPlansLoading(false);
+    }
+  }, [plans, plansLoading]);
+
+  useEffect(() => {
+    if (active.planId !== undefined) void ensurePlans();
+  }, [active.planId, ensurePlans]);
+
   useEffect(() => {
     loadCourseIndex()
       .then(setCourseIndex)
@@ -215,6 +244,8 @@ export default function CoursesPage({
   }, [active, manifests, loadingSources, loadSource]);
 
   useEffect(() => { saveFavorites(favorites); }, [favorites]);
+  useEffect(() => { savePlanFavorites(planFavorites); }, [planFavorites]);
+  useEffect(() => { setPlanDescriptionOpen(false); }, [active.planId]);
 
   const activeManifest = manifests[active.sourceId] ?? null;
   const loadedManifests = useMemo(
@@ -223,6 +254,11 @@ export default function CoursesPage({
   );
 
   const sourceName = COURSE_SOURCES.find((source) => source.id === active.sourceId)?.name ?? active.sourceId;
+
+  const activePlan = active.planId === undefined ? null : plans?.sources[active.sourceId]?.find((plan) => plan.id === active.planId) ?? null;
+  const activePlanSummary = active.planId === undefined
+    ? null
+    : courseIndex?.sources.find((source) => source.id === active.sourceId)?.plans?.find((plan) => plan.id === active.planId) ?? null;
 
   const favoriteWorkouts = useMemo(
     () => loadedManifests.flatMap((m) => m.categories.flatMap((c) => c.workouts)).filter((w) => favorites.has(workoutKey(w))),
@@ -258,6 +294,19 @@ export default function CoursesPage({
     };
 
     const list: WorkoutSummary[] = [];
+    if (active.planId !== undefined) {
+      if (activeManifest && activePlan) {
+        const byKey = new Map<string, WorkoutSummary>();
+        for (const category of activeManifest.categories) {
+          for (const workout of category.workouts) byKey.set(`${workout.categoryId}:${workout.id}`, workout);
+        }
+        for (const ref of activePlan.workouts) {
+          const workout = byKey.get(`${ref.categoryId}:${ref.id}`);
+          if (workout && matches(workout)) list.push(workout);
+        }
+      }
+      return list;
+    }
     if (active.category === 'favorites') {
       for (const manifest of loadedManifests) {
         for (const category of manifest.categories) {
@@ -284,9 +333,10 @@ export default function CoursesPage({
       }
       return (cmp || nameCompare(a, b)) * factor;
     });
-  }, [activeManifest, loadedManifests, active, deferredQuery, favorites, sortKey, sortDirection, searchIndex]);
+  }, [activeManifest, loadedManifests, active, activePlan, deferredQuery, favorites, sortKey, sortDirection, searchIndex]);
 
-  const activeLoading = !!loadingSources[active.sourceId] && !activeManifest;
+  const activeLoading = (!!loadingSources[active.sourceId] && !activeManifest)
+    || (active.planId !== undefined && !activePlan);
   const filteredCount = filteredWorkouts.length;
   const visibleWorkouts = filteredWorkouts.slice(0, pageSize);
   const hasMore = pageSize < filteredCount;
@@ -312,6 +362,29 @@ export default function CoursesPage({
     return () => observer.disconnect();
   }, [hasMore, filteredCount]);
 
+
+  const togglePlanFavorite = useCallback((sourceId: string, planId: number) => {
+    setPlanFavorites((prev) => {
+      const next = new Set(prev);
+      const key = planFavoriteKey(sourceId, planId);
+      if (next.has(key)) next.delete(key);
+      else next.add(key);
+      return next;
+    });
+  }, []);
+
+  const favoritePlans = useMemo(() => {
+    if (!courseIndex) return [];
+    const out: { sourceId: string; id: number; name: string; count: number }[] = [];
+    for (const source of courseIndex.sources) {
+      for (const plan of source.plans ?? []) {
+        if (planFavorites.has(planFavoriteKey(source.id, plan.id))) {
+          out.push({ sourceId: source.id, id: plan.id, name: plan.name, count: plan.count });
+        }
+      }
+    }
+    return out;
+  }, [courseIndex, planFavorites]);
 
   const toggleFavorite = useCallback((workout: WorkoutSummary) => {
     setFavorites((prev) => {
@@ -355,6 +428,14 @@ export default function CoursesPage({
     setSidebarOpen(false);
   };
 
+  const selectPlan = (sourceId: string, planId: number) => {
+    setActive({ sourceId, category: 'all', planId });
+    setExpandedSources((prev) => ({ ...prev, [sourceId]: true }));
+    setExpandedPlans((prev) => ({ ...prev, [sourceId]: true }));
+    setSidebarOpen(false);
+    void ensurePlans();
+  };
+
   const toggleSource = (sourceId: string) => {
     setExpandedSources((prev) => ({ ...prev, [sourceId]: !prev[sourceId] }));
   };
@@ -371,7 +452,8 @@ export default function CoursesPage({
   };
 
   const currentCategoryLabel =
-    active.category === 'favorites' ? tr('收藏夹 · {count}', { count: favoriteWorkouts.length })
+    activePlanSummary ? `${tr(sourceName)} · ${planLabel(activePlanSummary.name)}`
+    : active.category === 'favorites' ? tr('收藏夹 · {count}', { count: favoriteWorkouts.length + favoritePlans.length })
       : active.category === 'all' ? `${tr(sourceName)} · ${tr('全部课程')}`
         : `${tr(sourceName)} · ${tr(activeManifest?.categories.find((c) => c.id === active.category)?.name ?? '分类')}`;
 
@@ -379,9 +461,35 @@ export default function CoursesPage({
 
   return (
     <main className="mx-auto flex w-full max-w-5xl flex-col gap-4 px-3 py-4 sm:px-6 sm:py-6">
-      <header className="space-y-1">
-        <h1 className="truncate text-2xl font-semibold tracking-tight sm:text-3xl">{currentCategoryLabel}</h1>
+      <header className="flex items-start justify-between gap-2">
+        <h1 className="min-w-0 truncate text-2xl font-semibold tracking-tight sm:text-3xl">{currentCategoryLabel}</h1>
+        {active.planId !== undefined && activePlanSummary && (
+          <Button
+            size="icon-sm"
+            variant="ghost"
+            className="mt-1 shrink-0"
+            aria-pressed={planFavorites.has(planFavoriteKey(active.sourceId, activePlanSummary.id))}
+            aria-label={planFavorites.has(planFavoriteKey(active.sourceId, activePlanSummary.id)) ? tr('取消收藏') : tr('收藏')}
+            onClick={() => togglePlanFavorite(active.sourceId, activePlanSummary.id)}
+          >
+            <Star className={planFavorites.has(planFavoriteKey(active.sourceId, activePlanSummary.id)) ? 'fill-current text-yellow-400' : ''} />
+          </Button>
+        )}
       </header>
+
+      {activePlan?.description && (
+        <Card className="gap-2 p-3">
+          <p className="text-[11px] uppercase tracking-wide text-muted-foreground">{tr('计划说明')}</p>
+          <p className={`whitespace-pre-line text-xs leading-relaxed text-muted-foreground ${planDescriptionOpen ? '' : 'line-clamp-4'}`}>
+            {activePlan.description}
+          </p>
+          {activePlan.description.length > 140 && (
+            <Button size="xs" variant="ghost" className="self-start px-0 text-muted-foreground" onClick={() => setPlanDescriptionOpen((open) => !open)}>
+              {planDescriptionOpen ? tr('收起') : tr('展开')}
+            </Button>
+          )}
+        </Card>
+      )}
 
       <div className="sticky top-0 z-20 -mx-3 space-y-2 bg-background px-3 py-2 sm:-mx-6 sm:px-6">
         <div className="flex gap-2">
@@ -405,12 +513,12 @@ export default function CoursesPage({
                   onClick={() => selectCategory(active.sourceId, 'favorites')}
                 >
                   <Star />{tr('收藏夹')}
-                  <Badge variant="outline" className="ml-auto">{favoriteWorkouts.length}</Badge>
+                  <Badge variant="outline" className="ml-auto">{favoriteWorkouts.length + favoritePlans.length}</Badge>
                 </Button>
 
                 {(courseIndex?.sources ?? COURSE_SOURCES.map((source) => ({ ...source, categories: [] }))).map((source) => {
                   const indexSource = courseIndex?.sources.find((item) => item.id === source.id);
-                  const isActiveSource = active.sourceId === source.id && active.category !== 'favorites';
+                  const isActiveSource = active.sourceId === source.id && active.category !== 'favorites' && active.planId === undefined;
                   const total = sourceCategoryCount(source.id);
                   return (
                     <div key={source.id} className="space-y-1 pt-3">
@@ -452,6 +560,47 @@ export default function CoursesPage({
                           <Badge variant="outline" className="ml-auto shrink-0">{category.count}</Badge>
                         </Button>
                       ))}
+                      {(indexSource?.plans?.length ?? 0) > 0 && (
+                        <>
+                          <Button
+                            variant="ghost"
+                            className="w-full justify-start pl-6 text-muted-foreground"
+                            aria-expanded={!!expandedPlans[source.id]}
+                            onClick={() => {
+                              setExpandedPlans((prev) => ({ ...prev, [source.id]: !prev[source.id] }));
+                              if (!plans) void ensurePlans();
+                            }}
+                          >
+                            <ListTree />{tr('训练计划')}
+                            <Badge variant="outline" className="ml-auto shrink-0">{indexSource?.plans?.length ?? 0}</Badge>
+                            <ChevronRight className={`size-3.5 shrink-0 transition-transform ${expandedPlans[source.id] ? 'rotate-90' : ''}`} />
+                          </Button>
+                          {expandedPlans[source.id] && indexSource?.plans?.map((plan) => {
+                            const favorited = planFavorites.has(planFavoriteKey(source.id, plan.id));
+                            return (
+                              <div key={plan.id} className="flex items-center gap-1">
+                                <Button
+                                  variant={active.sourceId === source.id && active.planId === plan.id ? 'secondary' : 'ghost'}
+                                  className="min-w-0 flex-1 justify-start pl-9"
+                                  onClick={() => selectPlan(source.id, plan.id)}
+                                >
+                                  <span className="truncate">{planLabel(plan.name)}</span>
+                                  <Badge variant="outline" className="ml-auto shrink-0">{plan.count}</Badge>
+                                </Button>
+                                <Button
+                                  size="icon-sm"
+                                  variant="ghost"
+                                  aria-pressed={favorited}
+                                  aria-label={favorited ? tr('取消收藏') : tr('收藏')}
+                                  onClick={() => togglePlanFavorite(source.id, plan.id)}
+                                >
+                                  <Star className={favorited ? 'fill-current text-yellow-400' : ''} />
+                                </Button>
+                              </div>
+                            );
+                          })}
+                        </>
+                      )}
                         </>
                       )}
                     </div>
@@ -485,6 +634,8 @@ export default function CoursesPage({
         </div>
 
         <div className="flex items-center gap-2">
+          {active.planId === undefined && (
+          <>
           <Sheet open={sortSheetOpen} onOpenChange={setSortSheetOpen}>
             <SheetTrigger asChild>
               <Button variant="outline" size="sm" className="min-w-0 flex-1 justify-between sm:w-40 sm:flex-none">
@@ -530,8 +681,10 @@ export default function CoursesPage({
               <ArrowDown />
             </Button>
           </div>
+          </>
+          )}
           <span className="ml-auto whitespace-nowrap text-[11px] text-muted-foreground">
-            {tr('{count} 节 · {sort}', { count: filteredCount, sort: sortLabel })}
+            {active.planId !== undefined ? tr('{count} 节 · 计划顺序', { count: filteredCount }) : tr('{count} 节 · {sort}', { count: filteredCount, sort: sortLabel })}
           </span>
         </div>
       </div>
@@ -545,11 +698,43 @@ export default function CoursesPage({
 
       {!activeLoading && !error && (
         <>
-          {active.category === 'favorites' && favoriteWorkouts.length === 0 && (
+          {active.category === 'favorites' && favoritePlans.length > 0 && (
+            <Card className="gap-2 p-3">
+              <p className="text-[11px] uppercase tracking-wide text-muted-foreground">{tr('收藏的训练计划')}</p>
+              {favoritePlans.map((plan) => (
+                <div key={`${plan.sourceId}:${plan.id}`} className="flex items-center gap-1 rounded-md pr-1 transition-colors hover:bg-muted/50">
+                  <button
+                    type="button"
+                    className="group flex min-w-0 flex-1 cursor-pointer items-center gap-2 rounded-md px-2 py-1.5 text-left"
+                    onClick={() => selectPlan(plan.sourceId, plan.id)}
+                  >
+                    <ListTree className="size-4 shrink-0 text-muted-foreground" />
+                    <span className="min-w-0 flex-1">
+                      <span className="block truncate text-sm font-medium group-hover:text-foreground">{planLabel(plan.name)}</span>
+                      <span className="block text-[11px] text-muted-foreground">
+                        {tr(COURSE_SOURCES.find((source) => source.id === plan.sourceId)?.name ?? plan.sourceId)} · {plan.count} {tr('节')}
+                      </span>
+                    </span>
+                    <ChevronRight className="size-4 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-0.5 group-hover:text-foreground" />
+                  </button>
+                  <Button
+                    size="icon-sm"
+                    variant="ghost"
+                    aria-pressed
+                    aria-label={tr('取消收藏')}
+                    onClick={() => togglePlanFavorite(plan.sourceId, plan.id)}
+                  >
+                    <Star className="fill-current text-yellow-400" />
+                  </Button>
+                </div>
+              ))}
+            </Card>
+          )}
+          {active.category === 'favorites' && favoriteWorkouts.length === 0 && favoritePlans.length === 0 && (
             <Card className="p-8 text-center">
               <Star className="mx-auto size-8 text-muted-foreground" />
               <h2 className="mt-3 text-base font-medium">{tr('收藏夹还是空的')}</h2>
-              <p className="mt-1 text-xs text-muted-foreground">{tr('点击课程卡片右上角的星标即可收藏。')}</p>
+              <p className="mt-1 text-xs text-muted-foreground">{tr('点击课程卡片或训练计划右侧的星标即可收藏。')}</p>
             </Card>
           )}
           {active.category !== 'favorites' && filteredCount === 0 && (

@@ -209,4 +209,14 @@ Web Bluetooth 只在部分浏览器可用；检测不到 `navigator.bluetooth` �
 3. 展开「顽鹿竞技」只渲染目录，不下载清单；点选类别后才加载对应清单（约 1.4 MB，gzip ≈180 KB）；
 4. 每节课的详情文件仍只在打开课程时加载。
 
-修改课程数据后运行 `npm run index:workouts` 重新生成侧边栏索引。
+修改课程数据后依次运行 `npm run plans:workouts`（重建训练计划分组）和 `npm run index:workouts`（重建侧边栏索引）。
+
+### 训练计划分组
+
+侧边栏在类别之外增加了「训练计划」层级：
+
+- 顽鹿竞技：每个「课程包」（class）若有 2 节以上课程即视为一个训练计划，共 69 个；
+- MyWhoosh：读取客户端缓存 `Cycling/Trainingplans/TrainingplanIds.json`，按 Id 合并 5 个阶段，共 13 个计划；计划里的课程 ID 与库中课程对不上时按名称匹配。
+- 计划到课程的映射保存在 `public/workouts/plans.json`（按需加载），侧边栏只从 `index.json` 读取计划名和数量。
+- 顽鹿竞技的「课程包简介」作为计划说明展示（已过滤课程价格行）；MyWhoosh 本地缓存里的计划描述为空，因此不显示说明。
+- 训练计划可单独收藏（`mileage:plan-favorites:v1`），收藏夹页面会单独列出收藏的计划。

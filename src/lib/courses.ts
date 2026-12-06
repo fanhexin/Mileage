@@ -75,6 +75,7 @@ export interface WorkoutDetail {
 }
 
 const FAVORITES_STORAGE_KEY = 'mileage:favorites:v1';
+const PLAN_FAVORITES_STORAGE_KEY = 'mileage:plan-favorites:v1';
 
 export function workoutKey(workout: Pick<WorkoutSummary, 'source' | 'categoryId' | 'id'>): string {
   return `${workout.source ?? 'mywhoosh'}:${workout.categoryId}:${workout.id}`;
@@ -124,8 +125,66 @@ export interface CourseIndexCategory {
   count: number;
 }
 
+export interface PlanSummary {
+  id: number;
+  name: string;
+  count: number;
+}
+
 export interface CourseIndexSource extends CourseSourceInfo {
+  plans?: PlanSummary[];
   categories: CourseIndexCategory[];
+}
+
+export interface PlanWorkoutRef {
+  categoryId: number;
+  id: number;
+  week?: string;
+  day?: number | null;
+}
+
+export interface CoursePlan {
+  id: number;
+  name: string;
+  category?: string;
+  /** Free-text plan intro (OneLap provides one; MyWhoosh cache has none). */
+  description?: string;
+  workouts: PlanWorkoutRef[];
+}
+
+export interface CoursePlans {
+  sources: Record<string, CoursePlan[]>;
+}
+
+/**
+ * MyWhoosh ships plan names in English; keep a small zh mapping so the sidebar
+ * and page title stay Chinese. OneLap plan names are already Chinese.
+ */
+const PLAN_NAME_ZH: Record<string, string> = {
+  Criterium: '绕圈赛',
+  'Gran Fondo': '格兰芬多长距离',
+  'Road Racing': '公路赛',
+  'Time Trial': '计时赛',
+  Climbing: '爬坡',
+  'Olympic Triathlon': '奥运铁人三项',
+  Sprinting: '冲刺',
+  'Introduction to Training Plans': '训练计划入门',
+  'Advanced FTP Development': '高级 FTP 提升',
+  'Beginner FTP Builder': '新手 FTP 构建',
+  'Little Pebble - Beginner Gravel Plan': '小石子 · 新手砾石计划',
+  'SRC Beginner': 'SRC 新手计划',
+  'Supertri Beginner': 'Supertri 新手计划'
+};
+
+export function planLabel(name: string): string {
+  return isZh ? PLAN_NAME_ZH[name] ?? name : name;
+}
+
+/** Plan -> workout mapping; fetched the first time a plan is opened. */
+export async function loadCoursePlans(): Promise<CoursePlans> {
+  const response = await fetch(withBase('/workouts/plans.json'));
+  if (!response.ok) throw new Error(`Failed to load training plans: HTTP ${response.status}`);
+  return (await response.json()) as CoursePlans;
 }
 
 export interface CourseIndex {
@@ -164,6 +223,28 @@ function tagSource(manifest: CourseManifest, sourceId: string): CourseManifest {
       }))
     }))
   };
+}
+
+export function planFavoriteKey(sourceId: string, planId: number): string {
+  return `${sourceId}:${planId}`;
+}
+
+export function loadPlanFavorites(): Set<string> {
+  try {
+    const raw = localStorage.getItem(PLAN_FAVORITES_STORAGE_KEY);
+    const values = raw ? JSON.parse(raw) : [];
+    return new Set(Array.isArray(values) ? values.filter((v): v is string => typeof v === 'string') : []);
+  } catch {
+    return new Set();
+  }
+}
+
+export function savePlanFavorites(favorites: Set<string>): void {
+  try {
+    localStorage.setItem(PLAN_FAVORITES_STORAGE_KEY, JSON.stringify([...favorites]));
+  } catch {
+    // Storage may be disabled; favourites still work for this session.
+  }
 }
 
 export async function loadCourseManifest(): Promise<CourseManifest> {

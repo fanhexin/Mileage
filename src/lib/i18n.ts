@@ -122,6 +122,7 @@ const en: Record<string, string> = {
   '正在加载课程清单…': 'Loading workouts…',
   '收藏夹还是空的': 'No favourites yet',
   '点击课程卡片右上角的星标即可收藏。': 'Tap the star on a workout card to add it.',
+  '点击课程卡片或训练计划右侧的星标即可收藏。': 'Tap the star on a workout or a training plan to add it.',
   '没有匹配的课程，换个关键词试试。': 'No matching workouts. Try another keyword.',
   '显示更多（{shown} / {total}）': 'Show more ({shown} / {total})',
   '正在加载完整训练文件…': 'Loading workout file…',
@@ -226,6 +227,13 @@ const en: Record<string, string> = {
   '心肺耐力': 'Cardio Endurance',
   '运动休闲': 'Recreational',
   '公共课程': 'Public Classes',
+
+  '计划说明': 'Plan details',
+  '收藏的训练计划': 'Favourite plans',
+  '展开': 'Show more',
+  '收起': 'Show less',
+  '节': 'workouts',
+  '训练计划': 'Training plans',
 
   // ---- Unsupported browser / iOS tutorial ----
   '需要 Web Bluetooth': 'Web Bluetooth required',

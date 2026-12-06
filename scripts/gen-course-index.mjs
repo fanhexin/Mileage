@@ -5,6 +5,13 @@
  */
 import { readFileSync, writeFileSync } from 'node:fs';
 
+let plans = { sources: {} };
+try {
+  plans = JSON.parse(readFileSync('public/workouts/plans.json', 'utf8'));
+} catch {
+  // Plans are optional; the sidebar then hides the plan level.
+}
+
 const sources = [
   { id: 'mywhoosh', name: 'MyWhoosh', manifestUrl: '/workouts/manifest.json' },
   { id: 'onelap', name: '顽鹿竞技', manifestUrl: '/workouts/onelap/manifest.json' }
@@ -22,6 +29,7 @@ const out = {
     const manifest = JSON.parse(readFileSync(`public${source.manifestUrl}`, 'utf8'));
     return {
       ...source,
+      plans: (plans.sources?.[source.id] ?? []).map((plan) => ({ id: plan.id, name: plan.name, count: plan.workouts.length })),
       categories: manifest.categories.map((category) => ({
         id: category.id,
         name: category.name,
