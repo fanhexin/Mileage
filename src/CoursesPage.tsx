@@ -380,7 +380,7 @@ export default function CoursesPage({
   return (
     <main className="mx-auto flex w-full max-w-5xl flex-col gap-4 px-3 py-4 sm:px-6 sm:py-6">
       <header className="space-y-1">
-        <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">{tr('选择课程')}</h1>
+        <h1 className="truncate text-2xl font-semibold tracking-tight sm:text-3xl">{currentCategoryLabel}</h1>
       </header>
 
       <div className="sticky top-0 z-20 -mx-3 space-y-2 bg-background px-3 py-2 sm:-mx-6 sm:px-6">
@@ -389,8 +389,8 @@ export default function CoursesPage({
             <SheetTrigger asChild>
               <Button variant="outline" className="shrink-0 gap-1.5 px-2.5 sm:px-3" aria-label={tr('打开分类侧边栏')}>
                 <Menu />
-                <span className="max-w-24 truncate text-xs sm:max-w-40 sm:text-sm">{currentCategoryLabel}</span>
-                <ChevronDown className="size-3.5 shrink-0 text-muted-foreground" />
+                <span className="hidden text-xs sm:inline sm:text-sm">{tr('分类')}</span>
+                <ChevronDown className="hidden size-3.5 shrink-0 text-muted-foreground sm:block" />
               </Button>
             </SheetTrigger>
             <SheetContent side="left" className="w-[86%] p-0 sm:max-w-xs">
