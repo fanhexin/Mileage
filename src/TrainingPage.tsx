@@ -102,7 +102,6 @@ export default function TrainingPage({
   const [wakeLockActive, setWakeLockActive] = useState(false);
   const [ergNonce, setErgNonce] = useState(0);
   const [linkLost, setLinkLost] = useState(false);
-  const [pedaling, setPedaling] = useState(false);
   const [reconnectOpen, setReconnectOpen] = useState(false);
   const [summary, setSummary] = useState<RideSummaryData | null>(null);
   const [summaryOpen, setSummaryOpen] = useState(false);
@@ -134,7 +133,6 @@ export default function TrainingPage({
   const ergReadyRef = useRef(false);
   const linkLostRef = useRef(false);
   const phaseRef = useRef<Phase>('idle');
-  const pedalingRef = useRef(false);
   const aliveRef = useRef(isTrainerAlive);
   aliveRef.current = isTrainerAlive;
   const lastResendRef = useRef(0);
@@ -197,56 +195,55 @@ export default function TrainingPage({
       const power = actualPowerRef.current ?? 0;
       const hr = heartRateRef.current;
       const cadence = cadenceRef.current;
-      // The workout clock only advances while the rider is turning the pedals.
       const isPedaling = computePedaling(cadence, power);
-      if (isPedaling !== pedalingRef.current) {
-        pedalingRef.current = isPedaling;
-        setPedaling(isPedaling);
+
+      // The workout clock follows wall time while the session is running, like a
+      // bike computer: coasting or soft-pedalling must not make a 90-minute course
+      // take longer than 90 minutes. Only an explicit pause / lost link stops it.
+      elapsedRef.current += dt;
+      setElapsed(elapsedRef.current);
+
+      const stats = statsRef.current;
+      stats.seconds += dt;
+      stats.powerSum += power * dt;
+      stats.kj += (power * dt) / 1000;
+      stats.max = Math.max(stats.max, power);
+
+      if (hr !== null) {
+        stats.heartRateSum += hr * dt;
+        stats.heartRateSeconds += dt;
+        stats.heartRateMax = Math.max(stats.heartRateMax, hr);
+      }
+      if (cadence !== null) {
+        stats.cadenceSum += cadence * dt;
+        stats.cadenceSeconds += dt;
       }
 
-      if (isPedaling) {
-        elapsedRef.current += dt;
-        setElapsed(elapsedRef.current);
-
-        const stats = statsRef.current;
-        stats.seconds += dt;
-        stats.powerSum += power * dt;
-        stats.kj += (power * dt) / 1000;
-        stats.max = Math.max(stats.max, power);
-
-        if (hr !== null) {
-          stats.heartRateSum += hr * dt;
-          stats.heartRateSeconds += dt;
-          stats.heartRateMax = Math.max(stats.heartRateMax, hr);
+      const second = Math.floor(stats.seconds);
+      if (second !== stats.sampleSecond) {
+        if (stats.sampleSecond >= 0) {
+          const sampleAvg = stats.samplePowerSum / Math.max(1, stats.sampleCount);
+          stats.powerSamples.push(sampleAvg);
+          stats.samples.push({
+            t: stats.sampleSecond,
+            power: sampleAvg,
+            heartRate: hr,
+            cadence,
+            distanceKm: stats.distanceKm
+          });
         }
-        if (cadence !== null) {
-          stats.cadenceSum += cadence * dt;
-          stats.cadenceSeconds += dt;
-        }
-
-        const second = Math.floor(stats.seconds);
-        if (second !== stats.sampleSecond) {
-          if (stats.sampleSecond >= 0) {
-            const sampleAvg = stats.samplePowerSum / Math.max(1, stats.sampleCount);
-            stats.powerSamples.push(sampleAvg);
-            stats.samples.push({
-              t: stats.sampleSecond,
-              power: sampleAvg,
-              heartRate: hr,
-              cadence,
-              distanceKm: stats.distanceKm
-            });
-          }
-          stats.sampleSecond = second;
-          stats.samplePowerSum = 0;
-          stats.sampleCount = 0;
-        }
-        stats.samplePowerSum += power;
-        stats.sampleCount += 1;
-
-        const instantSpeed = measuredSpeed ?? estimateSpeedKmh(power || targetPowerRef.current, weightKg);
-        stats.distanceKm += (instantSpeed / 3.6) * dt / 1000;
+        stats.sampleSecond = second;
+        stats.samplePowerSum = 0;
+        stats.sampleCount = 0;
       }
+      stats.samplePowerSum += power;
+      stats.sampleCount += 1;
+
+      // Distance only accrues while the rider is actually turning the pedals.
+      const instantSpeed = isPedaling
+        ? (measuredSpeed ?? estimateSpeedKmh(power || targetPowerRef.current, weightKg))
+        : 0;
+      stats.distanceKm += (instantSpeed / 3.6) * dt / 1000;
 
       // The BLE link can drop after a phone lock / long background stay.
       if (!aliveRef.current()) {
@@ -421,8 +418,6 @@ export default function TrainingPage({
       setStravaUpload({ status: 'idle' });
       linkLostRef.current = false;
       setLinkLost(false);
-      pedalingRef.current = false;
-      setPedaling(false);
       lastTargetRef.current = -1;
       setElapsed(0);
       setPhase('running');
@@ -531,9 +526,7 @@ export default function TrainingPage({
     }
   };
 
-  const phaseLabel = phase === 'running' && !pedaling
-    ? tr('等待踩踏')
-    : tr({ idle: '准备开始', running: '训练中', paused: '已暂停', finished: '已完成' }[phase]);
+  const phaseLabel = tr({ idle: '准备开始', running: '训练中', paused: '已暂停', finished: '已完成' }[phase]);
   const phaseVariant = phase === 'running' ? 'default' : phase === 'paused' ? 'secondary' : 'outline';
 
   return (
