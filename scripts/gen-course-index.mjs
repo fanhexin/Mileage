@@ -13,9 +13,9 @@ try {
 }
 
 const sources = [
+  { id: 'zwift', name: 'Zwift', manifestUrl: '/workouts/zwift/manifest.json' },
   { id: 'mywhoosh', name: 'MyWhoosh', manifestUrl: '/workouts/manifest.json' },
-  { id: 'onelap', name: '顽鹿竞技', manifestUrl: '/workouts/onelap/manifest.json' },
-  { id: 'zwift', name: 'Zwift', manifestUrl: '/workouts/zwift/manifest.json' }
+  { id: 'onelap', name: '顽鹿竞技', manifestUrl: '/workouts/onelap/manifest.json' }
 ];
 
 let zh = { categories: {} };
