@@ -158,6 +158,17 @@ export default function TrainingPage({
   );
   const nextStep = currentStep ? timeline[currentStep.index + 1] ?? null : null;
 
+  // The manifest only carries a downsampled preview curve; the training chart
+  // rebuilds the exact step curve from the loaded workout detail.
+  const fullCurve = useMemo(() => {
+    const points: [number, number][] = [];
+    for (const step of timeline) {
+      points.push([step.startSec, step.startPower * 100]);
+      points.push([step.endSec, step.endPower * 100]);
+    }
+    return points;
+  }, [timeline]);
+
   let targetWatts = 0;
   if (currentStep) {
     const ratio = currentStep.durationSec > 0
@@ -633,7 +644,7 @@ export default function TrainingPage({
         </CardHeader>
         <CardContent className="space-y-3">
           <PowerChart
-            points={workout.powerCurve}
+            points={fullCurve}
             height={150}
             elapsed={elapsed}
             totalSec={totalSec}

@@ -9,6 +9,7 @@
  *   WHOOSH_WORKOUTS="C:\path\to\Cycling\Workouts" node scripts/extract-workouts.mjs
  */
 import fs from 'node:fs';
+import { slimWorkoutSummary } from './lib/workout-summary.mjs';
 import path from 'node:path';
 
 const DEFAULT_SOURCE = path.join(
@@ -55,16 +56,9 @@ function buildPowerCurve(steps) {
   }
   if (!points.length) return [];
 
-  // Downsample to at most 160 points, always keeping the first and last sample.
-  const MAX = 160;
-  if (points.length <= MAX) return points;
-  const out = [];
-  for (let i = 0; i < MAX; i++) {
-    const idx = Math.round((i * (points.length - 1)) / (MAX - 1));
-    if (out[out.length - 1] !== points[idx]) out.push(points[idx]);
-  }
-  if (out[out.length - 1] !== points[points.length - 1]) out.push(points[points.length - 1]);
-  return out;
+  // Keep the exact step curve; the shared slim summary downsamples it with
+  // protected vertical edges, so ramps never turn into false spikes.
+  return points;
 }
 
 function collectTts(steps) {
@@ -126,7 +120,7 @@ for (const meta of categoriesMeta) {
     fs.mkdirSync(path.dirname(path.join(target, relPath)), { recursive: true });
     fs.copyFileSync(path.join(dir, file), path.join(target, relPath));
 
-    workouts.push({
+    workouts.push(slimWorkoutSummary({
       id,
       categoryId: meta.iD,
       categoryName: meta.categoryname ?? dirName,
@@ -137,16 +131,10 @@ for (const meta of categoriesMeta) {
       tss: Number(workout.TSS) || 0,
       intensityFactor: Number(workout.IF) || 0,
       kj: Number(workout.KJ) || 0,
-      stressPoint: Number(workout.StressPoint) || 0,
-      mode: workout.Mode ?? '',
-      environment: workout.Environment ?? '',
-      ergMode: workout.ERGMode ?? '',
-      displayType: workout.DisplayType ?? '',
       stepCount: Number(workout.StepCount) || steps.length,
-      tts: collectTts(steps),
       powerCurve: buildPowerCurve(steps),
       detailUrl: `/workouts/${relPath}`
-    });
+    }, 'mywhoosh'));
     totalWorkouts += 1;
   }
 

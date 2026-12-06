@@ -201,3 +201,12 @@ Web Bluetooth 只在部分浏览器可用；检测不到 `navigator.bluetooth` �
 3. 重新构建并部署。
 
 > `scripts/.onelap/` 已加入 `.gitignore`，其中包含会话 token 与抓取缓存，切勿提交。
+
+### 课程列表的加载顺序
+
+1. 首屏只加载 `public/workouts/index.json`（约 1.5 KB）：来源、类别名与课程数，侧边栏随即可用；
+2. MyWhoosh 清单（约 620 KB，gzip ≈110 KB）用于默认列表；
+3. 展开「顽鹿竞技」只渲染目录，不下载清单；点选类别后才加载对应清单（约 1.4 MB，gzip ≈180 KB）；
+4. 每节课的详情文件仍只在打开课程时加载。
+
+修改课程数据后运行 `npm run index:workouts` 重新生成侧边栏索引。

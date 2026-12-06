@@ -18,13 +18,8 @@ export interface WorkoutSummary {
   tss: number;
   intensityFactor: number;
   kj: number;
-  stressPoint: number;
-  mode: string;
-  environment: string;
-  ergMode: string;
-  displayType: string;
   stepCount: number;
-  tts: TtsMessage[];
+  /** Downsampled preview curve; the training page rebuilds the exact curve. */
   powerCurve: [number, number][];
   detailUrl: string;
 }
@@ -122,6 +117,28 @@ export const COURSE_SOURCES: CourseSourceInfo[] = [
   { id: 'onelap', name: '顽鹿竞技', manifestUrl: '/workouts/onelap/manifest.json' }
 ];
 
+export interface CourseIndexCategory {
+  id: number;
+  name: string;
+  nameZh?: string;
+  count: number;
+}
+
+export interface CourseIndexSource extends CourseSourceInfo {
+  categories: CourseIndexCategory[];
+}
+
+export interface CourseIndex {
+  sources: CourseIndexSource[];
+}
+
+/** Tiny sidebar payload (categories + counts), ~2 KB. */
+export async function loadCourseIndex(): Promise<CourseIndex> {
+  const response = await fetch(withBase('/workouts/index.json'));
+  if (!response.ok) throw new Error(`Failed to load course index: HTTP ${response.status}`);
+  return (await response.json()) as CourseIndex;
+}
+
 /** Loads one source and tags every workout with its source id. */
 export async function loadSourceManifest(sourceId: string): Promise<CourseManifest> {
   const source = COURSE_SOURCES.find((item) => item.id === sourceId);
@@ -140,7 +157,11 @@ function tagSource(manifest: CourseManifest, sourceId: string): CourseManifest {
     ...manifest,
     categories: manifest.categories.map((category) => ({
       ...category,
-      workouts: category.workouts.map((workout) => ({ ...workout, source: sourceId }))
+      workouts: category.workouts.map((workout) => ({
+        ...workout,
+        source: sourceId,
+        categoryName: workout.categoryName ?? category.name
+      }))
     }))
   };
 }

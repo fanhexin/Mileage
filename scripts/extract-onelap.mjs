@@ -11,6 +11,7 @@
  */
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { dirname } from 'node:path';
+import { slimWorkoutSummary } from './lib/workout-summary.mjs';
 
 const BASE = 'https://rfs-onelap.rfsvr.net/api';
 const TOKEN_FILE = 'scripts/.onelap/token.txt';
@@ -266,29 +267,21 @@ async function main() {
 
     const bucket = byCategory.get(meta.category.catid);
     if (!bucket) continue;
-    bucket.workouts.push({
+    bucket.workouts.push(slimWorkoutSummary({
       id: wid,
       categoryId: meta.category.catid,
       categoryName: meta.category.name,
       name: meta.name,
       description: meta.intro,
       author: detail.creater || meta.publisher || '顽鹿竞技',
-      className: meta.className,
       durationSec,
       tss: converted.TSS,
       intensityFactor: converted.IF,
       kj,
-      stressPoint: 0,
-      mode: 'E_Ride',
-      environment: 'E_Outside',
-      ergMode: 'E_ON',
-      displayType: 'E_byWatts',
       stepCount: steps.length,
-      tts: [],
       powerCurve: buildCurve(flat),
-      detailUrl: `/workouts/onelap/data/${meta.category.catid}/${wid}.json`,
-      source: 'onelap'
-    });
+      detailUrl: `/workouts/onelap/data/${meta.category.catid}/${wid}.json`
+    }, 'onelap'));
   }
 
   const categoriesOut = [...byCategory.values()]

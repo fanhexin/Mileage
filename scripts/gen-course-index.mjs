@@ -1,0 +1,37 @@
+/**
+ * Builds public/workouts/index.json: the tiny payload the course sidebar needs
+ * (sources, categories, counts, localized names). Cards still come from the
+ * per-source manifests, which are fetched when a category is opened.
+ */
+import { readFileSync, writeFileSync } from 'node:fs';
+
+const sources = [
+  { id: 'mywhoosh', name: 'MyWhoosh', manifestUrl: '/workouts/manifest.json' },
+  { id: 'onelap', name: '顽鹿竞技', manifestUrl: '/workouts/onelap/manifest.json' }
+];
+
+let zh = { categories: {} };
+try {
+  zh = JSON.parse(readFileSync('public/workouts/i18n/zh.json', 'utf8'));
+} catch {
+  // English-only installations can skip the overlay.
+}
+
+const out = {
+  sources: sources.map((source) => {
+    const manifest = JSON.parse(readFileSync(`public${source.manifestUrl}`, 'utf8'));
+    return {
+      ...source,
+      categories: manifest.categories.map((category) => ({
+        id: category.id,
+        name: category.name,
+        nameZh: zh.categories?.[String(category.id)]?.name ?? (source.id === 'onelap' ? category.name : category.name),
+        count: category.workouts.length
+      }))
+    };
+  })
+};
+
+writeFileSync('public/workouts/index.json', JSON.stringify(out));
+const size = readFileSync('public/workouts/index.json').length;
+console.log('index.json', size, 'bytes,', out.sources.map((s) => `${s.id}:${s.categories.length} categories`).join(' '));

@@ -44,6 +44,7 @@ import {
 import {
   COURSE_SOURCES,
   formatDuration,
+  loadCourseIndex,
   loadFavorites,
   loadSourceManifest,
   loadWorkoutDetail,
@@ -51,9 +52,9 @@ import {
   stepTypeLabel,
   workoutKey
 } from './lib/courses';
-import type { CourseManifest, WorkoutDetail, WorkoutSummary } from './lib/courses';
+import type { CourseIndex, CourseManifest, WorkoutDetail, WorkoutSummary } from './lib/courses';
 import type { DeviceSnapshot } from './lib/types';
-import { tr } from './lib/i18n';
+import { isZh, tr } from './lib/i18n';
 
 type SortKey = 'name' | 'durationSec' | 'tss' | 'intensityFactor' | 'kj' | 'stepCount' | 'author';
 type SortDirection = 'asc' | 'desc';
@@ -162,6 +163,7 @@ export default function CoursesPage({
   onConnectHeartRate: () => void;
   onStartTraining: (workout: WorkoutSummary, detail: WorkoutDetail) => void;
 }) {
+  const [courseIndex, setCourseIndex] = useState<CourseIndex | null>(null);
   const [manifests, setManifests] = useState<Record<string, CourseManifest | null>>({});
   const [loadingSources, setLoadingSources] = useState<Record<string, boolean>>({ mywhoosh: true });
   const [error, setError] = useState<string | null>(null);
@@ -198,14 +200,18 @@ export default function CoursesPage({
   }, []);
 
   useEffect(() => {
+    loadCourseIndex()
+      .then(setCourseIndex)
+      .catch((e) => setError(e instanceof Error ? e.message : String(e)));
     void loadSource('mywhoosh');
   }, [loadSource]);
 
   // Libraries other than MyWhoosh load the first time they are opened.
   useEffect(() => {
-    if (active.category === 'favorites') return;
-    if (manifests[active.sourceId] || loadingSources[active.sourceId]) return;
-    void loadSource(active.sourceId);
+    const needed = active.category === 'favorites' ? COURSE_SOURCES.map((source) => source.id) : [active.sourceId];
+    for (const sourceId of needed) {
+      if (!manifests[sourceId] && !loadingSources[sourceId]) void loadSource(sourceId);
+    }
   }, [active, manifests, loadingSources, loadSource]);
 
   useEffect(() => { saveFavorites(favorites); }, [favorites]);
@@ -217,11 +223,6 @@ export default function CoursesPage({
   );
 
   const sourceName = COURSE_SOURCES.find((source) => source.id === active.sourceId)?.name ?? active.sourceId;
-
-  const sourceWorkoutCount = useCallback(
-    (sourceId: string) => (manifests[sourceId]?.categories.reduce((n, c) => n + c.workouts.length, 0) ?? 0),
-    [manifests]
-  );
 
   const favoriteWorkouts = useMemo(
     () => loadedManifests.flatMap((m) => m.categories.flatMap((c) => c.workouts)).filter((w) => favorites.has(workoutKey(w))),
@@ -355,12 +356,18 @@ export default function CoursesPage({
   };
 
   const toggleSource = (sourceId: string) => {
-    setExpandedSources((prev) => {
-      const next = !prev[sourceId];
-      // Expanding a library fetches its manifest on demand.
-      if (next && !manifests[sourceId] && !loadingSources[sourceId]) void loadSource(sourceId);
-      return { ...prev, [sourceId]: next };
-    });
+    setExpandedSources((prev) => ({ ...prev, [sourceId]: !prev[sourceId] }));
+  };
+
+  // Sidebar labels come from the tiny index; zh names are pre-baked, en uses tr().
+  const categoryLabel = (category: { name: string; nameZh?: string }) =>
+    isZh ? (category.nameZh || tr(category.name)) : tr(category.name);
+
+  const sourceCategoryCount = (sourceId: string) => {
+    const fromManifest = manifests[sourceId]?.categories.reduce((n, c) => n + c.workouts.length, 0);
+    if (fromManifest !== undefined) return fromManifest;
+    const fromIndex = courseIndex?.sources.find((source) => source.id === sourceId)?.categories.reduce((n, c) => n + c.count, 0);
+    return fromIndex;
   };
 
   const currentCategoryLabel =
@@ -401,9 +408,10 @@ export default function CoursesPage({
                   <Badge variant="outline" className="ml-auto">{favoriteWorkouts.length}</Badge>
                 </Button>
 
-                {COURSE_SOURCES.map((source) => {
-                  const sourceManifest = manifests[source.id];
+                {(courseIndex?.sources ?? COURSE_SOURCES.map((source) => ({ ...source, categories: [] }))).map((source) => {
+                  const indexSource = courseIndex?.sources.find((item) => item.id === source.id);
                   const isActiveSource = active.sourceId === source.id && active.category !== 'favorites';
+                  const total = sourceCategoryCount(source.id);
                   return (
                     <div key={source.id} className="space-y-1 pt-3">
                       <button
@@ -420,7 +428,7 @@ export default function CoursesPage({
                           {loadingSources[source.id] && <Loader2 className="size-3 animate-spin" />}
                         </span>
                         <span className="shrink-0 tabular-nums">
-                          {sourceManifest ? sourceWorkoutCount(source.id) : '—'}
+                          {total ?? '—'}
                         </span>
                       </button>
                       {expandedSources[source.id] && (
@@ -431,17 +439,17 @@ export default function CoursesPage({
                         onClick={() => selectCategory(source.id, 'all')}
                       >
                         <LayoutGrid />{tr('全部课程')}
-                        <Badge variant="outline" className="ml-auto">{sourceWorkoutCount(source.id)}</Badge>
+                        <Badge variant="outline" className="ml-auto">{total ?? '—'}</Badge>
                       </Button>
-                      {sourceManifest?.categories.map((category) => (
+                      {indexSource?.categories.map((category) => (
                         <Button
                           key={category.id}
                           variant={isActiveSource && active.category === category.id ? 'secondary' : 'ghost'}
                           className="w-full justify-start pl-6"
                           onClick={() => selectCategory(source.id, category.id)}
                         >
-                          <span className="truncate">{tr(category.name)}</span>
-                          <Badge variant="outline" className="ml-auto shrink-0">{category.workouts.length}</Badge>
+                          <span className="truncate">{categoryLabel(category)}</span>
+                          <Badge variant="outline" className="ml-auto shrink-0">{category.count}</Badge>
                         </Button>
                       ))}
                         </>
@@ -646,7 +654,7 @@ export default function CoursesPage({
                 </div>
               </div>
 
-              <p className="whitespace-pre-line text-sm text-muted-foreground">{selected?.description || detail.Description}</p>
+              <p className="whitespace-pre-line text-sm text-muted-foreground">{detail.Description || selected?.description}</p>
 
               <div className="overflow-hidden rounded-lg border text-xs">
                 <div className="grid grid-cols-3 gap-2 bg-muted/40 px-3 py-1.5 text-[10px] uppercase tracking-wide text-muted-foreground">
