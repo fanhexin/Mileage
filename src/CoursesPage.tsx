@@ -375,11 +375,11 @@ export default function CoursesPage({
 
   const favoritePlans = useMemo(() => {
     if (!courseIndex) return [];
-    const out: { sourceId: string; id: number; name: string; count: number }[] = [];
+    const out: { sourceId: string; id: number; name: string; nameZh?: string; count: number }[] = [];
     for (const source of courseIndex.sources) {
       for (const plan of source.plans ?? []) {
         if (planFavorites.has(planFavoriteKey(source.id, plan.id))) {
-          out.push({ sourceId: source.id, id: plan.id, name: plan.name, count: plan.count });
+          out.push({ sourceId: source.id, id: plan.id, name: plan.name, nameZh: plan.nameZh, count: plan.count });
         }
       }
     }
@@ -444,6 +444,9 @@ export default function CoursesPage({
   const categoryLabel = (category: { name: string; nameZh?: string }) =>
     isZh ? (category.nameZh || tr(category.name)) : tr(category.name);
 
+  const planDisplayName = (plan: { name: string; nameZh?: string }) =>
+    isZh ? (plan.nameZh || planLabel(plan.name)) : plan.name;
+
   const sourceCategoryCount = (sourceId: string) => {
     const fromManifest = manifests[sourceId]?.categories.reduce((n, c) => n + c.workouts.length, 0);
     if (fromManifest !== undefined) return fromManifest;
@@ -452,7 +455,7 @@ export default function CoursesPage({
   };
 
   const currentCategoryLabel =
-    activePlanSummary ? `${tr(sourceName)} · ${planLabel(activePlanSummary.name)}`
+    activePlanSummary ? `${tr(sourceName)} · ${planDisplayName(activePlanSummary)}`
     : active.category === 'favorites' ? tr('收藏夹 · {count}', { count: favoriteWorkouts.length + favoritePlans.length })
       : active.category === 'all' ? `${tr(sourceName)} · ${tr('全部课程')}`
         : `${tr(sourceName)} · ${tr(activeManifest?.categories.find((c) => c.id === active.category)?.name ?? '分类')}`;
@@ -584,7 +587,7 @@ export default function CoursesPage({
                                   className="min-w-0 flex-1 justify-start pl-9"
                                   onClick={() => selectPlan(source.id, plan.id)}
                                 >
-                                  <span className="truncate">{planLabel(plan.name)}</span>
+                                  <span className="truncate">{planDisplayName(plan)}</span>
                                   <Badge variant="outline" className="ml-auto shrink-0">{plan.count}</Badge>
                                 </Button>
                                 <Button
@@ -710,7 +713,7 @@ export default function CoursesPage({
                   >
                     <ListTree className="size-4 shrink-0 text-muted-foreground" />
                     <span className="min-w-0 flex-1">
-                      <span className="block truncate text-sm font-medium group-hover:text-foreground">{planLabel(plan.name)}</span>
+                      <span className="block truncate text-sm font-medium group-hover:text-foreground">{planDisplayName(plan)}</span>
                       <span className="block text-[11px] text-muted-foreground">
                         {tr(COURSE_SOURCES.find((source) => source.id === plan.sourceId)?.name ?? plan.sourceId)} · {plan.count} {tr('节')}
                       </span>

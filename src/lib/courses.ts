@@ -119,6 +119,31 @@ export const COURSE_SOURCES: CourseSourceInfo[] = [
   { id: 'onelap', name: '顽鹿竞技', manifestUrl: '/workouts/onelap/manifest.json' }
 ];
 
+export interface ZwiftZhOverlay {
+  categories?: Record<string, { name?: string }>;
+  workouts?: Record<string, { name?: string; description?: string }>;
+  plans?: Record<string, { name?: string; description?: string }>;
+}
+
+let zwiftZhPromise: Promise<ZwiftZhOverlay | null> | null = null;
+
+/** Lazy Simplified-Chinese overlay for the Zwift library (generated offline). */
+async function loadZwiftZh(): Promise<ZwiftZhOverlay | null> {
+  if (!isZh) return null;
+  if (!zwiftZhPromise) {
+    zwiftZhPromise = (async () => {
+      try {
+        const response = await fetch(withBase('/workouts/i18n/zwift.json'));
+        if (!response.ok) return null;
+        return (await response.json()) as ZwiftZhOverlay;
+      } catch {
+        return null;
+      }
+    })();
+  }
+  return zwiftZhPromise;
+}
+
 export interface CourseIndexCategory {
   id: number;
   name: string;
@@ -129,6 +154,7 @@ export interface CourseIndexCategory {
 export interface PlanSummary {
   id: number;
   name: string;
+  nameZh?: string;
   count: number;
 }
 
@@ -185,7 +211,24 @@ export function planLabel(name: string): string {
 export async function loadCoursePlans(): Promise<CoursePlans> {
   const response = await fetch(withBase('/workouts/plans.json'));
   if (!response.ok) throw new Error(`Failed to load training plans: HTTP ${response.status}`);
-  return (await response.json()) as CoursePlans;
+  const plans = (await response.json()) as CoursePlans;
+  const zh = await loadZwiftZh();
+  if (!zh?.plans) return plans;
+  return {
+    sources: Object.fromEntries(
+      Object.entries(plans.sources).map(([sourceId, sourcePlans]) => [
+        sourceId,
+        sourceId !== 'zwift'
+          ? sourcePlans
+          : sourcePlans.map((plan) => {
+              const local = zh.plans?.[String(plan.id)];
+              return local
+                ? { ...plan, name: local.name ?? plan.name, description: local.description ?? plan.description }
+                : plan;
+            })
+      ])
+    )
+  };
 }
 
 export interface CourseIndex {
@@ -207,9 +250,33 @@ export async function loadSourceManifest(sourceId: string): Promise<CourseManife
     const response = await fetch(withBase(source.manifestUrl));
     if (!response.ok) throw new Error(`Failed to load workout manifest: HTTP ${response.status}`);
     const manifest = (await response.json()) as CourseManifest;
-    return tagSource(manifest, sourceId);
+    return tagSource(await localizeZwift(manifest), sourceId);
   }
   return tagSource(await loadCourseManifest(), sourceId);
+}
+
+async function localizeZwift(manifest: CourseManifest): Promise<CourseManifest> {
+  const zh = await loadZwiftZh();
+  if (!zh) return manifest;
+  return {
+    ...manifest,
+    categories: manifest.categories.map((category) => {
+      const localCategory = zh.categories?.[String(category.id)];
+      return {
+        ...category,
+        name: localCategory?.name ?? category.name,
+        workouts: category.workouts.map((workout) => {
+          const local = zh.workouts?.[`${workout.categoryId}:${workout.id}`];
+          return {
+            ...workout,
+            name: local?.name ?? workout.name,
+            description: local?.description ?? workout.description,
+            categoryName: localCategory?.name ?? workout.categoryName
+          };
+        })
+      };
+    })
+  };
 }
 
 function tagSource(manifest: CourseManifest, sourceId: string): CourseManifest {
@@ -289,7 +356,17 @@ export async function loadCourseManifest(): Promise<CourseManifest> {
 export async function loadWorkoutDetail(url: string): Promise<WorkoutDetail> {
   const response = await fetch(withBase(url));
   if (!response.ok) throw new Error(`Failed to load workout file: HTTP ${response.status}`);
-  return (await response.json()) as WorkoutDetail;
+  const detail = (await response.json()) as WorkoutDetail;
+  const match = /\/workouts\/zwift\/data\/(\d+)\/(\d+)\.json/.exec(url);
+  if (!match) return detail;
+  const zh = await loadZwiftZh();
+  const local = zh?.workouts?.[`${match[1]}:${match[2]}`];
+  if (!local) return detail;
+  return {
+    ...detail,
+    Name: local.name ?? detail.Name,
+    Description: local.description ?? detail.Description
+  };
 }
 
 /** Convert MyWhoosh workout steps into an absolute-time timeline. */

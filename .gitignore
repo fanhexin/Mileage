@@ -19,3 +19,6 @@ re/onelap/
 
 # Zwift decoded WAD scratch data
 scripts/.zwift/
+
+# Zwift translation cache
+scripts/.zwift-zh-cache.json

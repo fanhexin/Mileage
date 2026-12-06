@@ -212,6 +212,7 @@ Zwift 客户端的课程打包在安装目录的 `assets/Workouts/workouts.wad`�
 4. 重新构建并部署。
 
 - 只导入 `sportType` 为 bike/ride 的课程（跑、游泳课程跳过），没有训练阶段的纯休息日文件也会跳过；当前共 1774 节课程、85 个类别；
+- 简体中文名称/描述由 `npm run translate:zwift` 生成到 `public/workouts/i18n/zwift.json`（缓存 `scripts/.zwift-zh-cache.json`，可断点续跑；品牌名有少量人工覆盖）；
 - 训练计划来自 `TrainingPlans/*.xml` 的周次与 `workout_filename` 引用；
 - WAD 解码在内存中完成，不依赖 Python；`scripts/.zwift/` 为临时解包目录，已在 `.gitignore` 中。
 

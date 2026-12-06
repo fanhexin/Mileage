@@ -25,16 +25,30 @@ try {
   // English-only installations can skip the overlay.
 }
 
+let zwiftZh = { categories: {}, plans: {} };
+try {
+  zwiftZh = JSON.parse(readFileSync('public/workouts/i18n/zwift.json', 'utf8'));
+} catch {
+  // Translations are optional; the UI falls back to English names.
+}
+
 const out = {
   sources: sources.map((source) => {
     const manifest = JSON.parse(readFileSync(`public${source.manifestUrl}`, 'utf8'));
     return {
       ...source,
-      plans: (plans.sources?.[source.id] ?? []).map((plan) => ({ id: plan.id, name: plan.name, count: plan.workouts.length })),
+      plans: (plans.sources?.[source.id] ?? []).map((plan) => ({
+        id: plan.id,
+        name: plan.name,
+        nameZh: source.id === 'zwift' ? (zwiftZh.plans?.[String(plan.id)]?.name ?? plan.name) : undefined,
+        count: plan.workouts.length
+      })),
       categories: manifest.categories.map((category) => ({
         id: category.id,
         name: category.name,
-        nameZh: zh.categories?.[`${source.id}:${category.id}`]?.name ?? zh.categories?.[String(category.id)]?.name ?? category.name,
+        nameZh: source.id === 'zwift'
+          ? (zwiftZh.categories?.[String(category.id)]?.name ?? category.name)
+          : (zh.categories?.[`${source.id}:${category.id}`]?.name ?? zh.categories?.[String(category.id)]?.name ?? category.name),
         count: category.workouts.length
       }))
     };
