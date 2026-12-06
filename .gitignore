@@ -16,3 +16,6 @@ scripts/.onelap/
 
 # OneLap launcher decompilation (regenerated with ilspycmd)
 re/onelap/
+
+# Zwift decoded WAD scratch data
+scripts/.zwift/

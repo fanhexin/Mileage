@@ -109,8 +109,23 @@ function mywhooshPlans() {
     .sort((a, b) => a.name.localeCompare(b.name));
 }
 
-const out = { sources: { mywhoosh: mywhooshPlans(), onelap: onelapPlans() } };
+function zwiftPlans() {
+  const file = 'public/workouts/zwift/plans.json';
+  if (!existsSync(file)) {
+    console.warn('Zwift plans not found, skipping (run extract:zwift first)');
+    return [];
+  }
+  const { byId } = loadManifest('public/workouts/zwift/manifest.json');
+  return JSON.parse(readFileSync(file, 'utf8')).plans
+    .map((plan) => ({
+      ...plan,
+      workouts: plan.workouts.filter((workout) => byId.has(workout.id))
+    }))
+    .filter((plan) => plan.workouts.length >= 2);
+}
+
+const out = { sources: { mywhoosh: mywhooshPlans(), onelap: onelapPlans(), zwift: zwiftPlans() } };
 writeFileSync('public/workouts/plans.json', JSON.stringify(out));
 console.log('plans.json', readFileSync('public/workouts/plans.json').length, 'bytes');
-console.log('mywhoosh', out.sources.mywhoosh.length, 'plans;', 'onelap', out.sources.onelap.length, 'plans');
+console.log('mywhoosh', out.sources.mywhoosh.length, 'plans;', 'onelap', out.sources.onelap.length, 'plans;', 'zwift', out.sources.zwift.length, 'plans');
 console.log('onelap largest', out.sources.onelap.slice(0, 5).map((p) => [p.name, p.workouts.length]));

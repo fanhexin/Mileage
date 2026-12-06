@@ -49,7 +49,7 @@ function pointSegmentDistance(p, a, b) {
  * spike, which is exactly what made some preview curves look spiky.
  */
 function protectedIndices(points) {
-  const keep = protectedIndices(points);
+  const keep = new Uint8Array(points.length);
   for (let i = 1; i < points.length; i += 1) {
     if (points[i][0] === points[i - 1][0] && points[i][1] !== points[i - 1][1]) {
       keep[i - 1] = 1;

@@ -202,11 +202,24 @@ Web Bluetooth 只在部分浏览器可用；检测不到 `navigator.bluetooth` �
 
 > `scripts/.onelap/` 已加入 `.gitignore`，其中包含会话 token 与抓取缓存，切勿提交。
 
+### 重新抓取 Zwift 课程
+
+Zwift 客户端的课程打包在安装目录的 `assets/Workouts/workouts.wad`（自定义 WAD 压缩格式，内含约 2500 个课程 XML 和训练计划定义）。更新流程：
+
+1. 启动一次 Zwift 客户端，确认 `assets/Workouts/workouts.wad` 存在；
+2. 运行 `npm run extract:zwift`（默认读取 `C:/Program Files (x86)/Zwift/assets/Workouts/workouts.wad`，也可用参数或 `ZWIFT_WAD` 环境变量指定路径）；
+3. 运行 `npm run plans:workouts` 和 `npm run index:workouts`；
+4. 重新构建并部署。
+
+- 只导入 `sportType` 为 bike/ride 的课程（跑、游泳课程跳过），没有训练阶段的纯休息日文件也会跳过；当前共 1774 节课程、85 个类别；
+- 训练计划来自 `TrainingPlans/*.xml` 的周次与 `workout_filename` 引用；
+- WAD 解码在内存中完成，不依赖 Python；`scripts/.zwift/` 为临时解包目录，已在 `.gitignore` 中。
+
 ### 课程列表的加载顺序
 
-1. 首屏只加载 `public/workouts/index.json`（约 1.5 KB）：来源、类别名与课程数，侧边栏随即可用；
+1. 首屏只加载 `public/workouts/index.json`（约 14 KB，gzip ≈3 KB）：来源、类别名与课程数，侧边栏随即可用；
 2. MyWhoosh 清单（约 620 KB，gzip ≈110 KB）用于默认列表；
-3. 展开「顽鹿竞技」只渲染目录，不下载清单；点选类别后才加载对应清单（约 1.4 MB，gzip ≈180 KB）；
+3. 展开「顽鹿竞技」/「Zwift」只渲染目录，不下载清单；点选类别后才加载对应清单（顽鹿竞技约 1.4 MB、Zwift 约 1.4 MB）；
 4. 每节课的详情文件仍只在打开课程时加载。
 
 修改课程数据后依次运行 `npm run plans:workouts`（重建训练计划分组）和 `npm run index:workouts`（重建侧边栏索引）。
@@ -216,7 +229,8 @@ Web Bluetooth 只在部分浏览器可用；检测不到 `navigator.bluetooth` �
 侧边栏在类别之外增加了「训练计划」层级：
 
 - 顽鹿竞技：每个「课程包」（class）若有 2 节以上课程即视为一个训练计划，共 69 个；
-- MyWhoosh：读取客户端缓存 `Cycling/Trainingplans/TrainingplanIds.json`，按 Id 合并 5 个阶段，共 13 个计划；计划里的课程 ID 与库中课程对不上时按名称匹配。
+- MyWhoosh：读取客户端缓存 `Cycling/Trainingplans/TrainingplanIds.json`，按 Id 合并 5 个阶段，共 13 个计划；计划里的课程 ID 与库中课程对不上时按名称匹配；
+- Zwift：从 WAD 内的 `TrainingPlans/*.xml` 读取周次与课程引用，共 20 个自行车计划。
 - 计划到课程的映射保存在 `public/workouts/plans.json`（按需加载），侧边栏只从 `index.json` 读取计划名和数量。
 - 顽鹿竞技的「课程包简介」作为计划说明展示（已过滤课程价格行）；MyWhoosh 本地缓存里的计划描述为空，因此不显示说明。
 - 训练计划可单独收藏（`mileage:plan-favorites:v1`），收藏夹页面会单独列出收藏的计划。

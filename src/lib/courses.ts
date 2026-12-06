@@ -115,7 +115,8 @@ export interface CourseSourceInfo {
 /** Workout libraries bundled with the app, in sidebar order. */
 export const COURSE_SOURCES: CourseSourceInfo[] = [
   { id: 'mywhoosh', name: 'MyWhoosh', manifestUrl: '/workouts/manifest.json' },
-  { id: 'onelap', name: '顽鹿竞技', manifestUrl: '/workouts/onelap/manifest.json' }
+  { id: 'onelap', name: '顽鹿竞技', manifestUrl: '/workouts/onelap/manifest.json' },
+  { id: 'zwift', name: 'Zwift', manifestUrl: '/workouts/zwift/manifest.json' }
 ];
 
 export interface CourseIndexCategory {

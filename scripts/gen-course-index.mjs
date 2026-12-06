@@ -14,7 +14,8 @@ try {
 
 const sources = [
   { id: 'mywhoosh', name: 'MyWhoosh', manifestUrl: '/workouts/manifest.json' },
-  { id: 'onelap', name: '顽鹿竞技', manifestUrl: '/workouts/onelap/manifest.json' }
+  { id: 'onelap', name: '顽鹿竞技', manifestUrl: '/workouts/onelap/manifest.json' },
+  { id: 'zwift', name: 'Zwift', manifestUrl: '/workouts/zwift/manifest.json' }
 ];
 
 let zh = { categories: {} };
@@ -33,7 +34,7 @@ const out = {
       categories: manifest.categories.map((category) => ({
         id: category.id,
         name: category.name,
-        nameZh: zh.categories?.[String(category.id)]?.name ?? (source.id === 'onelap' ? category.name : category.name),
+        nameZh: zh.categories?.[`${source.id}:${category.id}`]?.name ?? zh.categories?.[String(category.id)]?.name ?? category.name,
         count: category.workouts.length
       }))
     };
