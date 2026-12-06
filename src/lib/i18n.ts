@@ -230,6 +230,10 @@ const en: Record<string, string> = {
 
   '计划说明': 'Plan details',
   '训练强度': 'Intensity',
+  '目标': 'Target',
+  '已用': 'Elapsed',
+  '本阶段剩余': 'Step left',
+  '卡路里': 'Calories',
   '降低训练强度': 'Decrease intensity',
   '提高训练强度': 'Increase intensity',
   '下一阶段': 'Next up',

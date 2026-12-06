@@ -23,15 +23,15 @@ import { loadStravaConnection, uploadRideToStrava } from './lib/strava';
 import type { StravaConnection } from './lib/strava';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { buildTimeline, formatClock, formatDuration, stepTypeLabel } from './lib/courses';
-import { zoneColor } from './lib/zones';
+import { Card, CardContent, CardHeader } from '@/components/ui/card';
+import { buildTimeline, formatClock, formatDuration } from './lib/courses';
 import { estimateSpeedKmh, isPedaling as computePedaling, normalizedPower, trainingStressScore } from './lib/physics';
 import { enableScreenWakeLock, startTicker } from './lib/keepalive';
 import { isGattBusyError } from './lib/bluetooth';
 import type { WorkoutDetail, WorkoutSummary } from './lib/courses';
 import type { DeviceSnapshot, LogLevel } from './lib/types';
 import { tr } from './lib/i18n';
+import { zoneColor } from './lib/zones';
 
 type Phase = 'idle' | 'running' | 'paused' | 'finished';
 
@@ -43,13 +43,6 @@ function formatStepDuration(seconds: number): string {
   return `${mins}:${String(total % 60).padStart(2, '0')}`;
 }
 
-/** Route into a shadcn `Badge` variant based on the zone colour. */
-function zoneBadgeClass(pct: number) {
-  if (pct >= 106) return 'border-red-500/40 bg-red-500/15 text-red-300';
-  if (pct >= 91) return 'border-orange-500/40 bg-orange-500/15 text-orange-300';
-  if (pct >= 76) return 'border-yellow-500/40 bg-yellow-500/15 text-yellow-300';
-  return 'border-emerald-500/40 bg-emerald-500/15 text-emerald-300';
-}
 
 export default function TrainingPage({
   workout,
@@ -165,7 +158,6 @@ export default function TrainingPage({
     () => timeline.find((s) => elapsed < s.endSec) ?? timeline[timeline.length - 1] ?? null,
     [timeline, elapsed]
   );
-  const nextStep = currentStep ? timeline[currentStep.index + 1] ?? null : null;
 
   // Keep the current interval visible as the workout advances.
   useEffect(() => {
@@ -204,7 +196,11 @@ export default function TrainingPage({
 
   const targetPct = ftp > 0 ? (targetWatts / ftp) * 100 : 0;
   const stepRemaining = currentStep ? Math.max(0, currentStep.endSec - elapsed) : 0;
-  const overallProgress = totalSec > 0 ? Math.min(100, (elapsed / totalSec) * 100) : 0;
+  const stepProgress = currentStep && currentStep.durationSec > 0
+    ? Math.min(1, Math.max(0, (elapsed - currentStep.startSec) / currentStep.durationSec))
+    : 0;
+  const liveSpeed = measuredSpeed ?? estimateSpeedKmh(actualPower ?? 0, weightKg);
+  const wattsPerKg = weightKg > 0 ? (actualPower ?? 0) / weightKg : 0;
 
   // Training clock driven by a Web Worker so background tabs keep advancing
   // (main-thread timers are throttled when the tab is hidden).
@@ -589,87 +585,76 @@ export default function TrainingPage({
         </div>
       )}
 
-      <Card>
-        <CardContent className="grid grid-cols-2 gap-3 pt-4">
-          <div>
-            <p className="text-[10px] uppercase tracking-wide text-muted-foreground">{tr('实际功率')}</p>
-            <p className="text-4xl leading-none font-semibold tabular-nums sm:text-5xl">
-              {actualPower ?? '—'}
-              <span className="ml-1 text-xs font-normal text-muted-foreground">W</span>
-            </p>
-          </div>
-          <div className="text-right">
-            <p className="text-[10px] uppercase tracking-wide text-muted-foreground">{tr('目标功率')}</p>
-            <div className="flex items-baseline justify-end gap-2">
-              <Badge variant="outline" className={zoneBadgeClass(targetPct)}>{targetPct.toFixed(0)}% FTP</Badge>
-              <p className="text-4xl leading-none font-semibold tabular-nums text-primary sm:text-5xl">
-                {targetWatts}
+      {/* MyWhoosh-style live stats: power / timer / interval remaining, HR-kcal-cadence, speed / W/kg */}
+      <Card className="gap-0 overflow-hidden p-0">
+        <CardContent className="p-0">
+          {/* Primary metrics: heart rate, actual power, cadence */}
+          <div className="grid grid-cols-3 items-end gap-2 px-4 pt-4">
+            <div>
+              <p className="flex items-center gap-1 text-[10px] uppercase tracking-wide text-muted-foreground">
+                <HeartPulse className="size-3.5" />{tr('心率')}
+              </p>
+              <p className="mt-1 text-3xl leading-none font-semibold tabular-nums sm:text-4xl">
+                {heartRate ?? 0}
+                <span className="ml-1 text-xs font-normal text-muted-foreground">bpm</span>
+              </p>
+            </div>
+            <div className="text-center">
+              <p className="flex items-center justify-center gap-1 text-[10px] uppercase tracking-wide text-muted-foreground">
+                <Zap className="size-3.5" />{tr('实际功率')}
+              </p>
+              <p className="mt-1 text-3xl leading-none font-semibold tabular-nums sm:text-4xl">
+                {actualPower ?? 0}
                 <span className="ml-1 text-xs font-normal text-muted-foreground">W</span>
               </p>
             </div>
+            <div className="text-right">
+              <p className="flex items-center justify-end gap-1 text-[10px] uppercase tracking-wide text-muted-foreground">
+                <Gauge className="size-3.5" />{tr('踏频')}
+              </p>
+              <p className="mt-1 text-3xl leading-none font-semibold tabular-nums sm:text-4xl">
+                {cadence ?? 0}
+                <span className="ml-1 text-xs font-normal text-muted-foreground">rpm</span>
+              </p>
+            </div>
           </div>
-        </CardContent>
-        <CardContent className="grid grid-cols-2 gap-2">
-          <div className="rounded-lg border bg-muted/30 p-2.5">
-            <p className="flex items-center gap-1 text-[10px] uppercase tracking-wide text-muted-foreground">
-              <Gauge className="size-3.5" />{tr('踏频')}
-            </p>
-            <p className="mt-0.5 text-3xl leading-none font-semibold tabular-nums sm:text-4xl">
-              {cadence ?? '—'}
-              <span className="ml-1 text-[11px] font-normal text-muted-foreground">rpm</span>
-            </p>
+
+          {/* Secondary metrics: target, elapsed, current-step remaining */}
+          <div className="mt-3 grid grid-cols-3 gap-2 border-t px-4 pt-2 text-xs tabular-nums text-muted-foreground">
+            <div className="whitespace-nowrap">
+              <span>{tr('目标')} {targetWatts} W</span>
+              <span className="ml-1 text-[10px]">{targetPct.toFixed(0)}%</span>
+            </div>
+            <div className="text-center whitespace-nowrap">
+              <span>{tr('已用')} {formatClock(elapsed)}</span>
+            </div>
+            <div className="text-right whitespace-nowrap">
+              <span>{tr('本阶段剩余')} {formatClock(stepRemaining)}</span>
+            </div>
           </div>
-          <div className="rounded-lg border bg-muted/30 p-2.5">
-            <p className="flex items-center gap-1 text-[10px] uppercase tracking-wide text-muted-foreground">
-              <HeartPulse className="size-3.5" />{tr('心率')}
-            </p>
-            <p className="mt-0.5 text-3xl leading-none font-semibold tabular-nums sm:text-4xl">
-              {heartRate ?? '—'}
-              <span className="ml-1 text-[11px] font-normal text-muted-foreground">bpm</span>
-            </p>
+
+          <div className="mx-3 mt-3 h-1.5 overflow-hidden rounded-full bg-muted">
+            <div
+              className="h-full rounded-full bg-primary transition-[width] duration-300 ease-linear"
+              style={{ width: `${(stepProgress * 100).toFixed(1)}%` }}
+            />
+          </div>
+
+          <div className="mt-2 flex items-center justify-center gap-5 border-t px-3 py-2 text-xs tabular-nums text-muted-foreground">
+            <span>≈ {Math.round(liveSpeed)} km/h</span>
+            <span>{wattsPerKg.toFixed(1)} W/kg</span>
           </div>
         </CardContent>
       </Card>
 
-      <Card>
-        <CardHeader className="pb-2">
-          <div className="flex items-center justify-between gap-2">
-            <div className="flex items-baseline gap-2">
-              <CardTitle className="text-sm">{tr('课程进度')}</CardTitle>
-              <span className="text-xs tabular-nums text-muted-foreground">
-                {tr('剩余 {value}', { value: formatClock(totalSec - elapsed) })}
-              </span>
-            </div>
-            <span className="shrink-0 text-xs tabular-nums text-muted-foreground">
-              {formatClock(elapsed)} / {formatClock(totalSec)} · {overallProgress.toFixed(0)}%
-            </span>
-          </div>
-        </CardHeader>
-        <CardContent className="space-y-3">
-          <PowerChart
-            points={fullCurve}
-            height={150}
-            elapsed={elapsed}
-            totalSec={totalSec}
-            targetPct={targetPct}
-          />
-          <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] text-muted-foreground">
-            <span className="tabular-nums">
-              {tr('当前 #{index} {type}', {
-                index: currentStep ? currentStep.index + 1 : 0,
-                type: currentStep ? stepTypeLabel(currentStep.stepType) : '—'
-              })}
-              {currentStep ? ` · ${tr('剩余 {value}', { value: formatClock(stepRemaining) })}` : ''}
-            </span>
-            <span>
-              {tr('下一阶段 {label}', {
-                label: nextStep
-                  ? `${stepTypeLabel(nextStep.stepType)} · ${Math.round(nextStep.durationSec / 60)} ${tr('分钟')}`
-                  : tr('完成')
-              })}
-            </span>
-          </div>
-        </CardContent>
+      <Card className="p-2">
+        <PowerChart
+          points={fullCurve}
+          height={150}
+          elapsed={elapsed}
+          totalSec={totalSec}
+          targetPct={targetPct}
+        />
       </Card>
 
       {/* Interval list, mirroring MyWhoosh's workout panel */}
