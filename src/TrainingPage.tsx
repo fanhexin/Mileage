@@ -25,6 +25,7 @@ import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { buildTimeline, formatClock, formatDuration, stepTypeLabel } from './lib/courses';
+import { zoneColor } from './lib/zones';
 import { estimateSpeedKmh, isPedaling as computePedaling, normalizedPower, trainingStressScore } from './lib/physics';
 import { enableScreenWakeLock, startTicker } from './lib/keepalive';
 import { isGattBusyError } from './lib/bluetooth';
@@ -33,6 +34,14 @@ import type { DeviceSnapshot, LogLevel } from './lib/types';
 import { tr } from './lib/i18n';
 
 type Phase = 'idle' | 'running' | 'paused' | 'finished';
+
+/** MyWhoosh-style compact duration: 1:30 for sub-minute precision, 3 min for whole minutes. */
+function formatStepDuration(seconds: number): string {
+  const total = Math.max(0, Math.round(seconds));
+  const mins = Math.floor(total / 60);
+  if (total % 60 === 0) return `${mins} ${tr('分钟')}`;
+  return `${mins}:${String(total % 60).padStart(2, '0')}`;
+}
 
 /** Route into a shadcn `Badge` variant based on the zone colour. */
 function zoneBadgeClass(pct: number) {
@@ -96,7 +105,7 @@ export default function TrainingPage({
 
   const [phase, setPhase] = useState<Phase>('idle');
   const [elapsed, setElapsed] = useState(0);
-  const [powerOffset, setPowerOffset] = useState(0);
+  const [intensityPct, setIntensityPct] = useState(100);
   const [ergReady, setErgReady] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [wakeLockActive, setWakeLockActive] = useState(false);
@@ -108,6 +117,8 @@ export default function TrainingPage({
   const [stravaDialogOpen, setStravaDialogOpen] = useState(false);
   const [stravaUpload, setStravaUpload] = useState<{ status: 'idle' | 'uploading' | 'done' | 'error'; message?: string; activityId?: number | null }>({ status: 'idle' });
 
+  const stepListRef = useRef<HTMLDivElement | null>(null);
+  const activeStepRef = useRef<HTMLDivElement | null>(null);
   const elapsedRef = useRef(0);
   const startedAtRef = useRef(Date.now());
   const lastTargetRef = useRef(-1);
@@ -156,6 +167,18 @@ export default function TrainingPage({
   );
   const nextStep = currentStep ? timeline[currentStep.index + 1] ?? null : null;
 
+  // Keep the current interval visible as the workout advances.
+  useEffect(() => {
+    const list = stepListRef.current;
+    const row = activeStepRef.current;
+    if (!list || !row) return;
+    const listRect = list.getBoundingClientRect();
+    const rowRect = row.getBoundingClientRect();
+    const target = list.scrollTop + (rowRect.top - listRect.top) - list.clientHeight / 2 + rowRect.height / 2;
+    list.scrollTo({ top: Math.max(0, target), behavior: 'smooth' });
+  }, [currentStep?.index]);
+
+
   // The manifest only carries a downsampled preview curve; the training chart
   // rebuilds the exact step curve from the loaded workout detail.
   const fullCurve = useMemo(() => {
@@ -173,7 +196,7 @@ export default function TrainingPage({
       ? Math.min(1, Math.max(0, (elapsed - currentStep.startSec) / currentStep.durationSec))
       : 1;
     const fraction = currentStep.startPower + (currentStep.endPower - currentStep.startPower) * ratio;
-    targetWatts = Math.max(0, Math.round(fraction * ftp) + powerOffset);
+    targetWatts = Math.max(0, Math.round(fraction * ftp * (intensityPct / 100)));
   }
   targetPowerRef.current = targetWatts;
   ergReadyRef.current = ergReady;
@@ -606,19 +629,6 @@ export default function TrainingPage({
             </p>
           </div>
         </CardContent>
-        <CardContent className="space-y-2 pb-4">
-          <div className="flex items-center justify-center gap-2">
-            <Button size="sm" variant="outline" onClick={() => setPowerOffset((v) => v - 5)}>
-              <Minus />5 W
-            </Button>
-            <span className="min-w-16 text-center text-xs tabular-nums text-muted-foreground">
-              {powerOffset >= 0 ? '+' : ''}{powerOffset} W
-            </span>
-            <Button size="sm" variant="outline" onClick={() => setPowerOffset((v) => v + 5)}>
-              <Plus />5 W
-            </Button>
-          </div>
-        </CardContent>
       </Card>
 
       <Card>
@@ -658,6 +668,63 @@ export default function TrainingPage({
                   : tr('完成')
               })}
             </span>
+          </div>
+        </CardContent>
+      </Card>
+
+      {/* Interval list, mirroring MyWhoosh's workout panel */}
+      <Card>
+        <CardHeader className="pb-2">
+          <div className="flex items-center justify-between text-xs tabular-nums text-muted-foreground">
+            <span>{phase === 'finished' ? timeline.length : (currentStep ? currentStep.index : timeline.length)}/{timeline.length}</span>
+            <span>{formatClock(elapsed)}/{formatClock(totalSec)}</span>
+          </div>
+        </CardHeader>
+        <CardContent className="p-0">
+          <div ref={stepListRef} className="max-h-60 overflow-y-auto border-y">
+            {timeline.map((step) => {
+              const active = currentStep?.index === step.index;
+              const ramp = step.endPower > 0 && step.endPower !== step.startPower;
+              const startW = Math.round(step.startPower * ftp * (intensityPct / 100));
+              const endW = Math.round(step.endPower * ftp * (intensityPct / 100));
+              const watts = ramp ? `${startW}–${endW} W` : `${Math.round(step.startPower * ftp * (intensityPct / 100))} W`;
+              return (
+                <div
+                  key={step.index}
+                  ref={(node) => {
+                    if (active) activeStepRef.current = node;
+                  }}
+                  className={`flex items-center justify-between gap-3 border-l-[3px] px-3 py-1.5 text-xs tabular-nums ${active ? 'bg-muted font-semibold' : 'text-muted-foreground'}`}
+                  style={{ borderLeftColor: zoneColor((ramp ? Math.max(step.startPower, step.endPower) : step.startPower) * 100) }}
+                >
+                  <span>{watts}</span>
+                  <span>{formatStepDuration(step.durationSec)}</span>
+                </div>
+              );
+            })}
+          </div>
+          <div className="flex items-center justify-between gap-2 px-3 py-2">
+            <span className="text-xs text-muted-foreground">
+              {tr('训练强度')} <span className="font-medium tabular-nums text-foreground">{intensityPct}%</span>
+            </span>
+            <div className="flex gap-1">
+              <Button
+                size="icon-xs"
+                variant="outline"
+                aria-label={tr('降低训练强度')}
+                onClick={() => setIntensityPct((value) => Math.max(50, value - 5))}
+              >
+                <Minus />
+              </Button>
+              <Button
+                size="icon-xs"
+                variant="outline"
+                aria-label={tr('提高训练强度')}
+                onClick={() => setIntensityPct((value) => Math.min(150, value + 5))}
+              >
+                <Plus />
+              </Button>
+            </div>
           </div>
         </CardContent>
       </Card>

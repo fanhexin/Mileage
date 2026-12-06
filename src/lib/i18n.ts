@@ -229,6 +229,10 @@ const en: Record<string, string> = {
   '公共课程': 'Public Classes',
 
   '计划说明': 'Plan details',
+  '训练强度': 'Intensity',
+  '降低训练强度': 'Decrease intensity',
+  '提高训练强度': 'Increase intensity',
+  '下一阶段': 'Next up',
   '新版本已就绪': 'A new version is ready',
   '刷新后即可使用最新的课程与修复。': 'Refresh to load the latest workouts and fixes.',
   '刷新': 'Refresh',
