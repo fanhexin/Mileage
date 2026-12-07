@@ -1,4 +1,5 @@
 import { memo, useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
+import type { ReactNode } from 'react';
 import {
   ArrowDown,
   ArrowUp,
@@ -150,6 +151,7 @@ const WorkoutCard = memo(function WorkoutCard({
 
 export default function CoursesPage({
   ftp,
+  profileAction,
   onFtpChange,
   trainer,
   trainerBusy,
@@ -161,6 +163,7 @@ export default function CoursesPage({
   onStartTraining
 }: {
   ftp: number;
+  profileAction: ReactNode;
   onFtpChange: (ftp: number) => void;
   trainer: DeviceSnapshot | null;
   trainerBusy: boolean;
@@ -461,23 +464,35 @@ export default function CoursesPage({
         : `${tr(sourceName)} · ${tr(activeManifest?.categories.find((c) => c.id === active.category)?.name ?? '分类')}`;
 
   const sortLabel = tr(SORT_OPTIONS.find((o) => o.value === sortKey)?.label ?? '名称');
+  const canStartWorkout = !!detail && !trainerBusy;
+  const startWorkout = () => {
+    if (!selected || !detail || trainerBusy) return;
+    if (!trainer?.connected) {
+      setTrainerDialogOpen(true);
+      return;
+    }
+    setTrainerDialogOpen(false);
+    onStartTraining(selected, detail);
+  };
 
   return (
     <main className="mx-auto flex w-full max-w-5xl flex-col gap-4 px-3 py-4 sm:px-6 sm:py-6">
-      <header className="flex items-start justify-between gap-2">
+      <header className="flex items-center justify-between gap-2">
         <h1 className="min-w-0 truncate text-2xl font-semibold tracking-tight sm:text-3xl">{currentCategoryLabel}</h1>
-        {active.planId !== undefined && activePlanSummary && (
-          <Button
-            size="icon-sm"
-            variant="ghost"
-            className="mt-1 shrink-0"
-            aria-pressed={planFavorites.has(planFavoriteKey(active.sourceId, activePlanSummary.id))}
-            aria-label={planFavorites.has(planFavoriteKey(active.sourceId, activePlanSummary.id)) ? tr('取消收藏') : tr('收藏')}
-            onClick={() => togglePlanFavorite(active.sourceId, activePlanSummary.id)}
-          >
-            <Star className={planFavorites.has(planFavoriteKey(active.sourceId, activePlanSummary.id)) ? 'fill-current text-yellow-400' : ''} />
-          </Button>
-        )}
+        <div className="flex shrink-0 items-center gap-2">
+          {active.planId !== undefined && activePlanSummary && (
+            <Button
+              size="icon-sm"
+              variant="ghost"
+              aria-pressed={planFavorites.has(planFavoriteKey(active.sourceId, activePlanSummary.id))}
+              aria-label={planFavorites.has(planFavoriteKey(active.sourceId, activePlanSummary.id)) ? tr('取消收藏') : tr('收藏')}
+              onClick={() => togglePlanFavorite(active.sourceId, activePlanSummary.id)}
+            >
+              <Star className={planFavorites.has(planFavoriteKey(active.sourceId, activePlanSummary.id)) ? 'fill-current text-yellow-400' : ''} />
+            </Button>
+          )}
+          {profileAction}
+        </div>
       </header>
 
       {activePlan?.description && (
@@ -775,8 +790,10 @@ export default function CoursesPage({
         onOpenChange={(open) => { if (!open && !trainerDialogOpen) setSelected(null); }}
       >
         <DialogContent className="flex max-h-[88vh] flex-col gap-3 overflow-hidden sm:max-w-2xl">
-          <DialogHeader>
-            <DialogTitle>{selected?.name}</DialogTitle>
+          <DialogHeader className="pr-8">
+            <DialogTitle className="wrap-break-word text-xl leading-snug font-semibold tracking-tight sm:text-2xl">
+              {selected?.name}
+            </DialogTitle>
           </DialogHeader>
 
           {detailLoading && (
@@ -894,15 +911,9 @@ export default function CoursesPage({
             >
               <Star className={isFavorite ? 'fill-current text-yellow-400' : ''} />
             </Button>
-            {trainer ? (
-              <Button className="flex-1 sm:flex-none sm:min-w-32" disabled={!detail} onClick={() => { if (detail && selected) onStartTraining(selected, detail); }}>
-                {tr('开始训练')}
-              </Button>
-            ) : (
-              <Button className="flex-1 sm:flex-none sm:min-w-32" disabled={!detail} onClick={() => setTrainerDialogOpen(true)}>
-                {tr('连接骑行台')}
-              </Button>
-            )}
+            <Button className="flex-1 sm:flex-none sm:min-w-32" disabled={!canStartWorkout} onClick={startWorkout}>
+              {tr('开始训练')}
+            </Button>
           </DialogFooter>
         </DialogContent>
       </Dialog>
@@ -918,16 +929,11 @@ export default function CoursesPage({
         trainerBusy={trainerBusy}
         heartRate={heartRate}
         heartRateBusy={heartRateBusy}
-        canStart={!!trainer && !!detail}
+        canStart={!!trainer?.connected && canStartWorkout}
         onConnectTrainer={onConnectTrainer}
         onDisconnectTrainer={onDisconnectTrainer}
         onConnectHeartRate={onConnectHeartRate}
-        onStart={() => {
-          if (detail && selected) {
-            setTrainerDialogOpen(false);
-            onStartTraining(selected, detail);
-          }
-        }}
+        onStart={startWorkout}
       />
     </main>
   );

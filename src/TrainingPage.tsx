@@ -764,7 +764,6 @@ export default function TrainingPage({
         onConnectHeartRate={onConnectHeartRate}
         onStart={() => void resumeAfterReconnect()}
         title={tr('重新连接骑行台')}
-        description={tr('锁屏或长时间切到后台会导致蓝牙断开。重新连接骑行台后即可继续本次训练。')}
         startLabel={tr('继续训练')}
       />
 

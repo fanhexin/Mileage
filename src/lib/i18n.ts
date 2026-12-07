@@ -29,10 +29,6 @@ if (typeof document !== 'undefined') {
 /** Chinese → English UI dictionary. */
 const en: Record<string, string> = {
   // ---- App shell ----
-  '第 1 步 · 连接骑行台与外设': 'Step 1 · Trainer & sensors',
-  '第 2 步 · 骑行者资料': 'Step 2 · Rider profile',
-  '第 3 步 · 选择课程': 'Step 3 · Workouts',
-  '第 4 步 · 训练中': 'Step 4 · Training',
   '骑行台已就绪': 'Trainer ready',
   '等待骑行台': 'Waiting for trainer',
   '环境提示：': 'Environment: ',
@@ -49,11 +45,8 @@ const en: Record<string, string> = {
   '浏览器环境不支持 Web Bluetooth': 'Browser does not support Web Bluetooth',
   'Web Bluetooth 需要 HTTPS 或 localhost。': 'Web Bluetooth needs HTTPS or localhost.',
   '建议使用桌面版 Chrome / Edge 或 Android Chrome。': 'Use desktop Chrome / Edge or Android Chrome.',
-  '步骤 1 / 3': 'Step 1 / 3',
-  '准备度 {value}%': 'Readiness {value}%',
   '连接骑行设备': 'Connect your trainer',
-  '连接骑行台即可开始 ERG 训练，心率带可选；也可以先跳过，进入课程后再回来连接。':
-    'Connect a trainer to use ERG. A heart-rate strap is optional — you can also skip and connect later from a workout.',
+  '连接骑行台即可开始 ERG 训练。': 'Connect a trainer to use ERG.',
   '智能骑行台': 'Smart trainer',
   '推荐': 'Recommended',
   '心率带': 'Heart-rate strap',
@@ -63,30 +56,18 @@ const en: Record<string, string> = {
   '重新扫描': 'Scan again',
   '扫描并连接': 'Scan & connect',
   '断开': 'Disconnect',
-  '设备连接状态': 'Connection status',
-  '当前已连接 {count} 台设备': '{count} device(s) connected',
-  '当前已连接 {count} 台设备，也可以跳过稍后再连': '{count} device(s) connected · you can skip and connect later',
-  '下一步：选择课程': 'Next: choose a workout',
   '跳过连接，直接选课程': 'Skip and choose a workout',
 
   // ---- Profile page ----
   '请输入 30–250 kg 之间的体重。': 'Enter a weight between 30 and 250 kg.',
   '请输入 50–600 W 之间的 FTP。': 'Enter an FTP between 50 and 600 W.',
-  '步骤 2 / 3': 'Step 2 / 3',
   '骑行者资料': 'Rider profile',
-  '可以在这里绑定 Strava；体重与 FTP 沿用上次保存的数值，按需调整后继续。':
-    'You can link Strava here; weight and FTP keep the saved values — adjust if needed.',
-  '体重与 FTP 沿用上次保存的数值，按需调整后继续。':
-    'Weight and FTP use the saved values — adjust if needed.',
-  '首次使用需要设置体重和 FTP。资料会保存在本机，之后进入训练时会自动读取。':
-    'Set your weight and FTP once. They are stored locally and reused automatically.',
+  '体重和 FTP 保存在本机，训练时自动使用。': 'Your weight and FTP are saved on this device and used during training.',
   '体重（kg）': 'Weight (kg)',
   '用于估算训练速度与累计里程。': 'Used to estimate speed and distance.',
   'FTP（W）': 'FTP (W)',
   '用于把课程强度百分比换算为目标功率。': 'Used to convert workout intensity into target power.',
-  '保存并继续': 'Save and continue',
-  '返回连接': 'Back to connect',
-  '暂不绑定 Strava，直接进入课程': 'Skip Strava and continue',
+  '保存': 'Save',
   '绑定后可在训练结算页一键上传骑行记录；和 MyWhoosh 一样使用 Strava OAuth 授权。':
     'After linking, upload rides from the summary screen — same Strava OAuth flow as MyWhoosh.',
 
@@ -174,8 +155,6 @@ const en: Record<string, string> = {
   '结束': 'Finish',
   '暂停': 'Pause',
   '继续': 'Resume',
-  '锁屏或长时间切到后台会导致蓝牙断开。重新连接骑行台后即可继续本次训练。':
-    'Locking the phone or staying in the background can drop Bluetooth. Reconnect the trainer to resume.',
   '继续训练': 'Resume training',
 
   // ---- Ride summary ----
@@ -204,12 +183,6 @@ const en: Record<string, string> = {
   '计划消耗 / 实际': 'Planned / actual energy',
   '关闭': 'Close',
   '完成并返回课程': 'Done, back to workouts',
-
-  // ---- Trainer dialog ----
-  '训练需要用 ERG 模式控制骑行台功率。连接成功后即可直接开始本次课程。':
-    'ERG mode controls your trainer resistance. Connect it to start this workout right away.',
-  '扫描会打开浏览器原生的蓝牙设备选择器，请选择支持 FTMS / Cycling Power 的骑行台。':
-    'Scanning opens the browser Bluetooth picker — choose a trainer that supports FTMS / Cycling Power.',
 
   // ---- Shared durations / steps ----
   '{mins} 分钟': '{mins} min',
@@ -253,7 +226,7 @@ const en: Record<string, string> = {
   '在 iPhone / iPad 上连接骑行台': 'Connect a trainer on iPhone / iPad',
   '在 Android 上连接骑行台': 'Connect a trainer on Android',
   '当前浏览器不支持 Web Bluetooth': 'This browser does not support Web Bluetooth',
-  'Safari 本身还不支持 Web Bluetooth。安装免费的 beacio Safari 扩展后，按下面步骤允许它在本站运行，即可正常连接骑行台。':
+  'Safari 本身还不支持 Web Bluetooth。安装免费的 beacio Safari 扩展并允许它在本站运行后，即可连接骑行台。':
     'Safari does not provide Web Bluetooth by itself. Install the free beacio Safari extension, allow it on this site, and the trainer will connect normally.',
   '当前浏览器无法可靠地连接蓝牙设备，请改用 Chrome 打开本页再连接骑行台。':
     'This browser cannot reliably reach Bluetooth devices. Open this page in Chrome to connect your trainer.',
@@ -275,8 +248,6 @@ const en: Record<string, string> = {
     'Update Chrome to the latest version and allow "Nearby devices / Bluetooth" permission for Chrome in system settings.',
   '刷新本页，点“扫描骑行台”，在浏览器弹窗中选择你的骑行台。':
     'Reload this page, tap "Scan & connect" and pick your trainer in the browser dialog.',
-  '请使用桌面版 Chrome / Edge，或 Android 版 Chrome 打开本页。':
-    'Open this page in desktop Chrome / Edge, or Chrome on Android.',
   '注意：无痕浏览会禁用扩展；本页必须通过 HTTPS 打开。安装扩展后如果仍提示不支持，请确认选择的是“在所有网站上允许”。':
     'Note: Private Browsing disables extensions and this page must be served over HTTPS. If it still says unsupported, make sure “Allow on Every Website” is selected.',
   '当前页面地址': 'Current page URL',

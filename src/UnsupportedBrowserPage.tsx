@@ -8,17 +8,6 @@ import { isAndroid, isIOS } from '@/lib/platform';
 
 const BEACIO_APP_STORE = 'https://apps.apple.com/app/id6761301368';
 
-function Step({ index, text }: { index: number; text: string }) {
-  return (
-    <li className="flex gap-3">
-      <span className="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-muted text-[11px] font-semibold tabular-nums">
-        {index}
-      </span>
-      <span className="text-sm leading-relaxed">{text}</span>
-    </li>
-  );
-}
-
 /**
  * Shown when `navigator.bluetooth` is missing. iOS needs the free beacio Safari
  * extension; Android needs a Chromium browser (Chrome) instead of an in-app webview.
@@ -38,7 +27,7 @@ export default function UnsupportedBrowserPage({ onContinue }: { onContinue: () 
     }
   };
 
-  const iosSteps = [
+  const iosInstructions = [
     tr('用 Safari 打开本页。如果是从微信等 App 里点开的，请点右上角菜单，选择“在 Safari 中打开”。'),
     tr('在 App Store 安装免费的 beacio 扩展（需要 iOS / iPadOS 18 或更高版本）。'),
     tr('打开“设置 → App → Safari → 扩展”，启用 beacio，并允许它访问网页。'),
@@ -46,13 +35,13 @@ export default function UnsupportedBrowserPage({ onContinue }: { onContinue: () 
     tr('回到本页刷新，允许蓝牙权限，然后点“扫描骑行台”即可连接。')
   ];
 
-  const androidSteps = [
+  const androidInstructions = [
     tr('用 Chrome 浏览器打开本页。微信、QQ 等 App 的内置浏览器不支持 Web Bluetooth。'),
     tr('把 Chrome 更新到最新版本，并在系统设置中允许 Chrome 使用“附近的设备 / 蓝牙”权限。'),
     tr('刷新本页，点“扫描骑行台”，在浏览器弹窗中选择你的骑行台。')
   ];
 
-  const steps = ios ? iosSteps : android ? androidSteps : [tr('请使用桌面版 Chrome / Edge，或 Android 版 Chrome 打开本页。')];
+  const instructions = ios ? iosInstructions : android ? androidInstructions : [];
 
   return (
     <main className="mx-auto flex w-full max-w-xl flex-col gap-3 px-3 py-4 sm:gap-4 sm:px-6 sm:py-6">
@@ -74,18 +63,18 @@ export default function UnsupportedBrowserPage({ onContinue }: { onContinue: () 
           </CardTitle>
           <CardDescription className="text-sm leading-relaxed">
             {ios
-              ? tr('Safari 本身还不支持 Web Bluetooth。安装免费的 beacio Safari 扩展后，按下面步骤允许它在本站运行，即可正常连接骑行台。')
+              ? tr('Safari 本身还不支持 Web Bluetooth。安装免费的 beacio Safari 扩展并允许它在本站运行后，即可连接骑行台。')
               : android
                 ? tr('当前浏览器无法可靠地连接蓝牙设备，请改用 Chrome 打开本页再连接骑行台。')
                 : tr('请改用桌面版 Chrome / Edge，或 Android 版 Chrome 打开本页后重试。')}
           </CardDescription>
         </CardHeader>
         <CardContent className="space-y-4 p-4 pt-0 sm:p-6 sm:pt-0">
-          <ol className="space-y-3">
-            {steps.map((text, index) => (
-              <Step key={index} index={index + 1} text={text} />
-            ))}
-          </ol>
+          {instructions.length > 0 && (
+            <ul className="list-disc space-y-3 pl-5 text-sm leading-relaxed">
+              {instructions.map((text) => <li key={text}>{text}</li>)}
+            </ul>
+          )}
 
           {ios && (
             <div className="rounded-lg border bg-muted/30 p-3 text-xs leading-relaxed text-muted-foreground">

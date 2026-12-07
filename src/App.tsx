@@ -3,7 +3,7 @@ import ConnectPage from './ConnectPage';
 import UnsupportedBrowserPage from './UnsupportedBrowserPage';
 import { isWebBluetoothUsable } from './lib/platform';
 import CoursesPage from './CoursesPage';
-import ProfilePage from './ProfilePage';
+import RiderProfileDialog from './components/RiderProfileDialog';
 import TrainingPage from './TrainingPage';
 import { TrainerConnection } from './lib/bluetooth';
 import { COURSE_SOURCES, loadSourceManifest, loadWorkoutDetail } from './lib/courses';
@@ -27,11 +27,15 @@ export default function App() {
   const connectionsRef = useRef<Map<string, TrainerConnection>>(new Map());
   const mountedRef = useRef(true);
 
-  const [page, setPage] = useState<'connect' | 'profile' | 'courses' | 'training'>(() => {
+  const [page, setPage] = useState<'connect' | 'courses' | 'training'>(() => {
     const p = new URLSearchParams(window.location.search).get('page');
-    return p === 'profile' || p === 'courses' || p === 'training' ? p : 'connect';
+    if (p === 'profile') return 'courses';
+    return p === 'courses' || p === 'training' ? p : 'connect';
   });
   const [riderProfile, setRiderProfile] = useState<RiderProfile | null>(() => loadRiderProfile());
+  const [profileOpen, setProfileOpen] = useState(
+    () => !riderProfile || new URLSearchParams(window.location.search).get('page') === 'profile'
+  );
   // Session-level FTP override: the course dialog can adjust FTP before a profile exists.
   const [sessionFtp, setSessionFtp] = useState<number | null>(null);
   const [strava, setStrava] = useState<StravaConnection | null>(() => loadStravaConnection());
@@ -152,15 +156,19 @@ export default function App() {
     setDevices((prev) => prev.filter((d) => d.id !== id));
   };
 
-  const trainerConnected = devices.some((d) => d.roles.some((r) => r.role === 'trainer'));
-  const trainerDevice = devices.find((d) => d.roles.some((r) => r.role === 'trainer')) ?? null;
+  const trainers = devices.filter((d) => d.roles.some((r) => r.role === 'trainer'));
+  const connectedTrainer = trainers.find((d) => d.connected) ?? null;
+  const trainerConnected = !!connectedTrainer;
+  const trainerDevice = connectedTrainer ?? trainers[0] ?? null;
   const trainerConnection = trainerDevice ? connectionsRef.current.get(trainerDevice.id) ?? null : null;
   const heartRateDevice = devices.find((d) => d.roles.some((r) => r.role === 'heartRate')) ?? null;
   const cadenceDevice = devices.find((d) => d.roles.some((r) => r.role === 'cadence')) ?? null;
   const speedDevice = devices.find((d) => d.roles.some((r) => r.role === 'speed')) ?? null;
+  const ftp = sessionFtp ?? riderProfile?.ftp ?? 200;
+  const weightKg = riderProfile?.weightKg ?? 75;
 
   const startTraining = (workout: WorkoutSummary, detail: WorkoutDetail) => {
-    if (!trainerConnection) {
+    if (!trainerConnection?.connected) {
       setError(tr('尚未连接骑行台，无法开始 ERG 训练。请返回连接页连接骑行台。'));
       pushLog('error', '无法开始训练：骑行台未连接。');
       return;
@@ -179,18 +187,7 @@ export default function App() {
       <header className="flex items-center justify-between gap-3 py-3 pb-6 sm:pb-7">
         <div className="brand">
           <div className="brand-mark" aria-hidden="true"><span className="wheel" /><span className="wheel" /><span className="frame" /></div>
-          <div>
-            <h1>Mileage</h1>
-            <p>
-              {page === 'connect'
-                ? tr('第 1 步 · 连接骑行台与外设')
-                : page === 'profile'
-                  ? tr('第 2 步 · 骑行者资料')
-                  : page === 'courses'
-                    ? tr('第 3 步 · 选择课程')
-                    : tr('第 4 步 · 训练中')}
-            </p>
-          </div>
+          <h1>Mileage</h1>
         </div>
         <div className={`status-pill ${trainerConnected ? 'online' : ''}`}>
           <span className="dot" />
@@ -217,8 +214,8 @@ export default function App() {
           heartRateDevice={heartRateDevice}
           cadenceDevice={cadenceDevice}
           speedDevice={speedDevice}
-          ftp={riderProfile?.ftp ?? 200}
-          weightKg={riderProfile?.weightKg ?? 75}
+          ftp={ftp}
+          weightKg={weightKg}
           autoStart={trainingAutoStart}
           trainerBusy={busyMode === 'trainers'}
           heartRateStrap={heartRateDevice}
@@ -241,32 +238,32 @@ export default function App() {
           onExit={() => { setPage('courses'); setTrainingWorkout(null); setTrainingAutoStart(false); }}
           onLog={pushLog}
         />
-      ) : page === 'profile' ? (
-        <ProfilePage
-          onSave={(weightKg, ftp) => {
-            setRiderProfile(saveRiderProfile(weightKg, ftp));
-            setPage('courses');
-          }}
-          onBack={() => setPage('connect')}
-          initialWeightKg={riderProfile?.weightKg ?? 75}
-          initialFtp={riderProfile?.ftp ?? 200}
-          hasProfile={!!riderProfile}
-          stravaConnected={!!strava}
-          onStravaConnected={setStrava}
-          onSkipStrava={() => setPage('courses')}
-        />
       ) : page === 'connect' && !supported ? (
-        <UnsupportedBrowserPage onContinue={() => setPage(riderProfile && (!STRAVA_ENABLED || strava) ? 'courses' : 'profile')} />
+        <UnsupportedBrowserPage onContinue={() => setPage('courses')} />
       ) : page === 'courses' ? (
         <CoursesPage
-          ftp={sessionFtp ?? riderProfile?.ftp ?? 200}
+          ftp={ftp}
+          profileAction={
+            <RiderProfileDialog
+              open={profileOpen}
+              onOpenChange={setProfileOpen}
+              onSave={(weightKg, ftp) => {
+                setRiderProfile(saveRiderProfile(weightKg, ftp));
+                setSessionFtp(null);
+              }}
+              initialWeightKg={weightKg}
+              initialFtp={ftp}
+              stravaConnected={!!strava}
+              onStravaConnected={setStrava}
+            />
+          }
           onFtpChange={(ftp) => {
             setSessionFtp(ftp);
             if (riderProfile) setRiderProfile(saveRiderProfile(riderProfile.weightKg, ftp));
           }}
-          trainer={trainerDevice}
+          trainer={connectedTrainer}
           trainerBusy={busyMode === 'trainers'}
-          heartRate={heartRateDevice}
+          heartRate={heartRateDevice?.connected ? heartRateDevice : null}
           heartRateBusy={busyMode === 'heartRate'}
           onConnectTrainer={() => void connect('trainers')}
           onDisconnectTrainer={() => { if (trainerDevice) void disconnectDevice(trainerDevice.id); }}
@@ -283,7 +280,7 @@ export default function App() {
           error={error}
           onConnect={(mode) => void connect(mode)}
           onDisconnect={(id) => void disconnectDevice(id)}
-          onNext={() => setPage(riderProfile && (!STRAVA_ENABLED || strava) ? 'courses' : 'profile')}
+          onChooseWorkout={() => setPage('courses')}
         />
       )}
       <UpdatePrompt />

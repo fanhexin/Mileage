@@ -5,7 +5,6 @@ import { Button } from '@/components/ui/button';
 import {
   Dialog,
   DialogContent,
-  DialogDescription,
   DialogFooter,
   DialogHeader,
   DialogTitle
@@ -65,11 +64,7 @@ function DeviceRow({
   );
 }
 
-/**
- * Trainer / heart-rate connection dialog, opened from the course detail dialog when
- * the rider skipped the connection step. The heart-rate entry disappears once a
- * strap is connected. Closing it also closes the parent course detail dialog.
- */
+/** Trainer and optional heart-rate connection before training or after a disconnect. */
 export default function TrainerConnectDialog({
   open,
   onOpenChange,
@@ -83,7 +78,6 @@ export default function TrainerConnectDialog({
   onConnectHeartRate,
   onStart,
   title = tr('连接骑行台'),
-  description = tr('训练需要用 ERG 模式控制骑行台功率。连接成功后即可直接开始本次课程。'),
   startLabel = tr('开始训练')
 }: {
   open: boolean;
@@ -98,17 +92,13 @@ export default function TrainerConnectDialog({
   onConnectHeartRate: () => void;
   onStart: () => void;
   title?: string;
-  description?: string;
   startLabel?: string;
 }) {
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
-      <DialogContent className="flex max-h-[90vh] flex-col gap-3 overflow-hidden sm:max-w-md">
+      <DialogContent aria-describedby={undefined} className="flex max-h-[90vh] flex-col gap-3 overflow-hidden sm:max-w-md">
         <DialogHeader>
           <DialogTitle className="text-lg">{title}</DialogTitle>
-          <DialogDescription className="text-xs leading-relaxed">
-            {description}
-          </DialogDescription>
         </DialogHeader>
 
         <div className="min-h-0 flex-1 space-y-3 overflow-y-auto pr-1">
@@ -134,14 +124,9 @@ export default function TrainerConnectDialog({
               onConnect={onConnectHeartRate}
             />
           )}
-
-          <p className="text-[11px] leading-relaxed text-muted-foreground">
-            {tr('扫描会打开浏览器原生的蓝牙设备选择器，请选择支持 FTMS / Cycling Power 的骑行台。')}
-          </p>
         </div>
 
         <DialogFooter className="flex-col gap-2 sm:flex-row sm:justify-end">
-          <Button variant="ghost" onClick={() => onOpenChange(false)}>{tr('关闭')}</Button>
           <Button onClick={onStart} disabled={!canStart}>
             <Play />{startLabel}
           </Button>
