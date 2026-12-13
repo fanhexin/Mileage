@@ -1,9 +1,12 @@
-import { Award, Bike, CalendarDays, CheckCircle2, ExternalLink, Gauge, HeartPulse, Link2, Loader2, Mountain, Timer, TrendingUp, Upload, Zap } from 'lucide-react';
+import { useEffect, useState } from 'react';
+import { Award, Bike, CalendarDays, CheckCircle2, Download, ExternalLink, Gauge, HeartPulse, Link2, Loader2, Mountain, Timer, TrendingUp, Upload, Zap } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle } from '@/components/ui/dialog';
 import { Separator } from '@/components/ui/separator';
 import { formatClock, formatDuration } from '@/lib/courses';
+import { saveBinaryFile } from '@/lib/download';
+import { buildFit, fitFileName } from '@/lib/fit';
 import type { RideSample } from '@/lib/tcx';
 import { STRAVA_ENABLED } from '@/lib/features';
 import { tr } from '@/lib/i18n';
@@ -80,7 +83,42 @@ export default function RideSummaryDialog({
   onBindStrava: () => void;
   onExit: () => void;
 }) {
+  const [fitExport, setFitExport] = useState<{ status: 'idle' | 'done' | 'error'; fileName?: string; message?: string }>({ status: 'idle' });
+
+  // A new ride must not inherit the previous ride's export status.
+  useEffect(() => {
+    setFitExport({ status: 'idle' });
+  }, [summary?.startedAt]);
+
   if (!summary) return null;
+
+  const exportFit = async () => {
+    setFitExport({ status: 'idle' });
+    try {
+      const bytes = buildFit({
+        startTime: new Date(summary.startedAt),
+        samples: summary.samples,
+        totalSec: summary.durationSec,
+        distanceKm: summary.distanceKm,
+        calories: Math.round(summary.kj * 0.239),
+        avgPower: summary.avgPower,
+        maxPower: summary.maxPower,
+        normalizedPower: summary.normalizedPower,
+        avgHeartRate: summary.avgHeartRate,
+        maxHeartRate: summary.maxHeartRate,
+        avgCadence: summary.avgCadence,
+        kj: summary.kj,
+        tss: summary.tss,
+        intensityFactor: summary.intensityFactor,
+        ftp: summary.ftp
+      });
+      const fileName = fitFileName(summary.workoutName, summary.finishedAt);
+      const result = await saveBinaryFile(bytes, fileName, tr('FIT 活动文件'));
+      setFitExport(result === 'cancelled' ? { status: 'idle' } : { status: 'done', fileName });
+    } catch (e) {
+      setFitExport({ status: 'error', message: e instanceof Error ? e.message : String(e) });
+    }
+  };
 
   const finished = new Date(summary.finishedAt);
   const dateLabel = `${finished.getFullYear()}-${String(finished.getMonth() + 1).padStart(2, '0')}-${String(finished.getDate()).padStart(2, '0')} ${String(finished.getHours()).padStart(2, '0')}:${String(finished.getMinutes()).padStart(2, '0')}`;
@@ -200,9 +238,22 @@ export default function RideSummaryDialog({
           </div>
         </div>
 
-        <DialogFooter className="flex-col gap-2 sm:flex-row sm:justify-end">
-          <Button variant="ghost" onClick={() => onOpenChange(false)}>{tr('关闭')}</Button>
-          <Button onClick={onExit}>{tr('完成并返回课程')}</Button>
+        <DialogFooter className="flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+          <div className="flex w-full flex-col gap-1 sm:w-auto">
+            <Button variant="outline" className="w-full sm:w-auto" onClick={() => void exportFit()}>
+              <Download />{tr('导出 FIT 文件')}
+            </Button>
+            {fitExport.status === 'done' && fitExport.fileName && (
+              <p className="text-[11px] break-all text-muted-foreground">{tr('已导出 {name}', { name: fitExport.fileName })}</p>
+            )}
+            {fitExport.status === 'error' && fitExport.message && (
+              <p className="text-[11px] break-words text-destructive">{tr('导出失败：{reason}', { reason: fitExport.message })}</p>
+            )}
+          </div>
+          <div className="flex w-full gap-2 sm:w-auto">
+            <Button variant="ghost" className="flex-1 sm:flex-none" onClick={() => onOpenChange(false)}>{tr('关闭')}</Button>
+            <Button className="flex-1 sm:flex-none" onClick={onExit}>{tr('完成并返回课程')}</Button>
+          </div>
         </DialogFooter>
       </DialogContent>
     </Dialog>

@@ -183,6 +183,10 @@ const en: Record<string, string> = {
   '计划消耗 / 实际': 'Planned / actual energy',
   '关闭': 'Close',
   '完成并返回课程': 'Done, back to workouts',
+  '导出 FIT 文件': 'Export FIT file',
+  'FIT 活动文件': 'FIT activity file',
+  '已导出 {name}': 'Exported {name}',
+  '导出失败：{reason}': 'Export failed: {reason}',
 
   // ---- Shared durations / steps ----
   '{mins} 分钟': '{mins} min',
