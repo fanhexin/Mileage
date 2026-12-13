@@ -114,6 +114,9 @@ export default function TrainingPage({
   const activeStepRef = useRef<HTMLDivElement | null>(null);
   const elapsedRef = useRef(0);
   const startedAtRef = useRef(Date.now());
+  /** Wall-clock bookkeeping for the workout clock: total paused ms + when the current pause began. */
+  const pausedMsRef = useRef(0);
+  const pausedAtRef = useRef<number | null>(null);
   const lastTargetRef = useRef(-1);
   const ergBusyRetryRef = useRef(0);
   const statsRef = useRef({
@@ -153,6 +156,43 @@ export default function TrainingPage({
   heartRateRef.current = heartRate;
   const cadenceRef = useRef(cadence);
   cadenceRef.current = cadence;
+  const measuredSpeedRef = useRef(measuredSpeed);
+  measuredSpeedRef.current = measuredSpeed;
+  const weightKgRef = useRef(weightKg);
+  weightKgRef.current = weightKg;
+
+  /**
+   * Workout clock, derived from absolute wall time:
+   * elapsed = (pause-instant ?? now) - startedAt - total paused time.
+   * Deriving instead of accumulating tick deltas means a dropped / delayed tick, or a
+   * ticker that gets re-created, can never make a course run longer than real time.
+   */
+  const clockSec = (now: number) =>
+    Math.max(0, ((pausedAtRef.current ?? now) - startedAtRef.current - pausedMsRef.current) / 1000);
+
+  const freezeClock = () => {
+    if (pausedAtRef.current === null) pausedAtRef.current = Date.now();
+  };
+
+  const unfreezeClock = () => {
+    if (pausedAtRef.current === null) return;
+    pausedMsRef.current += Date.now() - pausedAtRef.current;
+    pausedAtRef.current = null;
+  };
+
+  /**
+   * Re-read the wall clock into `elapsed` / `stats.seconds` — the single source of truth
+   * for both the on-screen timer and the ride summary duration.
+   * Returns this tick's delta in seconds, used to integrate power / HR / cadence / distance.
+   */
+  const syncClock = () => {
+    const next = clockSec(Date.now());
+    const dt = Math.max(0, next - elapsedRef.current);
+    elapsedRef.current = next;
+    statsRef.current.seconds = next;
+    setElapsed(next);
+    return dt;
+  };
 
   const currentStep = useMemo(
     () => timeline.find((s) => elapsed < s.endSec) ?? timeline[timeline.length - 1] ?? null,
@@ -204,13 +244,11 @@ export default function TrainingPage({
 
   // Training clock driven by a Web Worker so background tabs keep advancing
   // (main-thread timers are throttled when the tab is hidden).
+  // The ticker only wakes the clock up; the elapsed value itself comes from absolute
+  // wall time via `syncClock`, so losing ticks never loses course time.
   useEffect(() => {
     if (phase !== 'running') return;
-    let last = Date.now();
-    const stop = startTicker((now) => {
-      const dt = Math.max(0, (now - last) / 1000);
-      last = now;
-
+    const stop = startTicker(() => {
       const power = actualPowerRef.current ?? 0;
       const hr = heartRateRef.current;
       const cadence = cadenceRef.current;
@@ -219,11 +257,9 @@ export default function TrainingPage({
       // The workout clock follows wall time while the session is running, like a
       // bike computer: coasting or soft-pedalling must not make a 90-minute course
       // take longer than 90 minutes. Only an explicit pause / lost link stops it.
-      elapsedRef.current += dt;
-      setElapsed(elapsedRef.current);
+      const dt = syncClock();
 
       const stats = statsRef.current;
-      stats.seconds += dt;
       stats.powerSum += power * dt;
       stats.kj += (power * dt) / 1000;
       stats.max = Math.max(stats.max, power);
@@ -260,7 +296,7 @@ export default function TrainingPage({
 
       // Distance only accrues while the rider is actually turning the pedals.
       const instantSpeed = isPedaling
-        ? (measuredSpeed ?? estimateSpeedKmh(power || targetPowerRef.current, weightKg))
+        ? (measuredSpeedRef.current ?? estimateSpeedKmh(power || targetPowerRef.current, weightKgRef.current))
         : 0;
       stats.distanceKm += (instantSpeed / 3.6) * dt / 1000;
 
@@ -272,6 +308,7 @@ export default function TrainingPage({
 
       // Re-send the ERG target every 3 s from the worker tick so a hidden tab keeps
       // driving the trainer even when main-thread timers are throttled.
+      const now = Date.now();
       if (ergReadyRef.current && now - lastResendRef.current >= 3000) {
         lastResendRef.current = now;
         void setPowerRef.current(Math.max(0, Math.round(targetPowerRef.current))).catch((error) => {
@@ -281,7 +318,9 @@ export default function TrainingPage({
       }
     }, 250);
     return stop;
-  }, [phase, measuredSpeed, weightKg]);
+    // The ticker must survive every telemetry frame; live values are read through refs.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [phase]);
 
   // Keep the phone screen on while the session is running.
   useEffect(() => {
@@ -319,6 +358,7 @@ export default function TrainingPage({
   // Finish when the workout timeline is completed.
   useEffect(() => {
     if (phase !== 'running' || !totalSec || elapsed < totalSec) return;
+    freezeClock();
     setPhase('finished');
     void setPowerRef.current(0).catch((e) => onLog('error', String(e)));
     setSummary(buildSummary());
@@ -419,6 +459,8 @@ export default function TrainingPage({
   const markTrainerLost = () => {
     if (linkLostRef.current) return;
     linkLostRef.current = true;
+    freezeClock();
+    syncClock();
     setLinkLost(true);
     setPhase('paused');
     setError(tr('骑行台连接已断开，ERG 已停止。'));
@@ -431,8 +473,11 @@ export default function TrainingPage({
     try {
       await onEnableErg();
       setErgReady(true);
-      elapsedRef.current = 0;
+      // Restart the wall clock: zero elapsed, no accumulated pause time.
       startedAtRef.current = Date.now();
+      pausedMsRef.current = 0;
+      pausedAtRef.current = null;
+      elapsedRef.current = 0;
       resetStats();
       setStravaUpload({ status: 'idle' });
       linkLostRef.current = false;
@@ -459,6 +504,8 @@ export default function TrainingPage({
   }, [autoStart]);
 
   const pause = async () => {
+    freezeClock();
+    syncClock();
     setPhase('paused');
     try {
       await setPowerRef.current(0);
@@ -467,11 +514,14 @@ export default function TrainingPage({
   };
 
   const resume = () => {
+    unfreezeClock();
     lastTargetRef.current = -1;
     setPhase('running');
   };
 
   const finish = async (showSummary = true) => {
+    freezeClock();
+    syncClock();
     setPhase('finished');
     try {
       await setPowerRef.current(0);
@@ -484,6 +534,7 @@ export default function TrainingPage({
   };
 
   const exit = async () => {
+    freezeClock();
     setPhase('finished');
     try {
       await setPowerRef.current(0);
@@ -502,6 +553,8 @@ export default function TrainingPage({
       lastTargetRef.current = -1;
       linkLostRef.current = false;
       setLinkLost(false);
+      // Only resume the clock once ERG is back; the pause spans the whole reconnect.
+      unfreezeClock();
       setPhase('running');
       onLog('success', 'Trainer reconnected, training resumed.');
     } catch (e) {
