@@ -35,12 +35,19 @@ import { zoneColor } from './lib/zones';
 
 type Phase = 'idle' | 'running' | 'paused' | 'finished';
 
-/** MyWhoosh-style compact duration: 1:30 for sub-minute precision, 3 min for whole minutes. */
-function formatStepDuration(seconds: number): string {
-  const total = Math.max(0, Math.round(seconds));
-  const mins = Math.floor(total / 60);
-  if (total % 60 === 0) return `${mins} ${tr('分钟')}`;
-  return `${mins}:${String(total % 60).padStart(2, '0')}`;
+/**
+ * MyWhoosh-style interval clock: 01:19 / 1:02:03, zero-padded so the column stays aligned.
+ * Counts down with Math.ceil so 00:00 only shows once the interval is really over, and so the
+ * "本阶段剩余" readout and the interval row share one formatter and can never drift apart.
+ */
+function formatStepClock(seconds: number): string {
+  const total = Math.max(0, Math.ceil(seconds));
+  const h = Math.floor(total / 3600);
+  const m = Math.floor((total % 3600) / 60);
+  const s = total % 60;
+  const mm = String(m).padStart(2, '0');
+  const ss = String(s).padStart(2, '0');
+  return h > 0 ? `${h}:${mm}:${ss}` : `${mm}:${ss}`;
 }
 
 
@@ -682,7 +689,7 @@ export default function TrainingPage({
               <span>{tr('已用')} {formatClock(elapsed)}</span>
             </div>
             <div className="text-right whitespace-nowrap">
-              <span>{tr('本阶段剩余')} {formatClock(stepRemaining)}</span>
+              <span>{tr('本阶段剩余')} {formatStepClock(stepRemaining)}</span>
             </div>
           </div>
 
@@ -726,17 +733,33 @@ export default function TrainingPage({
               const startW = Math.round(step.startPower * ftp * (intensityPct / 100));
               const endW = Math.round(step.endPower * ftp * (intensityPct / 100));
               const watts = ramp ? `${startW}–${endW} W` : `${Math.round(step.startPower * ftp * (intensityPct / 100))} W`;
+              // The active interval doubles as its own progress bar: the whole row is the
+              // track, and the elapsed part is filled from the left (MyWhoosh style).
+              const rowProgress = active && step.durationSec > 0
+                ? Math.min(1, Math.max(0, (elapsed - step.startSec) / step.durationSec))
+                : 0;
               return (
                 <div
                   key={step.index}
                   ref={(node) => {
                     if (active) activeStepRef.current = node;
                   }}
-                  className={`flex items-center justify-between gap-3 border-l-[3px] px-3 py-1.5 text-xs tabular-nums ${active ? 'bg-muted font-semibold' : 'text-muted-foreground'}`}
+                  className={`relative flex items-center justify-between gap-3 overflow-hidden border-l-[3px] px-3 py-1.5 text-xs tabular-nums ${active ? 'font-semibold text-background' : 'text-muted-foreground'}`}
                   style={{ borderLeftColor: zoneColor((ramp ? Math.max(step.startPower, step.endPower) : step.startPower) * 100) }}
                 >
-                  <span>{watts}</span>
-                  <span>{formatStepDuration(step.durationSec)}</span>
+                  {active && (
+                    <>
+                      <div aria-hidden className="pointer-events-none absolute inset-0 bg-foreground" />
+                      <div
+                        aria-hidden
+                        className="pointer-events-none absolute inset-y-0 left-0 bg-background/35 transition-[width] duration-300 ease-linear"
+                        style={{ width: `${(rowProgress * 100).toFixed(1)}%` }}
+                      />
+                    </>
+                  )}
+                  {/* Left column is the interval clock: live countdown on the active interval, total duration otherwise. */}
+                  <span className="relative">{active ? formatStepClock(stepRemaining) : formatStepClock(step.durationSec)}</span>
+                  <span className="relative">{watts}</span>
                 </div>
               );
             })}
