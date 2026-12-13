@@ -21,6 +21,29 @@ type SaveFilePicker = (options?: {
 
 export type SaveResult = 'saved' | 'cancelled';
 
+/** Plain anchor download: the file always lands in the browser's download folder. */
+function anchorDownload(bytes: Uint8Array, fileName: string): void {
+  const url = URL.createObjectURL(new Blob([bytes], { type: 'application/octet-stream' }));
+  const anchor = document.createElement('a');
+  anchor.href = url;
+  anchor.download = fileName;
+  anchor.rel = 'noopener';
+  document.body.appendChild(anchor);
+  anchor.click();
+  anchor.remove();
+  // Give the browser a moment to start the download before revoking the blob.
+  window.setTimeout(() => URL.revokeObjectURL(url), 10_000);
+}
+
+/**
+ * Always download into the browser's download folder, never asking where to save.
+ * Used by the manual Strava upload flow: a file sitting in the download shelf can be
+ * dragged straight onto Strava's upload page.
+ */
+export function downloadBinaryFile(bytes: Uint8Array, fileName: string): void {
+  anchorDownload(bytes, fileName);
+}
+
 export async function saveBinaryFile(
   bytes: Uint8Array,
   fileName: string,
@@ -44,15 +67,6 @@ export async function saveBinaryFile(
     }
   }
 
-  const url = URL.createObjectURL(new Blob([bytes], { type: 'application/octet-stream' }));
-  const anchor = document.createElement('a');
-  anchor.href = url;
-  anchor.download = fileName;
-  anchor.rel = 'noopener';
-  document.body.appendChild(anchor);
-  anchor.click();
-  anchor.remove();
-  // Give the browser a moment to start the download before revoking the blob.
-  window.setTimeout(() => URL.revokeObjectURL(url), 10_000);
+  anchorDownload(bytes, fileName);
   return 'saved';
 }

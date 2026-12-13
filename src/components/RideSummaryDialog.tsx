@@ -1,14 +1,16 @@
 import { useEffect, useState } from 'react';
-import { Award, Bike, CalendarDays, CheckCircle2, Download, ExternalLink, Gauge, HeartPulse, Link2, Loader2, Mountain, Timer, TrendingUp, Upload, Zap } from 'lucide-react';
+import { Award, Bike, CalendarDays, CheckCircle2, Copy, Download, ExternalLink, Gauge, HeartPulse, Link2, Loader2, Mountain, Timer, TrendingUp, Upload, Zap } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle } from '@/components/ui/dialog';
+import { Input } from '@/components/ui/input';
 import { Separator } from '@/components/ui/separator';
 import { formatClock, formatDuration } from '@/lib/courses';
 import { saveBinaryFile } from '@/lib/download';
 import { buildFit, fitFileName } from '@/lib/fit';
 import type { RideSample } from '@/lib/tcx';
 import { STRAVA_ENABLED } from '@/lib/features';
+import { STRAVA_UPLOAD_URL, copyToClipboard, isTouchDevice, startStravaManualUpload, stravaActivityTitle } from '@/lib/stravaManual';
 import { tr } from '@/lib/i18n';
 
 export interface RideSummaryData {
@@ -84,40 +86,79 @@ export default function RideSummaryDialog({
   onExit: () => void;
 }) {
   const [fitExport, setFitExport] = useState<{ status: 'idle' | 'done' | 'error'; fileName?: string; message?: string }>({ status: 'idle' });
+  const [manualTitle, setManualTitle] = useState('');
+  const [manual, setManual] = useState<{
+    status: 'idle' | 'ready' | 'error';
+    fileName?: string;
+    opened?: boolean;
+    copied?: boolean;
+    message?: string;
+  }>({ status: 'idle' });
 
   // A new ride must not inherit the previous ride's export status.
   useEffect(() => {
     setFitExport({ status: 'idle' });
-  }, [summary?.startedAt]);
+    setManual({ status: 'idle' });
+    setManualTitle(summary ? stravaActivityTitle(summary.workoutName) : '');
+  }, [summary?.startedAt, summary?.workoutName]);
 
   if (!summary) return null;
+
+  const buildRideFit = () =>
+    buildFit({
+      startTime: new Date(summary.startedAt),
+      samples: summary.samples,
+      totalSec: summary.durationSec,
+      distanceKm: summary.distanceKm,
+      calories: Math.round(summary.kj * 0.239),
+      avgPower: summary.avgPower,
+      maxPower: summary.maxPower,
+      normalizedPower: summary.normalizedPower,
+      avgHeartRate: summary.avgHeartRate,
+      maxHeartRate: summary.maxHeartRate,
+      avgCadence: summary.avgCadence,
+      kj: summary.kj,
+      tss: summary.tss,
+      intensityFactor: summary.intensityFactor,
+      ftp: summary.ftp
+    });
 
   const exportFit = async () => {
     setFitExport({ status: 'idle' });
     try {
-      const bytes = buildFit({
-        startTime: new Date(summary.startedAt),
-        samples: summary.samples,
-        totalSec: summary.durationSec,
-        distanceKm: summary.distanceKm,
-        calories: Math.round(summary.kj * 0.239),
-        avgPower: summary.avgPower,
-        maxPower: summary.maxPower,
-        normalizedPower: summary.normalizedPower,
-        avgHeartRate: summary.avgHeartRate,
-        maxHeartRate: summary.maxHeartRate,
-        avgCadence: summary.avgCadence,
-        kj: summary.kj,
-        tss: summary.tss,
-        intensityFactor: summary.intensityFactor,
-        ftp: summary.ftp
-      });
+      const bytes = buildRideFit();
       const fileName = fitFileName(summary.workoutName, summary.finishedAt);
       const result = await saveBinaryFile(bytes, fileName, tr('FIT 活动文件'));
       setFitExport(result === 'cancelled' ? { status: 'idle' } : { status: 'done', fileName });
     } catch (e) {
       setFitExport({ status: 'error', message: e instanceof Error ? e.message : String(e) });
     }
+  };
+
+  /**
+   * Hand the ride over to Strava's manual upload page. Strava's form cannot be filled
+   * from here (cross-origin, no deep link), so we download the FIT, open the page and
+   * copy the title — all inside this click, or the popup and clipboard get refused.
+   */
+  const startManualUpload = () => {
+    setManual({ status: 'idle' });
+    try {
+      const bytes = buildRideFit();
+      const fileName = fitFileName(summary.workoutName, summary.finishedAt);
+      const title = manualTitle.trim() || stravaActivityTitle(summary.workoutName);
+      const { opened, copied } = startStravaManualUpload(bytes, fileName, title);
+      setManual({ status: 'ready', fileName, opened, copied: undefined });
+      void copied.then((ok) =>
+        setManual((prev) => (prev.status === 'ready' ? { ...prev, copied: ok } : prev))
+      );
+    } catch (e) {
+      setManual({ status: 'error', message: e instanceof Error ? e.message : String(e) });
+    }
+  };
+
+  const copyManualTitle = async () => {
+    const ok = await copyToClipboard(manualTitle.trim() || stravaActivityTitle(summary.workoutName));
+    setManual((prev) => (prev.status === 'ready' ? { ...prev, copied: ok } : prev));
   };
 
   const finished = new Date(summary.finishedAt);
@@ -236,6 +277,76 @@ export default function RideSummaryDialog({
               <span className="tabular-nums">{summary.planned.kj.toFixed(0)} / {summary.kj.toFixed(0)} kJ</span>
             </div>
           </div>
+
+          <div className="rounded-lg border p-3">
+            <div className="flex items-start justify-between gap-2">
+              <div className="min-w-0">
+                <p className="text-[10px] uppercase tracking-wide text-muted-foreground">Strava</p>
+                <p className="mt-0.5 text-sm font-medium">{tr('手动上传到 Strava')}</p>
+                <p className="mt-1 text-[11px] leading-relaxed text-muted-foreground">
+                  {tr('无需绑定账号：自动下载 FIT、打开 Strava 上传页并复制活动标题。')}
+                </p>
+              </div>
+              <Button size="sm" variant="outline" className="shrink-0" onClick={startManualUpload}>
+                <ExternalLink />{tr('手动上传')}
+              </Button>
+            </div>
+
+            {manual.status === 'error' && manual.message && (
+              <p className="mt-2 text-[11px] break-words text-destructive">
+                {tr('导出失败：{reason}', { reason: manual.message })}
+              </p>
+            )}
+
+            {manual.status === 'ready' && (
+              <div className="mt-2 space-y-2 border-t pt-2 text-[11px] leading-relaxed text-muted-foreground">
+                {manual.opened === false && (
+                  <p className="text-destructive">
+                    {tr('浏览器拦截了新标签页，请允许弹窗后重试，或点下面的链接手动打开。')}
+                  </p>
+                )}
+                <ol className="list-decimal space-y-1 pl-4">
+                  <li>
+                    {isTouchDevice()
+                      ? tr('在 Strava 页面点「从文件上传」，选择刚下载的文件：{name}', { name: manual.fileName ?? '' })
+                      : tr('在 Strava 页面点「从文件上传」，把刚下载的文件拖进去：{name}', { name: manual.fileName ?? '' })}
+                  </li>
+                  <li>
+                    {manual.copied === false
+                      ? tr('标题没能自动复制，请点「复制标题」或手动输入。')
+                      : manual.copied
+                        ? tr('标题已复制到剪贴板，粘贴到标题框即可；也可以先在下面改标题。')
+                        : tr('把下面的标题粘贴到标题框即可；也可以先在这里改标题。')}
+                  </li>
+                </ol>
+                <div className="flex items-center gap-2">
+                  <Input
+                    value={manualTitle}
+                    onChange={(e) => {
+                      setManualTitle(e.target.value);
+                      setManual((prev) => (prev.status === 'ready' ? { ...prev, copied: undefined } : prev));
+                    }}
+                    aria-label={tr('活动标题')}
+                    className="h-8 text-xs"
+                  />
+                  <Button size="sm" variant="outline" className="shrink-0" onClick={() => void copyManualTitle()}>
+                    <Copy />{manual.copied ? tr('已复制') : tr('复制标题')}
+                  </Button>
+                </div>
+                <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+                  <a
+                    className="inline-flex items-center gap-1 underline underline-offset-2"
+                    href={STRAVA_UPLOAD_URL}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    {tr('打开 Strava 上传页')} <ExternalLink className="size-3" />
+                  </a>
+                  {isTouchDevice() && <span>{tr('手机请用浏览器打开该页面；Strava App 不支持导入文件。')}</span>}
+                </div>
+              </div>
+            )}
+          </div>
         </div>
 
         <DialogFooter className="flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
@@ -251,8 +362,7 @@ export default function RideSummaryDialog({
             )}
           </div>
           <div className="flex w-full gap-2 sm:w-auto">
-            <Button variant="ghost" className="flex-1 sm:flex-none" onClick={() => onOpenChange(false)}>{tr('关闭')}</Button>
-            <Button className="flex-1 sm:flex-none" onClick={onExit}>{tr('完成并返回课程')}</Button>
+            <Button className="w-full sm:w-auto" onClick={onExit}>{tr('完成并返回课程')}</Button>
           </div>
         </DialogFooter>
       </DialogContent>

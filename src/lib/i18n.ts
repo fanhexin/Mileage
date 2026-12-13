@@ -275,7 +275,31 @@ const en: Record<string, string> = {
     'Credentials stay in this browser. A static site cannot hide the Client Secret, so use your own Strava app.',
   '取消': 'Cancel',
   '等待授权…': 'Waiting for authorization…',
-  '打开 Strava 授权': 'Open Strava authorization'
+  '打开 Strava 授权': 'Open Strava authorization',
+
+  // ---- Manual Strava upload (no API) ----
+  'Mileage 室内骑行': 'Mileage indoor ride',
+  '手动上传到 Strava': 'Upload to Strava manually',
+  '手动上传': 'Upload manually',
+  '无需绑定账号：自动下载 FIT、打开 Strava 上传页并复制活动标题。':
+    'No account needed: downloads the FIT, opens the Strava upload page and copies the activity title.',
+  '浏览器拦截了新标签页，请允许弹窗后重试，或点下面的链接手动打开。':
+    'The browser blocked the new tab. Allow pop-ups and retry, or open it with the link below.',
+  '在 Strava 页面点「从文件上传」，把刚下载的文件拖进去：{name}':
+    'On the Strava page choose "Upload from file", then drag the downloaded file onto it: {name}',
+  '在 Strava 页面点「从文件上传」，选择刚下载的文件：{name}':
+    'On the Strava page choose "Upload from file", then pick the downloaded file: {name}',
+  '标题已复制到剪贴板，粘贴到标题框即可；也可以先在下面改标题。':
+    'The title is on the clipboard — paste it into the title field, or edit it below first.',
+  '把下面的标题粘贴到标题框即可；也可以先在这里改标题。':
+    'Paste the title below into the title field, or edit it here first.',
+  '标题没能自动复制，请点「复制标题」或手动输入。':
+    'The title could not be copied automatically. Use "Copy title" or type it in.',
+  '活动标题': 'Activity title',
+  '复制标题': 'Copy title',
+  '打开 Strava 上传页': 'Open Strava upload page',
+  '手机请用浏览器打开该页面；Strava App 不支持导入文件。':
+    'On a phone open this page in the browser — the Strava app cannot import files.'
 };
 
 export function tr(text: string, params?: Record<string, string | number>): string {
