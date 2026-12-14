@@ -11,7 +11,7 @@
  */
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { dirname } from 'node:path';
-import { slimWorkoutSummary } from './lib/workout-summary.mjs';
+import { buildPowerCurve, slimWorkoutSummary } from './lib/workout-summary.mjs';
 
 const BASE = 'https://rfs-onelap.rfsvr.net/api';
 const TOKEN_FILE = 'scripts/.onelap/token.txt';
@@ -128,18 +128,6 @@ function classifyStep(pct, index, total) {
   if (pct <= 55) return 'E_Recovery';
   if (pct >= 100) return 'E_Interval';
   return 'E_Normal';
-}
-
-function buildCurve(steps) {
-  const curve = [];
-  let t = 0;
-  for (const step of steps) {
-    const pct = step.pct;
-    curve.push([t, pct]);
-    t += step.time;
-    curve.push([t, pct]);
-  }
-  return curve;
 }
 
 async function main() {
@@ -279,7 +267,7 @@ async function main() {
       intensityFactor: converted.IF,
       kj,
       stepCount: steps.length,
-      powerCurve: buildCurve(flat),
+      powerCurve: buildPowerCurve(steps),
       detailUrl: `/workouts/onelap/data/${meta.category.catid}/${wid}.json`
     }, 'onelap'));
   }

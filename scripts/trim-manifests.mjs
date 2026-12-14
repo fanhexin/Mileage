@@ -1,7 +1,7 @@
 /**
  * Rewrites public/workouts/manifest.json and public/workouts/onelap/manifest.json
  * into the slim list format: no TTS payload, no unused flags, rounded numbers and
- * downsampled preview curves.
+ * losslessly simplified preview curves.
  *
  * Safe to re-run; the detail files are untouched.
  */

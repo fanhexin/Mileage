@@ -14,7 +14,7 @@
  */
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
-import { slimWorkoutSummary } from './lib/workout-summary.mjs';
+import { buildPowerCurve, slimWorkoutSummary } from './lib/workout-summary.mjs';
 
 const OUT = 'public/workouts/zwift';
 const DEFAULT_WAD = 'C:/Program Files (x86)/Zwift/assets/Workouts/workouts.wad';
@@ -245,26 +245,6 @@ function computeMetrics(steps) {
   return { duration, np, tss, kj: duration * np * 0.28 };
 }
 
-function buildCurve(steps) {
-  // Preview curves use percent-of-FTP, like the other sources; the detail file
-  // keeps fractions because the training engine expects 0..1 values.
-  const curve = [];
-  let t = 0;
-  for (const step of steps) {
-    const ramp = step.EndPower > 0 && step.EndPower !== step.StartPower;
-    if (ramp) {
-      curve.push([t, step.StartPower * 100]);
-      t += step.Time;
-      curve.push([t, step.EndPower * 100]);
-    } else {
-      curve.push([t, step.Power * 100]);
-      t += step.Time;
-      curve.push([t, step.Power * 100]);
-    }
-  }
-  return curve;
-}
-
 // -------------------------------------------------------------------- main
 if (!existsSync(WAD)) {
   console.error(`Zwift workouts.wad not found at:\n  ${WAD}\nPass the path explicitly: node scripts/extract-zwift.mjs "D:/Zwift/assets/Workouts/workouts.wad"`);
@@ -355,7 +335,7 @@ for (const category of categories.values()) {
       intensityFactor: workout.np,
       kj: workout.kj,
       stepCount: workout.steps.length,
-      powerCurve: buildCurve(workout.steps),
+      powerCurve: buildPowerCurve(workout.steps),
       detailUrl: `/workouts/zwift/data/${category.id}/${workout.id}.json`
     }, 'zwift'))
   });

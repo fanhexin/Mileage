@@ -67,7 +67,7 @@ node scripts/extract-workouts.mjs
 
 输出：
 
-- `public/workouts/manifest.json`：课程清单（约 2.7 MB），含摘要 + TTS + 降采样功率曲线
+- `public/workouts/manifest.json`：课程清单，含摘要和无损简化的功率曲线
 - `public/workouts/data/<categoryId>/<workoutId>.json`：原始完整训练 JSON（共 23 MB，点击课程时才加载）
 
 完整逆向说明见 [RESEARCH.md](RESEARCH.md)。

@@ -9,7 +9,7 @@
  *   WHOOSH_WORKOUTS="C:\path\to\Cycling\Workouts" node scripts/extract-workouts.mjs
  */
 import fs from 'node:fs';
-import { slimWorkoutSummary } from './lib/workout-summary.mjs';
+import { buildPowerCurve, slimWorkoutSummary } from './lib/workout-summary.mjs';
 import path from 'node:path';
 
 const DEFAULT_SOURCE = path.join(
@@ -37,29 +37,6 @@ if (!fs.existsSync(source)) {
 
 const readJson = (file) => JSON.parse(fs.readFileSync(file, 'utf8'));
 const categoriesMeta = readJson(path.join(source, 'WorkoutCategory.json')).WorkoutsCategoryArray ?? [];
-
-/** Build a compact time/power series from MyWhoosh's step list. */
-function buildPowerCurve(steps) {
-  const points = [];
-  let t = 0;
-  for (const step of steps) {
-    const duration = Math.max(0, Number(step.Time) || 0);
-    const ramp = Number(step.EndPower) > 0 && Number(step.EndPower) !== Number(step.StartPower);
-    const startPower = ramp ? Number(step.StartPower) || 0 : Number(step.Power) || 0;
-    const endPower = ramp ? Number(step.EndPower) || 0 : startPower;
-    const pct = (p) => Math.max(0, Math.min(250, Math.round(p * 100)));
-
-    points.push([Math.round(t), pct(startPower)]);
-    if (ramp) points.push([Math.round(t + duration), pct(endPower)]);
-    t += duration;
-    if (!ramp) points.push([Math.round(t), pct(startPower)]);
-  }
-  if (!points.length) return [];
-
-  // Keep the exact step curve; the shared slim summary downsamples it with
-  // protected vertical edges, so ramps never turn into false spikes.
-  return points;
-}
 
 function collectTts(steps) {
   const messages = [];

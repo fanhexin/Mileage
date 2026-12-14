@@ -218,8 +218,6 @@ export default function TrainingPage({
   }, [currentStep?.index]);
 
 
-  // The manifest only carries a downsampled preview curve; the training chart
-  // rebuilds the exact step curve from the loaded workout detail.
   const fullCurve = useMemo(() => {
     const points: [number, number][] = [];
     for (const step of timeline) {
