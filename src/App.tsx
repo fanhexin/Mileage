@@ -283,7 +283,7 @@ export default function App() {
           onChooseWorkout={() => setPage('courses')}
         />
       )}
-      <UpdatePrompt />
+      <UpdatePrompt training={page === 'training' && !!trainingWorkout} />
     </div>
   );
 }

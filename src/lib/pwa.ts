@@ -1,70 +1,125 @@
-/**
- * Service-worker registration with explicit update checks.
- *
- * The browser only re-checks /sw.js on navigation and throttles those checks
- * (roughly once per 24 h), which is why an installed PWA can stay on an old
- * build for days. We force `registration.update()` when the app becomes
- * visible/focused and every half hour, then show a prompt instead of reloading
- * automatically — a silent reload during a workout would end the ride.
- */
 import { registerSW } from 'virtual:pwa-register';
+import { withBase } from './paths';
 
-type UpdateListener = (ready: boolean) => void;
+const CHECK_INTERVAL_MS = 60_000;
+const MIN_GAP_MS = 5_000;
 
-const listeners = new Set<UpdateListener>();
-let updateReady = false;
-let applyFn: (() => Promise<void>) | null = null;
+type CheckResult = 'current' | 'pending' | 'ready' | 'error';
+let registration: ServiceWorkerRegistration | undefined;
+let updateSW: ReturnType<typeof registerSW>;
+let onActivated: (() => void) | undefined;
+let ready = false;
+let lastCheck = 0;
+let inFlight: Promise<CheckResult> | undefined;
+const listeners = new Set<() => void>();
 
-function setReady(ready: boolean) {
-  updateReady = ready;
-  for (const listener of listeners) listener(ready);
-}
-
-export function subscribeUpdate(listener: UpdateListener): () => void {
+export function subscribeUpdate(listener: () => void) {
   listeners.add(listener);
-  listener(updateReady);
-  return () => {
-    listeners.delete(listener);
-  };
+  return () => { listeners.delete(listener); };
 }
 
-export function applyUpdate(): void {
-  if (!applyFn) return;
-  setReady(false);
-  void applyFn();
+export function isUpdateReady() {
+  return ready;
 }
 
-const CHECK_INTERVAL_MS = 30 * 60 * 1000;
-const MIN_GAP_MS = 60 * 1000;
+function markReady() {
+  ready = true;
+  for (const listener of listeners) listener();
+}
+
+export async function applyUpdate() {
+  // Another tab may already have activated the waiting worker.
+  if (!registration?.waiting) {
+    window.location.reload();
+    return;
+  }
+  try {
+    await new Promise<void>((resolve, reject) => {
+      const timer = window.setTimeout(() => reject(new Error('Activation timed out')), 15_000);
+      onActivated = () => {
+        window.clearTimeout(timer);
+        resolve();
+      };
+      void updateSW(true).catch(reject);
+    });
+    window.location.reload();
+  } finally {
+    onActivated = undefined;
+  }
+}
+
+async function fetchVersion(): Promise<string | undefined> {
+  const controller = new AbortController();
+  const timeout = window.setTimeout(() => controller.abort(), 8000);
+  try {
+    const response = await fetch(withBase('version.json'), { cache: 'no-store', signal: controller.signal });
+    if (!response.ok) return;
+    const data = await response.json();
+    if (typeof data.version === 'string' && data.version) return data.version;
+  } catch {
+    // Still check the worker when version metadata is unavailable.
+  } finally {
+    window.clearTimeout(timeout);
+  }
+}
+
+async function check(force: boolean): Promise<CheckResult> {
+  const version = await fetchVersion();
+  const changed = !!version && version !== __BUILD_ID__;
+  if (registration?.waiting) markReady();
+  if (ready) return 'ready';
+  if (registration && !registration.installing && (force || changed || !version)) {
+    try {
+      await registration.update();
+    } catch {
+      return 'error';
+    }
+  }
+  if (registration?.waiting) markReady();
+  if (ready) return 'ready';
+  if (!version) return 'error';
+  if (changed && (!('serviceWorker' in navigator) || !import.meta.env.PROD)) {
+    markReady();
+    return 'ready';
+  }
+  if (changed && !registration) return 'error';
+  if (changed || (registration?.active && registration.installing)) return 'pending';
+  return 'current';
+}
+
+export function checkForUpdates(force = true): Promise<CheckResult> {
+  if (ready) return Promise.resolve('ready');
+  if (inFlight) return inFlight;
+  lastCheck = Date.now();
+  inFlight = check(force).finally(() => { inFlight = undefined; });
+  return inFlight;
+}
 
 export function initPwa(): void {
-  let lastCheck = 0;
-
-  const updateSW = registerSW({
+  const autoCheck = (force = true) => {
+    if (document.hidden || Date.now() - lastCheck < MIN_GAP_MS) return;
+    void checkForUpdates(force);
+  };
+  updateSW = registerSW({
     immediate: true,
-    onNeedRefresh() {
-      setReady(true);
+    onNeedRefresh: markReady,
+    onNeedReload() {
+      // An update accepted in another tab must never reload a ride in this tab.
+      if (onActivated) onActivated();
+      else markReady();
     },
-    onRegisteredSW(_swUrl, registration) {
-      if (!registration) return;
-      const check = () => {
-        const now = Date.now();
-        if (now - lastCheck < MIN_GAP_MS) return;
-        lastCheck = now;
-        void registration.update().catch(() => {
-          // Offline or throttled; the next check will retry.
-        });
-      };
-      document.addEventListener('visibilitychange', () => {
-        if (document.visibilityState === 'visible') check();
-      });
-      window.addEventListener('focus', check);
-      window.setInterval(check, CHECK_INTERVAL_MS);
-      window.setTimeout(check, 8000);
+    onRegisterError: () => autoCheck(),
+    onRegisteredSW(_url, reg) {
+      registration = reg;
+      if (reg?.waiting) markReady();
+      autoCheck();
     }
   });
-
-  applyFn = async () => {
-    await updateSW(true);
-  };
+  if (!('serviceWorker' in navigator) || !import.meta.env.PROD) autoCheck();
+  document.addEventListener('visibilitychange', () => autoCheck());
+  window.addEventListener('focus', () => autoCheck());
+  window.addEventListener('online', () => {
+    if (!document.hidden) void checkForUpdates();
+  });
+  window.setInterval(() => autoCheck(false), CHECK_INTERVAL_MS);
 }

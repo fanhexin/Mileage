@@ -20,10 +20,26 @@ function resolveBase(): string {
 
 export default defineConfig(() => {
   const base = resolveBase();
+  const buildTime = new Date().toISOString();
+  const version = process.env.GITHUB_SHA?.slice(0, 7) ?? buildTime.slice(0, 19).replace('T', ' ');
+  const metadata = JSON.stringify({ version, buildTime });
 
   return {
     base,
     plugins: [
+      {
+        name: 'mileage-version',
+        generateBundle() {
+          this.emitFile({ type: 'asset', fileName: 'version.json', source: metadata });
+        },
+        configureServer(server) {
+          server.middlewares.use((req, res, next) => {
+            if (req.url?.split('?')[0] !== base + 'version.json') return next();
+            res.setHeader('Content-Type', 'application/json');
+            res.end(metadata);
+          });
+        }
+      },
       react(),
       tailwindcss(),
       VitePWA({
@@ -81,10 +97,7 @@ export default defineConfig(() => {
       })
     ],
     define: {
-      // Short build stamp so users can tell which deploy they are running.
-      __BUILD_ID__: JSON.stringify(
-        process.env.GITHUB_SHA?.slice(0, 7) ?? new Date().toISOString().slice(0, 16).replace('T', ' ')
-      )
+      __BUILD_ID__: JSON.stringify(version)
     },
     resolve: {
       alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) }

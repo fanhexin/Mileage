@@ -172,7 +172,6 @@ export default function ConnectPage({
           {trainerConnected ? tr('选择课程') : tr('跳过连接，直接选课程')} <ArrowRight />
         </Button>
       </div>
-      <p className="text-center text-[10px] text-muted-foreground">{tr('当前版本')} {__BUILD_ID__}</p>
     </main>
   );
 }
