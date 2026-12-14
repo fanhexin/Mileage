@@ -200,7 +200,10 @@ function convertSteps(xml) {
     if (tag === 'Warmup' || tag === 'Cooldown' || tag === 'Ramp') {
       const low = Number(attr(body, 'PowerLow')) || 0;
       const high = Number(attr(body, 'PowerHigh')) || 0;
-      push({ time, type: stepTypeFor(tag, low), startPower: low, endPower: high, rpm: cadence });
+      // Zwift cooldowns use both endpoint orders. Preserve authored direction for other ramps.
+      const startPower = tag === 'Cooldown' ? Math.max(low, high) : low;
+      const endPower = tag === 'Cooldown' ? Math.min(low, high) : high;
+      push({ time, type: stepTypeFor(tag, low), startPower, endPower, rpm: cadence });
       continue;
     }
     if (tag === 'IntervalsT') {
