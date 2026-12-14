@@ -365,7 +365,6 @@ for (const [name, data] of files) {
     description: attr(xml, 'description') || attr(xml, 'overview') || '',
     workouts: []
   };
-  const seen = new Set();
   let week = 0;
   for (const block of xml.matchAll(/<block\b([^>]*)>([\s\S]*?)<\/block>/g)) {
     week += 1;
@@ -374,9 +373,8 @@ for (const [name, data] of files) {
       const filename = attr(activity[1], 'workout_filename')?.replace(/^data\/Workouts\//, '');
       if (!filename) continue;
       const workout = workoutByPath.get(filename);
-      if (!workout || seen.has(workout.id)) continue;
-      seen.add(workout.id);
-      plan.workouts.push({ categoryId: categories.get(workout.category).id, id: workout.id, week: weekName, day: null });
+      if (!workout) continue;
+      plan.workouts.push({ categoryId: categories.get(workout.category).id, id: workout.id, week: weekName, weekNumber: week, day: null });
     }
   }
   if (plan.workouts.length >= 2) plans.push(plan);

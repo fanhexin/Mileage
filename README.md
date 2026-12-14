@@ -240,6 +240,14 @@ Zwift 客户端的课程打包在安装目录的 `assets/Workouts/workouts.wad`�
 
 修改课程数据后依次运行 `npm run plans:workouts`（重建训练计划分组）和 `npm run index:workouts`（重建侧边栏索引）。
 
+### 周次和日次
+
+- 具有排期的分类和计划按周折叠，默认展开首组。搜索“第12周”或“Week 12”可直接定位。周统计按当前可见的课程求和，包括可选课。休息日保留日次空档。
+- `src/lib/zwift-weeks.json` 保存 Zwift 分类的独立周表，用分类 ID 和课程 ID 关联，避免依赖翻译或同名课的排序。`source` 是 [What's on Zwift](https://whatsonzwift.com/workouts) 下的课程路径，Zwift Coast Ride 使用本地同名训练计划。周表按课程名、时长、分段和功率匹配。完全相同的训练副本保留不同 ID。周 0 表示准备阶段。仅在来源明确标出日次时保存 day。
+- 2018 PRL46 Prep 多出的一份 Anaerobic #2 放在“未分周课程”。Multi-Sport Threshold Booster 比公开周表少一份相同的 Endurance，按本地计划分配已有副本，不补造课程。分类和同名训练计划可能对应不同版本，计划使用自身的排期。
+- Zwift 的 `weekNumber` 保留训练计划的 block 顺序，防止同名阶段合并。本次对既有计划用本地结构与公开周表补齐序号。MyWhoosh 分阶段保留周号，顽鹿竞技解析原始周、天字段。
+- 更新课程库后用 Node 22.18+ 运行 `node --test scripts/lib/*.test.mjs` 检查周表中的 ID、日次、课程数量和统计值。新分类缺少可靠排期时继续使用普通列表。
+
 ### 训练计划分组
 
 侧边栏在类别之外增加了「训练计划」层级：

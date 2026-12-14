@@ -47,8 +47,9 @@ function onelapPlans() {
     for (const week of entry.detail.content ?? []) {
       for (const workout of week.workouts ?? []) {
         const library = byId.get(workout.wid);
-        if (!library || seen.has(workout.wid)) continue;
-        seen.add(workout.wid);
+        const key = JSON.stringify([week.name, workout.th_day, workout.wid]);
+        if (!library || seen.has(key)) continue;
+        seen.add(key);
         workouts.push({
           categoryId: library.categoryId,
           id: workout.wid,
@@ -91,7 +92,7 @@ function mywhooshPlans() {
       for (const detail of week.TrainingPlanWorkoutDetailsArray ?? []) {
         const library = byId.get(detail.WorkoutId) ?? byName.get(planWorkoutNames.get(detail.WorkoutId));
         if (!library) continue;
-        const key = `${library.categoryId}:${library.id}`;
+        const key = JSON.stringify([record.PhaseId, weekIndex, detail.DayNumber, library.categoryId, library.id]);
         if (plan.seen.has(key)) continue;
         plan.seen.add(key);
         plan.workouts.push({

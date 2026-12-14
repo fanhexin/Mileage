@@ -59,8 +59,9 @@ import {
   stepTypeLabel,
   workoutKey
 } from './lib/courses';
-import type { CourseIndex, CourseManifest, CoursePlans, WorkoutDetail, WorkoutSummary } from './lib/courses';
+import type { CourseIndex, CourseManifest, CoursePlans, WorkoutDetail, WorkoutSummary, WorkoutSchedule } from './lib/courses';
 import type { DeviceSnapshot } from './lib/types';
+import { groupWeeks, scheduledWorkouts, type WorkoutWeekGroup } from './lib/schedule';
 import { isZh, tr } from './lib/i18n';
 
 type SortKey = 'name' | 'durationSec' | 'tss' | 'intensityFactor' | 'kj' | 'stepCount' | 'author';
@@ -87,6 +88,50 @@ const SORT_OPTIONS: { value: SortKey; label: string }[] = [
   { value: 'stepCount', label: '阶段数' },
   { value: 'author', label: '教练' }
 ];
+
+function weekLabel(slot?: WorkoutSchedule) {
+  if (!slot) return tr('未分周课程');
+  if (slot.week === 0) return tr('准备阶段');
+  return slot.phase
+    ? tr('阶段 {phase} · 第 {week} 周', { phase: slot.phase, week: slot.week })
+    : tr('第 {week} 周', { week: slot.week });
+}
+
+function scheduledTitle(workout: WorkoutSummary) {
+  const day = workout.schedule?.day;
+  if (!day) return workout.name;
+  return workout.name.replace(/^(?:Day \d+|第[一二三四五六七\s\d]+天)(?: - (?:可选|Optional))?/i, tr('第 {day} 天', { day }));
+}
+
+function WorkoutWeek({ group, initiallyOpen, children }: {
+  group: WorkoutWeekGroup;
+  initiallyOpen: boolean;
+  children: ReactNode;
+}) {
+  const [open, setOpen] = useState(initiallyOpen);
+  return (
+    <section className="space-y-3">
+      <h2>
+        <Button variant="secondary" aria-expanded={open} onClick={() => setOpen(!open)}
+          className="h-auto min-h-14 w-full justify-between gap-2 px-3 py-2 text-left">
+          <span className="flex flex-col gap-1">
+            <span>{weekLabel(group.schedule)}</span>
+            <span className="text-xs font-normal text-muted-foreground">
+              {group.workouts.length} {tr('节')} · {formatDuration(group.seconds)} · TSS {Math.round(group.tss)}
+            </span>
+          </span>
+          {open ? <ChevronDown /> : <ChevronRight />}
+        </Button>
+      </h2>
+      {open && (
+        <>
+          {group.schedule?.skippable && <p className="px-1 text-xs text-muted-foreground">{tr('已有训练基础可跳过本周')}</p>}
+          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{children}</div>
+        </>
+      )}
+    </section>
+  );
+}
 
 const WorkoutCard = memo(function WorkoutCard({
   workout,
@@ -115,7 +160,7 @@ const WorkoutCard = memo(function WorkoutCard({
     >
       <CardHeader className="flex flex-row items-start justify-between gap-2 p-0">
         <div className="min-w-0">
-          <CardTitle className="line-clamp-2 text-sm leading-snug">{workout.name}</CardTitle>
+          <CardTitle className="line-clamp-2 text-sm leading-snug">{scheduledTitle(workout)}</CardTitle>
           <p className="mt-1 line-clamp-2 text-xs text-muted-foreground">
             {workout.description || tr('暂无课程描述')}
           </p>
@@ -136,6 +181,10 @@ const WorkoutCard = memo(function WorkoutCard({
       <CardContent className="space-y-2 p-0">
         <PowerChart points={workout.powerCurve} height={56} />
         <div className="flex flex-wrap gap-1.5 text-[11px]">
+          {workout.schedule?.day && !/^(Day \d+|第.+天)/i.test(workout.name) && (
+            <Badge variant="outline">{tr('第 {day} 天', { day: workout.schedule.day })}</Badge>
+          )}
+          {workout.schedule?.optional && <Badge>{tr('可选')}</Badge>}
           <Badge variant="secondary">{formatDuration(workout.durationSec)}</Badge>
           <Badge variant="outline">TSS {Math.round(workout.tss)}</Badge>
           <Badge variant="outline">IF {workout.intensityFactor.toFixed(2)}</Badge>
@@ -284,6 +333,11 @@ export default function CoursesPage({
     return index;
   }, [loadedManifests]);
 
+  const scheduled = useMemo(() => activeManifest
+    ? scheduledWorkouts(activeManifest, typeof active.category === 'number' ? active.category : undefined, activePlan)
+    : null, [activeManifest, active.category, activePlan]);
+  const weekly = scheduled?.some((w) => w.schedule) ?? false;
+
   const filteredWorkouts = useMemo(() => {
     const q = deferredQuery.trim().toLowerCase();
     const factor = sortDirection === 'asc' ? 1 : -1;
@@ -296,20 +350,17 @@ export default function CoursesPage({
       return (searchIndex.get(workoutKey(workout)) ?? '').includes(q);
     };
 
-    const list: WorkoutSummary[] = [];
-    if (active.planId !== undefined) {
-      if (activeManifest && activePlan) {
-        const byKey = new Map<string, WorkoutSummary>();
-        for (const category of activeManifest.categories) {
-          for (const workout of category.workouts) byKey.set(`${workout.categoryId}:${workout.id}`, workout);
-        }
-        for (const ref of activePlan.workouts) {
-          const workout = byKey.get(`${ref.categoryId}:${ref.id}`);
-          if (workout && matches(workout)) list.push(workout);
-        }
-      }
-      return list;
+    if (scheduled) {
+      const weekQuery = q.match(/^(?:week\s*(\d+)|第\s*(\d+)\s*周)$/);
+      if (weekQuery) return scheduled.filter((w) => w.schedule?.week === Number(weekQuery[1] ?? weekQuery[2]));
+      return scheduled.filter((w) => matches(w) || (w.schedule && [
+        weekLabel(w.schedule), `Week ${w.schedule.week}`, `第${w.schedule.week}周`,
+        w.schedule.day ? `Day ${w.schedule.day} 第${w.schedule.day}天 第 ${w.schedule.day} 天` : '',
+        w.schedule.optional ? '可选 Optional' : ''
+      ].join(' ').toLowerCase().includes(q)));
     }
+    if (active.planId !== undefined) return [];
+    const list: WorkoutSummary[] = [];
     if (active.category === 'favorites') {
       for (const manifest of loadedManifests) {
         for (const category of manifest.categories) {
@@ -336,13 +387,14 @@ export default function CoursesPage({
       }
       return (cmp || nameCompare(a, b)) * factor;
     });
-  }, [activeManifest, loadedManifests, active, activePlan, deferredQuery, favorites, sortKey, sortDirection, searchIndex]);
+  }, [activeManifest, loadedManifests, active, scheduled, deferredQuery, favorites, sortKey, sortDirection, searchIndex]);
 
   const activeLoading = (!!loadingSources[active.sourceId] && !activeManifest)
     || (active.planId !== undefined && !activePlan);
   const filteredCount = filteredWorkouts.length;
   const visibleWorkouts = filteredWorkouts.slice(0, pageSize);
-  const hasMore = pageSize < filteredCount;
+  const hasMore = !weekly && pageSize < filteredCount;
+  const weeks = useMemo(() => weekly ? groupWeeks(filteredWorkouts) : [], [weekly, filteredWorkouts]);
 
   // Reset paging whenever the result set changes.
   useEffect(() => {
@@ -463,7 +515,29 @@ export default function CoursesPage({
       : active.category === 'all' ? `${tr(sourceName)} · ${tr('全部课程')}`
         : `${tr(sourceName)} · ${tr(activeManifest?.categories.find((c) => c.id === active.category)?.name ?? '分类')}`;
 
+  const renderWorkout = (workout: WorkoutSummary, index: number) => (
+    <WorkoutCard
+      key={`${workoutKey(workout)}:${index}`}
+      workout={workout}
+      isFavorite={favorites.has(workoutKey(workout))}
+      onOpen={openWorkout}
+      onToggleFavorite={toggleFavorite}
+    />
+  );
+
   const sortLabel = tr(SORT_OPTIONS.find((o) => o.value === sortKey)?.label ?? '名称');
+  const weekCount = weeks.filter((group) => group.schedule?.week).length;
+  const resultSummary = !weekly
+    ? active.planId !== undefined
+      ? tr('{count} 节 · 计划顺序', { count: filteredCount })
+      : tr('{count} 节 · {sort}', { count: filteredCount, sort: sortLabel })
+    : deferredQuery.trim()
+      ? tr('匹配 {count} 节', { count: filteredCount })
+      : tr(weekCount === 1 ? '1 周 · {count} 节 · {time}' : '{weeks} 周 · {count} 节 · {time}', {
+          weeks: weekCount,
+          count: filteredCount,
+          time: formatDuration(weeks.reduce((sum, group) => sum + group.seconds, 0))
+        });
   const canStartWorkout = !!detail && !trainerBusy;
   const startWorkout = () => {
     if (!selected || !detail || trainerBusy) return;
@@ -652,7 +726,7 @@ export default function CoursesPage({
         </div>
 
         <div className="flex items-center gap-2">
-          {active.planId === undefined && (
+          {active.planId === undefined && !weekly && (
           <>
           <Sheet open={sortSheetOpen} onOpenChange={setSortSheetOpen}>
             <SheetTrigger asChild>
@@ -702,7 +776,7 @@ export default function CoursesPage({
           </>
           )}
           <span className="ml-auto whitespace-nowrap text-[11px] text-muted-foreground">
-            {active.planId !== undefined ? tr('{count} 节 · 计划顺序', { count: filteredCount }) : tr('{count} 节 · {sort}', { count: filteredCount, sort: sortLabel })}
+            {resultSummary}
           </span>
         </div>
       </div>
@@ -759,17 +833,19 @@ export default function CoursesPage({
             <Card className="p-8 text-center text-sm text-muted-foreground">{tr('没有匹配的课程，换个关键词试试。')}</Card>
           )}
 
-          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {visibleWorkouts.map((workout) => (
-              <WorkoutCard
-                key={workoutKey(workout)}
-                workout={workout}
-                isFavorite={favorites.has(workoutKey(workout))}
-                onOpen={openWorkout}
-                onToggleFavorite={toggleFavorite}
-              />
-            ))}
-          </div>
+          {weekly ? weeks.map((group, index) => (
+            <WorkoutWeek
+              key={`${active.sourceId}:${active.planId ?? active.category}:${group.key}:${deferredQuery}`}
+              group={group}
+              initiallyOpen={!!deferredQuery.trim() || index === 0}
+            >
+              {group.workouts.map(renderWorkout)}
+            </WorkoutWeek>
+          )) : (
+            <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              {visibleWorkouts.map(renderWorkout)}
+            </div>
+          )}
 
           {hasMore && (
             <div ref={sentinelRef} className="flex justify-center py-4">
@@ -792,7 +868,8 @@ export default function CoursesPage({
         <DialogContent className="flex max-h-[88vh] flex-col gap-3 overflow-hidden sm:max-w-2xl">
           <DialogHeader className="pr-8">
             <DialogTitle className="wrap-break-word text-xl leading-snug font-semibold tracking-tight sm:text-2xl">
-              {selected?.name}
+              {selected?.schedule && <span className="mb-1 block text-xs font-normal text-muted-foreground">{weekLabel(selected.schedule)}</span>}
+              {selected && scheduledTitle(selected)}
             </DialogTitle>
           </DialogHeader>
 

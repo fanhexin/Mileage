@@ -5,8 +5,16 @@ export interface TtsMessage {
   text: string;
 }
 
+export interface WorkoutSchedule {
+  week: number;
+  phase?: number;
+  day?: number;
+  optional?: boolean;
+  skippable?: boolean;
+}
+
 export interface WorkoutSummary {
-  /** Which app the workout came from: "mywhoosh" or "onelap". */
+  schedule?: WorkoutSchedule;
   source?: string;
   id: number;
   categoryId: number;
@@ -19,7 +27,7 @@ export interface WorkoutSummary {
   intensityFactor: number;
   kj: number;
   stepCount: number;
-  /** Downsampled preview curve; the training page rebuilds the exact curve. */
+  /** Losslessly simplified preview curve; the training page rebuilds the exact curve. */
   powerCurve: [number, number][];
   detailUrl: string;
 }
@@ -167,6 +175,7 @@ export interface PlanWorkoutRef {
   categoryId: number;
   id: number;
   week?: string;
+  weekNumber?: number;
   day?: number | null;
 }
 
