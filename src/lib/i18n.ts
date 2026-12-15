@@ -172,6 +172,7 @@ const en: Record<string, string> = {
   '没有匹配的课程，换个关键词试试。': 'No matching workouts. Try another keyword.',
   '显示更多（{shown} / {total}）': 'Show more ({shown} / {total})',
   '正在加载完整训练文件…': 'Loading workout file…',
+  '训练阶段': 'Workout steps',
   '时长': 'Duration',
   '本次训练 FTP': 'Session FTP',
   '按此功率计算每阶段目标': 'Targets are based on this FTP',

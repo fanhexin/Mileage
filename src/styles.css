@@ -303,3 +303,12 @@ p { line-height: 1.7; }
 }
 
 .training-note { margin: 12px 0 0; font-size: 11px; line-height: 1.6; color: var(--text-muted); }
+
+/* Always-visible custom scrollbar for the workout detail stage list */
+.stage-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.stage-scrollbar::-webkit-scrollbar {
+  display: none;
+}

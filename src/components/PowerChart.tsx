@@ -11,6 +11,8 @@ import { ZONE_BOUNDS, ZONE_COLORS } from '@/lib/zones';
 function PowerChartBase({
   points,
   height = 56,
+  strokeWidth = 2.5,
+  heightClassName,
   elapsed,
   totalSec,
   targetPct,
@@ -18,6 +20,9 @@ function PowerChartBase({
 }: {
   points: [number, number][];
   height?: number;
+  strokeWidth?: number;
+  /** Optional responsive height class; when set, overrides the inline pixel height. */
+  heightClassName?: string;
   elapsed?: number;
   totalSec?: number;
   targetPct?: number;
@@ -27,8 +32,10 @@ function PowerChartBase({
   const fillGradientId = `fill-${gradientId}`;
   const strokeGradientId = `stroke-${gradientId}`;
 
+  const rootStyle = heightClassName ? undefined : { height };
+
   if (points.length < 2) {
-    return <div className={`rounded-md bg-muted/40 ${className}`} style={{ height }} aria-hidden="true" />;
+    return <div className={`rounded-md bg-muted/40 ${heightClassName ?? ''} ${className}`} style={rootStyle} aria-hidden="true" />;
   }
 
   const width = 240;
@@ -56,7 +63,7 @@ function PowerChartBase({
   const marker = elapsed === undefined || targetPct === undefined ? null : { x: x(elapsed), y: y(targetPct) };
 
   return (
-    <div className={`relative w-full ${className}`} style={{ height }}>
+    <div className={`relative w-full ${heightClassName ?? ''} ${className}`} style={rootStyle}>
     <svg
       className="h-full w-full rounded-md bg-muted/20"
       viewBox={`0 0 ${width} ${height}`}
@@ -80,7 +87,7 @@ function PowerChartBase({
         d={line}
         fill="none"
         stroke={`url(#${strokeGradientId})`}
-        strokeWidth="2.5"
+        strokeWidth={strokeWidth}
         strokeLinecap="round"
         strokeLinejoin="round"
         vectorEffect="non-scaling-stroke"

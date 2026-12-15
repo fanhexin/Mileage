@@ -45,7 +45,9 @@ import {
   SheetTrigger
 } from '@/components/ui/sheet';
 import {
+  buildTimeline,
   COURSE_SOURCES,
+  formatClock,
   formatDuration,
   loadCourseIndex,
   loadCoursePlans,
@@ -64,6 +66,7 @@ import type { CourseIndex, CourseManifest, CoursePlans, WorkoutDetail, WorkoutSu
 import type { DeviceSnapshot } from './lib/types';
 import { groupWeeks, scheduledWorkouts, type WorkoutWeekGroup } from './lib/schedule';
 import { isZh, tr, useLang } from './lib/i18n';
+import { zoneColor } from './lib/zones';
 
 type SortKey = 'name' | 'durationSec' | 'tss' | 'intensityFactor' | 'kj' | 'stepCount' | 'author';
 type SortDirection = 'asc' | 'desc';
@@ -182,7 +185,7 @@ const WorkoutCard = memo(function WorkoutCard({
         </Button>
       </CardHeader>
       <CardContent className="space-y-2 p-0">
-        <PowerChart points={workout.powerCurve} height={56} />
+        <PowerChart points={workout.powerCurve} height={56} strokeWidth={1.5} />
         <div className="flex flex-wrap gap-1.5 text-[11px]">
           {workout.schedule?.day && !/^(Day \d+|第.+天)/i.test(workout.name) && (
             <Badge variant="outline">{tr('第 {day} 天', { day: workout.schedule.day })}</Badge>
@@ -252,11 +255,69 @@ export default function CoursesPage({
   const sentinelRef = useRef<HTMLDivElement | null>(null);
   const [trainerDialogOpen, setTrainerDialogOpen] = useState(false);
   const [selected, setSelected] = useState<WorkoutSummary | null>(null);
+  const [detailOpen, setDetailOpen] = useState(false);
   const [detail, setDetail] = useState<WorkoutDetail | null>(null);
   const [detailLoading, setDetailLoading] = useState(false);
-  const [showAllSteps, setShowAllSteps] = useState(false);
+  const [descriptionOpen, setDescriptionOpen] = useState(false);
   const [ftpDraft, setFtpDraft] = useState<string | null>(null);
+  const stageScrollRef = useRef<HTMLDivElement | null>(null);
+  const stageTrackRef = useRef<HTMLDivElement | null>(null);
+  const stageThumbRef = useRef<HTMLDivElement | null>(null);
   const isFavorite = !!selected && favorites.has(workoutKey(selected));
+  const description = detail?.Description || selected?.description || '';
+  const descriptionLong = description.length > 140;
+  const metaItems = selected
+    ? [
+        selected.schedule ? weekLabel(selected.schedule) : null,
+        selected.categoryName ? tr(selected.categoryName) : null,
+        selected.author || null
+      ].filter((item): item is string => !!item)
+    : [];
+  useEffect(() => {
+    const scroll = stageScrollRef.current;
+    const track = stageTrackRef.current;
+    const thumb = stageThumbRef.current;
+    if (!scroll || !track || !thumb) return;
+
+    let frame = 0;
+    const update = () => {
+      const { scrollTop, scrollHeight, clientHeight } = scroll;
+      const scrollable = scrollHeight > clientHeight + 1;
+      track.style.opacity = scrollable ? '1' : '0';
+      if (!scrollable) return;
+      const thumbHeight = Math.max(20, Math.round(clientHeight * (clientHeight / scrollHeight)));
+      const maxScroll = scrollHeight - clientHeight;
+      const top = maxScroll > 0 ? Math.round((scrollTop / maxScroll) * (clientHeight - thumbHeight)) : 0;
+      thumb.style.height = `${thumbHeight}px`;
+      thumb.style.transform = `translateY(${top}px)`;
+    };
+    const schedule = () => {
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(update);
+    };
+
+    update();
+    scroll.addEventListener('scroll', schedule, { passive: true });
+    const observer = new ResizeObserver(schedule);
+    observer.observe(scroll);
+    window.addEventListener('resize', schedule);
+    return () => {
+      cancelAnimationFrame(frame);
+      scroll.removeEventListener('scroll', schedule);
+      observer.disconnect();
+      window.removeEventListener('resize', schedule);
+    };
+  }, [detail, descriptionOpen, lang]);
+
+  const detailCurve = useMemo(() => {
+    if (!detail) return [];
+    const points: [number, number][] = [];
+    for (const step of buildTimeline(detail)) {
+      points.push([step.startSec, step.startPower * 100]);
+      points.push([step.endSec, step.endPower * 100]);
+    }
+    return points;
+  }, [detail]);
 
   const loadSource = useCallback(async (sourceId: string) => {
     setLoadingSources((prev) => ({ ...prev, [sourceId]: true }));
@@ -452,7 +513,8 @@ export default function CoursesPage({
 
   const openWorkout = useCallback(async (workout: WorkoutSummary) => {
     setSelected(workout);
-    setShowAllSteps(false);
+    setDetailOpen(true);
+    setDescriptionOpen(false);
     setDetail(null);
     setDetailLoading(true);
     try {
@@ -481,8 +543,8 @@ export default function CoursesPage({
         .catch((e) => setError(e instanceof Error ? e.message : String(e)))
         .finally(() => setPlansLoading(false));
     }
-    if (selected) void openWorkout(selected);
-  }, [lang, active.planId, expandedPlans, selected, openWorkout]);
+    if (selected && detailOpen) void openWorkout(selected);
+  }, [lang, active.planId, expandedPlans, selected, detailOpen, openWorkout]);
 
   const clampFtp = (value: number) => Math.max(50, Math.min(600, Math.round(value)));
   const adjustFtp = (delta: number) => {
@@ -924,137 +986,219 @@ export default function CoursesPage({
       )}
 
       <Dialog
-        open={!!selected && !trainerDialogOpen}
-        onOpenChange={(open) => { if (!open && !trainerDialogOpen) setSelected(null); }}
+        open={detailOpen && !trainerDialogOpen}
+        onOpenChange={(open) => { if (!open && !trainerDialogOpen) setDetailOpen(false); }}
       >
-        <DialogContent className="flex max-h-[88vh] flex-col gap-3 overflow-hidden sm:max-w-2xl">
-          <DialogHeader className="pr-8">
-            <DialogTitle className="wrap-break-word text-xl leading-snug font-semibold tracking-tight sm:text-2xl">
-              {selected?.schedule && <span className="mb-1 block text-xs font-normal text-muted-foreground">{weekLabel(selected.schedule)}</span>}
-              {selected && scheduledTitle(selected)}
-            </DialogTitle>
-          </DialogHeader>
-
-          {detailLoading && (
-            <div className="flex items-center gap-2 py-8 text-sm text-muted-foreground">
-              <Loader2 className="animate-spin" />{tr('正在加载完整训练文件…')}
-            </div>
-          )}
-          {detail && (
-            <div className="min-h-0 flex-1 space-y-4 overflow-y-auto pr-1">
-              <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
-                {([
-                  [tr('时长'), formatDuration(detail.Time)],
-                  ['TSS', Math.round(detail.TSS)],
-                  ['IF', detail.IF.toFixed(2)],
-                  [tr('阶段'), detail.WorkoutStepsArray?.length ?? 0]
-                ] as const).map(([label, value]) => (
-                  <div key={label} className="rounded-lg border bg-muted/30 p-2.5">
-                    <p className="text-[10px] text-muted-foreground">{label}</p>
-                    <p className="mt-0.5 text-sm font-medium">{value}</p>
-                  </div>
+        <DialogContent closeClassName="size-9 sm:size-8" className="flex h-[min(80vh,42rem)] flex-col gap-3 overflow-hidden sm:max-w-2xl">
+          <DialogHeader className="gap-1.5 px-2">
+            {metaItems.length > 0 && (
+              <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 pr-6 text-[11px] text-muted-foreground">
+                {metaItems.map((item, index) => (
+                  <span key={`${index}:${item}`} className="inline-flex items-center gap-2">
+                    {index > 0 && <span aria-hidden="true">·</span>}
+                    {item}
+                  </span>
                 ))}
               </div>
-              <div className="rounded-lg border p-3">
-                <div className="flex flex-wrap items-center justify-between gap-2">
-                  <div>
-                    <p className="text-[10px] uppercase tracking-wide text-muted-foreground">{tr('本次训练 FTP')}</p>
-                    <p className="text-sm font-medium">
-                      {ftp} W
-                      <span className="ml-2 text-[11px] font-normal text-muted-foreground">{tr('按此功率计算每阶段目标')}</span>
-                    </p>
-                  </div>
-                  <div className="flex items-center gap-1">
-                    <Button size="icon-sm" variant="outline" onClick={() => adjustFtp(-5)} aria-label={tr('FTP 减少 5 W')}>
-                      <Minus />
-                    </Button>
-                    <Input
-                      type="text"
-                      inputMode="numeric"
-                      pattern="[0-9]*"
-                      enterKeyHint="done"
-                      maxLength={4}
-                      value={ftpDraft ?? String(ftp)}
-                      onChange={(e) => setFtpDraft(e.target.value.replace(/[^0-9]/g, '').slice(0, 4))}
-                      onFocus={(e) => {
-                        setFtpDraft(String(ftp));
-                        e.currentTarget.select();
-                      }}
-                      onBlur={commitFtpDraft}
-                      onKeyDown={(e) => {
-                        if (e.key === 'Enter') {
-                          e.preventDefault();
-                          commitFtpDraft();
-                          e.currentTarget.blur();
-                        }
-                      }}
-                      className="h-9 w-20 text-center text-base tabular-nums sm:h-8 sm:w-16 sm:text-xs"
-                      aria-label={tr('训练 FTP')}
-                    />
-                    <Button size="icon-sm" variant="outline" onClick={() => adjustFtp(5)} aria-label={tr('FTP 增加 5 W')}>
-                      <Plus />
-                    </Button>
-                  </div>
-                </div>
-              </div>
+            )}
+            <div className="flex items-start gap-2 pt-1 pr-10">
+              <DialogTitle className="wrap-break-word text-xl leading-snug font-semibold tracking-tight sm:text-2xl">
+                {selected && scheduledTitle(selected)}
+              </DialogTitle>
+              <Button
+                size="icon-sm"
+                variant="ghost"
+                className="-mt-1 size-9 shrink-0 sm:size-8"
+                aria-pressed={isFavorite}
+                aria-label={isFavorite ? tr('取消收藏') : tr('收藏')}
+                title={isFavorite ? tr('取消收藏') : tr('收藏')}
+                onClick={() => selected && toggleFavorite(selected)}
+                disabled={!selected}
+              >
+                <Star className={isFavorite ? 'fill-current text-yellow-400' : ''} />
+              </Button>
+            </div>
+          </DialogHeader>
 
-              <p className="whitespace-pre-line text-sm text-muted-foreground">{detail.Description || selected?.description}</p>
-
-              <div className="overflow-hidden rounded-lg border text-xs">
-                <div className="grid grid-cols-3 gap-2 bg-muted/40 px-3 py-1.5 text-[10px] uppercase tracking-wide text-muted-foreground">
-                  <span>{tr('阶段')}</span>
-                  <span>{tr('目标功率')}</span>
-                  <span className="text-right">{tr('时长')}</span>
-                </div>
-                {(detail.WorkoutStepsArray ?? [])
-                  .slice(0, showAllSteps ? undefined : 10)
-                  .map((step) => {
-                  const startWatts = Math.round((step.StartPower || step.Power || 0) * ftp);
-                  const endWatts = Math.round((step.EndPower || 0) * ftp);
-                  const isRamp = endWatts > 0 && endWatts !== startWatts;
-                  return (
-                    <div key={step.ID} className="grid grid-cols-3 gap-2 border-t px-3 py-2">
-                      <span>{stepTypeLabel(step.StepType)}</span>
-                      <span className="font-medium">
-                        {isRamp ? `${startWatts}–${endWatts} W` : `${startWatts} W`}
-                      </span>
-                      <span className="text-right text-muted-foreground">{Math.round(step.Time / 60)} {tr('分钟')}</span>
-                    </div>
-                  );
-                })}
-                {(detail.WorkoutStepsArray?.length ?? 0) > 10 && (
-                  <button
-                    type="button"
-                    className="flex w-full items-center justify-center gap-1 border-t px-3 py-2 text-muted-foreground transition-colors hover:bg-muted/40 hover:text-foreground"
-                    onClick={() => setShowAllSteps((value) => !value)}
+          {selected && (
+            <div className="flex min-h-0 flex-1 flex-col gap-3 overflow-hidden px-2">
+              {description && (
+                <div className="min-h-0 shrink space-y-1 overflow-y-auto">
+                  <p
+                    className={cn(
+                      'whitespace-pre-line text-sm leading-relaxed text-muted-foreground',
+                      !descriptionOpen && descriptionLong && 'line-clamp-2 sm:line-clamp-3'
+                    )}
                   >
-                    {showAllSteps
-                      ? tr('收起阶段')
-                      : tr('显示全部 {count} 个阶段', { count: detail.WorkoutStepsArray.length })}
-                    <ChevronDown className={"size-3.5 transition-transform " + (showAllSteps ? "rotate-180" : "")} />
-                  </button>
-                )}
-              </div>
+                    {description}
+                  </p>
+                  {descriptionLong && (
+                    <Button
+                      size="xs"
+                      variant="ghost"
+                      className="h-auto px-0 py-0 text-muted-foreground"
+                      onClick={() => setDescriptionOpen((open) => !open)}
+                    >
+                      {descriptionOpen ? tr('收起') : tr('展开')}
+                      <ChevronDown className={cn('size-3 transition-transform', descriptionOpen && 'rotate-180')} />
+                    </Button>
+                  )}
+                </div>
+              )}
+
+              {detailLoading && (
+                <>
+                  <div className="space-y-4" aria-hidden="true">
+                    <div className="flex flex-wrap gap-1.5">
+                      <div className="h-5 w-20 animate-pulse rounded-full bg-muted" />
+                      <div className="h-5 w-16 animate-pulse rounded-full bg-muted" />
+                      <div className="h-5 w-16 animate-pulse rounded-full bg-muted" />
+                    </div>
+                    <div className="space-y-2">
+                      <div className="h-3 w-16 animate-pulse rounded bg-muted" />
+                      <div className="h-14 animate-pulse rounded-md bg-muted/40 sm:h-28" />
+                    </div>
+                    <div className="h-20 animate-pulse rounded-lg bg-muted/30" />
+                    <div className="space-y-2">
+                      <div className="h-3 w-20 animate-pulse rounded bg-muted" />
+                      {[0, 1, 2].map((index) => (
+                        <div key={index} className="h-8 animate-pulse rounded bg-muted/20" />
+                      ))}
+                    </div>
+                  </div>
+                  <span className="sr-only" role="status">{tr('正在加载完整训练文件…')}</span>
+                </>
+              )}
+
+              {detail && (
+                <>
+                  <div className="flex flex-wrap items-center gap-1.5">
+                    <Badge variant="secondary">{formatDuration(detail.Time)}</Badge>
+                    <Badge variant="outline">TSS {Math.round(detail.TSS)}</Badge>
+                    <Badge variant="outline">IF {detail.IF.toFixed(2)}</Badge>
+                  </div>
+
+                  <PowerChart points={detailCurve} height={56} heightClassName="h-14 sm:h-28" strokeWidth={1.5} />
+
+                  <div className="flex items-center justify-between gap-3">
+                      <p className="flex min-w-0 flex-1 flex-wrap items-baseline gap-x-2 text-[11px] font-normal text-muted-foreground">
+                        <span>{tr('本次训练 FTP')}</span>
+                        <span>{tr('按此功率计算每阶段目标')}</span>
+                      </p>
+                      <div className="flex h-10 w-32 shrink-0 items-stretch overflow-hidden rounded-lg bg-background/60 focus-within:ring-3 focus-within:ring-ring/50 sm:h-8 sm:w-36">
+                        <Button
+                          variant="ghost"
+                          className="h-full w-9 shrink-0 rounded-none px-0 text-muted-foreground hover:bg-muted sm:w-8"
+                          onClick={() => adjustFtp(-5)}
+                          aria-label={tr('FTP 减少 5 W')}
+                        >
+                          <Minus />
+                        </Button>
+                        <div className="relative min-w-0 flex-1">
+                          <Input
+                            type="text"
+                            inputMode="numeric"
+                            pattern="[0-9]*"
+                            enterKeyHint="done"
+                            maxLength={4}
+                            value={ftpDraft ?? String(ftp)}
+                            onChange={(e) => setFtpDraft(e.target.value.replace(/[^0-9]/g, '').slice(0, 4))}
+                            onFocus={(e) => {
+                              setFtpDraft(String(ftp));
+                              e.currentTarget.select();
+                            }}
+                            onBlur={commitFtpDraft}
+                            onKeyDown={(e) => {
+                              if (e.key === 'Enter') {
+                                e.preventDefault();
+                                commitFtpDraft();
+                                e.currentTarget.blur();
+                              }
+                            }}
+                            className="h-full w-full rounded-none border-0 bg-transparent px-0 pr-5 text-center text-base font-medium tabular-nums focus-visible:ring-0 sm:pr-6 sm:text-sm"
+                            aria-label={tr('训练 FTP')}
+                          />
+                          <span className="pointer-events-none absolute top-1/2 right-1.5 -translate-y-1/2 text-[10px] text-muted-foreground sm:right-2 sm:text-xs">
+                            W
+                          </span>
+                        </div>
+                        <Button
+                          variant="ghost"
+                          className="h-full w-9 shrink-0 rounded-none px-0 text-muted-foreground hover:bg-muted sm:w-8"
+                          onClick={() => adjustFtp(5)}
+                          aria-label={tr('FTP 增加 5 W')}
+                        >
+                          <Plus />
+                        </Button>
+                      </div>
+                  </div>
+
+                  <section className="flex min-h-0 flex-1 flex-col gap-2">
+                    <div className="flex items-center justify-between gap-2">
+                      <p className="text-[11px] font-medium uppercase tracking-wide text-muted-foreground">{tr('训练阶段')}</p>
+                      <span className="text-[11px] text-muted-foreground">
+                        {tr('{count} 阶段', { count: detail.WorkoutStepsArray?.length ?? 0 })}
+                      </span>
+                    </div>
+                    <div className="relative min-h-0 flex-1">
+                      <div ref={stageScrollRef} className="stage-scrollbar h-full overflow-y-auto pr-3 text-xs">
+                        <div
+                          data-steps-header
+                          className="sticky top-0 z-10 grid grid-cols-3 gap-2 bg-popover pb-1.5 text-[10px] uppercase tracking-wide text-muted-foreground"
+                        >
+                          <span>{tr('阶段')}</span>
+                          <span>{tr('目标功率')}</span>
+                          <span className="text-right">{tr('时长')}</span>
+                        </div>
+                        <div className="divide-y divide-foreground/10">
+                          {(detail.WorkoutStepsArray ?? []).map((step) => {
+                            const startFraction = step.StartPower || step.Power || 0;
+                            const startWatts = Math.round(startFraction * ftp);
+                            const endWatts = Math.round((step.EndPower || 0) * ftp);
+                            const isRamp = endWatts > 0 && endWatts !== startWatts;
+                            return (
+                              <div key={step.ID} className="grid grid-cols-3 gap-2 px-0 py-2">
+                                <span className="flex min-w-0 items-center gap-2">
+                                  <span
+                                    className="size-2 shrink-0 rounded-full"
+                                    style={{ backgroundColor: zoneColor(startFraction * 100) }}
+                                    aria-hidden="true"
+                                  />
+                                  <span className="truncate">{stepTypeLabel(step.StepType)}</span>
+                                </span>
+                                <span className="font-medium tabular-nums">
+                                  {isRamp ? `${startWatts}–${endWatts} W` : `${startWatts} W`}
+                                </span>
+                                <span className="text-right tabular-nums text-muted-foreground">{formatClock(step.Time)}</span>
+                              </div>
+                            );
+                          })}
+                        </div>
+                      </div>
+                      <div
+                        ref={stageTrackRef}
+                        aria-hidden="true"
+                        className="pointer-events-none absolute inset-y-0 right-0 w-1.5 rounded-full bg-muted/40 opacity-0"
+                      >
+                        <div
+                          ref={stageThumbRef}
+                          className="absolute inset-x-0 top-0 rounded-full bg-muted-foreground/60"
+                        />
+                      </div>
+                    </div>
+                  </section>
+                </>
+              )}
             </div>
           )}
 
-          <DialogFooter className="flex-row items-center gap-2 sm:justify-end">
-            <Button
-              size="icon"
-              variant="outline"
-              aria-pressed={isFavorite}
-              aria-label={isFavorite ? tr('取消收藏') : tr('收藏')}
-              title={isFavorite ? tr('取消收藏') : tr('收藏')}
-              onClick={() => selected && toggleFavorite(selected)}
-              disabled={!selected}
-            >
-              <Star className={isFavorite ? 'fill-current text-yellow-400' : ''} />
-            </Button>
+          <DialogFooter className="mx-0 mb-0 flex-row items-center gap-2 rounded-none border-t-0 bg-transparent p-0 sm:justify-end">
             <Button className="flex-1 sm:flex-none sm:min-w-32" disabled={!canStartWorkout} onClick={startWorkout}>
               {tr('开始训练')}
             </Button>
           </DialogFooter>
         </DialogContent>
+
       </Dialog>
 
       <TrainerConnectDialog
@@ -1062,7 +1206,10 @@ export default function CoursesPage({
         onOpenChange={(open) => {
           setTrainerDialogOpen(open);
           // The trainer dialog replaces the course detail dialog; closing it returns to the list.
-          if (!open) setSelected(null);
+          if (!open) {
+            setDetailOpen(false);
+            setSelected(null);
+          }
         }}
         trainer={trainer}
         trainerBusy={trainerBusy}
