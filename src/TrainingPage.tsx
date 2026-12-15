@@ -69,6 +69,7 @@ export default function TrainingPage({
   onConnectTrainer,
   onDisconnectTrainer,
   onConnectHeartRate,
+  onDisconnectHeartRate,
   isTrainerAlive,
   onEnableErg,
   onSetErgPower,
@@ -93,6 +94,7 @@ export default function TrainingPage({
   onConnectTrainer: () => void;
   onDisconnectTrainer: () => void;
   onConnectHeartRate: () => void;
+  onDisconnectHeartRate: () => void;
   isTrainerAlive: () => boolean;
   onEnableErg: () => Promise<void>;
   onSetErgPower: (watts: number) => Promise<void>;
@@ -833,9 +835,11 @@ export default function TrainingPage({
         heartRate={heartRateStrap}
         heartRateBusy={heartRateBusy}
         canStart={!!trainer?.connected}
+        lockTrainer
         onConnectTrainer={onConnectTrainer}
         onDisconnectTrainer={onDisconnectTrainer}
         onConnectHeartRate={onConnectHeartRate}
+        onDisconnectHeartRate={onDisconnectHeartRate}
         onStart={() => void resumeAfterReconnect()}
         title={tr('重新连接骑行台')}
         startLabel={tr('继续训练')}

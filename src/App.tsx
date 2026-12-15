@@ -17,6 +17,7 @@ import { cleanStravaQuery, completeStravaCallback, isStravaCallback, loadStravaC
 import type { StravaConnection } from './lib/strava';
 import { STRAVA_ENABLED } from './lib/features';
 import { tr, useLang } from './lib/i18n';
+import TrainerConnectDialog from './components/TrainerConnectDialog';
 import { UpdatePrompt } from './components/UpdatePrompt';
 import './styles.css';
 
@@ -45,6 +46,8 @@ export default function App() {
   const [trainingAutoStart, setTrainingAutoStart] = useState(false);
   const [devices, setDevices] = useState<DeviceSnapshot[]>([]);
   const [busyMode, setBusyMode] = useState<ScanMode | null>(null);
+  /** Header status pill opens this pairing dialog on the courses / training pages. */
+  const [deviceDialogOpen, setDeviceDialogOpen] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
@@ -191,10 +194,24 @@ export default function App() {
           <div className="brand-mark" aria-hidden="true"><span className="wheel" /><span className="wheel" /><span className="frame" /></div>
           <h1>Mileage</h1>
         </div>
-        <div className={`status-pill ${trainerConnected ? 'online' : ''}`}>
-          <span className="dot" />
-          {trainerConnected ? tr('骑行台已就绪') : tr('等待骑行台')}
-        </div>
+        {page === 'courses' || page === 'training' ? (
+          <button
+            type="button"
+            onClick={() => setDeviceDialogOpen(true)}
+            aria-haspopup="dialog"
+            aria-label={tr('设备配对')}
+            title={tr('设备配对')}
+            className={`status-pill ${trainerConnected ? 'online' : ''} min-h-9 cursor-pointer transition-colors hover:border-foreground/30 hover:text-foreground`}
+          >
+            <span className="dot" />
+            {trainerConnected ? tr('骑行台已就绪') : tr('等待骑行台')}
+          </button>
+        ) : (
+          <div className={`status-pill ${trainerConnected ? 'online' : ''}`}>
+            <span className="dot" />
+            {trainerConnected ? tr('骑行台已就绪') : tr('等待骑行台')}
+          </div>
+        )}
       </header>
       </div>
 
@@ -225,6 +242,7 @@ export default function App() {
           onConnectTrainer={() => void connect('trainers')}
           onDisconnectTrainer={() => { if (trainerDevice) void disconnectDevice(trainerDevice.id); }}
           onConnectHeartRate={() => void connect('heartRate')}
+          onDisconnectHeartRate={() => { if (heartRateDevice) void disconnectDevice(heartRateDevice.id); }}
           isTrainerAlive={() => !!trainerConnection?.connected}
           stravaConnected={!!strava}
           onStravaConnected={setStrava}
@@ -270,6 +288,7 @@ export default function App() {
           onConnectTrainer={() => void connect('trainers')}
           onDisconnectTrainer={() => { if (trainerDevice) void disconnectDevice(trainerDevice.id); }}
           onConnectHeartRate={() => void connect('heartRate')}
+          onDisconnectHeartRate={() => { if (heartRateDevice) void disconnectDevice(heartRateDevice.id); }}
           onStartTraining={startTraining}
         />
       ) : (
@@ -285,6 +304,21 @@ export default function App() {
           onChooseWorkout={() => setPage('courses')}
         />
       )}
+      <TrainerConnectDialog
+        open={deviceDialogOpen}
+        onOpenChange={setDeviceDialogOpen}
+        trainer={trainerDevice}
+        trainerBusy={busyMode === 'trainers'}
+        heartRate={heartRateDevice}
+        heartRateBusy={busyMode === 'heartRate'}
+        lockTrainer={page === 'training'}
+        onConnectTrainer={() => void connect('trainers')}
+        onDisconnectTrainer={() => { if (trainerDevice) void disconnectDevice(trainerDevice.id); }}
+        onConnectHeartRate={() => void connect('heartRate')}
+        onDisconnectHeartRate={() => { if (heartRateDevice) void disconnectDevice(heartRateDevice.id); }}
+        title={tr('设备配对')}
+      />
+
       <UpdatePrompt training={page === 'training' && !!trainingWorkout} />
     </div>
   );

@@ -82,6 +82,8 @@ export function useLang(): Lang {
 const en: Record<string, string> = {
   // ---- App shell ----
   '骑行台已就绪': 'Trainer ready',
+  '设备配对': 'Pair devices',
+  '训练中不可断开骑行台': 'The trainer must stay connected during a workout',
   '等待骑行台': 'Waiting for trainer',
   '环境提示：': 'Environment: ',
   'Web Bluetooth 需要 HTTPS 或 localhost；': 'Web Bluetooth needs HTTPS or localhost. ',

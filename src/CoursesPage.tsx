@@ -212,6 +212,7 @@ export default function CoursesPage({
   onConnectTrainer,
   onDisconnectTrainer,
   onConnectHeartRate,
+  onDisconnectHeartRate,
   onStartTraining
 }: {
   ftp: number;
@@ -224,6 +225,7 @@ export default function CoursesPage({
   onConnectTrainer: () => void;
   onDisconnectTrainer: () => void;
   onConnectHeartRate: () => void;
+  onDisconnectHeartRate: () => void;
   onStartTraining: (workout: WorkoutSummary, detail: WorkoutDetail) => void;
 }) {
   const [courseIndex, setCourseIndex] = useState<CourseIndex | null>(null);
@@ -1077,6 +1079,7 @@ export default function CoursesPage({
         onConnectTrainer={onConnectTrainer}
         onDisconnectTrainer={onDisconnectTrainer}
         onConnectHeartRate={onConnectHeartRate}
+        onDisconnectHeartRate={onDisconnectHeartRate}
         onStart={startWorkout}
       />
     </main>

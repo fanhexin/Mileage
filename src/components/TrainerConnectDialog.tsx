@@ -20,7 +20,8 @@ function DeviceRow({
   badge,
   busy,
   onConnect,
-  onDisconnect
+  onDisconnect,
+  hint
 }: {
   icon: LucideIcon;
   title: string;
@@ -30,6 +31,7 @@ function DeviceRow({
   busy: boolean;
   onConnect: () => void;
   onDisconnect?: () => void;
+  hint?: string;
 }) {
   return (
     <div className={`rounded-lg border p-3 ${device ? 'border-primary/40 bg-primary/5' : ''}`}>
@@ -47,6 +49,7 @@ function DeviceRow({
           <p className="mt-0.5 truncate text-xs text-muted-foreground">
             {device ? device.name : description}
           </p>
+          {hint && <p className="mt-1 text-[11px] text-muted-foreground">{hint}</p>}
         </div>
       </div>
       <div className="mt-3 flex flex-col gap-2 sm:flex-row">
@@ -64,7 +67,7 @@ function DeviceRow({
   );
 }
 
-/** Trainer and optional heart-rate connection before training or after a disconnect. */
+/** Trainer and optional heart-rate pairing; also used from the header status pill. */
 export default function TrainerConnectDialog({
   open,
   onOpenChange,
@@ -72,10 +75,12 @@ export default function TrainerConnectDialog({
   trainerBusy,
   heartRate,
   heartRateBusy,
-  canStart,
+  canStart = false,
+  lockTrainer = false,
   onConnectTrainer,
   onDisconnectTrainer,
   onConnectHeartRate,
+  onDisconnectHeartRate,
   onStart,
   title = tr('连接骑行台'),
   startLabel = tr('开始训练')
@@ -86,11 +91,14 @@ export default function TrainerConnectDialog({
   trainerBusy: boolean;
   heartRate: DeviceSnapshot | null;
   heartRateBusy: boolean;
-  canStart: boolean;
+  canStart?: boolean;
+  /** During a workout the trainer must stay connected; only pairing is allowed. */
+  lockTrainer?: boolean;
   onConnectTrainer: () => void;
   onDisconnectTrainer: () => void;
   onConnectHeartRate: () => void;
-  onStart: () => void;
+  onDisconnectHeartRate?: () => void;
+  onStart?: () => void;
   title?: string;
   startLabel?: string;
 }) {
@@ -110,26 +118,30 @@ export default function TrainerConnectDialog({
             badge={tr('推荐')}
             busy={trainerBusy}
             onConnect={onConnectTrainer}
-            onDisconnect={onDisconnectTrainer}
+            onDisconnect={lockTrainer ? undefined : onDisconnectTrainer}
+            hint={lockTrainer && trainer ? tr('训练中不可断开骑行台') : undefined}
           />
 
-          {!heartRate && (
-            <DeviceRow
-              icon={HeartPulse}
-              title={tr('心率带')}
-              description="Heart Rate · 0x180D"
-              device={null}
-              badge={tr('可选')}
-              busy={heartRateBusy}
-              onConnect={onConnectHeartRate}
-            />
-          )}
+          <DeviceRow
+            icon={HeartPulse}
+            title={tr('心率带')}
+            description="Heart Rate · 0x180D"
+            device={heartRate}
+            badge={tr('可选')}
+            busy={heartRateBusy}
+            onConnect={onConnectHeartRate}
+            onDisconnect={onDisconnectHeartRate}
+          />
         </div>
 
         <DialogFooter className="flex-col gap-2 sm:flex-row sm:justify-end">
-          <Button onClick={onStart} disabled={!canStart}>
-            <Play />{startLabel}
-          </Button>
+          {onStart ? (
+            <Button onClick={onStart} disabled={!canStart}>
+              <Play />{startLabel}
+            </Button>
+          ) : (
+            <Button variant="outline" onClick={() => onOpenChange(false)}>{tr('关闭')}</Button>
+          )}
         </DialogFooter>
       </DialogContent>
     </Dialog>
