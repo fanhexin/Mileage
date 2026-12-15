@@ -49,15 +49,15 @@ import {
   formatDuration,
   loadCourseIndex,
   loadCoursePlans,
-  loadFavorites,
   loadPlanFavorites,
   loadSourceManifest,
   planFavoriteKey,
   planLabel,
   savePlanFavorites,
   loadWorkoutDetail,
-  saveFavorites,
   stepTypeLabel,
+  toggleFavoriteKey,
+  useFavorites,
   workoutKey
 } from './lib/courses';
 import type { CourseIndex, CourseManifest, CoursePlans, WorkoutDetail, WorkoutSummary, WorkoutSchedule } from './lib/courses';
@@ -240,7 +240,7 @@ export default function CoursesPage({
   const [active, setActive] = useState<ActiveSelection>({ sourceId: 'zwift', category: 'all' });
   const [sortKey, setSortKey] = useState<SortKey>('name');
   const [sortDirection, setSortDirection] = useState<SortDirection>('asc');
-  const [favorites, setFavorites] = useState<Set<string>>(() => loadFavorites());
+  const favorites = useFavorites();
   const [planFavorites, setPlanFavorites] = useState<Set<string>>(() => loadPlanFavorites());
   const [planDescriptionOpen, setPlanDescriptionOpen] = useState(false);
   const [sidebarOpen, setSidebarOpen] = useState(false);
@@ -301,7 +301,6 @@ export default function CoursesPage({
     }
   }, [active, manifests, loadingSources, loadSource]);
 
-  useEffect(() => { saveFavorites(favorites); }, [favorites]);
   useEffect(() => { savePlanFavorites(planFavorites); }, [planFavorites]);
   useEffect(() => { setPlanDescriptionOpen(false); }, [active.planId]);
 
@@ -448,13 +447,7 @@ export default function CoursesPage({
   }, [courseIndex, planFavorites]);
 
   const toggleFavorite = useCallback((workout: WorkoutSummary) => {
-    setFavorites((prev) => {
-      const next = new Set(prev);
-      const key = workoutKey(workout);
-      if (next.has(key)) next.delete(key);
-      else next.add(key);
-      return next;
-    });
+    toggleFavoriteKey(workoutKey(workout));
   }, []);
 
   const openWorkout = useCallback(async (workout: WorkoutSummary) => {

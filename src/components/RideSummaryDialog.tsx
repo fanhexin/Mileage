@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Award, Bike, CalendarDays, CheckCircle2, Copy, Download, ExternalLink, Gauge, HeartPulse, Link2, Loader2, Mountain, Timer, TrendingUp, Upload, Zap } from 'lucide-react';
+import { Award, Bike, CalendarDays, CheckCircle2, Copy, Download, ExternalLink, Gauge, HeartPulse, Link2, Loader2, Mountain, Star, Timer, TrendingUp, Upload, Zap } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle } from '@/components/ui/dialog';
@@ -70,6 +70,8 @@ export default function RideSummaryDialog({
   open,
   onOpenChange,
   summary,
+  isFavorite,
+  onToggleFavorite,
   stravaConnected,
   stravaUpload,
   onUploadStrava,
@@ -79,6 +81,8 @@ export default function RideSummaryDialog({
   open: boolean;
   onOpenChange: (open: boolean) => void;
   summary: RideSummaryData | null;
+  isFavorite?: boolean;
+  onToggleFavorite?: () => void;
   stravaConnected: boolean;
   stravaUpload: StravaUploadState;
   onUploadStrava: () => void;
@@ -171,10 +175,22 @@ export default function RideSummaryDialog({
     <Dialog open={open} onOpenChange={onOpenChange}>
       <DialogContent className="flex max-h-[90vh] flex-col gap-3 overflow-hidden sm:max-w-xl">
         <DialogHeader>
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-2 pr-8">
             <Badge variant="secondary" className="gap-1">
               <Award className="size-3" />{tr('训练完成')}
             </Badge>
+            {onToggleFavorite && (
+              <Button
+                size="icon-sm"
+                variant="ghost"
+                className="-my-1 shrink-0"
+                aria-pressed={!!isFavorite}
+                aria-label={isFavorite ? tr('取消收藏 {name}', { name: summary.workoutName }) : tr('收藏 {name}', { name: summary.workoutName })}
+                onClick={onToggleFavorite}
+              >
+                <Star className={isFavorite ? 'fill-current text-yellow-400' : ''} />
+              </Button>
+            )}
           </div>
           <DialogTitle className="text-xl leading-tight">{summary.workoutName}</DialogTitle>
           <DialogDescription className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs">

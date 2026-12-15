@@ -10,6 +10,7 @@ import {
   Plus,
   Smartphone,
   Square,
+  Star,
   Zap
 } from 'lucide-react';
 import PowerChart from '@/components/PowerChart';
@@ -24,7 +25,7 @@ import type { StravaConnection } from './lib/strava';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader } from '@/components/ui/card';
-import { buildTimeline, formatClock, formatDuration } from './lib/courses';
+import { buildTimeline, formatClock, formatDuration, toggleFavoriteKey, useFavorites, workoutKey } from './lib/courses';
 import { estimateSpeedKmh, isPedaling as computePedaling, normalizedPower, trainingStressScore } from './lib/physics';
 import { enableScreenWakeLock, startTicker } from './lib/keepalive';
 import { isGattBusyError } from './lib/bluetooth';
@@ -104,6 +105,9 @@ export default function TrainingPage({
 }) {
   const timeline = useMemo(() => buildTimeline(detail), [detail]);
   const totalSec = timeline.length ? timeline[timeline.length - 1].endSec : Number(detail.Time) || 0;
+  const favorites = useFavorites();
+  const isFavorite = favorites.has(workoutKey(workout));
+  const toggleFavorite = () => toggleFavoriteKey(workoutKey(workout));
 
   const [phase, setPhase] = useState<Phase>('idle');
   const [elapsed, setElapsed] = useState(0);
@@ -612,7 +616,19 @@ export default function TrainingPage({
     <main className="mx-auto flex w-full max-w-4xl flex-col gap-3 px-3 py-4 pb-28 sm:gap-4 sm:px-6 sm:py-6">
       <div className="flex items-start justify-between gap-3">
         <div className="min-w-0">
-          <h1 className="truncate text-xl font-semibold tracking-tight sm:text-2xl">{workout.name}</h1>
+          <div className="flex items-start gap-1.5">
+            <h1 className="min-w-0 truncate text-xl font-semibold tracking-tight sm:text-2xl">{workout.name}</h1>
+            <Button
+              size="icon-sm"
+              variant="ghost"
+              className="-mt-0.5 shrink-0"
+              aria-pressed={isFavorite}
+              aria-label={isFavorite ? tr('取消收藏 {name}', { name: workout.name }) : tr('收藏 {name}', { name: workout.name })}
+              onClick={toggleFavorite}
+            >
+              <Star className={isFavorite ? 'fill-current text-yellow-400' : ''} />
+            </Button>
+          </div>
           <div className="mt-1 flex flex-wrap items-center gap-1.5 text-xs text-muted-foreground">
             <Badge variant={phaseVariant as 'default'}>{phaseLabel}</Badge>
             <span>{formatDuration(totalSec)}</span>
@@ -849,6 +865,8 @@ export default function TrainingPage({
         open={summaryOpen}
         onOpenChange={setSummaryOpen}
         summary={summary}
+        isFavorite={isFavorite}
+        onToggleFavorite={toggleFavorite}
         stravaConnected={stravaConnected}
         stravaUpload={stravaUpload}
         onUploadStrava={() => void uploadToStrava()}

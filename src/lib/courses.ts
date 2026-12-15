@@ -1,3 +1,4 @@
+import { useSyncExternalStore } from 'react';
 import { withBase } from './paths';
 import { isZh } from './i18n';
 export interface TtsMessage {
@@ -112,6 +113,43 @@ export function saveFavorites(favorites: Set<string>): void {
   } catch {
     // Storage may be disabled; favorites still work for this session.
   }
+}
+
+// Shared favorites store so the course list and the training page stay in sync:
+// favoriting a workout while riding is immediately reflected in the library.
+let favoritesSnapshot: Set<string> | null = null;
+const favoriteListeners = new Set<() => void>();
+
+export function getFavorites(): Set<string> {
+  if (!favoritesSnapshot) favoritesSnapshot = loadFavorites();
+  return favoritesSnapshot;
+}
+
+function subscribeFavorites(listener: () => void): () => void {
+  favoriteListeners.add(listener);
+  return () => {
+    favoriteListeners.delete(listener);
+  };
+}
+
+/** Re-renders the calling component whenever the favorites set changes. */
+export function useFavorites(): Set<string> {
+  return useSyncExternalStore(subscribeFavorites, getFavorites, getFavorites);
+}
+
+export function setFavorite(key: string, favorite: boolean): void {
+  const current = getFavorites();
+  if (current.has(key) === favorite) return;
+  const next = new Set(current);
+  if (favorite) next.add(key);
+  else next.delete(key);
+  favoritesSnapshot = next;
+  saveFavorites(next);
+  for (const listener of favoriteListeners) listener();
+}
+
+export function toggleFavoriteKey(key: string): void {
+  setFavorite(key, !getFavorites().has(key));
 }
 
 export interface CourseSourceInfo {
