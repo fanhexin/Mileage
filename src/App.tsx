@@ -16,11 +16,13 @@ import { stripBase } from './lib/paths';
 import { cleanStravaQuery, completeStravaCallback, isStravaCallback, loadStravaConnection } from './lib/strava';
 import type { StravaConnection } from './lib/strava';
 import { STRAVA_ENABLED } from './lib/features';
-import { tr } from './lib/i18n';
+import { tr, useLang } from './lib/i18n';
 import { UpdatePrompt } from './components/UpdatePrompt';
 import './styles.css';
 
 export default function App() {
+  // Subscribe so the whole shell re-renders when the language is switched.
+  useLang();
   const supported = typeof navigator !== 'undefined' && isWebBluetoothUsable();
   const secure = typeof window === 'undefined' || window.isSecureContext;
 

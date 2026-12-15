@@ -1,29 +1,81 @@
 /**
  * Minimal two-language i18n: Simplified Chinese (source) and English.
  *
- * The UI strings are authored in Chinese; `tr()` maps them to English when the
- * browser/OS locale is not Chinese. No manual switch is exposed — the locale is
- * detected once from `navigator.languages`.
+ * The UI strings are authored in Chinese; `tr()` maps them to English unless
+ * the active language is Chinese. The initial language comes from `?lang=`,
+ * then `localStorage`, then `navigator.languages`; `setLang()` switches it at
+ * runtime from the rider profile dialog and re-renders every subscriber.
  */
 
+import { useSyncExternalStore } from 'react';
+
 export type Lang = 'zh' | 'en';
+
+const LANG_STORAGE_KEY = 'mileage:lang';
+
+function isLang(value: unknown): value is Lang {
+  return value === 'zh' || value === 'en';
+}
 
 function detectLang(): Lang {
   if (typeof window !== 'undefined') {
     // QA / sharing helper: ?lang=en forces a locale without a UI switch.
     const forced = new URLSearchParams(window.location.search).get('lang');
-    if (forced === 'zh' || forced === 'en') return forced;
+    if (isLang(forced)) return forced;
+    try {
+      const stored = localStorage.getItem(LANG_STORAGE_KEY);
+      if (isLang(stored)) return stored;
+    } catch {
+      // Storage may be disabled; fall back to the browser locale.
+    }
   }
   if (typeof navigator === 'undefined') return 'zh';
   const candidates = [navigator.language, ...(navigator.languages ?? [])].filter(Boolean);
   return candidates.some((value) => value.toLowerCase().startsWith('zh')) ? 'zh' : 'en';
 }
 
-export const lang: Lang = detectLang();
-export const isZh = lang === 'zh';
+let currentLang: Lang = detectLang();
+const listeners = new Set<() => void>();
 
-if (typeof document !== 'undefined') {
-  document.documentElement.lang = isZh ? 'zh-CN' : 'en';
+function applyDocumentLang(): void {
+  if (typeof document !== 'undefined') {
+    document.documentElement.lang = currentLang === 'zh' ? 'zh-CN' : 'en';
+  }
+}
+
+applyDocumentLang();
+
+export function getLang(): Lang {
+  return currentLang;
+}
+
+export function isZh(): boolean {
+  return currentLang === 'zh';
+}
+
+/** Switch the UI language immediately and remember the choice on this device. */
+export function setLang(next: Lang): void {
+  if (next === currentLang) return;
+  currentLang = next;
+  try {
+    localStorage.setItem(LANG_STORAGE_KEY, next);
+  } catch {
+    // Storage may be disabled; the choice still applies to this session.
+  }
+  applyDocumentLang();
+  for (const listener of listeners) listener();
+}
+
+function subscribeLang(listener: () => void): () => void {
+  listeners.add(listener);
+  return () => {
+    listeners.delete(listener);
+  };
+}
+
+/** Re-renders the calling component whenever the UI language changes. */
+export function useLang(): Lang {
+  return useSyncExternalStore(subscribeLang, getLang, getLang);
 }
 
 /** Chinese → English UI dictionary. */
@@ -71,6 +123,8 @@ const en: Record<string, string> = {
   '请输入 30–250 kg 之间的体重。': 'Enter a weight between 30 and 250 kg.',
   '请输入 50–600 W 之间的 FTP。': 'Enter an FTP between 50 and 600 W.',
   '骑行者资料': 'Rider profile',
+  '界面语言': 'Language',
+  '点击「保存」后切换，并保存在本机。': 'Switches when you tap Save and is remembered on this device.',
   '体重和 FTP 保存在本机，训练时自动使用。': 'Your weight and FTP are saved on this device and used during training.',
   '体重（kg）': 'Weight (kg)',
   '用于估算训练速度与累计里程。': 'Used to estimate speed and distance.',
@@ -321,7 +375,7 @@ const en: Record<string, string> = {
 };
 
 export function tr(text: string, params?: Record<string, string | number>): string {
-  const template = isZh ? text : en[text] ?? text;
+  const template = currentLang === 'zh' ? text : en[text] ?? text;
   if (!params) return template;
   return template.replace(/\{(\w+)\}/g, (_match, key: string) =>
     params[key] === undefined ? `{${key}}` : String(params[key])

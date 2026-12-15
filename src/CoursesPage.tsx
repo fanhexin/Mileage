@@ -19,6 +19,7 @@ import {
 } from 'lucide-react';
 import PowerChart from '@/components/PowerChart';
 import TrainerConnectDialog from '@/components/TrainerConnectDialog';
+import { cn } from 'cn';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import {
@@ -62,7 +63,7 @@ import {
 import type { CourseIndex, CourseManifest, CoursePlans, WorkoutDetail, WorkoutSummary, WorkoutSchedule } from './lib/courses';
 import type { DeviceSnapshot } from './lib/types';
 import { groupWeeks, scheduledWorkouts, type WorkoutWeekGroup } from './lib/schedule';
-import { isZh, tr } from './lib/i18n';
+import { isZh, tr, useLang } from './lib/i18n';
 
 type SortKey = 'name' | 'durationSec' | 'tss' | 'intensityFactor' | 'kj' | 'stepCount' | 'author';
 type SortDirection = 'asc' | 'desc';
@@ -144,6 +145,8 @@ const WorkoutCard = memo(function WorkoutCard({
   onOpen: (w: WorkoutSummary) => void;
   onToggleFavorite: (w: WorkoutSummary) => void;
 }) {
+  // Memoized card: subscribe so localized labels refresh when the language changes.
+  useLang();
   return (
     <Card
       size="sm"
@@ -228,20 +231,21 @@ export default function CoursesPage({
   const [plans, setPlans] = useState<CoursePlans | null>(null);
   const [plansLoading, setPlansLoading] = useState(false);
   const [expandedPlans, setExpandedPlans] = useState<Record<string, boolean>>({});
-  const [loadingSources, setLoadingSources] = useState<Record<string, boolean>>({ mywhoosh: true });
+  const [loadingSources, setLoadingSources] = useState<Record<string, boolean>>({ zwift: true });
   const [error, setError] = useState<string | null>(null);
   const [query, setQuery] = useState('');
   const deferredQuery = useDeferredValue(query);
-  const [active, setActive] = useState<ActiveSelection>({ sourceId: 'mywhoosh', category: 'all' });
+  const [active, setActive] = useState<ActiveSelection>({ sourceId: 'zwift', category: 'all' });
   const [sortKey, setSortKey] = useState<SortKey>('name');
   const [sortDirection, setSortDirection] = useState<SortDirection>('asc');
   const [favorites, setFavorites] = useState<Set<string>>(() => loadFavorites());
   const [planFavorites, setPlanFavorites] = useState<Set<string>>(() => loadPlanFavorites());
   const [planDescriptionOpen, setPlanDescriptionOpen] = useState(false);
   const [sidebarOpen, setSidebarOpen] = useState(false);
-  // Source groups start collapsed except MyWhoosh, which is the default library.
-  const [expandedSources, setExpandedSources] = useState<Record<string, boolean>>({ mywhoosh: true });
+  // Source groups start collapsed except Zwift, which is the default library.
+  const [expandedSources, setExpandedSources] = useState<Record<string, boolean>>({ zwift: true });
   const [sortSheetOpen, setSortSheetOpen] = useState(false);
+  const lang = useLang();
   const [pageSize, setPageSize] = useState(PAGE_SIZE);
   const sentinelRef = useRef<HTMLDivElement | null>(null);
   const [trainerDialogOpen, setTrainerDialogOpen] = useState(false);
@@ -284,10 +288,10 @@ export default function CoursesPage({
     loadCourseIndex()
       .then(setCourseIndex)
       .catch((e) => setError(e instanceof Error ? e.message : String(e)));
-    void loadSource('mywhoosh');
+    void loadSource('zwift');
   }, [loadSource]);
 
-  // Libraries other than MyWhoosh load the first time they are opened.
+  // Libraries other than Zwift load the first time they are opened.
   useEffect(() => {
     const needed = active.category === 'favorites' ? COURSE_SOURCES.map((source) => source.id) : [active.sourceId];
     for (const sourceId of needed) {
@@ -465,6 +469,26 @@ export default function CoursesPage({
     }
   }, []);
 
+  const prevLangRef = useRef(lang);
+
+  // Localized names live in the manifests, plans and workout files, so refetch
+  // them whenever the UI language is switched.
+  useEffect(() => {
+    if (prevLangRef.current === lang) return;
+    prevLangRef.current = lang;
+    setManifests({});
+    const wantsPlans = active.planId !== undefined || Object.values(expandedPlans).some(Boolean);
+    setPlans(null);
+    if (wantsPlans) {
+      setPlansLoading(true);
+      loadCoursePlans()
+        .then(setPlans)
+        .catch((e) => setError(e instanceof Error ? e.message : String(e)))
+        .finally(() => setPlansLoading(false));
+    }
+    if (selected) void openWorkout(selected);
+  }, [lang, active.planId, expandedPlans, selected, openWorkout]);
+
   const clampFtp = (value: number) => Math.max(50, Math.min(600, Math.round(value)));
   const adjustFtp = (delta: number) => {
     setFtpDraft(null);
@@ -497,10 +521,10 @@ export default function CoursesPage({
 
   // Sidebar labels come from the tiny index; zh names are pre-baked, en uses tr().
   const categoryLabel = (category: { name: string; nameZh?: string }) =>
-    isZh ? (category.nameZh || tr(category.name)) : tr(category.name);
+    isZh() ? (category.nameZh || tr(category.name)) : tr(category.name);
 
   const planDisplayName = (plan: { name: string; nameZh?: string }) =>
-    isZh ? (plan.nameZh || planLabel(plan.name)) : plan.name;
+    isZh() ? (plan.nameZh || planLabel(plan.name)) : plan.name;
 
   const sourceCategoryCount = (sourceId: string) => {
     const fromManifest = manifests[sourceId]?.categories.reduce((n, c) => n + c.workouts.length, 0);
@@ -598,106 +622,149 @@ export default function CoursesPage({
                 <SheetTitle>{tr('课程分类')}</SheetTitle>
                 <SheetDescription>{tr('选择课程类别、收藏夹或全部课程。')}</SheetDescription>
               </SheetHeader>
-              <div className="flex-1 space-y-1 overflow-y-auto p-3">
+              <div className="flex-1 overflow-y-auto p-3">
                 <Button
-                  variant={active.category === 'favorites' ? 'secondary' : 'ghost'}
-                  className="w-full justify-start"
+                  variant="ghost"
+                  className={cn(
+                    'h-9 w-full justify-start gap-2 px-2 text-sm font-medium',
+                    active.category === 'favorites' ? 'bg-muted text-foreground' : 'text-foreground/90'
+                  )}
                   onClick={() => selectCategory(active.sourceId, 'favorites')}
                 >
-                  <Star />{tr('收藏夹')}
-                  <Badge variant="outline" className="ml-auto">{favoriteWorkouts.length + favoritePlans.length}</Badge>
+                  <Star className="size-4 text-muted-foreground" />
+                  {tr('收藏夹')}
+                  <span className="ml-auto text-[11px] tabular-nums text-muted-foreground">
+                    {favoriteWorkouts.length + favoritePlans.length}
+                  </span>
                 </Button>
 
-                {(courseIndex?.sources ?? COURSE_SOURCES.map((source) => ({ ...source, categories: [] }))).map((source) => {
-                  const indexSource = courseIndex?.sources.find((item) => item.id === source.id);
-                  const isActiveSource = active.sourceId === source.id && active.category !== 'favorites' && active.planId === undefined;
-                  const total = sourceCategoryCount(source.id);
-                  return (
-                    <div key={source.id} className="space-y-1 pt-3">
-                      <button
-                        type="button"
-                        onClick={() => toggleSource(source.id)}
-                        aria-expanded={!!expandedSources[source.id]}
-                        className="flex w-full items-center justify-between gap-2 rounded-md px-2 py-1.5 text-[11px] font-medium uppercase tracking-wider text-muted-foreground transition-colors hover:bg-muted/50 hover:text-foreground"
-                      >
-                        <span className="flex min-w-0 items-center gap-1.5">
+                <div className="mt-3 space-y-1">
+                  {(courseIndex?.sources ?? COURSE_SOURCES.map((source) => ({ ...source, categories: [] }))).map((source) => {
+                    const indexSource = courseIndex?.sources.find((item) => item.id === source.id);
+                    const isActiveSource = active.sourceId === source.id;
+                    const sourceOpen = !!expandedSources[source.id];
+                    const total = sourceCategoryCount(source.id);
+                    return (
+                      <div key={source.id}>
+                        <button
+                          type="button"
+                          onClick={() => toggleSource(source.id)}
+                          aria-expanded={sourceOpen}
+                          className={cn(
+                            'flex w-full items-center gap-2 rounded-lg px-2 py-2 text-sm font-semibold transition-colors',
+                            isActiveSource ? 'bg-muted text-foreground' : 'text-foreground/90 hover:bg-muted/50'
+                          )}
+                        >
                           <ChevronRight
-                            className={`size-3.5 shrink-0 transition-transform ${expandedSources[source.id] ? 'rotate-90' : ''}`}
+                            className={cn(
+                              'size-4 shrink-0 text-muted-foreground transition-transform',
+                              sourceOpen && 'rotate-90'
+                            )}
                           />
                           <span className="truncate">{tr(source.name)}</span>
-                          {loadingSources[source.id] && <Loader2 className="size-3 animate-spin" />}
-                        </span>
-                        <span className="shrink-0 tabular-nums">
-                          {total ?? '—'}
-                        </span>
-                      </button>
-                      {expandedSources[source.id] && (
-                        <>
-                      <Button
-                        variant={isActiveSource && active.category === 'all' ? 'secondary' : 'ghost'}
-                        className="w-full justify-start"
-                        onClick={() => selectCategory(source.id, 'all')}
-                      >
-                        <LayoutGrid />{tr('全部课程')}
-                        <Badge variant="outline" className="ml-auto">{total ?? '—'}</Badge>
-                      </Button>
-                      {indexSource?.categories.map((category) => (
-                        <Button
-                          key={category.id}
-                          variant={isActiveSource && active.category === category.id ? 'secondary' : 'ghost'}
-                          className="w-full justify-start pl-6"
-                          onClick={() => selectCategory(source.id, category.id)}
-                        >
-                          <span className="truncate">{categoryLabel(category)}</span>
-                          <Badge variant="outline" className="ml-auto shrink-0">{category.count}</Badge>
-                        </Button>
-                      ))}
-                      {(indexSource?.plans?.length ?? 0) > 0 && (
-                        <>
-                          <Button
-                            variant="ghost"
-                            className="w-full justify-start pl-6 text-muted-foreground"
-                            aria-expanded={!!expandedPlans[source.id]}
-                            onClick={() => {
-                              setExpandedPlans((prev) => ({ ...prev, [source.id]: !prev[source.id] }));
-                              if (!plans) void ensurePlans();
-                            }}
-                          >
-                            <ListTree />{tr('训练计划')}
-                            <Badge variant="outline" className="ml-auto shrink-0">{indexSource?.plans?.length ?? 0}</Badge>
-                            <ChevronRight className={`size-3.5 shrink-0 transition-transform ${expandedPlans[source.id] ? 'rotate-90' : ''}`} />
-                          </Button>
-                          {expandedPlans[source.id] && indexSource?.plans?.map((plan) => {
-                            const favorited = planFavorites.has(planFavoriteKey(source.id, plan.id));
-                            return (
-                              <div key={plan.id} className="flex items-center gap-1">
+                          {loadingSources[source.id] && <Loader2 className="size-3.5 shrink-0 animate-spin text-muted-foreground" />}
+                          <span className="ml-auto shrink-0 text-[11px] font-normal tabular-nums text-muted-foreground">
+                            {total ?? '—'}
+                          </span>
+                        </button>
+
+                        {sourceOpen && (
+                          <div className="mt-0.5 ml-4 space-y-0.5 border-l border-border pl-1.5">
+                            {(indexSource?.plans?.length ?? 0) > 0 && (
+                              <>
                                 <Button
-                                  variant={active.sourceId === source.id && active.planId === plan.id ? 'secondary' : 'ghost'}
-                                  className="min-w-0 flex-1 justify-start pl-9"
-                                  onClick={() => selectPlan(source.id, plan.id)}
-                                >
-                                  <span className="truncate">{planDisplayName(plan)}</span>
-                                  <Badge variant="outline" className="ml-auto shrink-0">{plan.count}</Badge>
-                                </Button>
-                                <Button
-                                  size="icon-sm"
                                   variant="ghost"
-                                  aria-pressed={favorited}
-                                  aria-label={favorited ? tr('取消收藏') : tr('收藏')}
-                                  onClick={() => togglePlanFavorite(source.id, plan.id)}
+                                  size="sm"
+                                  className={cn(
+                                    'h-9 w-full justify-start gap-2 px-2 text-[13px] font-medium',
+                                    expandedPlans[source.id] ? 'text-foreground' : 'text-muted-foreground'
+                                  )}
+                                  aria-expanded={!!expandedPlans[source.id]}
+                                  onClick={() => {
+                                    setExpandedPlans((prev) => ({ ...prev, [source.id]: !prev[source.id] }));
+                                    if (!plans) void ensurePlans();
+                                  }}
                                 >
-                                  <Star className={favorited ? 'fill-current text-yellow-400' : ''} />
+                                  <ListTree className="size-3.5" />{tr('训练计划')}
+                                  <span className="ml-auto text-[11px] font-normal tabular-nums text-muted-foreground">
+                                    {indexSource?.plans?.length ?? 0}
+                                  </span>
+                                  <ChevronRight
+                                    className={cn('size-3.5 shrink-0 transition-transform', expandedPlans[source.id] && 'rotate-90')}
+                                  />
                                 </Button>
-                              </div>
-                            );
-                          })}
-                        </>
-                      )}
-                        </>
-                      )}
-                    </div>
-                  );
-                })}
+                                {expandedPlans[source.id] && indexSource?.plans?.map((plan) => {
+                                  const favorited = planFavorites.has(planFavoriteKey(source.id, plan.id));
+                                  const planActive = active.sourceId === source.id && active.planId === plan.id;
+                                  return (
+                                    <div key={plan.id} className="flex items-center gap-1">
+                                      <Button
+                                        variant="ghost"
+                                        size="sm"
+                                        className={cn(
+                                          'h-9 min-w-0 flex-1 justify-start pl-5 text-[13px] font-normal',
+                                          planActive ? 'bg-muted font-medium text-foreground' : 'text-muted-foreground'
+                                        )}
+                                        onClick={() => selectPlan(source.id, plan.id)}
+                                      >
+                                        <span className="truncate">{planDisplayName(plan)}</span>
+                                        <span className="ml-auto shrink-0 text-[11px] tabular-nums text-muted-foreground">{plan.count}</span>
+                                      </Button>
+                                      <Button
+                                        size="icon-sm"
+                                        variant="ghost"
+                                        className="h-9 w-8 shrink-0"
+                                        aria-pressed={favorited}
+                                        aria-label={favorited ? tr('取消收藏') : tr('收藏')}
+                                        onClick={() => togglePlanFavorite(source.id, plan.id)}
+                                      >
+                                        <Star className={favorited ? 'size-3.5 fill-current text-yellow-400' : 'size-3.5 text-muted-foreground'} />
+                                      </Button>
+                                    </div>
+                                  );
+                                })}
+                              </>
+                            )}
+
+                            <Button
+                              variant="ghost"
+                              size="sm"
+                              className={cn(
+                                'h-9 w-full justify-start gap-2 px-2 text-[13px]',
+                                isActiveSource && active.planId === undefined && active.category === 'all'
+                                  ? 'bg-muted font-medium text-foreground'
+                                  : 'font-normal text-muted-foreground'
+                              )}
+                              onClick={() => selectCategory(source.id, 'all')}
+                            >
+                              <LayoutGrid className="size-3.5" />{tr('全部课程')}
+                              <span className="ml-auto text-[11px] tabular-nums text-muted-foreground">{total ?? '—'}</span>
+                            </Button>
+
+                            {indexSource?.categories.map((category) => {
+                              const categoryActive = isActiveSource && active.planId === undefined && active.category === category.id;
+                              return (
+                                <Button
+                                  key={category.id}
+                                  variant="ghost"
+                                  size="sm"
+                                  className={cn(
+                                    'h-9 w-full justify-start px-2 text-[13px]',
+                                    categoryActive ? 'bg-muted font-medium text-foreground' : 'font-normal text-muted-foreground'
+                                  )}
+                                  onClick={() => selectCategory(source.id, category.id)}
+                                >
+                                  <span className="truncate">{categoryLabel(category)}</span>
+                                  <span className="ml-auto shrink-0 text-[11px] tabular-nums text-muted-foreground">{category.count}</span>
+                                </Button>
+                              );
+                            })}
+                          </div>
+                        )}
+                      </div>
+                    );
+                  })}
+                </div>
               </div>
             </SheetContent>
           </Sheet>

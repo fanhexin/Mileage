@@ -1,6 +1,6 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import type { FormEvent } from 'react';
-import { Gauge, Link2, Scale, UserRound } from 'lucide-react';
+import { Gauge, Languages, Link2, Scale, UserRound } from 'lucide-react';
 import StravaBindDialog from '@/components/StravaBindDialog';
 import { Alert, AlertDescription } from '@/components/ui/alert';
 import { Button } from '@/components/ui/button';
@@ -16,12 +16,44 @@ import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { STRAVA_ENABLED } from '@/lib/features';
 import type { StravaConnection } from '@/lib/strava';
-import { tr } from '@/lib/i18n';
+import { setLang, tr, useLang } from '@/lib/i18n';
+import type { Lang } from '@/lib/i18n';
 
 interface RiderProfileFormProps {
   initialWeightKg: number;
   initialFtp: number;
   onSave: (weightKg: number, ftp: number) => void;
+}
+
+/** Staged language picker: the choice is applied by the Save button. */
+function LanguageSwitcher({ value, onChange }: { value: Lang; onChange: (lang: Lang) => void }) {
+  const options = [
+    { value: 'zh' as const, label: '中文' },
+    { value: 'en' as const, label: 'English' }
+  ];
+  return (
+    <div className="space-y-2 border-t pt-4">
+      <p id="language-label" className="flex items-center gap-2 text-sm font-medium">
+        <Languages className="size-3.5 text-muted-foreground" />{tr('界面语言')}
+      </p>
+      <div role="group" aria-labelledby="language-label" className="flex gap-1 rounded-lg border p-0.5">
+        {options.map((option) => (
+          <Button
+            key={option.value}
+            type="button"
+            size="sm"
+            variant={value === option.value ? 'secondary' : 'ghost'}
+            className="h-8 flex-1"
+            aria-pressed={value === option.value}
+            onClick={() => onChange(option.value)}
+          >
+            {option.label}
+          </Button>
+        ))}
+      </div>
+      <p className="text-xs text-muted-foreground">{tr('点击「保存」后切换，并保存在本机。')}</p>
+    </div>
+  );
 }
 
 function RiderProfileForm({ initialWeightKg, initialFtp, onSave }: RiderProfileFormProps) {
@@ -46,7 +78,7 @@ function RiderProfileForm({ initialWeightKg, initialFtp, onSave }: RiderProfileF
   };
 
   return (
-    <form onSubmit={submit} className="space-y-4">
+    <form id="rider-profile-form" onSubmit={submit} className="space-y-4">
       <div className="space-y-2">
         <Label htmlFor="rider-weight" className="flex items-center gap-2">
           <Scale className="size-3.5 text-muted-foreground" />{tr('体重（kg）')}
@@ -86,10 +118,6 @@ function RiderProfileForm({ initialWeightKg, initialFtp, onSave }: RiderProfileF
           <AlertDescription>{error}</AlertDescription>
         </Alert>
       )}
-
-      <div className="flex justify-end">
-        <Button type="submit" className="h-10 w-full sm:w-auto">{tr('保存')}</Button>
-      </div>
     </form>
   );
 }
@@ -109,6 +137,12 @@ export default function RiderProfileDialog({
   onStravaConnected: (conn: StravaConnection) => void;
 }) {
   const [stravaOpen, setStravaOpen] = useState(false);
+  const activeLang = useLang();
+  const [pendingLang, setPendingLang] = useState<Lang>(activeLang);
+  // Discard an unapplied pick when the dialog is reopened.
+  useEffect(() => {
+    if (open) setPendingLang(activeLang);
+  }, [open, activeLang]);
   const title = tr('骑行者资料');
 
   return (
@@ -128,6 +162,7 @@ export default function RiderProfileDialog({
           initialFtp={initialFtp}
           onSave={(weightKg, ftp) => {
             onSave(weightKg, ftp);
+            if (pendingLang !== activeLang) setLang(pendingLang);
             onOpenChange(false);
           }}
         />
@@ -142,6 +177,11 @@ export default function RiderProfileDialog({
             </Button>
           </div>
         )}
+        <LanguageSwitcher value={pendingLang} onChange={setPendingLang} />
+
+        <div className="flex justify-end">
+          <Button type="submit" form="rider-profile-form" className="h-10 w-full sm:w-auto">{tr('保存')}</Button>
+        </div>
       </DialogContent>
       {STRAVA_ENABLED && (
         <StravaBindDialog
