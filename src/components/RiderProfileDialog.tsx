@@ -43,7 +43,7 @@ function LanguageSwitcher({ value, onChange }: { value: Lang; onChange: (lang: L
             type="button"
             size="sm"
             variant={value === option.value ? 'secondary' : 'ghost'}
-            className="h-8 flex-1"
+            className="h-9 flex-1"
             aria-pressed={value === option.value}
             onClick={() => onChange(option.value)}
           >
@@ -79,38 +79,48 @@ function RiderProfileForm({ initialWeightKg, initialFtp, onSave }: RiderProfileF
 
   return (
     <form id="rider-profile-form" onSubmit={submit} className="space-y-4">
-      <div className="space-y-2">
-        <Label htmlFor="rider-weight" className="flex items-center gap-2">
-          <Scale className="size-3.5 text-muted-foreground" />{tr('体重（kg）')}
-        </Label>
-        <Input
-          id="rider-weight"
-          type="number"
-          inputMode="decimal"
-          min={30}
-          max={250}
-          step={0.1}
-          value={weight}
-          onChange={(e) => setWeight(e.target.value)}
-          required
-        />
-        <p className="text-xs text-muted-foreground">{tr('用于估算训练速度与累计里程。')}</p>
-      </div>
-      <div className="space-y-2">
-        <Label htmlFor="rider-ftp" className="flex items-center gap-2">
-          <Gauge className="size-3.5 text-muted-foreground" />{tr('FTP（W）')}
-        </Label>
-        <Input
-          id="rider-ftp"
-          type="number"
-          inputMode="numeric"
-          min={50}
-          max={600}
-          value={ftp}
-          onChange={(e) => setFtp(e.target.value)}
-          required
-        />
-        <p className="text-xs text-muted-foreground">{tr('用于把课程强度百分比换算为目标功率。')}</p>
+      <div className="space-y-3 rounded-lg border bg-muted/20 p-3">
+        <div className="grid grid-cols-[5rem_minmax(0,1fr)] items-center gap-x-3 gap-y-1">
+          <Label htmlFor="rider-weight" className="col-start-1 row-start-1">
+            <Scale className="size-3.5 text-muted-foreground" />{tr('体重')}
+          </Label>
+          <div className="relative col-start-2 row-start-1">
+            <Input
+              id="rider-weight"
+              type="number"
+              inputMode="decimal"
+              min={30}
+              max={250}
+              step={0.1}
+              value={weight}
+              onChange={(e) => setWeight(e.target.value)}
+              className="h-9 pr-9 [appearance:textfield] [&::-webkit-inner-spin-button]:appearance-none [&::-webkit-outer-spin-button]:appearance-none"
+              required
+            />
+            <span className="pointer-events-none absolute top-1/2 right-2.5 -translate-y-1/2 text-xs text-muted-foreground">kg</span>
+          </div>
+          <p className="col-start-2 row-start-2 text-xs text-muted-foreground">{tr('用于估算训练速度与累计里程。')}</p>
+        </div>
+        <div className="grid grid-cols-[5rem_minmax(0,1fr)] items-center gap-x-3 gap-y-1">
+          <Label htmlFor="rider-ftp" className="col-start-1 row-start-1">
+            <Gauge className="size-3.5 text-muted-foreground" />{tr('FTP')}
+          </Label>
+          <div className="relative col-start-2 row-start-1">
+            <Input
+              id="rider-ftp"
+              type="number"
+              inputMode="numeric"
+              min={50}
+              max={600}
+              value={ftp}
+              onChange={(e) => setFtp(e.target.value)}
+              className="h-9 pr-9 [appearance:textfield] [&::-webkit-inner-spin-button]:appearance-none [&::-webkit-outer-spin-button]:appearance-none"
+              required
+            />
+            <span className="pointer-events-none absolute top-1/2 right-2.5 -translate-y-1/2 text-xs text-muted-foreground">W</span>
+          </div>
+          <p className="col-start-2 row-start-2 text-xs text-muted-foreground">{tr('用于把课程强度百分比换算为目标功率。')}</p>
+        </div>
       </div>
 
       {error && (
@@ -152,7 +162,10 @@ export default function RiderProfileDialog({
           <UserRound aria-hidden="true" />
         </Button>
       </DialogTrigger>
-      <DialogContent className="max-h-[calc(100dvh-2rem)] overflow-y-auto sm:max-w-md">
+      <DialogContent
+        className="max-h-[calc(100dvh-2rem)] overflow-y-auto sm:max-w-md"
+        onOpenAutoFocus={(event) => event.preventDefault()}
+      >
         <DialogHeader className="pr-8">
           <DialogTitle className="text-lg">{title}</DialogTitle>
           <DialogDescription>{tr('体重和 FTP 保存在本机，训练时自动使用。')}</DialogDescription>
@@ -169,18 +182,21 @@ export default function RiderProfileDialog({
 
         {STRAVA_ENABLED && !stravaConnected && (
           <div className="space-y-2 border-t pt-4">
+            <p className="flex items-center gap-2 text-sm font-medium">
+              <Link2 className="size-3.5 text-muted-foreground" />Strava
+            </p>
             <p className="text-xs text-muted-foreground">
               {tr('绑定后可在训练结算页一键上传骑行记录；和 MyWhoosh 一样使用 Strava OAuth 授权。')}
             </p>
-            <Button variant="outline" className="w-full sm:w-auto" onClick={() => setStravaOpen(true)}>
-              <Link2 />{tr('绑定 Strava')}
+            <Button variant="outline" className="h-9 w-full sm:w-auto" onClick={() => setStravaOpen(true)}>
+              {tr('绑定 Strava')}
             </Button>
           </div>
         )}
         <LanguageSwitcher value={pendingLang} onChange={setPendingLang} />
 
         <div className="flex justify-end">
-          <Button type="submit" form="rider-profile-form" className="h-10 w-full sm:w-auto">{tr('保存')}</Button>
+          <Button type="submit" form="rider-profile-form" className="h-9 w-full sm:w-auto">{tr('保存')}</Button>
         </div>
       </DialogContent>
       {STRAVA_ENABLED && (

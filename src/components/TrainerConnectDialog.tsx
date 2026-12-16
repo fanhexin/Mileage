@@ -134,15 +134,13 @@ export default function TrainerConnectDialog({
           />
         </div>
 
-        <DialogFooter className="flex-col gap-2 sm:flex-row sm:justify-end">
-          {onStart ? (
+        {onStart && (
+          <DialogFooter className="sm:justify-end">
             <Button onClick={onStart} disabled={!canStart}>
               <Play />{startLabel}
             </Button>
-          ) : (
-            <Button variant="outline" onClick={() => onOpenChange(false)}>{tr('关闭')}</Button>
-          )}
-        </DialogFooter>
+          </DialogFooter>
+        )}
       </DialogContent>
     </Dialog>
   );

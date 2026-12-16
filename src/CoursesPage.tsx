@@ -677,7 +677,6 @@ export default function CoursesPage({
             <SheetContent side="left" className="w-[86%] p-0 sm:max-w-xs">
               <SheetHeader className="border-b p-4 pr-12">
                 <SheetTitle>{tr('课程分类')}</SheetTitle>
-                <SheetDescription>{tr('选择课程类别、收藏夹或全部课程。')}</SheetDescription>
               </SheetHeader>
               <div className="flex-1 overflow-y-auto p-3">
                 <Button
