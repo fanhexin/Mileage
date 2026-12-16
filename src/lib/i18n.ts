@@ -228,6 +228,12 @@ const en: Record<string, string> = {
 
   // ---- Ride summary ----
   '训练完成': 'Workout complete',
+  '骑行数据': 'Ride data',
+  '计划对比': 'Planned vs actual',
+  '上传与分享': 'Upload & share',
+  '指标': 'Metric',
+  '计划': 'Planned',
+  '实际': 'Actual',
   'ERG 训练': 'ERG session',
   '距离': 'Distance',
   '训练时间': 'Time',
