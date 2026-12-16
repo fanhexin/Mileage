@@ -278,15 +278,6 @@ p { line-height: 1.7; }
 /* ---- shadcn-based connect screen (mobile-first) ---- */
 .connect-page { display: flex; flex-direction: column; gap: 14px; padding-bottom: 12px; }
 
-.connect-device-entry {
-  border: 1px solid var(--border); border-radius: var(--radius);
-  background: var(--card); padding: 14px;
-}
-.connect-device-entry.connected { border-color: var(--foreground); }
-.connect-device-icon {
-  width: 40px; height: 40px; flex: 0 0 40px; display: grid; place-items: center;
-  border-radius: calc(var(--radius) - 2px); background: var(--muted); color: var(--foreground);
-}
 .connect-metric {
   border: 1px solid var(--border); border-radius: calc(var(--radius) - 2px);
   padding: 10px; background: var(--card);
@@ -303,9 +294,6 @@ p { line-height: 1.7; }
 
 @media (min-width: 640px) {
   .connect-page { gap: 18px; }
-}
-@media (max-width: 400px) {
-  .connect-device-entry { padding: 12px; }
 }
 
 .training-note { margin: 12px 0 0; font-size: 11px; line-height: 1.6; color: var(--text-muted); }

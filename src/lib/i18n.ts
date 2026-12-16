@@ -103,6 +103,7 @@ const en: Record<string, string> = {
   '连接骑行台即可开始 ERG 训练。': 'Connect a trainer to use ERG.',
   '智能骑行台': 'Smart trainer',
   '推荐': 'Recommended',
+  '必选': 'Required',
   '心率带': 'Heart-rate strap',
   '第 {week} 周': 'Week {week}',
   '阶段 {phase} · 第 {week} 周': 'Phase {phase} · Week {week}',

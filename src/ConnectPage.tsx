@@ -1,18 +1,6 @@
-import { cn } from 'cn';
-import {
-  AlertTriangle,
-  ArrowRight,
-  Bluetooth,
-  CheckCircle2,
-  HeartPulse,
-  Loader2,
-  RefreshCw,
-  ShieldCheck,
-  Unplug,
-} from 'lucide-react';
-import type { LucideIcon } from 'lucide-react';
+import { AlertTriangle, ArrowRight, Bike, HeartPulse } from 'lucide-react';
+import DevicePairingCard from '@/components/DevicePairingCard';
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
-import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import {
   Card,
@@ -24,67 +12,6 @@ import {
 import type { ScanMode } from '@/lib/bluetooth';
 import type { DeviceSnapshot } from '@/lib/types';
 import { tr } from '@/lib/i18n';
-
-function DeviceEntry({
-  icon: Icon,
-  title,
-  description,
-  badge,
-  device,
-  busy,
-  disabled,
-  onConnect,
-  onDisconnect
-}: {
-  icon: LucideIcon;
-  title: string;
-  description: string;
-  badge?: string;
-  device: DeviceSnapshot | null;
-  busy: boolean;
-  disabled: boolean;
-  onConnect: () => void;
-  onDisconnect: (id: string) => void;
-}) {
-  return (
-    <div className={cn('connect-device-entry', device && 'connected')}>
-      <div className="flex items-center gap-3">
-        <div className="connect-device-icon">
-          {device ? (
-            <CheckCircle2 className="size-6 text-emerald-400" aria-hidden="true" />
-          ) : (
-            <Icon className="size-5" aria-hidden="true" />
-          )}
-        </div>
-        <div className="min-w-0 flex-1">
-          <div className="flex flex-wrap items-center gap-1.5" aria-live="polite">
-            <p className="text-sm font-medium">{title}</p>
-            <Badge variant={badge === tr('可选') ? 'outline' : 'default'} className="h-4 px-1.5 text-[10px]">
-              {tr(badge ?? '可选')}
-            </Badge>
-            {device && (
-              <Badge variant="secondary">{tr('已连接')}</Badge>
-            )}
-          </div>
-          <p className="mt-0.5 truncate text-xs text-muted-foreground">
-            {device ? device.name : description}
-          </p>
-        </div>
-      </div>
-      <div className="mt-3 flex flex-col gap-2 sm:flex-row">
-        <Button size="sm" className="w-full sm:w-auto" disabled={disabled} onClick={onConnect}>
-          {busy ? <Loader2 className="animate-spin" /> : device ? <RefreshCw /> : <Bluetooth />}
-          {busy ? tr('扫描中…') : device ? tr('重新扫描') : tr('扫描并连接')}
-        </Button>
-        {device && (
-          <Button size="sm" variant="ghost" className="w-full sm:w-auto" onClick={() => onDisconnect(device.id)}>
-            <Unplug />{tr('断开')}
-          </Button>
-        )}
-      </div>
-    </div>
-  );
-}
 
 export default function ConnectPage({
   supported,
@@ -141,18 +68,20 @@ export default function ConnectPage({
           )}
 
           <div className="grid gap-3 sm:grid-cols-2">
-            <DeviceEntry
-              icon={ShieldCheck}
+            <DevicePairingCard
+              icon={Bike}
               title={tr('智能骑行台')}
               description="FTMS / Cycling Power / Tacx FEC / Wahoo"
-              badge={tr('推荐')}
+              badge={tr('必选')}
               device={trainerDevice}
               busy={busyMode === 'trainers'}
               disabled={!!busyMode || !canConnect}
               onConnect={() => onConnect('trainers')}
-              onDisconnect={onDisconnect}
+              onDisconnect={() => {
+                if (trainerDevice) onDisconnect(trainerDevice.id);
+              }}
             />
-            <DeviceEntry
+            <DevicePairingCard
               icon={HeartPulse}
               title={tr('心率带')}
               description="Heart Rate · 0x180D"
@@ -161,14 +90,16 @@ export default function ConnectPage({
               busy={busyMode === 'heartRate'}
               disabled={!!busyMode || !canConnect}
               onConnect={() => onConnect('heartRate')}
-              onDisconnect={onDisconnect}
+              onDisconnect={() => {
+                if (heartRateDevice) onDisconnect(heartRateDevice.id);
+              }}
             />
           </div>
         </CardContent>
       </Card>
 
       <div className="connect-next">
-        <Button variant={trainerConnected ? 'default' : 'outline'} className="w-full sm:w-auto" onClick={onChooseWorkout}>
+        <Button variant={trainerConnected ? 'default' : 'outline'} className="h-9 w-full sm:w-auto" onClick={onChooseWorkout}>
           {trainerConnected ? tr('选择课程') : tr('跳过连接，直接选课程')} <ArrowRight />
         </Button>
       </div>

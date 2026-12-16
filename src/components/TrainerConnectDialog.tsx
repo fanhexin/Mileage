@@ -1,6 +1,5 @@
-import { Bike, HeartPulse, Loader2, Play, RefreshCw, Unplug } from 'lucide-react';
-import type { LucideIcon } from 'lucide-react';
-import { Badge } from '@/components/ui/badge';
+import { Bike, HeartPulse, Play } from 'lucide-react';
+import DevicePairingCard from '@/components/DevicePairingCard';
 import { Button } from '@/components/ui/button';
 import {
   Dialog,
@@ -11,61 +10,6 @@ import {
 } from '@/components/ui/dialog';
 import type { DeviceSnapshot } from '@/lib/types';
 import { tr } from '@/lib/i18n';
-
-function DeviceRow({
-  icon: Icon,
-  title,
-  description,
-  device,
-  badge,
-  busy,
-  onConnect,
-  onDisconnect,
-  hint
-}: {
-  icon: LucideIcon;
-  title: string;
-  description: string;
-  device: DeviceSnapshot | null;
-  badge: string;
-  busy: boolean;
-  onConnect: () => void;
-  onDisconnect?: () => void;
-  hint?: string;
-}) {
-  return (
-    <div className={`rounded-lg border p-3 ${device ? 'border-primary/40 bg-primary/5' : ''}`}>
-      <div className="flex items-center gap-3">
-        <div className="grid size-10 shrink-0 place-items-center rounded-lg bg-muted">
-          <Icon className="size-5" />
-        </div>
-        <div className="min-w-0 flex-1">
-          <div className="flex flex-wrap items-center gap-1.5">
-            <p className="text-sm font-medium">{title}</p>
-            <Badge variant={device ? 'default' : 'outline'} className="h-4 px-1.5 text-[10px]">
-              {device ? tr('已连接') : badge}
-            </Badge>
-          </div>
-          <p className="mt-0.5 truncate text-xs text-muted-foreground">
-            {device ? device.name : description}
-          </p>
-          {hint && <p className="mt-1 text-[11px] text-muted-foreground">{hint}</p>}
-        </div>
-      </div>
-      <div className="mt-3 flex flex-col gap-2 sm:flex-row">
-        <Button size="sm" className="w-full sm:w-auto" onClick={onConnect} disabled={busy}>
-          {busy ? <Loader2 className="animate-spin" /> : device ? <RefreshCw /> : <Icon />}
-          {busy ? tr('扫描中…') : device ? tr('重新扫描') : tr('扫描并连接')}
-        </Button>
-        {device && onDisconnect && (
-          <Button size="sm" variant="ghost" className="w-full sm:w-auto" onClick={onDisconnect}>
-            <Unplug />{tr('断开')}
-          </Button>
-        )}
-      </div>
-    </div>
-  );
-}
 
 /** Trainer and optional heart-rate pairing; also used from the header status pill. */
 export default function TrainerConnectDialog({
@@ -110,19 +54,19 @@ export default function TrainerConnectDialog({
         </DialogHeader>
 
         <div className="min-h-0 flex-1 space-y-3 overflow-y-auto pr-1">
-          <DeviceRow
+          <DevicePairingCard
             icon={Bike}
             title={tr('智能骑行台')}
             description="FTMS / Cycling Power / Tacx FEC / Wahoo"
             device={trainer}
-            badge={tr('推荐')}
+            badge={tr('必选')}
             busy={trainerBusy}
             onConnect={onConnectTrainer}
             onDisconnect={lockTrainer ? undefined : onDisconnectTrainer}
             hint={lockTrainer && trainer ? tr('训练中不可断开骑行台') : undefined}
           />
 
-          <DeviceRow
+          <DevicePairingCard
             icon={HeartPulse}
             title={tr('心率带')}
             description="Heart Rate · 0x180D"
@@ -136,7 +80,7 @@ export default function TrainerConnectDialog({
 
         {onStart && (
           <DialogFooter className="sm:justify-end">
-            <Button onClick={onStart} disabled={!canStart}>
+            <Button className="h-9 w-full sm:w-auto" onClick={onStart} disabled={!canStart}>
               <Play />{startLabel}
             </Button>
           </DialogFooter>
