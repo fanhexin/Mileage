@@ -408,10 +408,17 @@ export default function CoursesPage({
     setExpandedPlans((prev) => (prev[active.sourceId] ? prev : { ...prev, [active.sourceId]: true }));
   }, [sidebarOpen, active.planId, active.sourceId]);
 
+  // Only auto-scroll once per sheet opening; later re-renders caused by the
+  // rider expanding/collapsing plan groups must not yank the list back.
+  const pendingCategoryScrollRef = useRef(false);
+  useEffect(() => {
+    pendingCategoryScrollRef.current = sidebarOpen;
+  }, [sidebarOpen]);
+
   // When the category sheet opens, center the current selection when possible
   // (scrollTop is clamped at both ends, so edge items still stay visible).
   useEffect(() => {
-    if (!sidebarOpen) return;
+    if (!sidebarOpen || !pendingCategoryScrollRef.current) return;
     const frame = requestAnimationFrame(() => {
       const container = categoryListRef.current;
       const item = activeCategoryItemRef.current;
@@ -422,6 +429,7 @@ export default function CoursesPage({
       const target = itemCenter - container.clientHeight / 2;
       const maxScroll = Math.max(0, container.scrollHeight - container.clientHeight);
       container.scrollTop = Math.min(Math.max(target, 0), maxScroll);
+      pendingCategoryScrollRef.current = false;
     });
     return () => cancelAnimationFrame(frame);
   }, [
