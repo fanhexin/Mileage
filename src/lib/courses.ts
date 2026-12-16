@@ -165,6 +165,59 @@ export const COURSE_SOURCES: CourseSourceInfo[] = [
   { id: 'onelap', name: '顽鹿竞技', manifestUrl: '/workouts/onelap/manifest.json' }
 ];
 
+const ACTIVE_SELECTION_STORAGE_KEY = 'mileage:active-selection:v1';
+
+export interface CourseSelection {
+  sourceId: string;
+  category: number | 'all' | 'favorites';
+  planId?: number;
+}
+
+function isCourseSelection(value: unknown): value is CourseSelection {
+  if (!value || typeof value !== 'object') return false;
+  const candidate = value as Record<string, unknown>;
+  if (typeof candidate.sourceId !== 'string' || !COURSE_SOURCES.some((source) => source.id === candidate.sourceId)) {
+    return false;
+  }
+  const { category, planId } = candidate;
+  const validCategory = category === 'all'
+    || category === 'favorites'
+    || (typeof category === 'number' && Number.isInteger(category));
+  if (!validCategory) return false;
+  if (planId !== undefined && (typeof planId !== 'number' || !Number.isInteger(planId))) return false;
+  return true;
+}
+
+/** Last sidebar selection (source / category / plan), restored on the next visit. */
+export function loadCourseSelection(): CourseSelection | null {
+  try {
+    const raw = localStorage.getItem(ACTIVE_SELECTION_STORAGE_KEY);
+    if (!raw) return null;
+    const parsed: unknown = JSON.parse(raw);
+    if (!isCourseSelection(parsed)) return null;
+    return {
+      sourceId: parsed.sourceId,
+      category: parsed.category,
+      ...(parsed.planId !== undefined ? { planId: parsed.planId } : {})
+    };
+  } catch {
+    return null;
+  }
+}
+
+export function saveCourseSelection(selection: CourseSelection): void {
+  try {
+    const payload: CourseSelection = {
+      sourceId: selection.sourceId,
+      category: selection.category,
+      ...(selection.planId !== undefined ? { planId: selection.planId } : {})
+    };
+    localStorage.setItem(ACTIVE_SELECTION_STORAGE_KEY, JSON.stringify(payload));
+  } catch {
+    // Storage may be disabled; the selection still works for this session.
+  }
+}
+
 export interface ZwiftZhOverlay {
   categories?: Record<string, { name?: string }>;
   workouts?: Record<string, { name?: string; description?: string }>;

@@ -51,10 +51,12 @@ import {
   formatDuration,
   loadCourseIndex,
   loadCoursePlans,
+  loadCourseSelection,
   loadPlanFavorites,
   loadSourceManifest,
   planFavoriteKey,
   planLabel,
+  saveCourseSelection,
   savePlanFavorites,
   loadWorkoutDetail,
   stepTypeLabel,
@@ -231,28 +233,37 @@ export default function CoursesPage({
   onDisconnectHeartRate: () => void;
   onStartTraining: (workout: WorkoutSummary, detail: WorkoutDetail) => void;
 }) {
+  const [initialSelection] = useState<ActiveSelection>(
+    () => loadCourseSelection() ?? { sourceId: 'zwift', category: 'all' }
+  );
   const [courseIndex, setCourseIndex] = useState<CourseIndex | null>(null);
   const [manifests, setManifests] = useState<Record<string, CourseManifest | null>>({});
   const [plans, setPlans] = useState<CoursePlans | null>(null);
   const [plansLoading, setPlansLoading] = useState(false);
   const [expandedPlans, setExpandedPlans] = useState<Record<string, boolean>>({});
-  const [loadingSources, setLoadingSources] = useState<Record<string, boolean>>({ zwift: true });
+  const [loadingSources, setLoadingSources] = useState<Record<string, boolean>>(
+    () => ({ [initialSelection.sourceId]: true })
+  );
   const [error, setError] = useState<string | null>(null);
   const [query, setQuery] = useState('');
   const deferredQuery = useDeferredValue(query);
-  const [active, setActive] = useState<ActiveSelection>({ sourceId: 'zwift', category: 'all' });
+  const [active, setActive] = useState<ActiveSelection>(initialSelection);
   const [sortKey, setSortKey] = useState<SortKey>('name');
   const [sortDirection, setSortDirection] = useState<SortDirection>('asc');
   const favorites = useFavorites();
   const [planFavorites, setPlanFavorites] = useState<Set<string>>(() => loadPlanFavorites());
   const [planDescriptionOpen, setPlanDescriptionOpen] = useState(false);
   const [sidebarOpen, setSidebarOpen] = useState(false);
-  // Source groups start collapsed except Zwift, which is the default library.
-  const [expandedSources, setExpandedSources] = useState<Record<string, boolean>>({ zwift: true });
+  // Open the restored source in the sidebar; other sources start collapsed.
+  const [expandedSources, setExpandedSources] = useState<Record<string, boolean>>(
+    () => ({ [initialSelection.sourceId]: true })
+  );
   const [sortSheetOpen, setSortSheetOpen] = useState(false);
   const lang = useLang();
   const [pageSize, setPageSize] = useState(PAGE_SIZE);
   const sentinelRef = useRef<HTMLDivElement | null>(null);
+  const categoryListRef = useRef<HTMLDivElement | null>(null);
+  const activeCategoryItemRef = useRef<HTMLButtonElement | null>(null);
   const [trainerDialogOpen, setTrainerDialogOpen] = useState(false);
   const [selected, setSelected] = useState<WorkoutSummary | null>(null);
   const [detailOpen, setDetailOpen] = useState(false);
@@ -351,8 +362,77 @@ export default function CoursesPage({
     loadCourseIndex()
       .then(setCourseIndex)
       .catch((e) => setError(e instanceof Error ? e.message : String(e)));
-    void loadSource('zwift');
-  }, [loadSource]);
+    void loadSource(initialSelection.sourceId);
+  }, [loadSource, initialSelection.sourceId]);
+
+  useEffect(() => {
+    saveCourseSelection(active);
+  }, [active]);
+
+  // Drop a restored plan/category that no longer exists in the course index.
+  const validatedSelectionRef = useRef(false);
+  useEffect(() => {
+    if (!courseIndex || validatedSelectionRef.current) return;
+    validatedSelectionRef.current = true;
+    const source = courseIndex.sources.find((item) => item.id === active.sourceId);
+    if (!source) {
+      setActive({ sourceId: 'zwift', category: 'all' });
+      return;
+    }
+    if (active.planId !== undefined) {
+      if (!source.plans?.some((plan) => plan.id === active.planId)) {
+        setActive({ sourceId: active.sourceId, category: 'all' });
+      }
+      return;
+    }
+    if (
+      active.category !== 'all'
+      && active.category !== 'favorites'
+      && !source.categories.some((category) => category.id === active.category)
+    ) {
+      setActive({ sourceId: active.sourceId, category: 'all' });
+    }
+  }, [courseIndex, active]);
+
+  // Drop a restored plan that disappeared from the plans payload.
+  useEffect(() => {
+    if (active.planId === undefined || !plans) return;
+    if (!plans.sources[active.sourceId]?.some((plan) => plan.id === active.planId)) {
+      setActive({ sourceId: active.sourceId, category: 'all' });
+    }
+  }, [active.planId, active.sourceId, plans]);
+
+  // Keep the active plan's group expanded so its highlight can be located.
+  useEffect(() => {
+    if (!sidebarOpen || active.planId === undefined) return;
+    setExpandedPlans((prev) => (prev[active.sourceId] ? prev : { ...prev, [active.sourceId]: true }));
+  }, [sidebarOpen, active.planId, active.sourceId]);
+
+  // When the category sheet opens, center the current selection when possible
+  // (scrollTop is clamped at both ends, so edge items still stay visible).
+  useEffect(() => {
+    if (!sidebarOpen) return;
+    const frame = requestAnimationFrame(() => {
+      const container = categoryListRef.current;
+      const item = activeCategoryItemRef.current;
+      if (!container || !item) return;
+      const containerRect = container.getBoundingClientRect();
+      const itemRect = item.getBoundingClientRect();
+      const itemCenter = itemRect.top - containerRect.top + itemRect.height / 2 + container.scrollTop;
+      const target = itemCenter - container.clientHeight / 2;
+      const maxScroll = Math.max(0, container.scrollHeight - container.clientHeight);
+      container.scrollTop = Math.min(Math.max(target, 0), maxScroll);
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [
+    sidebarOpen,
+    active.sourceId,
+    active.category,
+    active.planId,
+    courseIndex,
+    expandedPlans,
+    expandedSources
+  ]);
 
   // Libraries other than Zwift load the first time they are opened.
   useEffect(() => {
@@ -678,8 +758,9 @@ export default function CoursesPage({
               <SheetHeader className="border-b p-4 pr-12">
                 <SheetTitle>{tr('课程分类')}</SheetTitle>
               </SheetHeader>
-              <div className="flex-1 overflow-y-auto p-3">
+              <div ref={categoryListRef} className="flex-1 overflow-y-auto p-3">
                 <Button
+                  ref={active.category === 'favorites' ? activeCategoryItemRef : undefined}
                   variant="ghost"
                   className={cn(
                     'h-9 w-full justify-start gap-2 px-2 text-sm font-medium',
@@ -755,6 +836,7 @@ export default function CoursesPage({
                                   return (
                                     <div key={plan.id} className="flex items-center gap-1">
                                       <Button
+                                        ref={planActive ? activeCategoryItemRef : undefined}
                                         variant="ghost"
                                         size="sm"
                                         className={cn(
@@ -783,6 +865,7 @@ export default function CoursesPage({
                             )}
 
                             <Button
+                              ref={isActiveSource && active.planId === undefined && active.category === 'all' ? activeCategoryItemRef : undefined}
                               variant="ghost"
                               size="sm"
                               className={cn(
@@ -802,6 +885,7 @@ export default function CoursesPage({
                               return (
                                 <Button
                                   key={category.id}
+                                  ref={categoryActive ? activeCategoryItemRef : undefined}
                                   variant="ghost"
                                   size="sm"
                                   className={cn(
