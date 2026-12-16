@@ -879,24 +879,16 @@ export default function CoursesPage({
               </div>
             </SheetContent>
           </Sheet>
-          <div className="flex gap-1 rounded-md border p-0.5">
-            <Button
-              size="icon-xs"
-              variant={sortDirection === 'asc' ? 'secondary' : 'ghost'}
-              onClick={() => setSortDirection('asc')}
-              aria-label={tr('升序')}
-            >
-              <ArrowUp />
-            </Button>
-            <Button
-              size="icon-xs"
-              variant={sortDirection === 'desc' ? 'secondary' : 'ghost'}
-              onClick={() => setSortDirection('desc')}
-              aria-label={tr('倒序')}
-            >
-              <ArrowDown />
-            </Button>
-          </div>
+          <Button
+            size="icon-sm"
+            variant="outline"
+            className="shrink-0"
+            onClick={() => setSortDirection((direction) => (direction === 'asc' ? 'desc' : 'asc'))}
+            aria-label={sortDirection === 'asc' ? tr('升序') : tr('倒序')}
+            title={sortDirection === 'asc' ? tr('升序') : tr('倒序')}
+          >
+            {sortDirection === 'asc' ? <ArrowUp /> : <ArrowDown />}
+          </Button>
           </>
           )}
           <span className="ml-auto whitespace-nowrap text-[11px] text-muted-foreground">
