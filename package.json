@@ -9,7 +9,6 @@
     "build": "tsc -b && vite build",
     "preview": "vite preview",
     "typecheck": "tsc -b --pretty false",
-    "gen:icons": "node scripts/gen-icons.mjs",
     "translate:courses": "node scripts/translate-workouts.mjs",
     "index:workouts": "node scripts/gen-course-index.mjs",
     "plans:workouts": "node scripts/gen-plans.mjs",

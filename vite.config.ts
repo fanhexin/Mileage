@@ -46,7 +46,7 @@ export default defineConfig(() => {
         base,
         // Prompt before reloading: auto-reloading mid-workout would lose the ride.
         registerType: 'prompt',
-        includeAssets: ['icons/icon.svg', 'icons/apple-touch-icon.png'],
+        includeAssets: ['icons/favicon-32x32.png', 'icons/favicon-16x16.png', 'icons/apple-touch-icon.png'],
         manifest: {
           id: './',
           name: 'Mileage · 骑行台训练',
