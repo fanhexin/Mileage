@@ -12,7 +12,7 @@ import type { ScanMode } from './lib/bluetooth';
 import type { DeviceSnapshot, LogLevel } from './lib/types';
 import { loadRiderProfile, saveRiderProfile } from './lib/profile';
 import type { RiderProfile } from './lib/profile';
-import { stripBase } from './lib/paths';
+import { stripBase, withBase } from './lib/paths';
 import { cleanStravaQuery, completeStravaCallback, isStravaCallback, loadStravaConnection } from './lib/strava';
 import type { StravaConnection } from './lib/strava';
 import { STRAVA_ENABLED } from './lib/features';
@@ -191,7 +191,7 @@ export default function App() {
       <div className={`mx-auto w-full px-3 sm:px-6 ${contentWidth}`}>
       <header className="flex items-center justify-between gap-3 py-3 pb-6 sm:pb-7">
         <div className="brand">
-          <div className="brand-mark" aria-hidden="true"><span className="wheel" /><span className="wheel" /><span className="frame" /></div>
+          <img className="brand-mark" src={withBase('/icons/brand.png')} alt="" aria-hidden="true" />
           <h1>Mileage</h1>
         </div>
         {page === 'courses' || page === 'training' ? (

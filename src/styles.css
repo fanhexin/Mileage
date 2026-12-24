@@ -122,20 +122,9 @@ body {
   display: flex; align-items: center; justify-content: space-between;
   padding: 12px 0 28px;
 }
-.brand { display: flex; align-items: center; gap: 14px; }
+.brand { display: flex; align-items: center; gap: 12px; }
 .brand h1 { font-size: 24px; margin: 0; letter-spacing: .5px; }
-.brand-mark { position: relative; width: 48px; height: 48px; }
-.brand-mark .wheel {
-  position: absolute; bottom: 6px; width: 16px; height: 16px;
-  border: 3px solid var(--primary); border-radius: 50%; opacity: .9;
-}
-.brand-mark .wheel:first-child { left: 3px; }
-.brand-mark .wheel:nth-child(2) { right: 3px; }
-.brand-mark .frame {
-  position: absolute; left: 13px; top: 12px; width: 22px; height: 19px;
-  border: 3px solid var(--muted-foreground); border-bottom: 0;
-  transform: skew(-12deg); border-radius: 4px 4px 0 0;
-}
+.brand-mark { display: block; height: 40px; width: auto; }
 
 .status-pill {
   display: inline-flex; align-items: center; gap: 8px; white-space: nowrap;
