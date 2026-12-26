@@ -82,32 +82,41 @@ function parseIndoorBikeData(view: DataView): Partial<Metrics> {
     return slice;
   };
 
-  if (flags & 0x01) {
+  // Bit 0 is the "More Data" flag: Instantaneous Speed is present when it is 0
+  // and absent when it is 1. Every later field's offset depends on this.
+  if ((flags & 0x0001) === 0) {
     const v = take(2);
     if (v) out.speed = v.getUint16(0, true) / 100; // km/h
   }
-  if (flags & 0x02) take(2); // average speed
-  if (flags & 0x04) {
+  if (flags & 0x0002) take(2); // average speed
+  if (flags & 0x0004) {
     const v = take(2);
     if (v) out.cadence = Math.round(v.getUint16(0, true) / 2); // rpm
   }
-  if (flags & 0x08) take(2); // average cadence
-  if (flags & 0x10) {
+  if (flags & 0x0008) take(2); // average cadence
+  if (flags & 0x0010) {
     const v = take(3);
     if (v) out.distance = v.getUint8(0) | (v.getUint8(1) << 8) | (v.getUint8(2) << 16);
   }
-  if (flags & 0x20) {
+  if (flags & 0x0020) {
     const v = take(2);
     if (v) out.resistance = v.getInt16(0, true);
   }
-  if (flags & 0x40) {
+  if (flags & 0x0040) {
     const v = take(2);
     if (v) out.power = v.getInt16(0, true);
   }
-  if (flags & 0x2000) {
+  if (flags & 0x0080) take(2); // average power
+  if (flags & 0x0100) take(2); // total energy
+  if (flags & 0x0200) take(2); // energy per hour
+  if (flags & 0x0400) take(1); // energy per minute
+  if (flags & 0x0800) {
     const v = take(1);
     if (v) out.heartRate = v.getUint8(0);
   }
+  if (flags & 0x1000) take(1); // metabolic equivalent
+  if (flags & 0x2000) take(2); // elapsed time
+  if (flags & 0x4000) take(2); // remaining time
   return out;
 }
 
